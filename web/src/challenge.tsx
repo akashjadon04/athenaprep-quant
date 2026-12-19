@@ -39,7 +39,12 @@ type Study = {
   mutations: number;
   rows: Draft[];
 };
-type Profile = { ready: boolean; study: Study | null; methods: string[][] };
+type Profile = {
+  on_demand?: boolean;
+  ready: boolean;
+  study: Study | null;
+  methods: string[][];
+};
 const paper = (year: string) =>
   year === "2024"
     ? "https://online.2iim.com/CAT-question-paper-pdf/CAT%202024%20QUANT%20Slot-2.pdf"
@@ -295,7 +300,7 @@ export function Challenge({ local = false }: { local?: boolean }) {
                   <ChevronRight />
                 </button>
               )}
-              {profile.ready && (
+              {(profile.ready || profile.on_demand) && (
                 <button className="primary" disabled={busy} onClick={write}>
                   {busy ? <LoaderCircle className="spin" /> : <Sparkles />}
                   {busy ? "Checking draft…" : "Generate live"}
@@ -303,6 +308,12 @@ export function Challenge({ local = false }: { local?: boolean }) {
               )}
             </div>
           </div>
+          {busy && profile.on_demand && !profile.ready && (
+            <p role="status">
+              Starting the server model and checking the new question. The first
+              generation can take a few seconds.
+            </p>
+          )}
           {error && (
             <div className="warning" role="alert">
               {error}
@@ -378,7 +389,7 @@ export function Challenge({ local = false }: { local?: boolean }) {
               </details>
             </>
           )}
-          {!profile.ready && (
+          {!profile.ready && !profile.on_demand && (
             <small>
               Recorded mode · Live generation requires the server model.
             </small>

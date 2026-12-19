@@ -11,7 +11,7 @@ from fastapi import Request, HTTPException, APIRouter
 from pydantic import BaseModel, ConfigDict, Field
 
 from .challenge import SKILLS, generate, signature
-from .compact import folder, FILES
+from .compact import folder, FILES, install
 from .solution_check import check
 
 router = APIRouter()
@@ -31,7 +31,10 @@ def challenge_profile():
     base = Path(os.getenv("CHALLENGE_REPORT", "data/challenge_run/report.json"))
     study = json.loads(base.read_text()) if base.exists() else None
     return dict(
-        ready=all((folder() / f).is_file() for f in FILES), methods=SKILLS, study=study
+        on_demand=os.getenv("ATHENA_ON_DEMAND") == "1",
+        ready=all((folder() / f).is_file() for f in FILES),
+        methods=SKILLS,
+        study=study,
     )
 
 
@@ -51,6 +54,17 @@ def question(body: ChallengeRequest, request: Request):
             429, "The writer is busy. Try again after the current draft."
         )
     try:
+        if os.getenv("ATHENA_ON_DEMAND") == "1" and not all(
+            (folder() / f).is_file() for f in FILES
+        ):
+            # One approved request at a time can populate this server's cache.
+            try:
+                install()
+            except (ValueError, OSError) as err:
+                raise HTTPException(
+                    503,
+                    "Server model setup failed. Try again or explore the recorded set.",
+                ) from err
         q = generate(body.method, used=set(_recent))
         check(q)
         _recent.append(signature(q["stem"]))

@@ -1,8 +1,29 @@
 {
-  "functions": {"api/challenge.py":{"maxDuration":60,"includeFiles":"{weights/compact/*,app/*.py,public/challenges.json}"}},
-  "headers": [{"source":"/(.*)","headers":[
-    {"key":"X-Content-Type-Options","value":"nosniff"},
-    {"key":"Referrer-Policy","value":"no-referrer"},
-    {"key":"Content-Security-Policy","value":"default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; object-src 'none'"}
-  ]}]
+  "functions": {
+    "api/challenge.py": {
+      "maxDuration": 60,
+      "includeFiles": "{app/*.py,public/challenges.json}",
+      "excludeFiles": "{public/interactive/**,public/*.mp4,public/*.pdf,public/*.png,weights/**}"
+    }
+  },
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; object-src 'none'"
+        }
+      ]
+    }
+  ],
+  "outputDirectory": "public"
 }

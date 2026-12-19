@@ -1,0 +1,314 @@
+[
+  {
+    "topic": "Motion",
+    "title": "Pursuit with a delayed start",
+    "year": "2023",
+    "anchor": "Simultaneous meeting",
+    "why": "Find the meeting time and position in different frames. The delayed rider has less time but travels from the original start.",
+    "stem": "On the Marigold straight course, rider A starts 80 m ahead of B. They set off together in the same direction at 3 and 4 m/s respectively. C waits at a point 100 m behind B’s starting point and leaves 10 seconds later. All ride at constant speeds. At what speed in m/s must C ride to meet both at the exact instant B catches A?",
+    "unit": "m/s",
+    "options": [
+      7,
+      5,
+      6,
+      4
+    ],
+    "key": 2,
+    "steps": [
+      "B closes 1 m each second. The first two meet after 80 ÷ 1 = 80 seconds.",
+      "The meeting point is 320 m beyond B’s start. C must cover 100 + 320 = 420 m.",
+      "C rides for 80 − 10 = 70 seconds. The required speed is 420 ÷ 70 = 6 m/s.",
+      "Check both positions from B’s start. A reaches 80 + 3 × 80 = 320 m and C reaches 6 × 70 − 100 = 320 m."
+    ],
+    "proof": {
+      "fits": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "relation": "The three positions agree at the same positive time."
+    },
+    "inference": {
+      "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "prompt_sha256": "77c6d307d1c0b8353099e6eedff71938207e61cc5409eb7fabd6437d18c48c1d",
+      "input_tokens": 153,
+      "scores": [
+        30.794,
+        29.9262,
+        28.4597,
+        27.6211
+      ],
+      "selected": "A",
+      "ms": 782.7,
+      "proposals": [
+        "Marigold 80, 3, 4, 100, 10",
+        "Chinar 320, 6, 10, 45, 15",
+        "Tamarind 320, 3, 7, 100, 20",
+        "Lotus 200, 5, 9, 190, 10"
+      ]
+    },
+    "seed": 136774808145365
+  },
+  {
+    "topic": "Motion",
+    "title": "Two route schedules",
+    "year": "2024",
+    "anchor": "Two travel schedules",
+    "why": "Recover speed from the remaining fractions, remove the stop and use the difference in time per kilometre.",
+    "stem": "The Indigo coach timetable allocates 25% of the driving time to the first 50% of a route. The rest is driven at 32 km/h. No stop is scheduled. On a diversion-free day the coach leaves on time, drives the same route at a uniform 36 km/h, stops for 15 minutes and arrives 125 minutes late. How long is the route in km?",
+    "unit": "km",
+    "options": [
+      264,
+      252,
+      198,
+      276
+    ],
+    "key": 0,
+    "steps": [
+      "The final 50% of the route takes 75% of the planned time. The planned average is 32 × 75/50 = 48 km/h.",
+      "The extra driving time is 125 − 15 = 110 minutes. The stop must be removed first.",
+      "Each kilometre adds 60/36 − 60/48 minutes. Dividing 110 by this difference gives 264 km.",
+      "Check the clock. The actual trip takes 440 + 15 minutes. Subtracting 330 scheduled minutes gives 125 minutes."
+    ],
+    "proof": {
+      "fits": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "relation": "Both schedules reproduce the printed time difference."
+    },
+    "inference": {
+      "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "prompt_sha256": "badfdff77469e35f7e5b6b261fec35d0f82e44fa472f8d7db928fbc590064c77",
+      "input_tokens": 171,
+      "scores": [
+        29.2101,
+        28.6659,
+        27.2931,
+        26.7024
+      ],
+      "selected": "A",
+      "ms": 730.5,
+      "proposals": [
+        "Indigo 25, 50, 32, 36, 15, 125",
+        "Chinar 50, 60, 48, 50, 20, 68",
+        "Kaveri 25, 40, 48, 40, 5, 170",
+        "Amber 25, 40, 48, 50, 13, 55"
+      ]
+    },
+    "seed": 156815928710513
+  },
+  {
+    "topic": "Mixtures",
+    "title": "Reverse a partial withdrawal",
+    "year": "2024",
+    "anchor": "Changing concentration",
+    "why": "Undo the final addition, reconstruct the mixture before the withdrawal, then reverse the first dilution.",
+    "stem": "At Saffron Foods a tank holds syrup and water. Adding 25 L of water brings the syrup concentration to exactly half by volume. Next, 40% of the well-mixed liquid is discarded. After 66 L of pure syrup is added, the tank contains 60% syrup by volume. Volumes add. How many litres were in the tank before any change?",
+    "unit": "L",
+    "options": [
+      239,
+      415,
+      465,
+      440
+    ],
+    "key": 1,
+    "steps": [
+      "After the withdrawal the remaining syrup and water volumes are equal. Call each volume x litres.",
+      "The final fraction is (x + 66)/(2x + 66) = 60/100. Rearranging gives 20x = 2640, so x = 132.",
+      "Each ingredient retained 60% of its volume. Before withdrawal the total was 2 × 132 × 100/60 = 440 L. Undo the added water to obtain 415 L.",
+      "Check the final mix. 198 L of syrup in 330 L makes 60%."
+    ],
+    "proof": {
+      "fits": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "relation": "Refilling the reconstructed mixture gives the specified concentration."
+    },
+    "inference": {
+      "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "prompt_sha256": "af24ccfbd97f809f30645f35688fb96b28c671cb1a8b7f9a4ab3427b3d93cb04",
+      "input_tokens": 133,
+      "scores": [
+        28.8814,
+        27.6998,
+        27.8846,
+        26.4643
+      ],
+      "selected": "A",
+      "ms": 515.2,
+      "proposals": [
+        "Saffron 25, 40, 66, 60",
+        "Copper 35, 40, 360, 80",
+        "Saffron 62, 40, 504, 80",
+        "Copper 57, 30, 168, 75"
+      ]
+    },
+    "seed": 270386491315249
+  },
+  {
+    "topic": "Mixtures",
+    "title": "Strict concentration threshold",
+    "year": "2023",
+    "anchor": "Threshold dilution",
+    "why": "Update the concentration after every replacement. Check the previous cycle and distinguish the water added from water left in the tank.",
+    "stem": "At Copper Labs a full 80 L tank contains 90% dye by volume. A cycle removes 10 L of the well-mixed contents and replaces it with the same volume of water. Volumes add. The lab stops immediately after the first cycle that brings the dye concentration strictly below 45%. How many litres of water have been added in total?",
+    "unit": "L",
+    "options": [
+      50,
+      70,
+      80,
+      60
+    ],
+    "key": 3,
+    "steps": [
+      "Each withdrawal leaves 70/80 of the dye. Refilling restores the volume but adds no dye.",
+      "After n cycles the concentration in percent is 90 × (7/8)ⁿ.",
+      "At cycle 5 it is about 46.162%. At cycle 6 it is about 40.392%. The sequence decreases, so the second value is the first below 45%.",
+      "Count every refill, including the last one. 6 × 10 = 60 L."
+    ],
+    "proof": {
+      "fits": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "relation": "The previous concentration is at least the threshold and the next is below it."
+    },
+    "inference": {
+      "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "prompt_sha256": "4fd2fe1d08716887e467710b742a553ab3edbe84ccb67a171d9b303e7cfc4744",
+      "input_tokens": 127,
+      "scores": [
+        29.6581,
+        28.6875,
+        27.2551,
+        27.5709
+      ],
+      "selected": "A",
+      "ms": 499.9,
+      "proposals": [
+        "Copper 80, 90, 10, 45",
+        "Tamarind 85, 60, 17, 15",
+        "Orchid 60, 60, 6, 25",
+        "Juniper 50, 75, 10, 25"
+      ]
+    },
+    "seed": 8807271133379
+  },
+  {
+    "topic": "Percentages",
+    "title": "Overlapping payroll groups",
+    "year": "2024",
+    "anchor": "Overlapping groups",
+    "why": "Recover the separate bases of three overlapping totals, then apply the three different bonus rates.",
+    "stem": "At Banyan Works the entire payroll is divided among teams A, B and C. The combined wages in rupees are 97000 for A and B, 49000 for B and C, and 80000 for A and C. Each team receives a bonus on its own wages. The respective rates are 12%, 10% and 4%. What is the total bonus in rupees?",
+    "unit": "Rs",
+    "options": [
+      23240,
+      11000,
+      14920,
+      11620
+    ],
+    "key": 3,
+    "steps": [
+      "Each wage appears in two totals. Halving their sum gives a payroll of Rs 113000.",
+      "Subtract the pair missing each team. Wages are Rs 64000, Rs 33000 and Rs 16000 for A, B and C.",
+      "Apply the rates separately. The bonuses are Rs 7680, Rs 3300 and Rs 640, giving Rs 11620.",
+      "Check that A and C together earn Rs 80000 and that B occurs only once in the final sum."
+    ],
+    "proof": {
+      "fits": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "relation": "Weighting the overlapping pairs directly reproduces the bonus."
+    },
+    "inference": {
+      "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "prompt_sha256": "03b4bbd13132e778f88d9e89bcdbce633678e4fec28859edf8eac62be7d00167",
+      "input_tokens": 201,
+      "scores": [
+        27.596,
+        27.1017,
+        24.7834,
+        25.3039
+      ],
+      "selected": "A",
+      "ms": 780.6,
+      "proposals": [
+        "Banyan 97000, 49000, 80000, 12, 10, 4",
+        "Chinar 75000, 105000, 134000, 10, 7, 12",
+        "Copper 144000, 122000, 116000, 5, 10, 15",
+        "Kaveri 48000, 62000, 38000, 10, 8, 4"
+      ]
+    },
+    "seed": 65452567678881
+  },
+  {
+    "topic": "Percentages",
+    "title": "Repurchase and commission",
+    "year": "2023",
+    "anchor": "Buyback margin",
+    "why": "Separate the transactions and reverse the fee on the second sale. A common profit percentage uses the original cost.",
+    "stem": "A Lotus dealer buys a machine for Rs 108000 and sells it at a 20% profit. The dealer then buys it back for 15% less than that selling price. On the final sale the dealer pays a fee of 10% of the final selling price. There are no other costs. For total profit across both trades to equal 35% of the original cost, what must the final selling price be in rupees?",
+    "unit": "Rs",
+    "options": [
+      140400,
+      138996,
+      126360,
+      162000
+    ],
+    "key": 0,
+    "steps": [
+      "The first sale brings Rs 129600, so the first profit is Rs 21600. Buying back costs 129600 × 85/100 = Rs 110160.",
+      "The overall profit target is Rs 37800. The second trade must therefore earn Rs 16200 after the fee.",
+      "The dealer must keep Rs 126360, which is 90% of the final price. That price is 126360 × 100/90 = Rs 140400.",
+      "Check cash flow. 129600 + 126360 − 108000 − 110160 = 37800 rupees."
+    ],
+    "proof": {
+      "fits": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "relation": "Net receipts plus the repurchase saving equal original cost and target profit."
+    },
+    "inference": {
+      "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+      "prompt_sha256": "ec102b4e4ddfb43b37cc47c7adf75e2a57f6c33e0d7234fa2d68c31c4c151fef",
+      "input_tokens": 166,
+      "scores": [
+        31.088,
+        26.3954,
+        25.7092,
+        25.4893
+      ],
+      "selected": "A",
+      "ms": 677.1,
+      "proposals": [
+        "Lotus 108000, 20, 15, 10, 35",
+        "Orchid 171000, 25, 20, 5, 30",
+        "Sandalwood 18000, 20, 15, 10, 35",
+        "Tamarind 54000, 20, 15, 10, 35"
+      ]
+    },
+    "seed": 66669457774176
+  }
+]

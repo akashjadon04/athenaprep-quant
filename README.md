@@ -1,175 +1,138 @@
-# AthenaPrep · CAT Quant Question Studio
+[![AthenaPrep · CAT Quant Question Studio · AI Engineer prototype](docs/Studio.svg)](https://athenaprep-quant.vercel.app/#challenge)
 
-A local Python prototype for writing and reviewing Quantitative Aptitude questions. The controlled author covers 18 methods with two targets each. The separate open experiment can try unfamiliar problems. Its output has no publication path.
+<div align="center">
 
-**Read the baseline first.** The earlier [36/36 confirmed keys](data/unseen/report.json) were on supported forms, with 32 acceptable explanations and 29 level matches. The [fifth unfamiliar set](data/frontier/report.json) produced 9/12 usable drafts. [Reranking](data/retrieval.json) declined only 2 of 6 unrelated queries and [paired retrieval](data/comparisons.json) gained one pass and lost one. The [84 worked examples](data/study.json) are curated and have no academic approval.
+**[Generate a question](https://athenaprep-quant.vercel.app/#challenge)** &nbsp; · &nbsp; **[Test the validator](https://athenaprep-quant.vercel.app/#check)** &nbsp; · &nbsp; **[Watch the 83-second demo](https://athenaprep-quant.vercel.app/#demo)** &nbsp; · &nbsp; **[Read the report](https://athenaprep-quant.vercel.app/AthenaPrep-Submission.pdf)**
 
-[Six-page report](docs/AthenaPrep-Submission.pdf) · [Captioned demo](docs/AthenaPrep-Submission.mp4) · [Requirement map](docs/Submission.md) · [24 new worked examples](docs/AthenaPrep-24-Verified.pdf) · [Student JSON](data/inspection/student.json) · [Instructor JSON](data/inspection/instructor.json) · [Architecture](docs/Architecture.md)
+[![Automated checks](https://github.com/akashjadon04/athenaprep-quant/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/akashjadon04/athenaprep-quant/actions/workflows/check.yml) &nbsp; [24 worked questions](docs/AthenaPrep-24-Verified.pdf) · [Assessment guide](docs/Submission.md) · [Setup](docs/Setup.md)
 
-| Evidence | Earlier policy → candidate on identical inputs |
+</div>
+
+# Can a reviewer trust an AI-generated question?
+
+This **CAT Quant prototype** drafts practice problems, checks the wording students actually see and gives an academic reviewer the evidence to approve, revise or reject each item. It covers motion, mixtures and percentages.
+
+**Try it in a browser.** Open [CAT challenge](https://athenaprep-quant.vercel.app/#challenge), choose one of six methods and click **Generate live**. Answer the question to reveal the worked solution and see which choices fit. Expand **How this question was written** to inspect the model decision. No sign-in, installation, API key or model download is required.
+
+> **Scope of the evidence** · The original [36/36 correct keys](data/unseen/report.json) came from supported forms. Only [9/12 unfamiliar drafts](data/frontier/report.json) were usable in a later trial. The original reranker declined [2/6 unrelated queries](data/retrieval.json), and [paired retrieval](data/comparisons.json) gained one pass and lost one. The 84 practice items are curated and await academic review.
+
+## A correct key can still hide a bad question
+
+A taxi travels at 75 and 50 km/h, stops for 27 minutes and averages 56 km/h. With equal leg distances, only **378 km** fits. Remove the words *of equal distance* and a second journey of about **242.31 km** also fits. The validator holds the question even when the second answer is missing from the choices.
+
+[![Two possible journeys meeting the same average speed and stop duration. Open the interactive proof.](docs/Journeys.gif)](https://athenaprep-quant.vercel.app/#check)
+
+[Change the answer key or remove the condition](https://athenaprep-quant.vercel.app/#check) · [Inspect the proof code](app/certify.py) · [See all 12 defect cases](data/inspection/report.json)
+
+## What to review
+
+| Assignment deliverable | Where to look |
 |---|---|
-| [24 controlled items and 12 defects](data/inspection/report.json) | 24 → 24 valid passes, 8 → 12 defects held. Zero wrong numerical keys among 28 → 24 passes. Twelve known defect types, with one example each. |
-| [48 development briefs](data/atlas/report.json) | Usable 26 → 25. Correct keys 36 → 37. Difficulty 29 → 33. The explanation regression prompted a new version and a separate test. |
-| [36 final open briefs](data/reserve/report.json) | 19/36 usable and 25/36 correct under both policies. Level matches 28 → 29. Wrong keys among unflagged drafts 1/20 → 2/21. |
-| [30 fresh retrieval probes](data/scope/report.json) | Unrelated requests declined 1 → 9 of 12. Top-three hits 17 → 13 of 18. Reference lookup is advisory. |
-| [Ten adapted CAT problems](docs/Past-papers.md) | One matching proposed key, six failures to produce a checkable draft, four conflicting readings. No releases. This development diagnostic uses paraphrased conditions and integer targets. |
-| [Calculation stress test](data/inspection/stress.json) | 1,800 deterministic draws, 1,528 unique method, target and value combinations, 7,200 choices. These reuse the supported grammar. |
-| [Operational evidence](docs/load/) | 5,020 requests with zero errors. Four concurrent 9B previews, eight queued 4B jobs. Another 2,021 HTTP requests during 48 Hard generations with zero errors. |
-
-The system is suitable for supervised local evaluation. Open generation, difficulty estimates and model-authored hints need expert scrutiny. A second call to the same model can repeat a mistake. No API key or paid service is required.
-
-![The local dashboard with its real editorial queue](docs/Overview.png)
-
-## Start with the evidence
-
-Open the **CAT challenge** in the reviewer site to switch between all 120 initial exercises and the separate 360-item follow-up. The [reviewer guide](docs/Submission.md) maps the assignment to its evidence. See the [local verification record](docs/Submission-checks.txt) and [bundle notices](docs/Third-party-notices.txt).
-
-| Test | Outcome | Boundary |
-|---|---|---|
-| [Hard queue](data/qualification/summary.json) | 120/120 correct final keys, 99 initially clear, 114 clear after bounded redraws. Six held for similar wording. | 152 drafts, 304 real writer or reader calls, eight routes, two workers. The 119-clear target was missed. |
-| [CAT-style set](data/challenge_run/report.json) | 120 distinct numerical briefs, 120 matching keys, 480 rejected changes | Six methods inspired by [two papers](docs/Past-papers.md). Numerical variation within each form. |
-| [Follow-up](data/confirm/report.json) | 360/360 verified, 2160 rejected edits in 707.25 seconds | Original 120 signatures excluded. Wording and numbers in steps checked. |
-| [Free-form replay](data/field/regression.json) | 25 → 29 correct proposed keys of 36. Unflagged errors 2/21 → 0/19. | New checks developed after reading the failures. Corrections stay out of releases. |
-| [New free-form sample](data/field/diagnostic.json) | 7/8 drafted, 5/8 correct keys. 1 wrong among 3 unflagged. | Additional small 4B diagnostic. Different model size from the earlier 9B test. |
+| AI authoring and difficulty variation | [Live generation](https://athenaprep-quant.vercel.app/#challenge) · [Batch input](docs/batch.json) · [Captured writer and reader calls](data/inspection/items/04.json) |
+| At least 20 generated examples with solutions | [Solve 24 questions](https://athenaprep-quant.vercel.app/#solve) · [Worked PDF](docs/AthenaPrep-24-Verified.pdf) · 7 Easy, 9 Medium, 8 Hard |
+| Structured output | [Student JSON](data/inspection/student.json) · [Instructor JSON with distractor feedback](data/inspection/instructor.json) · [API contract](web/openapi.json) |
+| Incorrect keys, ambiguity and duplication | [Validator](app/certify.py) · [Checks on 252 deliberate changes](data/unseen/mutations.json) · [Revision and release tests](tests/test_certification.py) |
+| Reference-based verification | [Architecture](docs/Architecture.md) · [Retrieval comparison](data/scope/report.json) · [Past-paper analysis](docs/Past-papers.md) |
+| Accuracy, explanation quality and difficulty | [Results](https://athenaprep-quant.vercel.app/#results) · [Grading rubric and failure analysis](docs/Submission.md) · [Verification record](docs/Submission-checks.txt) |
+| Human quality assurance | [Review workflow demo](https://athenaprep-quant.vercel.app/#demo) · [Concurrent edit, access and withdrawal tests](tests/test_database.py) |
 
 <details>
-<summary>Inspect one failure and its correction</summary>
+<summary><strong>Try sample QA-S05</strong> · Two speeds, one halt and an unknown distance</summary>
 
-For the logarithm of 6561 to base 3, the [writer and reader](data/reserve/revised/06.json) both returned 81. Repeated division gives eight divisions by 3. Raising 3 to the eighth power recovers 6561. The corrected solution and original error are both visible. Corrected drafts still require human review.
+A tour bus based in Surat travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 18-minute halt, the overall average speed is 45 km/h. Find the total distance in km.
+
+| A | B | C | D |
+|---|---|---|---|
+| 108 | 13.5 | 135 | 216 |
+
+<details>
+<summary>Reveal the derivation and check</summary>
+
+Let the total distance be D km. Each leg is D/2 km. The two travel times and the stop must add up to the full trip time.
+
+$$\frac{D}{120}+\frac{D}{80}+\frac{18}{60}=\frac{D}{45}$$
+
+Solving gives **D = 216 km**, choice D. The two legs take 108 and 162 minutes. With the halt, 216 km takes 288 minutes, giving exactly 45 km/h. The usual trap is to assume equal times.
 
 </details>
+</details>
 
-<details>
-<summary>Trace the authoring and approval process</summary>
+## How it works
 
 ```mermaid
 flowchart LR
-  B[Brief and target] --> A[Local author]
-  A --> S[Student wording]
-  S --> G{Independent proof}
-  G -->|Unknown or failed| H[Hold with reason]
-  G -->|One correct option| R[Blind human review]
-  R -->|Revise| S
-  R -->|Approve| D[Recheck revision on export]
-  O[Open experiment] --> E[Staff evidence only]
+  A[Topic and difficulty] --> B[Retrieve method notes]
+  B --> C[Qwen selects facts and context]
+  C --> D[Render question and solution]
+  D --> E{One correct choice?}
+  E -->|No or unknown| F[Hold with reason]
+  E -->|Yes| G{Quality and duplicate checks}
+  G -->|Flagged| F
+  G -->|Clear| H[Blind human review]
+  H -->|Revise| D
+  H -->|Approve| I[Recheck before export]
+  style F fill:#ffebd8,stroke:#e89149,color:#713410
+  style I fill:#cdf6ec,stroke:#24877c,color:#103f3a
+  style H fill:#ece4ff,stroke:#8961cb,color:#31215d
 ```
 
-[Sample request](docs/batch.json) · [Model trace](data/inspection/items/04.json) · [Approval tests](tests/test_certification.py) · [Historical failures](docs/Release-checks.md)
+- **Hosted challenge.** A server-side SmolLM2 model ranks four fresh sets of numerical facts without seeing an answer. Python renders the selected problem and four teaching steps. A separate verifier recovers the printed conditions and tests each option. The [six public sample responses](docs/load/public-challenge.json) include inference scores and proof results.
+- **Full local studio.** FastAPI and PostgreSQL coordinate durable work for 18 methods with two targets each. LangChain builds prompts and the OpenAI SDK calls local Qwen through Ollama. LlamaIndex prepares method notes. BM25, Chroma, FAISS and Hugging Face encoders support retrieval and duplicate checks. Exact arithmetic and Z3 test the recovered constraints.
+- **Unrestricted experiment.** The writer gets a brief without a key. A second reading can repeat the first mistake. Additional independent calculations cover selected relations. Every free-form draft stays outside the release bank.
+- **Academic review.** A reviewer solves blind, estimates difficulty and grades correctness, completeness and clarity from 0 to 2 each. Approval requires full correctness and at least 5/6. Each download rechecks the approved revision. Student exports omit keys and explanations.
+
+[![The local studio showing the review queue, difficulty mix and model timings](docs/Overview.png)](https://athenaprep-quant.vercel.app/#demo)
+
+## Results and limits
+
+| Experiment | Finding | Interpretation |
+|---|---|---|
+| [24 controls and 12 changed items](data/inspection/report.json) | 24/24 valid passes under both policies. Holds rose from 8/12 to 12/12. | Zero incorrect numerical keys among the revised passes. The four new holds include an answer leak and stale wording. |
+| [120 Hard requests to Qwen](https://athenaprep-quant.vercel.app/#hard) | 120 matching keys, 99 clear initially, 114 after bounded redraws. | Six wording holds. **The 119-clear target was missed.** [All attempts](data/qualification/report.json) |
+| [120 CAT-style problems](data/challenge_run/report.json) and [360 fresh follow-ups](data/confirm/report.json) | 120/120 and 360/360 matching keys. All 480 and 2,160 planted changes rejected. | Six controlled methods with different facts. These results cannot establish an accuracy rate across CAT. |
+| [Explanation and level checks](data/unseen/report.json) | 32/36 acceptable explanations and 29/36 level matches. | Assistant rubric. Teacher calibration is pending. [Editorial hints](app/hints.py) replace unreliable raw hints in the submission set. |
+| [36 unfamiliar briefs](data/reserve/report.json) | 19/36 usable, 25/36 correct keys. Level matches rose from 28 to 29. | Two incorrect keys escaped automatic flags. [After inspection](data/field/regression.json), 29 keys matched and none of 19 unflagged drafts had a wrong key. |
+| [Eight further briefs](data/field/diagnostic.json) | 5/8 correct on the first run. [Development replay](data/field/followup.json) reached 7/8. | One geometry draft was missing. The replay measures fixes on known inputs. |
+| [30 retrieval probes](data/scope/report.json) | The number of unrelated requests declined by the retriever rose from 1/12 to 9/12. Relevant top-three hits fell from 17/18 to 13/18. | Keep retrieval advisory. A matching reference cannot establish a correct key. |
+
+<details>
+<summary><strong>Why we kept free-form authoring separate</strong></summary>
+
+Both calls proposed 81 for the [logarithm of 6561 to base 3](data/reserve/revised/06.json). Repeated division gives 8 and raising 3 to that power recovers 6561. The independent calculation now surfaces the correction while preserving the original error.
+
+On [ten adaptations of actual past papers](docs/Past-papers.md), the open development pipeline returned four conflicting readings and six missing drafts. Only one proposed key matched. None passed. The six hosted methods are original exercises inspired by the reasoning in those papers. They do not reproduce the original wording.
+
+Next steps are a new external holdout, blind grading by two teachers, resolution of disagreements and difficulty calibration against student responses.
 
 </details>
 
-## A two-minute review
+## Run the prototype
 
-1. Open **Validation bench → Original**. The unique total is 378 km. Select **Wrong key**, then **Missing condition**. Scrub or replay the two journeys. Restoring equal distances leaves one witness.
-2. Open **Evaluation lab → Release evidence**. Inspect the paired holds, final blind set and development misses. Download a result sheet. The **Retrieval** tab supports live local reference lookup.
-3. Open **Generation studio** with a local model running. Select a skill and difficulty mix, then run the batch. In **Review desk**, solve a draft before revealing the key, rate the reasoning and inspect substitutions. **Releases** accepts approved revisions only.
-4. **Practice room** offers timed sets on a separate study collection. No practice attempt approves a question. Earlier experiments and failed deployments are documented in the [verification history](docs/Release-checks.md).
-
-
-### Interactive reviewer experience
-
-To create a portable copy from a checkout, run `python3 -m scripts.portable AthenaPrep-Reviewer.zip`. Extract the archive and open **AthenaPrep/Open.html** in a modern browser. Leave the PDF and video alongside it. All recorded examples and the live mathematical journey work offline. The portable copy never contacts a model. The next option enables live server-side inference.
-
-After installing dependencies, use `make preview` for [the self-contained reviewer site](http://localhost:8766). It verifies and provisions the small server-side model once. Open **CAT challenge**, pick a reasoning task, generate and answer a new question, and download its proof. In **Hard batch**, expand the 120-question strip to inspect holds and earlier attempts. The same challenge is available in the main studio after `make challenges`. No reviewer browser downloads weights.
-
-For recorded evidence alone use `python3 -m http.server 8766 --bind 127.0.0.1 --directory docs`. Static mode needs no model, database or build. To rebuild the interactive evidence after changing the client run `cd web && node preview.mjs`. All examples are screening material for review.
-
-The latest [development replay](data/field/followup.json) corrected two additional keys after the eight new briefs were graded. It produced 7/8 correct keys, with one missing draft. That score measures the fixes on known problems. The first-run score remains 5/8.
-
-## Run locally
-
-Use Python 3.12, uv, Node.js 24 with npm, GNU Make and PostgreSQL 17. Install Ollama only for fresh inference. The tested machine was an Apple M1 Pro with 16 GB of unified memory. The source archive excludes dependencies, model weights, live database files and credentials.
-
-### See the captured run
-
-From the repository root, start an empty local PostgreSQL database. With Docker available, the included service supplies the default database on loopback port 55432.
+The [hosted reviewer](https://athenaprep-quant.vercel.app/#challenge) is ready to use. The full authoring workspace runs locally with Python 3.12, uv, Node.js 24, Make and PostgreSQL 17. From a checkout, start a dedicated database and import the recorded bank.
 
 ~~~sh
 docker compose up -d --wait postgres
 make replay
 ~~~
 
-With an existing PostgreSQL service, export `DATABASE_URL` pointing at a dedicated empty database instead. Use `postgresql+psycopg://USER:PASSWORD@HOST:PORT/DATABASE`. The account needs migration privileges. Run `make replay` from the same shell.
-
-Open [the dashboard](http://localhost:8765) or [the API explorer](http://localhost:8765/docs). Setup installs locked dependencies, builds the UI, checks the two retrieval models, migrates the schema and imports 36 initial drafts and 36 new ones with versioned editorial improvements into an empty bank. Allow network access on the first run for packages, tokenizer data and about 225 MB of retrieval weights. Subsequent starts use `make demo`. Stop the foreground server with Ctrl+C.
-
-The lab reads captured model responses. The desk runs current checks when it imports the bank. If Ollama is absent, existing evidence, review, controlled wording and exports remain available. New batches are disabled. Legacy free-form stem changes require a fresh reader call. Unsupported edits to controlled questions are held. A running server and worker use the same exported configuration. Environment variables are read from the shell. [.env.example](.env.example) documents them.
-
-### Generate new questions without an API key
-
-Start the installed Ollama service on its default local port. Skip `ollama serve` if it is already running. From a second terminal in the repository, import one or both of the tested quantizations, then start the worker.
+Open [the local studio](http://localhost:8765). To generate fresh batches, start Ollama and use a second terminal.
 
 ~~~sh
 uv run --frozen python -m scripts.prepare_model 4B
-uv run --frozen python -m scripts.prepare_model 9B
 make worker
 ~~~
 
-Allow about 8 GB for both weight sets plus temporary download space. The importer verifies SHA-256 before creating `athena:4b` and `athena:9b`. The first-attempt bank used 4B. The studio prefers 9B when installed. With a non-default service, set `OLLAMA_HOST` for its CLI and `OLLAMA_URL` for the application. Use one worker on a memory-constrained host.
+[Full setup and dependencies](docs/Setup.md) · [Docker and load tests](docs/Release-checks.md) · [Environment settings](.env.example) · [Third-party notices](docs/Third-party-notices.txt)
 
-Choose **Generation studio**, set the nine counts, add an optional scenario focus and generate. A slot uses two model calls before retries. Review the status in Batch history. Cancelling stops new work and discards an in-flight result. Resume requeues cancelled or failed slots. Inference can finish after cancellation. A model failure never inserts a sample in its place.
-
-### Docker Desktop
-
-Use `make docker` from the repository root with Node 24 and host Ollama available. This builds the image, waits for migrations and readiness, and starts a connection pool on localhost port 8765. The web container runs as UID 10001. The underlying Compose port defaults to 18765 through this target. Direct Compose usage bypasses the pool. With two open terminals, set the same environment in each. See [tested settings, workload and limitations](docs/Release-checks.md#reproducing-the-load).
-
-Check both `/health/ready` and `/api/models`. The second check requires Ollama to be reachable via `host.docker.internal`. Set `ATHENA_DOCKER_OLLAMA` for a custom port. Stop the gateway with Ctrl+C, then use `docker compose down` for the same project. The database uses a named volume. Keep this trusted workstation configuration on loopback.
-
-## API example
-
-The grid is ordered by Motion, Mixtures and Percentages. Each row contains Easy, Medium and Hard counts. Between 1 and 48 items are accepted. Use a new request key for each intentional batch. Reusing a key with identical input returns the same batch ID.
-
-~~~sh
-curl --fail-with-body http://localhost:8765/api/batches \
-  -H 'Content-Type: application/json' -H 'X-Athena: desk' \
-  --data-binary @docs/batch.json
-~~~
-
-The response contains the database ID, for example `{"id":1}`. Read `GET /api/desk` for progress and `GET /api/items/{id}` for a particular revision. The [OpenAPI contract](web/openapi.json) and [generated client schema](web/src/schema.ts) cover write payloads. A [captured model result](data/first/04.json) includes both prompts, model digest, raw responses, reference cards, timings, options, key and solver results. The sample [JSON Schema](docs/sample.schema.json) describes [JSON Lines](data/samples.jsonl), one worked example per line. Keys are zero-based and numeric values are strings to preserve exact fractions.
-
-## Additional experiments
-
-Open **Evaluation lab → New types → Try a new integer-answer brief**. Free-form starts with a problem brief alone. The local writer constructs the stem, choices and arithmetic. A separate call reads the stem. Inspect the calculated steps, estimated level and any disagreement. A reference-assisted mode is available separately. All custom experiments are staff-only and excluded from release. See [example request](docs/custom-request.json), [captured reference-assisted response](docs/custom-response.json) and [free-form failure](docs/Preview-failure.json).
-
-~~~sh
-curl --fail-with-body http://localhost:8765/api/transfer \
-  -H 'Content-Type: application/json' -H 'X-Athena: desk' \
-  --data-binary @docs/custom-request.json
-~~~
-
-## Original baseline and tests
-
-The following table describes the original free-writing pipeline. The [first report](docs/Technical-report.pdf), [original samples](data/samples.json) and [original release demo](docs/AthenaPrep-Demo.mp4) are historical controls.
-
-| Question | Measured result | What to inspect |
-|---|---|---|
-| How well did the writer perform? | 25 of 36 usable as written under an unblinded assistant audit. Mean explanation score 4.19/6. | [Audit](data/audit.json) and [raw responses](data/first) |
-| Did validation catch the bad wording? | The original checks caught 7 of 11 issues and flagged 11 of 25 usable questions. Updated checks caught the other four on the same examples. | [Scorecard](data/scorecard.json) and [regressions](tests/test_domain.py) |
-| Did difficulty match? | 21/25 agreement, macro F1 0.806. Eleven items were unrateable. | Select a confusion-matrix cell in the lab. |
-| Were methods retrieved? | Reranking placed the expected card in the first three for 18/18 in-scope queries. Only 2/6 unrelated queries were declined. | [Development and held-out queries](data/retrieval.json) |
-| Did retrieval help generation? | Hybrid gained one automated pass and lost one against no retrieval. Sixteen of 18 pairs tied. | [Paired records](data/paired) and [counts](data/comparisons.json) |
-| Are common failures reproducible? | All 54 injected defects triggered their intended flags. All 18 clean controls passed. | [Controlled cases](data/challenge.json) |
-
-The historical 24 worked examples cover eight per topic and eight per target level. Eleven have wording corrections. Each record links back to its first attempt. The dataset is for evaluation. No human approval, student calibration or independent grading is claimed. The demonstration uses a disposable database and a scripted approval.
+### Reproduce the checks
 
 ~~~sh
 make test
 uv run --frozen playwright install chromium --only-shell
 make browser
 make evaluate
-uv run --frozen python -m scripts.samples
-make live-test
 ~~~
 
-* **test** runs property, regression and PostgreSQL integration tests plus the TypeScript production build. Use a dedicated test database with schema creation privileges. The integration tests scope their own tables.
-* **browser** opens a temporary server and real Chromium with inference disconnected. It checks all eight pages, answer recovery, selection download, live validation on edited copies, keyboard search, filters, viewport changes, themes, reduced motion and touch review.
-* **evaluate** reruns retrieval and injected defects and recomputes the original comparison tables from saved calls. It writes reports under `data/`. It checks the frozen source hashes, recomputes the new challenge reports, verifies 48 reference answers in Python and rebuilds the 84-item collection. Latencies vary. **scripts.samples** rebuilds the export and explicit editorial annotations from the captured bank.
-* **live-test** requires a running local model. It terminates a worker after claim, advances lease expiry in an isolated schema, and verifies a second worker commits exactly one genuine result. Set `ATHENA_MODEL=athena:4b` if only 4B is installed.
+The [local run](docs/Submission-checks.txt) passed 254 tests, checked 64 page, theme and screen-size combinations, and reproduced 31 result files. Earlier load runs recorded [5,020 requests](docs/load/submission-http.json) and [2,021 more during generation](docs/load/hard-concurrent.json) with zero HTTP errors. The latter included a 17.91-second maximum. See the [four concurrent previews](docs/load/submission-preview.json) and [eight queued jobs](docs/load/submission-queue.json) for inference timings.
 
-## Access and release rules
-
-`make demo` and Compose enable a single local reviewer. This bypass is only for a trusted loopback workstation. For key-based operation, set `LOCAL_DESK=0`, export distinct random `AUTHOR_KEY`, `REVIEWER_KEY` and `STUDENT_KEY` values, and start `uv run --frozen uvicorn app.main:app --port 8765` directly. The desk accepts a workspace key for the tab. Clients send it as `X-Workspace-Key`. Writes require `X-Athena: desk` as well.
-
-Authors can inspect, generate and revise. Reviewers can also decide, withdraw and snapshot. Students can only fetch a student release by URL and key. The server emits four fields per student JSON record, comprising ID, stem, options and unit. Instructor downloads include the key and worked solution. A withdrawal or changed revision blocks access to the old snapshot. Previously downloaded files cannot be recalled.
-
-Read [the engineering notes](docs/Architecture.md) for method boundaries, operating limits and a rollout checklist.
+**Operating boundary.** This is an academic screening prototype by Akash Jadon. The public service is a limited reviewer experience. Its model runs on the server and may take a few seconds to start. The full studio defaults to trusted loopback access. Shared deployments would need individual accounts, persistent quotas, operational monitoring and tested backups.

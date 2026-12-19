@@ -228,13 +228,21 @@ function CheckKey() {
     </div>
   );
 }
+const routes = ["solve", "check", "hard", "results", "demo", "challenge"];
+const currentTab = () => Math.max(0, routes.indexOf(location.hash.slice(1)));
+
 function Preview() {
   useInteractions();
-  const [tab, T] = useState(0),
+  const [tab, T] = useState(currentTab),
     [items, B] = useState<Example[]>(),
     [hard, H] = useState<HardReport>(),
     [queue, Q] = useState<Qualification>(),
     [error, F] = useState(false);
+  useEffect(() => {
+    const sync = () => T(currentTab());
+    window.addEventListener("hashchange", sync);
+    return () => window.removeEventListener("hashchange", sync);
+  }, []);
   useEffect(() => {
     read<Example[]>("./examples.json")
       .then(B)
@@ -266,7 +274,7 @@ function Preview() {
         <Skyline />
         <div className="welcome">
           <div className="eyebrow">
-            CAT Quant <span /> Interactive preview
+            CAT Quant <span /> AI prototype
           </div>
           <h1>Question studio</h1>
           <p>Try a problem. Test the key. Follow the proof.</p>
@@ -274,7 +282,14 @@ function Preview() {
       </section>
       <div className="preview-tabs">
         {tabs.map(([title, Icon], i) => (
-          <button key={title} aria-pressed={i === tab} onClick={() => T(i)}>
+          <button
+            key={title}
+            aria-pressed={i === tab}
+            onClick={() => {
+              location.hash = routes[i];
+              T(i);
+            }}
+          >
             <Icon />
             {title}
           </button>

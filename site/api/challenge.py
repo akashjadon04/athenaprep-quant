@@ -6,7 +6,11 @@ from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 
 root = Path(__file__).resolve().parent.parent
-os.environ["MODEL_DIR"] = str(root / "weights")
+if os.getenv("VERCEL") == "1":
+    os.environ["MODEL_DIR"] = "/tmp/athena-models"
+    os.environ["ATHENA_ON_DEMAND"] = "1"
+else:
+    os.environ["MODEL_DIR"] = str(root / "weights")
 os.environ["CHALLENGE_REPORT"] = str(root / "public" / "challenges.json")
 from app.portal import router
 
