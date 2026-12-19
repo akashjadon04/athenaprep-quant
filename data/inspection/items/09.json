@@ -1,0 +1,109 @@
+{
+  "pipeline": 2,
+  "rule": 7,
+  "args": [
+    4,
+    3,
+    196
+  ],
+  "variant": 1,
+  "topic": "Mixtures",
+  "level": "Easy",
+  "skill": "Ratio split",
+  "unit": "kg",
+  "stem": "At River Blends a batch contains only tea and spices in the mass ratio 4 to 3, respectively. Its total mass is 196 kg. By how many kg does the mass of tea exceed the mass of spices?",
+  "options": [
+    "28",
+    "84",
+    "29",
+    "112"
+  ],
+  "key": 0,
+  "hint": "Imagine the total weight is a single pie cut into seven equal slices based on the ratio parts. If you know how many slices the tea portion represents, you can find its weight, and the difference between tea and spices is simply the difference in their slice counts.",
+  "steps": [
+    "There are 7 parts of 28 kg each. The first ingredient accounts for 4 parts.",
+    "196 × 4/(4 + 3) = 112 kg",
+    "The spices weigh 84 kg. Subtract that quantity from the first ingredient's mass. The answer is 28 kg.",
+    "Check — 112 kg plus 84 kg gives 196 kg, with both masses equal to 28 kg per ratio part.",
+    "Pitfall — Using the ratio of tea to spices as a fraction of the whole."
+  ],
+  "option_notes": [
+    "Correct result",
+    "Report the second mass",
+    "Arithmetic slip in the final operation",
+    "Report the first mass"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-08",
+        "name": "Ratio split",
+        "method": "Divide the total mass by the sum of ratio parts. Multiply by the parts of tea.",
+        "trap": "Using the ratio of tea to spices as a fraction of the whole.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-09",
+        "name": "Dilution",
+        "method": "Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.",
+        "trap": "Reporting the final mass instead of the water added.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-10",
+        "name": "Blending strengths",
+        "method": "Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution.",
+        "trap": "Reversing the weights gives the quantity of the weaker solution.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 141.9,
+    "query": "Ratio split At River Blends a batch contains only tea and spices in the mass ratio 4 to 3, respectively. Its total mass is 196 kg. By how many kg does the mass of tea exceed the mass of spices?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Easy",
+    "fact": 1,
+    "support": "Its total mass is 196 kg."
+  },
+  "read_hash": "58f4cbce5f082b60e8d7b499725c0d1d0d94bd78bb6f3402d5d2f3c8396a4cd7",
+  "seed": 255772,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: Original Indian business or travel context\nIntended level and method: Easy · Ratio split\nVerified reference: Divide the total mass by the sum of ratio parts. Multiply by the parts of tea. Using the ratio of tea to spices as a fraction of the whole. Related retrieved comparisons: Reporting the final mass instead of the water added. Reversing the weights gives the quantity of the weaker solution.\nCandidates: 0. At River Blends a batch contains only tea and spices in the mass ratio 4 to 3, respectively. Its total mass is 196 kg. By how many kg does the mass of tea exceed the mass of spices?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "304db4fbfb76b0ad7e747f77fbdc61e8f4b14aafd3b20184298d5e879374ad4a",
+      "response": "{\n  \"candidate\": 0,\n  \"context\": \"tea\",\n  \"hint\": \"Imagine the total weight is a single pie cut into seven equal slices based on the ratio parts. If you know how many slices the tea portion represents, you can find its weight, and the difference between tea and spices is simply the difference in their slice counts.\",\"name\": \"River\"\n}",
+      "seconds": 5.967,
+      "tokens": 337
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. At River Blends a batch contains only tea and spices in the mass ratio 4 to 3, respectively. 1. Its total mass is 196 kg.\nQuestion: By how many kg does the mass of tea exceed the mass of spices?",
+      "prompt_hash": "b320e2a23996d0d84eed19aaebd1bdc4dec4bef305d15003add18c99cd7552d6",
+      "response": "{\n  \"fact\": 1,\n  \"level\": \"Easy\",\n  \"sufficient\": true\n}",
+      "seconds": 2.016,
+      "tokens": 194
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [],
+    "substitution": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "witnesses": [
+      "28"
+    ],
+    "nearest": null
+  },
+  "edition": 1,
+  "target_level": "Easy",
+  "level_reason": "The difference of the ratio terms is one share of the total."
+}

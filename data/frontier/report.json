@@ -1,0 +1,544 @@
+{
+  "name": "Latest 12 · no key",
+  "matrix": [
+    [
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      4,
+      0
+    ]
+  ],
+  "n": 12,
+  "correct": 9,
+  "agreement": 11,
+  "usable": 9,
+  "produced": 11,
+  "extra_calls": 4,
+  "calls": 28,
+  "without_repair": 8,
+  "macro_f1": 0.952,
+  "rows": [
+    {
+      "id": 0,
+      "type": "Parallelogram altitude",
+      "brief": "The parallel sides of a parallelogram are each 23 cm long and their perpendicular separation is 14 cm. Ask for its area in square cm.",
+      "answer": 322,
+      "note": "Apply the area formula with perpendicular height given.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A parallelogram has parallel sides of 23 cm each with a perpendicular separation of 14 cm; what is its area in square cm?",
+        "options": [
+          317,
+          322,
+          37,
+          29
+        ],
+        "key": 1,
+        "answer": 322,
+        "steps": [
+          "The area of a parallelogram equals the base length multiplied by the height, so multiply the side length by the separation.",
+          "23*14 = 322"
+        ],
+        "level": "Easy",
+        "reason": "The quantities can be used in one direct operation.",
+        "flags": [],
+        "reader": {
+          "answer": 322,
+          "unique": true,
+          "route": "formula",
+          "reason": "Multiply the base length by the perpendicular height to find the area.",
+          "solution": "Multiply the base length by the perpendicular height to find the area. 23 * 14 = 322"
+        },
+        "proposed": [
+          37,
+          29,
+          317,
+          322
+        ],
+        "model": "athena:9b",
+        "seed": 95831
+      }
+    },
+    {
+      "id": 1,
+      "type": "Harmonic mean",
+      "brief": "A positive data set consists of the numbers 6 and 12. Ask for their harmonic mean.",
+      "answer": 8,
+      "note": "Direct use of a named two-value mean.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A data set contains the numbers 6 and 12. What is their harmonic mean?",
+        "options": [
+          5,
+          7,
+          8,
+          9
+        ],
+        "key": 2,
+        "answer": 8,
+        "steps": [
+          "The harmonic mean is found by dividing the count of numbers by the sum of their reciprocals.",
+          "1 / 6 = 1/6",
+          "1 / 12 = 1/12",
+          "1 / 6 + 1 / 12 = 1/4",
+          "2/(1/6 + 1/12) = 8"
+        ],
+        "level": "Easy",
+        "reason": "A direct formula, definition or substitution is sufficient.",
+        "flags": [],
+        "reader": {
+          "answer": 8,
+          "unique": true,
+          "route": "formula",
+          "reason": "The harmonic mean is found by dividing the count of numbers by the sum of their reciprocals.",
+          "solution": "The harmonic mean is found by dividing the count of numbers by the sum of their reciprocals. 2 / (1/6 + 1/12) = 8"
+        },
+        "proposed": [
+          9,
+          8,
+          7,
+          5
+        ],
+        "model": "athena:9b",
+        "seed": 95841
+      }
+    },
+    {
+      "id": 2,
+      "type": "Storage units",
+      "brief": "A stack stores 512 bytes per block. A file uses exactly 13 full blocks with no overhead. Ask for its size in bytes.",
+      "answer": 6656,
+      "note": "Use the fixed block size once.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A stack stores 512 bytes per block. A file uses exactly 13 full blocks with no overhead. What is the file size in bytes?",
+        "options": [
+          512,
+          6655,
+          6656,
+          64
+        ],
+        "key": 2,
+        "answer": 6656,
+        "steps": [
+          "Multiply the number of full blocks by the bytes stored in each block to find the total size.",
+          "512*13 = 6656"
+        ],
+        "level": "Easy",
+        "reason": "The quantities can be used in one direct operation.",
+        "flags": [],
+        "reader": {
+          "answer": 6656,
+          "unique": true,
+          "route": "formula",
+          "reason": "Multiply the number of full blocks by the bytes stored per block to get the total file size.",
+          "solution": "Multiply the number of full blocks by the bytes stored per block to get the total file size. 13 * 512 = 6656"
+        },
+        "proposed": [
+          512,
+          64,
+          6656,
+          6655
+        ],
+        "model": "athena:9b",
+        "seed": 95851
+      }
+    },
+    {
+      "id": 3,
+      "type": "Distance to a vertical line",
+      "brief": "In the coordinate plane, a point has coordinates (-17, 8). Ask for its perpendicular distance in units from the vertical line x = 5.",
+      "answer": 22,
+      "note": "Direct absolute difference along the perpendicular.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "In the coordinate plane, a point has coordinates (-17, 8). What is its perpendicular distance in units from the vertical line x = 5?",
+        "options": [
+          12,
+          17,
+          22,
+          27
+        ],
+        "key": 2,
+        "answer": 22,
+        "steps": [
+          "The distance from a point to a vertical line is the absolute difference between the point's x-coordinate and the line's x-value.",
+          "-17 - 5 = -22",
+          "abs(-17 - 5) = 22"
+        ],
+        "level": "Easy",
+        "reason": "The quantities can be used in one direct operation.",
+        "flags": [],
+        "reader": {
+          "answer": 22,
+          "unique": true,
+          "route": "formula",
+          "reason": "The distance is the absolute difference between the point's x-coordinate and the line's x-value.",
+          "solution": "The distance is the absolute difference between the point's x-coordinate and the line's x-value. abs(-17 - 5) = 22"
+        },
+        "proposed": [
+          22,
+          12,
+          27,
+          17
+        ],
+        "model": "athena:9b",
+        "seed": 95861
+      }
+    },
+    {
+      "id": 4,
+      "type": "Damaged inventory",
+      "brief": "A shop packs 18 cartons with 24 identical cups per carton. During shipment 35 cups break and are discarded. Ask how many intact cups the shop receives.",
+      "answer": 397,
+      "note": "Determine inventory before applying a fixed loss.",
+      "level": "Medium",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A shop packs 18 cartons with 24 identical cups per carton; during shipment 35 cups break and are discarded. How many intact cups does the shop receive?",
+        "options": [
+          433,
+          468,
+          403,
+          397
+        ],
+        "key": 3,
+        "answer": 397,
+        "steps": [
+          "Calculate the total cups by multiplying cartons by cups per carton, then subtract the broken cups.",
+          "18 * 24 = 432",
+          "18*24-35 = 397"
+        ],
+        "level": "Medium",
+        "reason": "Find the grouped total first, then adjust it for the separate quantity.",
+        "flags": [],
+        "reader": {
+          "answer": 397,
+          "unique": true,
+          "route": "formula",
+          "reason": "Multiply cartons by cups per carton to get the total, then subtract the broken cups.",
+          "solution": "Multiply cartons by cups per carton to get the total, then subtract the broken cups. 18 * 24 - 35 = 397"
+        },
+        "proposed": [
+          433,
+          468,
+          403,
+          398
+        ],
+        "model": "athena:9b",
+        "seed": 95871
+      }
+    },
+    {
+      "id": 5,
+      "type": "Tank volume in litres",
+      "brief": "A cylindrical tank with an internal base area of 250 square cm contains water to a depth of 32 cm. Ask how many litres of water it holds, given that 1 litre equals 1000 cubic cm.",
+      "answer": 8,
+      "note": "Compute the volume, then convert to litres.",
+      "level": "Medium",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A cylindrical tank has an internal base area of 250 square cm and water depth of 32 cm. How many litres of water does it hold if 1 litre equals 1000 cubic cm?",
+        "options": [
+          2500,
+          800,
+          8,
+          3200
+        ],
+        "key": 2,
+        "answer": 8,
+        "steps": [
+          "Multiply the base area by the depth to get cubic centimeters, then divide by 1000 to convert to litres.",
+          "250 * 32 = 8000",
+          "(250*32)/1000 = 8"
+        ],
+        "level": "Medium",
+        "reason": "The shortest explanation links two separate operations.",
+        "flags": [],
+        "reader": {
+          "answer": 8,
+          "unique": true,
+          "route": "formula",
+          "reason": "Convert the base area and depth to volume in cubic centimeters, then divide by 1000 to get litres.",
+          "solution": "Convert the base area and depth to volume in cubic centimeters, then divide by 1000 to get litres. 250 * 32 / 1000 = 8"
+        },
+        "proposed": [
+          800,
+          8,
+          2500,
+          3200
+        ],
+        "model": "athena:9b",
+        "seed": 95881
+      }
+    },
+    {
+      "id": 6,
+      "type": "Joined tile boundary",
+      "brief": "A square tile has perimeter 36 cm. Ask for the length in cm of the boundary of a row of 7 such tiles placed edge to edge to form a rectangle with no gaps.",
+      "answer": 144,
+      "note": "Infer the side, construct the rectangle and find the perimeter.",
+      "level": "Medium",
+      "valid": false,
+      "issue": "No draft passed the calculator or schema checks. invalid arithmetic",
+      "calls": 3
+    },
+    {
+      "id": 7,
+      "type": "Production yield",
+      "brief": "A machine prints 48 labels each minute and runs continuously for 35 minutes. Exactly 1 label in every 8 printed is defective. Ask for the number of usable labels produced.",
+      "answer": 1470,
+      "note": "Find the output and apply a fractional rejection rate.",
+      "level": "Medium",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A machine prints 48 labels each minute and runs continuously for 35 minutes. Exactly 1 label in every 8 printed is defective. How many usable labels are produced?",
+        "options": [
+          1400,
+          1680,
+          1760,
+          1470
+        ],
+        "key": 3,
+        "answer": 1470,
+        "steps": [
+          "Calculate the total labels printed by multiplying the rate per minute by the total minutes, then subtract the defective count found by dividing the total by 8.",
+          "48 * 35 = 1680",
+          "48 * 35 // 8 = 210",
+          "48*35 - (48*35)//8 = 1470"
+        ],
+        "level": "Medium",
+        "reason": "Find the grouped total first, then adjust it for the separate quantity.",
+        "flags": [],
+        "reader": {
+          "answer": 1470,
+          "unique": true,
+          "route": "formula",
+          "reason": "Calculate total labels by multiplying rate by time, then subtract defective labels found by dividing the total by 8.",
+          "solution": "Calculate total labels by multiplying rate by time, then subtract defective labels found by dividing the total by 8. 48 * 35 - (48 * 35) // 8 = 1470"
+        },
+        "proposed": [
+          1400,
+          1680,
+          1760,
+          1820
+        ],
+        "model": "athena:9b",
+        "seed": 95901
+      }
+    },
+    {
+      "id": 8,
+      "type": "GCD in a subinterval",
+      "brief": "Ask how many integers n from 1 to 80 inclusive satisfy both conditions that n and 36 have greatest common divisor 4 and n is greater than 25.",
+      "answer": 10,
+      "note": "Enforce a specific common divisor while excluding extra factors and restricting the interval.",
+      "level": "Hard",
+      "valid": true,
+      "issue": "",
+      "calls": 3,
+      "result": {
+        "stem": "How many integers n from 1 to 80 inclusive satisfy both conditions that the greatest common divisor of n and 36 is 4 and n is greater than 25?",
+        "options": [
+          12,
+          16,
+          10,
+          14
+        ],
+        "key": 2,
+        "answer": 10,
+        "steps": [
+          "Count integers in (25, 80] divisible by 4, then subtract those sharing a factor of 3 with 36.",
+          "Matching values of i include 28, 32, 40, 44.",
+          "Count one for each match. The search gives 10 in total.",
+          "sum(1 for i in range(26, 81) if i%4==0 and i%3!=0) = 10"
+        ],
+        "level": "Hard",
+        "reason": "The route involves interacting constraints, case analysis or optimisation.",
+        "flags": [],
+        "reader": {
+          "answer": 10,
+          "unique": true,
+          "route": "cases",
+          "reason": "Find multiples of 4 between 26 and 80, then count those not divisible by 12.",
+          "solution": "Find multiples of 4 between 26 and 80, then count those not divisible by 12. sum(1 for i in range(26, 81) if i % 4 == 0 and i % 12 != 0) = 10"
+        },
+        "proposed": [
+          12,
+          14,
+          16,
+          18
+        ],
+        "model": "athena:9b",
+        "seed": 95911
+      }
+    },
+    {
+      "id": 9,
+      "type": "Budget and bunch sizes",
+      "brief": "A trader must buy exactly 15 fruit, each either a mango costing 11 rupees or a pear costing 7 rupees. The bill must be at most 145 rupees and the number of mangoes must be a multiple of 3. Ask for the greatest possible number of mangoes.",
+      "answer": 9,
+      "note": "Optimise quantities subject to an exact total, a cost bound and divisibility.",
+      "level": "Hard",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A trader buys exactly 15 fruits, each either a mango costing 11 rupees or a pear costing 7 rupees. The total bill must be at most 145 rupees, and the number of mangoes must be a multiple of 3. What is the greatest possible number of mangoes?",
+        "options": [
+          12,
+          15,
+          6,
+          9
+        ],
+        "key": 3,
+        "answer": 9,
+        "steps": [
+          "Let m be mangoes; total cost is 11*m + 7*(15-m), which simplifies to 4*m + 105, so maximize m where 4*m + 105 ≤ 145 and m is a multiple of 3.",
+          "Across 4 feasible cases the values range from 0 to 9.",
+          "The maximum of 9 is attained when m = 9.",
+          "max([m for m in range(0,16) if m%3==0 and 11*m + 7*(15-m) <= 145]) = 9"
+        ],
+        "level": "Hard",
+        "reason": "The route involves interacting constraints, case analysis or optimisation.",
+        "flags": [],
+        "reader": {
+          "answer": 9,
+          "unique": true,
+          "route": "formula",
+          "reason": "Let m be mangoes; solve 11m + 7(15-m) ≤ 145 for integer m divisible by 3.",
+          "solution": "Let m be mangoes; solve 11m + 7(15-m) ≤ 145 for integer m divisible by 3. max([m for m in range(0, 16) if m % 3 == 0 and 11*m + 7*(15-m) <= 145]) = 9"
+        },
+        "proposed": [
+          12,
+          9,
+          6,
+          15
+        ],
+        "model": "athena:9b",
+        "seed": 95921
+      }
+    },
+    {
+      "id": 10,
+      "type": "Scalene triangles",
+      "brief": "Ask how many ordered triples (a,b,c) of positive integers satisfy a < b < c, a+b+c = 20 and c < a+b.",
+      "answer": 4,
+      "note": "Partition a perimeter while respecting strict order and the triangle inequality.",
+      "level": "Hard",
+      "valid": false,
+      "issue": "Wrong key. Reader missed the result. The explanation excludes c ≥ 11, but c = 10 also violates the strict triangle inequality. Four degenerate triples were counted.",
+      "calls": 3,
+      "result": {
+        "stem": "How many ordered triples (a,b,c) of positive integers satisfy a < b < c, a+b+c = 20 and c < a+b?",
+        "options": [
+          12,
+          14,
+          16,
+          8
+        ],
+        "key": 3,
+        "answer": 8,
+        "steps": [
+          "Count triples summing to 20 with a<b<c, then subtract those violating c<a+b (which implies c>=11).",
+          "sum(1 for a in range(1, 7) for b in range(a+1, 11) for c in range(b+1, 21) if a+b+c==20) - sum(1 for a in range(1, 7) for b in range(a+1, 11) for c in range(b+1, 21) if a+b+c==20 and c>=11) = 8"
+        ],
+        "level": "Hard",
+        "reason": "The route involves interacting constraints, case analysis or optimisation.",
+        "flags": [],
+        "reader": {
+          "answer": 8,
+          "unique": true,
+          "route": "cases",
+          "reason": "Count triples summing to 20 with a<b<c, then subtract those violating c<a+b (which implies c>=11).",
+          "solution": "Count triples summing to 20 with a<b<c, then subtract those violating c<a+b (which implies c>=11). sum(1 for a in range(1, 7) for b in range(a+1, 11) for c in range(b+1, 21) if a+b+c==20) - sum(1 for a in range(1, 7) for b in range(a+1, 11) for c in range(b+1, 21) if a+b+c==20 and c>=11) = 8"
+        },
+        "proposed": [
+          12,
+          14,
+          16,
+          18
+        ],
+        "model": "athena:9b",
+        "seed": 95931
+      }
+    },
+    {
+      "id": 11,
+      "type": "Odd sum with a gap",
+      "brief": "A box contains cards individually labelled from 1 through 16. Ask how many unordered pairs of distinct cards have both an odd sum and an absolute difference of at least 5.",
+      "answer": 36,
+      "note": "Combine a parity condition with a gap and remove order duplicates.",
+      "level": "Hard",
+      "valid": false,
+      "issue": "Wrong key. Reader missed the result. Both model passes produced 66. Their formulas fail to require opposite parity for every pair. Counting gaps 5, 7, 9, 11, 13 and 15 gives 36 instead.",
+      "calls": 3,
+      "result": {
+        "stem": "A box contains cards labelled 1 through 16. How many unordered pairs of distinct cards have both an odd sum and an absolute difference of at least 5?",
+        "options": [
+          64,
+          56,
+          66,
+          42
+        ],
+        "key": 2,
+        "answer": 66,
+        "steps": [
+          "Pairs sum to an odd number only when one card is even and the other is odd, so count valid combinations of these two groups.",
+          "One matching case has e = 1, o = 6.",
+          "Count one for each match. The search gives 66 in total.",
+          "sum(1 for e in range(1,9) for o in range(1,17) if (o-e)>=5 or (e-o)>=5) = 66"
+        ],
+        "level": "Hard",
+        "reason": "Several restrictions must be satisfied simultaneously.",
+        "flags": [],
+        "reader": {
+          "answer": 66,
+          "unique": true,
+          "route": "cases",
+          "reason": "Count pairs of distinct odd and even numbers where the difference is at least 5, then sum the valid combinations.",
+          "solution": "Count pairs of distinct odd and even numbers where the difference is at least 5, then sum the valid combinations. sum(1 for o in range(1, 17, 2) for e in range(1, 17, 2) if abs(o - e) >= 5) + sum(1 for o in range(2, 17, 2) for e in range(1, 17, 2) if abs(o - e) >= 5) = 66"
+        },
+        "proposed": [
+          42,
+          56,
+          64,
+          72
+        ],
+        "model": "athena:9b",
+        "seed": 95941
+      }
+    }
+  ],
+  "criteria": "One pipeline invocation per brief. Up to two calls per stage on validation errors. Blind third solve on disagreement. Count every failure. Check the key with an offline solution only after generating, require four distinct options, unique meaning, preserved constraints, correct teaching and calculation, no unresolved flags. Grade difficulty against precommitted routes on every assignment."
+}

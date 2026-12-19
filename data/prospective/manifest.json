@@ -1,0 +1,42 @@
+{
+  "tasks": [
+    7,
+    2,
+    5,
+    17,
+    16,
+    22,
+    9,
+    14,
+    13,
+    0,
+    3,
+    20,
+    10,
+    18,
+    6,
+    4,
+    12,
+    23,
+    1,
+    15,
+    8,
+    11,
+    19,
+    21
+  ],
+  "model": "athena:9b",
+  "digest": "63389498bd45a2809bb107f4ad93917158522efd9054dd4d6822a627d6931b0e",
+  "seed": 95831,
+  "hashes": {
+    "app/open_math.py": "a8988c88e19fe1b6df760174e87de1c55339ed01f5804e49e62cd15d08455159",
+    "app/calculator.py": "c880d55358c855f764b899e7834023210799669d7a0504d63ef82fc64adc8acd",
+    "app/engine.py": "a8f1b2878f34a4cf2a3378d73a4dddd3adc388069b0add0f6bbbb2fbb3cf3dc9",
+    "scripts/blind.py": "429ef4a51b4330f354db0577463b13a8c117f361b1bfbbd591555f81acfbef7e"
+  },
+  "inputs": "6aa79ede806bdafe7ca30d4a62cc1473af1d21cb68f19ccad16a390852bad8d3",
+  "rubric": "ee3fe9aac963e58c0bc172b827670bf2f7b7c64f3f88762e33c33dd90c95ed65",
+  "parallel": 2,
+  "criteria": "One pipeline invocation per brief. Up to two calls per stage on validation errors. Blind third solve on disagreement. Count every failure. Check the key with an offline solution only after generating, require four distinct options, unique meaning, preserved constraints, correct teaching and calculation, no unresolved flags. Grade difficulty against precommitted routes on every assignment.",
+  "started": 1797663282.05235
+}

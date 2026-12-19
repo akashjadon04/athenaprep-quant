@@ -1,0 +1,35 @@
+{
+  "stem": "What is the decimal (base 10) value of the integer 243 when it is expressed in base 5?",
+  "options": [
+    125,
+    73,
+    243,
+    73
+  ],
+  "key": 1,
+  "answer": 73,
+  "flags": [
+    "Equivalent options"
+  ],
+  "level": "Medium",
+  "reason": "Convert 243 to base 5 by repeated division by 5.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Integer 243 in base 5. Ask for its value in base 10.\nVerified integer key for distractor design only: 73",
+      "prompt_hash": "f0aba99c5a41bb41ca94b89a7da35b357a74637fd92808ea11648950f2c51920",
+      "response": "{\n  \"first_error\": 73,\n  \"question\": \"What is the decimal (base 10) value of the integer 243 when it is expressed in base 5?\",\n  \"second_error\": 243,\n  \"third_error\": 125\n}",
+      "seconds": 2.461,
+      "tokens": 180
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: What is the decimal (base 10) value of the integer 243 when it is expressed in base 5?",
+      "prompt_hash": "c04842ceb4b392d691c87ed143c228c416951a4be42c82b8648a28d5d393a99a",
+      "response": "{\n  \"route\": \"Linked\",\n  \"shortest_method\": \"Convert 243 to base 5 by repeated division by 5.\"\n}",
+      "seconds": 2.155,
+      "tokens": 182
+    }
+  },
+  "steps": [
+    "The place weights from left to right are 25, 5 and 1. The three contributions are 50, 20 and 3, totalling 73."
+  ]
+}

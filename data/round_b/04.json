@@ -1,0 +1,109 @@
+{
+  "pipeline": 2,
+  "rule": 2,
+  "args": [
+    45,
+    30
+  ],
+  "variant": 1,
+  "topic": "Motion",
+  "level": "Medium",
+  "skill": "Return journey",
+  "unit": "%",
+  "stem": "A tour bus leaves Jaipur at 45 km/h and returns along the same route at 30 km/h. There are no stops and each speed is constant. What percentage of the total travel time is spent on the return leg?",
+  "options": [
+    "50",
+    "61",
+    "60",
+    "40"
+  ],
+  "key": 2,
+  "hint": "Imagine the distance to the destination is 60 km. If you travel out at 45 km/h and back at 30 km/h, calculate the exact time taken for each leg separately, then compare the return time to the sum of both times to find the percentage.",
+  "steps": [
+    "Take 1350 km each way. The outward leg takes 30 hours and the return takes 45 hours. The total distance is 2700 km.",
+    "2 × 45 × 30/(45 + 30) = 36 km/h",
+    "The return takes 45 of the 75 hours in the example. Multiply that fraction by 100. The answer is 60 %.",
+    "Pitfall — Taking the arithmetic mean assumes equal driving times."
+  ],
+  "option_notes": [
+    "Equate time and distance shares",
+    "Arithmetic slip in the final operation",
+    "Correct result",
+    "Choose the outward share"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-03",
+        "name": "Return journey",
+        "method": "Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times.",
+        "trap": "Taking the arithmetic mean assumes equal driving times.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-04",
+        "name": "Delayed pursuit",
+        "method": "Compute the van's head start. Divide it by the difference in speeds to find the pursuit time.",
+        "trap": "Including the initial delay in the requested time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 798.78,
+    "query": "Return journey A delivery van leaves Lucknow at 98 km/h and returns along the same route at 42 km/h. There are no stops and each speed is constant. What percentage of the total travel time is spent on the return leg?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "support": "The return leg time is exactly 2/3 of the total time because the return speed (30 km/h) is half the outbound speed (45 km/h), and distance is constant, making time inversely proportional to speed. Thus, the return time fraction is 1/(1 + 2) = 1/3 of the total time, which is 33.33%.",
+    "level": "Easy"
+  },
+  "read_hash": "b4c375a240051ee0a393193d421e772b9919285c242ae6b9e7a86d3ae9aaf28f",
+  "seed": 1119519839,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Medium · Return journey\nVerified reference: Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times. Taking the arithmetic mean assumes equal driving times. Related retrieved comparisons: Confusing driving time with total elapsed time. Including the initial delay in the requested time.\nCandidates: 0. A delivery van leaves Lucknow at 98 km/h and returns along the same route at 42 km/h. There are no stops and each speed is constant. What percentage of the total travel time is spent on the return leg?\n1. A tour bus leaves Jaipur at 45 km/h and returns along the same route at 30 km/h. There are no stops and each speed is constant. What percentage of the total travel time is spent on the return leg?\n2. A taxi leaves Ahmedabad at 70 km/h and returns along the same route at 30 km/h. There are no stops and each speed is constant. What percentage of the total travel time is spent on the return leg?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "972845acbd849b1c5e21587e7c747bd9c6a067ef2442a7cfa4745ff8a06379ce",
+      "response": "{\n  \"candidate\": 1,\n  \"context\": \"tour bus\",\n  \"hint\": \"Imagine the distance to the destination is 60 km. If you travel out at 45 km/h and back at 30 km/h, calculate the exact time taken for each leg separately, then compare the return time to the sum of both times to find the percentage.\",\"name\": \"Jaipur\"}",
+      "seconds": 3.91,
+      "tokens": 433
+    },
+    "reader": {
+      "prompt": "You are reviewing a CAT Quant question without seeing any solution or key. Determine if one answer follows. Quote a short exact fragment carrying a necessary condition. Grade by the shortest reasoning route: Easy for direct application, Medium for linked inputs, Hard for reverse or interacting constraints. Return no answer key. Question: A tour bus leaves Jaipur at 45 km/h and returns along the same route at 30 km/h. There are no stops and each speed is constant. What percentage of the total travel time is spent on the return leg?",
+      "prompt_hash": "7522b80e44cb22efcd7f3bb56cab5e6975050191da52a68285296d1c824b3b52",
+      "response": "{\n  \"level\": \"Easy\",\n  \"sufficient\": true,\n  \"support\": \"The return leg time is exactly 2/3 of the total time because the return speed (30 km/h) is half the outbound speed (45 km/h), and distance is constant, making time inversely proportional to speed. Thus, the return time fraction is 1/(1 + 2) = 1/3 of the total time, which is 33.33%.\"\n}",
+      "seconds": 3.832,
+      "tokens": 232
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement",
+      "Reader quote unmatched"
+    ],
+    "substitution": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "witnesses": [
+      "60"
+    ],
+    "nearest": {
+      "stem": "A driver leaves Delhi for Jaipur at 98 km/h and returns at 49 km/h without stopping. What is his average speed for the round trip?",
+      "score": 0.78927
+    }
+  }
+}

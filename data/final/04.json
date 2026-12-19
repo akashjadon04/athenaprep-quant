@@ -1,0 +1,42 @@
+{
+  "stem": "A circle has a radius of 13 cm. A chord of this circle is located such that its perpendicular distance from the center of the circle is 5 cm. What is the length of the chord in centimeters?",
+  "options": [
+    26,
+    12,
+    28,
+    24
+  ],
+  "key": 3,
+  "answer": 24,
+  "flags": [],
+  "level": "Easy",
+  "reason": "Use Pythagorean theorem on half-chord, radius, and distance.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: A circle of radius 13 cm has a chord whose perpendicular distance from the centre is 5 cm. Ask for chord length in cm.\nVerified integer key for distractor design only: 24",
+      "prompt_hash": "4b164d5255f1b0f649f2c5287b427077b267206adbe4b328e57bd805e93ef8dc",
+      "response": "{\n  \"first_error\": 24,\n  \"question\": \"A circle has a radius of 13 cm. A chord of this circle is located such that its perpendicular distance from the center of the circle is 5 cm. What is the length of the chord in centimeters?\",\n  \"second_error\": 26,\n  \"third_error\": 28\n}",
+      "seconds": 2.912,
+      "tokens": 205
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: A circle has a radius of 13 cm. A chord of this circle is located such that its perpendicular distance from the center of the circle is 5 cm. What is the length of the chord in centimeters?",
+      "prompt_hash": "e26dc7135ddf9e285ad6c95780c333dbcf0d202148e03760a23f518625f7a9b9",
+      "response": "{\n  \"route\": \"Direct\",\n  \"shortest_method\": \"Use Pythagorean theorem on half-chord, radius, and distance.\"\n}",
+      "seconds": 2.199,
+      "tokens": 199
+    }
+  },
+  "proposed": [
+    28,
+    24,
+    24,
+    26
+  ],
+  "proposal_flags": [
+    "Equivalent options"
+  ],
+  "steps": [
+    "The perpendicular from the centre bisects the chord. The half chord is the square root of 169 − 25, or 12 cm. Double this for 24 cm."
+  ]
+}

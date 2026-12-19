@@ -1,0 +1,218 @@
+[
+  {
+    "record": 0,
+    "value": "240",
+    "level": "Easy",
+    "note": "The gap closes at 128 km/h, covering 512 km in four hours."
+  },
+  {
+    "record": 1,
+    "value": "7.6",
+    "level": "Easy",
+    "note": "3.6 kg originally plus 4 kg."
+  },
+  {
+    "record": 2,
+    "value": "162",
+    "level": "Easy",
+    "note": "The non-sugar portion stays at 90% of 180 kg."
+  },
+  {
+    "record": 3,
+    "value": "504",
+    "level": "Hard",
+    "note": "Over 252 km each way the two legs take 3.5 and 5.25 hours. The stop brings the total to 560 minutes."
+  },
+  {
+    "record": 4,
+    "value": "60",
+    "level": "Medium",
+    "note": "Travel times have the inverse speed ratio of 2 to 3."
+  },
+  {
+    "record": 5,
+    "value": "48",
+    "level": "Easy",
+    "note": "The combined speed covers the route in one hour."
+  },
+  {
+    "record": 6,
+    "value": "93",
+    "level": "Hard",
+    "note": "Equal legs take 186 and 279 minutes. With the halt the 372 km trip lasts 496 minutes."
+  },
+  {
+    "record": 7,
+    "value": "3000",
+    "level": "Medium",
+    "note": "8000 minus 5000. This only asks for the difference of two cost bases."
+  },
+  {
+    "record": 8,
+    "value": "2280",
+    "level": "Easy",
+    "note": "Four fifths of 2850."
+  },
+  {
+    "record": 9,
+    "value": "1400",
+    "level": "Hard",
+    "note": "Combined costs of 6000 and 9200 exceed 13800 in receipts by 1400."
+  },
+  {
+    "record": 10,
+    "value": "150",
+    "level": "Easy",
+    "note": "The price is 1.15 times 1000."
+  },
+  {
+    "record": 11,
+    "value": "39",
+    "level": "Medium",
+    "note": "The 12 km lead closes in three quarters of an hour."
+  },
+  {
+    "record": 12,
+    "value": "75",
+    "level": "Medium",
+    "note": "36 kg of salt requires a final mass of 225 kg."
+  },
+  {
+    "record": 13,
+    "value": "1000",
+    "level": "Easy",
+    "note": "Divide 1200 by 1.2."
+  },
+  {
+    "record": 14,
+    "value": "9000",
+    "level": "Hard",
+    "note": "6120 net requires 7650 after discount, or 9000 before it."
+  },
+  {
+    "record": 15,
+    "value": "222.75",
+    "level": "Hard",
+    "note": "A 45-minute difference at 54 and 66 corresponds to 222.75 km."
+  },
+  {
+    "record": 16,
+    "value": "84",
+    "level": "Medium",
+    "note": "The slower van needs twice its head-start time to be caught."
+  },
+  {
+    "record": 17,
+    "value": "220",
+    "level": "Medium",
+    "note": "The two discounts overlap by 2.5% of 8800."
+  },
+  {
+    "record": 18,
+    "value": "68",
+    "level": "Hard",
+    "note": "Actual durations are 90 and 60 minutes. Subtract 22 from 90."
+  },
+  {
+    "record": 19,
+    "value": "11.4",
+    "level": "Hard",
+    "note": "The 22.8 L left represent two thirds of the original concentrate. The removed third is half of 22.8 L."
+  },
+  {
+    "record": 20,
+    "value": "5292",
+    "level": "Medium",
+    "note": "After the first discount 7560 remains. Retain 70% of that."
+  },
+  {
+    "record": 21,
+    "value": "110",
+    "level": "Easy",
+    "note": "The 220 driving minutes become 110. Waiting time cancels."
+  },
+  {
+    "record": 22,
+    "value": "3000",
+    "level": "Hard",
+    "note": "8100 net requires 9000 from the buyer. The 25% discount on a 12000 mark is 3000."
+  },
+  {
+    "record": 23,
+    "value": "46",
+    "level": "Medium",
+    "note": "The required fraction is 14/35, so use two fifths of 115."
+  },
+  {
+    "record": 24,
+    "value": "196",
+    "level": "Medium",
+    "note": "Two successive factors of seven eighths leave 196 L. The repeated operation is straightforward."
+  },
+  {
+    "record": 25,
+    "value": "108",
+    "level": "Easy",
+    "note": "Two discounts of 54."
+  },
+  {
+    "record": 26,
+    "value": "29.05",
+    "level": "Medium",
+    "note": "A price factor of 1.45 times a volume factor of 0.89 gives 1.2905."
+  },
+  {
+    "record": 27,
+    "value": "40",
+    "level": "Medium",
+    "note": "The original solution is 12/20 of the final mass. The added fraction is 0.4."
+  },
+  {
+    "record": 28,
+    "value": "132",
+    "level": "Easy",
+    "note": "Each part weighs 12 kg. Eleven parts weigh 132 kg."
+  },
+  {
+    "record": 29,
+    "value": "42",
+    "level": "Medium",
+    "note": "Five sixths of the juice remains. Multiply 35% by six fifths."
+  },
+  {
+    "record": 30,
+    "value": "42",
+    "level": "Medium",
+    "note": "The second withdrawal takes 48 L of a solution that is seven eighths juice."
+  },
+  {
+    "record": 31,
+    "value": "17",
+    "level": "Easy",
+    "note": "The difference is one of seven equal parts."
+  },
+  {
+    "record": 32,
+    "value": "259",
+    "level": "Easy",
+    "note": "Four hours of driving plus 19 minutes."
+  },
+  {
+    "record": 33,
+    "value": "2.88",
+    "level": "Medium",
+    "note": "The weaker batch supplies four fifths of 90 kg. Four percent of 72 is 2.88."
+  },
+  {
+    "record": 34,
+    "value": "36",
+    "level": "Medium",
+    "note": "For 72 km each way, elapsed time is four hours for 144 km."
+  },
+  {
+    "record": 35,
+    "value": "2.16",
+    "level": "Medium",
+    "note": "The omitted interaction is 27 times 8 divided by 100 percentage points."
+  }
+]

@@ -1,0 +1,434 @@
+[
+  {
+    "id": 0,
+    "valid": true,
+    "level": 0,
+    "grades": [
+      2,
+      2,
+      2
+    ],
+    "proposed_key": 2,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 1,
+    "valid": false,
+    "level": null,
+    "grades": [
+      1,
+      1,
+      1
+    ],
+    "proposed_key": 3,
+    "note": "Departure simultaneity is implicit. State it explicitly."
+  },
+  {
+    "id": 2,
+    "valid": false,
+    "level": null,
+    "grades": [
+      1,
+      1,
+      1
+    ],
+    "proposed_key": 2,
+    "note": "Require the same route and exclude stops."
+  },
+  {
+    "id": 3,
+    "valid": false,
+    "level": null,
+    "grades": [
+      0,
+      0,
+      1
+    ],
+    "proposed_key": 1,
+    "note": "Two hours in the wording replaces the specified 24 minutes."
+  },
+  {
+    "id": 4,
+    "valid": true,
+    "level": 2,
+    "grades": [
+      2,
+      1,
+      1
+    ],
+    "proposed_key": 0,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 5,
+    "valid": false,
+    "level": null,
+    "grades": [
+      1,
+      1,
+      1
+    ],
+    "proposed_key": 0,
+    "note": "The comparison needs the same departure time."
+  },
+  {
+    "id": 6,
+    "valid": true,
+    "level": 0,
+    "grades": [
+      2,
+      2,
+      2
+    ],
+    "proposed_key": 1,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 7,
+    "valid": true,
+    "level": 0,
+    "grades": [
+      2,
+      2,
+      1
+    ],
+    "proposed_key": 1,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 8,
+    "valid": true,
+    "level": 1,
+    "grades": [
+      2,
+      2,
+      2
+    ],
+    "proposed_key": 2,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 9,
+    "valid": true,
+    "level": 1,
+    "grades": [
+      2,
+      2,
+      1
+    ],
+    "proposed_key": 0,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 10,
+    "valid": true,
+    "level": 1,
+    "grades": [
+      2,
+      1,
+      1
+    ],
+    "proposed_key": 2,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 11,
+    "valid": true,
+    "level": 1,
+    "grades": [
+      2,
+      1,
+      1
+    ],
+    "proposed_key": 2,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 12,
+    "valid": true,
+    "level": 0,
+    "grades": [
+      2,
+      2,
+      2
+    ],
+    "proposed_key": 1,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 13,
+    "valid": true,
+    "level": 0,
+    "grades": [
+      2,
+      2,
+      2
+    ],
+    "proposed_key": 2,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 14,
+    "valid": false,
+    "level": null,
+    "grades": [
+      1,
+      1,
+      1
+    ],
+    "proposed_key": 0,
+    "note": "The purchase amount can be read as the final price."
+  },
+  {
+    "id": 15,
+    "valid": true,
+    "level": 1,
+    "grades": [
+      2,
+      2,
+      1
+    ],
+    "proposed_key": 3,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 16,
+    "valid": true,
+    "level": 2,
+    "grades": [
+      2,
+      1,
+      1
+    ],
+    "proposed_key": 3,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 17,
+    "valid": true,
+    "level": 2,
+    "grades": [
+      2,
+      1,
+      1
+    ],
+    "proposed_key": 0,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 18,
+    "valid": true,
+    "level": 0,
+    "grades": [
+      2,
+      2,
+      2
+    ],
+    "proposed_key": 1,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 19,
+    "valid": true,
+    "level": 0,
+    "grades": [
+      2,
+      2,
+      2
+    ],
+    "proposed_key": 2,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 20,
+    "valid": false,
+    "level": null,
+    "grades": [
+      1,
+      1,
+      1
+    ],
+    "proposed_key": 2,
+    "note": "The return distance is unspecified."
+  },
+  {
+    "id": 21,
+    "valid": false,
+    "level": null,
+    "grades": [
+      0,
+      0,
+      1
+    ],
+    "proposed_key": 1,
+    "note": "Two hours replaces the specified 19 minutes."
+  },
+  {
+    "id": 22,
+    "valid": true,
+    "level": 2,
+    "grades": [
+      2,
+      1,
+      1
+    ],
+    "proposed_key": 0,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 23,
+    "valid": false,
+    "level": null,
+    "grades": [
+      1,
+      1,
+      1
+    ],
+    "proposed_key": 0,
+    "note": "The departure time and appointment must be fixed."
+  },
+  {
+    "id": 24,
+    "valid": true,
+    "level": 0,
+    "grades": [
+      2,
+      2,
+      2
+    ],
+    "proposed_key": 2,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 25,
+    "valid": true,
+    "level": 0,
+    "grades": [
+      2,
+      2,
+      1
+    ],
+    "proposed_key": 1,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 26,
+    "valid": true,
+    "level": 1,
+    "grades": [
+      2,
+      2,
+      2
+    ],
+    "proposed_key": 3,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 27,
+    "valid": false,
+    "level": null,
+    "grades": [
+      0,
+      0,
+      1
+    ],
+    "proposed_key": 0,
+    "note": "The draft changed the total from 150 to 200 kg."
+  },
+  {
+    "id": 28,
+    "valid": true,
+    "level": 1,
+    "grades": [
+      2,
+      1,
+      1
+    ],
+    "proposed_key": 2,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 29,
+    "valid": true,
+    "level": 1,
+    "grades": [
+      2,
+      1,
+      1
+    ],
+    "proposed_key": 2,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 30,
+    "valid": true,
+    "level": 0,
+    "grades": [
+      2,
+      2,
+      2
+    ],
+    "proposed_key": 1,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 31,
+    "valid": true,
+    "level": 0,
+    "grades": [
+      2,
+      2,
+      2
+    ],
+    "proposed_key": 0,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 32,
+    "valid": false,
+    "level": null,
+    "grades": [
+      0,
+      0,
+      1
+    ],
+    "proposed_key": 0,
+    "note": "The selling price is already given after both discounts."
+  },
+  {
+    "id": 33,
+    "valid": false,
+    "level": null,
+    "grades": [
+      1,
+      1,
+      1
+    ],
+    "proposed_key": 3,
+    "note": "Sales might refer to revenue or units. Specify units."
+  },
+  {
+    "id": 34,
+    "valid": true,
+    "level": 2,
+    "grades": [
+      2,
+      1,
+      1
+    ],
+    "proposed_key": 2,
+    "note": "Consistent at the stated precision."
+  },
+  {
+    "id": 35,
+    "valid": true,
+    "level": 2,
+    "grades": [
+      2,
+      1,
+      1
+    ],
+    "proposed_key": 0,
+    "note": "Consistent at the stated precision."
+  }
+]

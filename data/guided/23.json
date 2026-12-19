@@ -1,0 +1,35 @@
+{
+  "stem": "What is the smallest positive integer $n$ such that $n!$ ends in exactly 24 zeros when written in base ten?",
+  "options": [
+    100,
+    100,
+    101,
+    102
+  ],
+  "key": 0,
+  "answer": 100,
+  "flags": [
+    "Equivalent options"
+  ],
+  "level": "Hard",
+  "reason": "Count trailing zeros via floor(n/5)+floor(n/25)+... and solve for n=119.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Ask for the smallest positive integer n such that n factorial ends in exactly 24 zeros in base ten.\nVerified integer key for distractor design only: 100",
+      "prompt_hash": "3861bade92b3b90e42e59405ae99690a4df514291d2a81cd387cc7be707d2e59",
+      "response": "{\n  \"first_error\": 100,\n  \"question\": \"What is the smallest positive integer $n$ such that $n!$ ends in exactly 24 zeros when written in base ten?\",\n  \"second_error\": 101,\n  \"third_error\": 102\n}",
+      "seconds": 2.842,
+      "tokens": 189
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: What is the smallest positive integer $n$ such that $n!$ ends in exactly 24 zeros when written in base ten?",
+      "prompt_hash": "09efba7c383bb010819cdbf6557ddba4214d5b0f4e11df67046837fcd51fd0c4",
+      "response": "{\n  \"route\": \"Interacting\",\n  \"shortest_method\": \"Count trailing zeros via floor(n/5)+floor(n/25)+... and solve for n=119.\"\n}",
+      "seconds": 1.822,
+      "tokens": 173
+    }
+  },
+  "steps": [
+    "A factor of five is limiting. At 100 there are 20 + 4 factors of five. At 99 there are only 19 + 3. Hence 100 is the minimum."
+  ]
+}

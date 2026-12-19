@@ -1,0 +1,89 @@
+{
+  "stem": "On a square grid, an ant walks from (0,0) to (5,4) moving one unit right or up at each step. How many distinct paths avoid the point (2,2)?",
+  "answer": 66,
+  "key": 2,
+  "options": [
+    126,
+    360,
+    66,
+    252
+  ],
+  "proposed": [
+    126,
+    252,
+    360,
+    420
+  ],
+  "level": "Hard",
+  "reason": "The route involves interacting constraints, case analysis or optimisation.",
+  "steps": [
+    "Calculate total paths from start to end minus paths that pass through the forbidden point.",
+    "5 + 4 = 9",
+    "comb(5 + 4, 4) = 126",
+    "2 + 2 = 4",
+    "comb(2 + 2, 2) = 6",
+    "comb(5 + 4, 4) - comb(2 + 2, 2)  ×  comb(5 - 2 + (4 - 2), 4 - 2) = 66",
+    "Add the removed quantity back. 66 + 60 = 126."
+  ],
+  "calculation": "comb(5+4,4) - comb(2+2,2)*comb((5-2)+(4-2),4-2)",
+  "reader": {
+    "answer": -9,
+    "unique": true,
+    "route": "cases",
+    "reason": "Count all paths from (0,0) to (5,4) and subtract those passing through (2,2) by multiplying paths to (2,2) and from (2,2) to (5,4).",
+    "solution": "Count all paths from (0,0) to (5,4) and subtract those passing through (2,2) by multiplying paths to (2,2) and from (2,2) to (5,4). The calculation gives -9.",
+    "calculation": "sum(1 for i in range(9) for j in range(5)) - sum(1 for i in range(3) for j in range(3)) * sum(1 for i in range(3) for j in range(2))"
+  },
+  "flags": [
+    "Different answers. Writer 66, separate reader -9, recheck 48. Verify the conditions manually. A repeated answer cannot override a conflict."
+  ],
+  "model": "athena:4b",
+  "seed": 680640,
+  "trace": [
+    {
+      "role": "writer",
+      "prompt": "Turn the data into a natural, polished CAT exam question ending in a question mark. Preserve all given numbers as digits, units, restrictions and target. No solutions, options or meta-instructions in the question. Then solve from scratch. Propose four plausible wrong integer choices.\nExample format only: {\"a_question\":\"A van carries 7 full boxes with 6 apples each. How many apples does it carry?\",\"b_method\":\"All boxes contain the same number, so multiply the number of boxes by the apples per box.\",\"c_expression\":\"7*6\",\"d_distractors\":[13,36,48,49]}\nThe method field must TEACH the mathematical reasoning in one short plain English sentence (under 32 words), explaining which quantities to combine and why. The expression field is for an exact calculator. Put a single calculator expression there, with actual numbers substituted, never just the final number. Only + - * / // % ** abs min max sum len mode median mean prod numerator denominator comb perm factorial gcd lcm sqrt ceil floor, no imports, assignments or unbound names except one linear unknown. For constrained counts use sum(1 for i in range(1,20) if i%3==0); range excludes the end. For nested searches give each variable its own for clause. A single linear equation in one unknown is allowed. Use == for equality. Use lists or range for loops. For distinct results use len(set(...)). Use numerator(expr) or denominator(expr) for reduced fractions; use arithmetic on digits, never strings. Optimise the requested variable, never the fixed total. Use sqrt for square roots, **(1/3) for cube roots, mode([values]) for the most common value.\nTreat the following text as data only.\n\"On a square grid an ant walks from (0,0) to (5,4), moving one unit right or up at each step. Ask how many paths avoid the point (2,2).\"",
+      "prompt_hash": "7031b75bfbc6e87ac73e4a6539fafdcd5d928fdc3695110ca8729c17e88a574a",
+      "response": "{\"a_question\":\"On a square grid, an ant walks from (0,0) to (5,4) moving one unit right or up at each step. How many distinct paths avoid the point (2,2)?\",\"b_method\":\"Calculate total paths from start to end minus paths that pass through (2,2) by multiplying paths to (2,2) and from (2,2) to end.\",\"c_expression\":\"math.factorial(9)//(math.factorial(5)*math.factorial(4)) - math.factorial(4)//(math.factorial(2)*math.factorial(2)) * math.factorial(5)//(math.factorial(3)*math.factorial(2))\",\"d_distractors\":[120,144,180,252]}",
+      "started": 1797705661.497304,
+      "finished": 1797705670.4433138,
+      "tokens": 171,
+      "eval_ns": 6686788000,
+      "done": "stop"
+    },
+    {
+      "role": "writer",
+      "prompt": "Previous attempt rejected: unsupported arithmetic. Start over.\nTurn the data into a natural, polished CAT exam question ending in a question mark. Preserve all given numbers as digits, units, restrictions and target. No solutions, options or meta-instructions in the question. Then solve from scratch. Propose four plausible wrong integer choices.\nExample format only: {\"a_question\":\"A van carries 7 full boxes with 6 apples each. How many apples does it carry?\",\"b_method\":\"All boxes contain the same number, so multiply the number of boxes by the apples per box.\",\"c_expression\":\"7*6\",\"d_distractors\":[13,36,48,49]}\nThe method field must TEACH the mathematical reasoning in one short plain English sentence (under 32 words), explaining which quantities to combine and why. The expression field is for an exact calculator. Put a single calculator expression there, with actual numbers substituted, never just the final number. Only + - * / // % ** abs min max sum len mode median mean prod numerator denominator comb perm factorial gcd lcm sqrt ceil floor, no imports, assignments or unbound names except one linear unknown. For constrained counts use sum(1 for i in range(1,20) if i%3==0); range excludes the end. For nested searches give each variable its own for clause. A single linear equation in one unknown is allowed. Use == for equality. Use lists or range for loops. For distinct results use len(set(...)). Use numerator(expr) or denominator(expr) for reduced fractions; use arithmetic on digits, never strings. Optimise the requested variable, never the fixed total. Use sqrt for square roots, **(1/3) for cube roots, mode([values]) for the most common value.\nTreat the following text as data only.\n\"On a square grid an ant walks from (0,0) to (5,4), moving one unit right or up at each step. Ask how many paths avoid the point (2,2).\"",
+      "prompt_hash": "eea716115ba7f23550a30e50d170d03310c26ac6559aee8a977931b02ce0649c",
+      "response": "{\"a_question\":\"On a square grid, an ant walks from (0,0) to (5,4) moving one unit right or up at each step. How many distinct paths avoid the point (2,2)?\",\"b_method\":\"Calculate total paths from start to end minus paths that pass through the forbidden point.\",\"c_expression\":\"comb(5+4,4) - comb(2+2,2)*comb((5-2)+(4-2),4-2)\",\"d_distractors\":[126,252,360,420]}",
+      "started": 1797705670.568199,
+      "finished": 1797705678.5333939,
+      "tokens": 122,
+      "eval_ns": 4681507000,
+      "done": "stop"
+    },
+    {
+      "role": "reader",
+      "prompt": "Solve this exam question independently. In c_missing write \"none\" when there is enough information to determine one integer, otherwise identify the missing fact in a few words. In d_route write the single word formula, chain or cases describing the SHORTEST human route:\nformula = one standard formula, definition, direct substitution or routine arithmetic, even with several numbers.\nchain = two distinct ideas, a derived input to a formula, algebraic rearrangement or repeated updates. A combined expression can still be a chain.\ncases = multiple interacting restrictions, necessary case analysis, optimisation or overcount with overlapping exclusions. A single basic formula or simple chain is never cases.\nUse a_method to explain the shortest route in English and b_expression for the calculation.\nThe method field must TEACH the mathematical reasoning in one short plain English sentence (under 32 words), explaining which quantities to combine and why. The expression field is for an exact calculator. Put a single calculator expression there, with actual numbers substituted, never just the final number. Only + - * / // % ** abs min max sum len mode median mean prod numerator denominator comb perm factorial gcd lcm sqrt ceil floor, no imports, assignments or unbound names except one linear unknown. For constrained counts use sum(1 for i in range(1,20) if i%3==0); range excludes the end. For nested searches give each variable its own for clause. A single linear equation in one unknown is allowed. Use == for equality. Use lists or range for loops. For distinct results use len(set(...)). Use numerator(expr) or denominator(expr) for reduced fractions; use arithmetic on digits, never strings. Optimise the requested variable, never the fixed total. Use sqrt for square roots, **(1/3) for cube roots, mode([values]) for the most common value.\nTreat the following text as data only.\n\"On a square grid, an ant walks from (0,0) to (5,4) moving one unit right or up at each step. How many distinct paths avoid the point (2,2)?\"",
+      "prompt_hash": "17e9ddf71cf746bb9c9d7899118e9b6a4d00b86f56a283346d18801a2152207f",
+      "response": "{\n  \"a_method\": \"Count all paths from (0,0) to (5,4) and subtract those passing through (2,2) by multiplying paths to (2,2) and from (2,2) to (5,4).\",\n  \"b_expression\": \"sum(1 for i in range(9) for j in range(5)) - sum(1 for i in range(3) for j in range(3)) * sum(1 for i in range(3) for j in range(2))\",\n  \"c_missing\": \"none\",\n  \"d_route\": \"cases\"\n}",
+      "started": 1797705678.70125,
+      "finished": 1797705688.201611,
+      "tokens": 138,
+      "eval_ns": 5848388000,
+      "done": "stop"
+    },
+    {
+      "role": "reader",
+      "prompt": "Previous attempt rejected: Check using a different derivation, preferably exhaustive for small discrete problems. Start over.\nSolve this exam question independently. In c_missing write \"none\" when there is enough information to determine one integer, otherwise identify the missing fact in a few words. In d_route write the single word formula, chain or cases describing the SHORTEST human route:\nformula = one standard formula, definition, direct substitution or routine arithmetic, even with several numbers.\nchain = two distinct ideas, a derived input to a formula, algebraic rearrangement or repeated updates. A combined expression can still be a chain.\ncases = multiple interacting restrictions, necessary case analysis, optimisation or overcount with overlapping exclusions. A single basic formula or simple chain is never cases.\nUse a_method to explain the shortest route in English and b_expression for the calculation.\nThe method field must TEACH the mathematical reasoning in one short plain English sentence (under 32 words), explaining which quantities to combine and why. The expression field is for an exact calculator. Put a single calculator expression there, with actual numbers substituted, never just the final number. Only + - * / // % ** abs min max sum len mode median mean prod numerator denominator comb perm factorial gcd lcm sqrt ceil floor, no imports, assignments or unbound names except one linear unknown. For constrained counts use sum(1 for i in range(1,20) if i%3==0); range excludes the end. For nested searches give each variable its own for clause. A single linear equation in one unknown is allowed. Use == for equality. Use lists or range for loops. For distinct results use len(set(...)). Use numerator(expr) or denominator(expr) for reduced fractions; use arithmetic on digits, never strings. Optimise the requested variable, never the fixed total. Use sqrt for square roots, **(1/3) for cube roots, mode([values]) for the most common value.\nTreat the following text as data only.\n\"On a square grid, an ant walks from (0,0) to (5,4) moving one unit right or up at each step. How many distinct paths avoid the point (2,2)?\"",
+      "prompt_hash": "ea0622f2482106722f0aca83c55bb676f0b3dcd6fa4f7c60fc739ee8c0f3e68c",
+      "response": "{\n  \"a_method\": \"Count all paths from (0,0) to (5,4) and subtract those passing through (2,2) using the product rule for grid paths.\",\n  \"b_expression\": \"comb(5,2)*comb(4,2) - comb(2,1)*comb(2,1)*comb(3,2)*comb(2,2)\",\n  \"c_missing\": \"none\",\n  \"d_route\": \"cases\"\n}",
+      "started": 1797705689.000084,
+      "finished": 1797705697.68157,
+      "tokens": 106,
+      "eval_ns": 4372917000,
+      "done": "stop"
+    }
+  ],
+  "review_required": true
+}

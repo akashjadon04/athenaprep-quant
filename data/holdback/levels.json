@@ -1,0 +1,14 @@
+[
+ ["Face aggregation","Easy","Multiply a known face area by the face count."],
+ ["Signed displacement","Easy","Subtract the starting floor from the ending floor."],
+ ["Annual compounding","Easy","All inputs to the compound amount formula are supplied."],
+ ["Single random draw","Easy","Use the proportion of favourable outcomes directly."],
+ ["Hall occupancy","Medium","Determine capacity before accounting for empty places."],
+ ["Ingredient reserve","Medium","Normalise units, set aside the reserve, then divide by the recipe."],
+ ["Right triangle boundary","Medium","Find the hypotenuse before adding all three sides."],
+ ["Two reading phases","Medium","Find the remaining work, convert to days and include elapsed time."],
+ ["Divisible products","Hard","Count unordered pairs with interacting factors and a strict ordering."],
+ ["Competing tariffs under budget","Hard","Intersect a strict break-even constraint with an inclusive budget cap."],
+ ["Quadratic residue with factor condition","Hard","Combine a residue restriction with a separate divisibility condition."],
+ ["Separated integer cuts","Hard","Optimise under a gap, sum and parity constraint."]
+]

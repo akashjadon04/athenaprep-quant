@@ -1,0 +1,33 @@
+{
+  "stem": "The average of 9 test scores is 32. One score of 20 is removed from the set, and two new scores of 35 and 47 are added to the set. What is the new average of the scores?",
+  "options": [
+    34,
+    35,
+    36,
+    31
+  ],
+  "key": 1,
+  "answer": 35,
+  "flags": [],
+  "level": "Medium",
+  "reason": "New sum = (9×32 - 20 + 35 + 47) ÷ 10.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Average of 9 scores is 32. A score of 20 is removed, two scores of 35 and 47 are added. Ask the new mean.\nVerified integer key for distractor design only: 35",
+      "prompt_hash": "86a2b2b52122f2b9651da4a5532057f21d916e8b1416b82393461c95e52915c9",
+      "response": "{\n  \"first_error\": 31,\n  \"question\": \"The average of 9 test scores is 32. One score of 20 is removed from the set, and two new scores of 35 and 47 are added to the set. What is the new average of the scores?\",\n  \"second_error\": 36,\n  \"third_error\": 34\n}",
+      "seconds": 3.118,
+      "tokens": 221
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: The average of 9 test scores is 32. One score of 20 is removed from the set, and two new scores of 35 and 47 are added to the set. What is the new average of the scores?",
+      "prompt_hash": "c979bd077de837e3fdcdf94333a277cdedb0bf50649fb67aa19012e0f3ca6984",
+      "response": "{\n  \"route\": \"Linked\",\n  \"shortest_method\": \"New sum = (9×32 - 20 + 35 + 47) ÷ 10.\"\n}",
+      "seconds": 1.916,
+      "tokens": 197
+    }
+  },
+  "steps": [
+    "The new total is 9 × 32 − 20 + 35 + 47 = 350 across ten scores. The mean is 35."
+  ]
+}

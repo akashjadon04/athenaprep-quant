@@ -1,0 +1,9 @@
+{
+  "epoch": 1797684925.823881,
+  "hashes": {
+    "answers.json": "192e622dffcf44928f546a59d1cc06d62d98d1e0c8e6490b962e85f1aee9a661",
+    "levels.json": "ec8c4a3f53f73efd87481829d60e525ed4a960af876a30b1051fa56bf8a4c251",
+    "briefs.json": "c2da621d8050630cd87340ca7ddb4bf51de38af6b37b96464aa5dff78a66faae"
+  },
+  "criteria": "All 36, same paired checks as atlas. Require visible computation or enumeration and no contradictory reasoning. Report level agreement separately."
+}

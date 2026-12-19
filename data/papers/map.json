@@ -1,0 +1,12 @@
+[
+[2024,"Successive owners","Profit bases differ","4860 × 36 / 81",2160],
+[2024,"Overlapping groups","Do not count the middle twice","(2 × 200000 + 1000000 + 3 × 800000) / 40",95000],
+[2024,"Right triangle","Use the inradius, not the circumradius","(6 + 8 − 10) / 2",2],
+[2024,"Compound growth","Convert the annual rate to a half-year rate","22000 × 1.02² / 1.10",20808],
+[2024,"Two travel schedules","The final third takes two thirds of the scheduled time","210 / (80 / 60 − 1) minutes, arrival 19:30",630],
+[2024,"Changing concentration","Restore initial water before taking the ratio","100 × 3 / 5, ratio 3 to 5",60],
+[2023,"Subgroup pay","Scale both payroll fractions by group size","100 × (1/6 ÷ 0.2) / (5/6 ÷ 0.8), ratio 4 to 5",80],
+[2023,"Buyback margin","Use the second purchase as the base","10000 × 300 / 960 basis points",3125],
+[2023,"Simultaneous meeting","Include the distance to catch the leader","10 × (40 + 54 × 90 / 225), tenths of km/h",616],
+[2023,"Threshold dilution","Check the first strict crossing","0.9⁶ > 0.5 > 0.9⁷",7]
+]

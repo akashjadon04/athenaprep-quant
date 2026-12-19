@@ -1,0 +1,1023 @@
+{
+  "stats": {
+    "original": {
+      "valid_pass": 24,
+      "passed": 28,
+      "held": 8,
+      "wrong": 0,
+      "explanation_escapes": 0,
+      "unavailable": 0
+    },
+    "revised": {
+      "valid_pass": 24,
+      "passed": 24,
+      "held": 12,
+      "wrong": 0,
+      "explanation_escapes": 0,
+      "unavailable": 0
+    }
+  },
+  "rows": [
+    {
+      "id": 0,
+      "case": null,
+      "reason": "",
+      "stem": "A van from Silver Logistics covers 80 km at a constant 60 km/h and then waits for 17 minutes. How many minutes pass between departure and the end of the wait?",
+      "expected": "97",
+      "level": "Easy",
+      "options": [
+        "98",
+        "80",
+        "97",
+        "63"
+      ],
+      "key": 2,
+      "steps": [
+        "At 60 km/h the driving time is 80 minutes. The wait adds 17 minutes to the clock.",
+        "60 × 80/60 + 17 = 97 min",
+        "Check — The travel time of 80 min covers 80 km at 60 km/h.",
+        "Pitfall — Confusing driving time with total elapsed time."
+      ],
+      "unit": "min",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 1,
+      "case": null,
+      "reason": "",
+      "stem": "Two buses leave opposite ends of an 840 km route near Indore at the same time. They travel towards each other at constant speeds of 44 and 68 km/h. How many kilometres has the slower one covered when they meet?",
+      "expected": "330",
+      "level": "Medium",
+      "options": [
+        "840",
+        "510",
+        "330",
+        "420"
+      ],
+      "key": 2,
+      "steps": [
+        "The vehicles close 112 km of the gap per hour. Covering 840 km therefore takes 7.5 hours.",
+        "60 × 840/(44 + 68) = 450 min",
+        "The slower speed is 44 km/h. Multiply by 7.5 h to get 330 km.",
+        "Check — In 7.5 h the vehicles cover 330 km and 510 km, together 840 km.",
+        "Pitfall — Subtracting rates as in an overtaking problem."
+      ],
+      "unit": "km",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 2,
+      "case": null,
+      "reason": "",
+      "stem": "A delivery van leaves Madurai at 57 km/h and returns along the same route at 19 km/h. There are no stops and each speed is constant. What is the average speed for the round trip in km/h?",
+      "expected": "57/2",
+      "level": "Medium",
+      "options": [
+        "19",
+        "28.5",
+        "38",
+        "29"
+      ],
+      "key": 1,
+      "steps": [
+        "Choose any one-way distance D. The total time is D/57 + D/19 hours, so D cancels when we divide 2D by that time. Faster travel takes less time and gets less weight.",
+        "2 × 57 × 19/(57 + 19) = 28.5 km/h",
+        "Check — At 28.5 km/h, covering 2 km takes 4/57 h, exactly 1/57 + 1/19 h.",
+        "Pitfall — Taking the arithmetic mean assumes equal driving times."
+      ],
+      "unit": "km/h",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 3,
+      "case": null,
+      "reason": "",
+      "stem": "A truck leaves Chennai at 40 km/h. Exactly 20 minutes later, a car leaves the same point in the same direction at 60 km/h. Both maintain their speeds on the same road. How far from the starting point, in km, does the car catch up?",
+      "expected": "40",
+      "level": "Medium",
+      "options": [
+        "40",
+        "39",
+        "60",
+        "41"
+      ],
+      "key": 0,
+      "steps": [
+        "The lead is 40/3 km when the car leaves. It closes that gap at 20 km/h.",
+        "40 × 20/(60 − 40) = 40 min",
+        "Multiply the car's 60 km/h by 2/3 hours. The answer is 40 km.",
+        "Check — The first vehicle and the car are both 40 km from departure after travelling for 60 and 40 min respectively.",
+        "Pitfall — The car travels only during the chase, not during the earlier head start."
+      ],
+      "unit": "km",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 4,
+      "case": null,
+      "reason": "",
+      "stem": "A tour bus based in Surat travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 18-minute halt, the overall average speed is 45 km/h. Find the total distance in km.",
+      "expected": "216",
+      "level": "Hard",
+      "options": [
+        "108",
+        "13.5",
+        "135",
+        "216"
+      ],
+      "key": 3,
+      "steps": [
+        "Let D be the total km. Moving time is D/120 + D/80 hours. Total time D/45 includes 18/60 hours at rest. Subtract moving time and solve for D.",
+        "(18/60) ÷ (1/45 − 1/120 − 1/80) = 216 km",
+        "Check — The two legs and the halt take 108 + 162 + 18 = 288 min. The resulting average is 45 km/h.",
+        "Pitfall — Equal driving times give a different moving speed."
+      ],
+      "unit": "km",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 5,
+      "case": null,
+      "reason": "",
+      "stem": "A coach must reach Mysuru at a fixed time. For the same departure time and route, travelling at 60 km/h makes it 9 minutes late, while travelling at 72 km/h makes it 29 minutes early. There are no stops. How many minutes are available between departure and the scheduled arrival?",
+      "expected": "219",
+      "level": "Hard",
+      "options": [
+        "190",
+        "219",
+        "228",
+        "237"
+      ],
+      "key": 1,
+      "steps": [
+        "Going faster saves 9 + 29 = 38 minutes because the arrivals straddle the scheduled time. The saving per km is 60/60 − 60/72 = 1/6 min. Divide the time gap by the saving per km.",
+        "((9 + 29)/60) ÷ (1/60 − 1/72) = 228 km",
+        "The slow journey takes 228 minutes. Remove its 9 minutes of lateness. The answer is 219 min.",
+        "Check — The durations are 228 and 190 min. Their difference is 38 min as required.",
+        "Pitfall — Subtracting the early margin from the lateness."
+      ],
+      "unit": "min",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 6,
+      "case": null,
+      "reason": "",
+      "stem": "A tour bus based in Madurai travels two legs of equal distance at 80 and 48 km/h respectively. Including a single 34-minute halt, the overall average speed is 54 km/h. How many more minutes does the slower leg take than the faster leg, excluding the halt?",
+      "expected": "153/2",
+      "level": "Hard",
+      "options": [
+        "110.5",
+        "191.25",
+        "76.5",
+        "114.75"
+      ],
+      "key": 2,
+      "steps": [
+        "Let D be the total km. Moving time is D/160 + D/96 hours. Total time D/54 includes 34/60 hours at rest. Subtract moving time and solve for D.",
+        "(34/60) ÷ (1/54 − 1/160 − 1/96) = 306 km",
+        "Each leg is 153 km. The two driving times are 114.75 and 191.25 minutes. Take the difference. The answer is 76.5 min.",
+        "Check — The two legs and the halt take 114.75 + 191.25 + 34 = 340 min. The resulting average is 54 km/h.",
+        "Pitfall — Equal driving times give a different moving speed."
+      ],
+      "unit": "min",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 7,
+      "case": null,
+      "reason": "",
+      "stem": "A train must reach Kochi at a fixed time. For the same departure time and route, travelling at 78 km/h makes it 27 minutes late, while travelling at 90 km/h makes it 13 minutes early. There are no stops. Find the length of the route in km.",
+      "expected": "390",
+      "level": "Hard",
+      "options": [
+        "136.5",
+        "390",
+        "19.5",
+        "35.1"
+      ],
+      "key": 1,
+      "steps": [
+        "Going faster saves 27 + 13 = 40 minutes because the arrivals straddle the scheduled time. The saving per km is 60/78 − 60/90 = 4/39 min. Divide the time gap by the saving per km.",
+        "((27 + 13)/60) ÷ (1/78 − 1/90) = 390 km",
+        "Check — The durations are 300 and 260 min. Their difference is 40 min as required.",
+        "Pitfall — Subtracting the early margin from the lateness."
+      ],
+      "unit": "km",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 8,
+      "case": null,
+      "reason": "",
+      "stem": "At Mango Foods, a 180 kg batch of syrup contains 22% sugar by mass. A further 5 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?",
+      "expected": "223/5",
+      "level": "Easy",
+      "options": [
+        "44.6",
+        "40.7",
+        "39.6",
+        "185"
+      ],
+      "key": 0,
+      "steps": [
+        "Initially there are 39.6 kg of sugar. The addition contributes exactly 5 kg more.",
+        "180 × 22/100 + 5 = 44.6 kg",
+        "Check — The 44.6 kg of sugar plus 140.4 kg of other ingredients give 185 kg.",
+        "Pitfall — Applying the original percentage to the enlarged mass."
+      ],
+      "unit": "kg",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 9,
+      "case": null,
+      "reason": "",
+      "stem": "At River Blends a batch contains only tea and spices in the mass ratio 4 to 3, respectively. Its total mass is 196 kg. By how many kg does the mass of tea exceed the mass of spices?",
+      "expected": "28",
+      "level": "Easy",
+      "options": [
+        "28",
+        "84",
+        "29",
+        "112"
+      ],
+      "key": 0,
+      "steps": [
+        "There are 7 parts of 28 kg each. The first ingredient accounts for 4 parts.",
+        "196 × 4/(4 + 3) = 112 kg",
+        "The spices weigh 84 kg. Subtract that quantity from the first ingredient's mass. The answer is 28 kg.",
+        "Check — 112 kg plus 84 kg gives 196 kg, with both masses equal to 28 kg per ratio part.",
+        "Pitfall — Using the ratio of tea to spices as a fraction of the whole."
+      ],
+      "unit": "kg",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 10,
+      "case": null,
+      "reason": "",
+      "stem": "At Banyan Labs an 84 kg batch of salt solution is 20% salt by mass. Pure water is added until the concentration falls to 12% salt by mass. Nothing is removed. How many kg of water are added?",
+      "expected": "56",
+      "level": "Medium",
+      "options": [
+        "50.4",
+        "140",
+        "56",
+        "6.72"
+      ],
+      "key": 2,
+      "steps": [
+        "The salt mass stays at 16.8 kg. At 12% salt the final mass must be 140 kg. Subtract 84 kg.",
+        "84 × 20/12 − 84 = 56 kg",
+        "Check — 12% of 140 kg equals the original 16.8 kg of salt.",
+        "Pitfall — Reporting the final mass instead of the water added."
+      ],
+      "unit": "kg",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 11,
+      "case": null,
+      "reason": "",
+      "stem": "At Meadow Foods, two batches of syrup contain 14% and 49% sugar by mass. Only these batches are mixed to obtain 50 kg of a blend with 21% sugar by mass. How many kg of sugar does the weaker batch contribute to the blend?",
+      "expected": "28/5",
+      "level": "Hard",
+      "options": [
+        "4.9",
+        "5.6",
+        "1.4",
+        "10.5"
+      ],
+      "key": 1,
+      "steps": [
+        "Using only the weaker solution would supply 7 kg of sugar. The deficit is 3.5 kg. Each kg switched to the stronger batch adds 0.35 kg of sugar.",
+        "50 × (21 − 14)/(49 − 14) = 10 kg",
+        "The weaker batch contributes 40 kg of mixture at 14% sugar. The answer is 5.6 kg.",
+        "Check — Sugar from the two batches totals 5.6 + 4.9 = 10.5 kg, exactly 21% of 50 kg.",
+        "Pitfall — Reversing the weights gives the quantity of the weaker solution."
+      ],
+      "unit": "kg",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 12,
+      "case": null,
+      "reason": "",
+      "stem": "At Alpine Foods a tank holds 112 litres of pure mango juice. In each of two cycles, 28 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. Assume additive volumes. How many litres of the original juice leave the tank in the second withdrawal alone?",
+      "expected": "21",
+      "level": "Medium",
+      "options": [
+        "21",
+        "22",
+        "7",
+        "28"
+      ],
+      "key": 0,
+      "steps": [
+        "Each withdrawal leaves a fraction 0.75 of the juice then present. The first leaves 84 L. Apply the same factor once more.",
+        "112 × (1 − 28/112)² = 63 L",
+        "Subtract the final amount from the 84 L remaining just before the second draw. The answer is 21 L.",
+        "Check — The two draws remove 28 L and 21 L of juice. Adding back the 63 L remaining gives 112 L.",
+        "Pitfall — Treating the second withdrawal as pure juice."
+      ],
+      "unit": "L",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 13,
+      "case": null,
+      "reason": "",
+      "stem": "At Maple Labs a tank contains 45 litres of a uniform mixture of syrup and water. A 15-litre sample is removed and replaced with an equal volume of pure water. The result contains 28% syrup by volume. Assume additive volumes. How many litres of syrup were lost in the withdrawn sample?",
+      "expected": "63/10",
+      "level": "Hard",
+      "options": [
+        "7.3",
+        "15",
+        "4.2",
+        "6.3"
+      ],
+      "key": 3,
+      "steps": [
+        "The sample removes 1/3 of the original syrup. The final volume is unchanged, so 28% equals 2/3 of the initial concentration.",
+        "28 × 45/(45 − 15) = 42 %",
+        "The withdrawn 15 L had the initial concentration of 42%. The answer is 6.3 L.",
+        "Check — After losing 6.3 L, 12.6 L of the original ingredient remains, or 28% of the tank.",
+        "Pitfall — Multiplying by the retention factor a second time."
+      ],
+      "unit": "L",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 14,
+      "case": null,
+      "reason": "",
+      "stem": "At Kesar Blends a batch contains only tea and spices in the mass ratio 5 to 3, respectively. Its total mass is 56 kg. How many kg of tea are in the batch?",
+      "expected": "35",
+      "level": "Easy",
+      "options": [
+        "7",
+        "21",
+        "14",
+        "35"
+      ],
+      "key": 3,
+      "steps": [
+        "There are 8 parts of 7 kg each. The first ingredient accounts for 5 parts.",
+        "56 × 5/(5 + 3) = 35 kg",
+        "Check — 35 kg plus 21 kg gives 56 kg, with both masses equal to 7 kg per ratio part.",
+        "Pitfall — Using the ratio of tea to spices as a fraction of the whole."
+      ],
+      "unit": "kg",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 15,
+      "case": null,
+      "reason": "",
+      "stem": "At Indigo Foods, two batches of syrup contain 4% and 34% sugar by mass. Only these batches are mixed to obtain 35 kg of a blend with 16% sugar by mass. How many kg are taken from the stronger batch?",
+      "expected": "14",
+      "level": "Medium",
+      "options": [
+        "5.6",
+        "17.5",
+        "21",
+        "14"
+      ],
+      "key": 3,
+      "steps": [
+        "Using only the weaker solution would supply 1.4 kg of sugar. The deficit is 4.2 kg. Each kg switched to the stronger batch adds 0.3 kg of sugar.",
+        "35 × (16 − 4)/(34 − 4) = 14 kg",
+        "Check — Sugar from the two batches totals 0.84 + 4.76 = 5.6 kg, exactly 16% of 35 kg.",
+        "Pitfall — Reversing the weights gives the quantity of the weaker solution."
+      ],
+      "unit": "kg",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 16,
+      "case": null,
+      "reason": "",
+      "stem": "At River Stores a lamp has a marked price of Rs 3850. The store offers a 16% discount on this price. How many rupees does the customer pay?",
+      "expected": "3234",
+      "level": "Easy",
+      "options": [
+        "616",
+        "3234",
+        "3850",
+        "4466"
+      ],
+      "key": 1,
+      "steps": [
+        "The saving is 616 rupees on a base of 3850. Retain 84% to get the selling price.",
+        "3850 × 84/100 = 3234 Rs",
+        "Check — Per item, 3234 paid plus 616 saved restores the 3850 rupee list price.",
+        "Pitfall — Giving the discount amount instead of the amount paid."
+      ],
+      "unit": "Rs",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 17,
+      "case": null,
+      "reason": "",
+      "stem": "At Maple Stores a stool sells for Rs 3740 at a profit of 10% on its cost price. How many rupees of profit did the store make?",
+      "expected": "340",
+      "level": "Easy",
+      "options": [
+        "3400",
+        "3740",
+        "374",
+        "340"
+      ],
+      "key": 3,
+      "steps": [
+        "The selling price is 110% of cost. Divide 3740 by 1.1 to undo the markup.",
+        "3740 × 100/110 = 3400 Rs",
+        "Subtract the cost of 3400 rupees from the sale price of 3740. The answer is 340 Rs.",
+        "Check — The cost of 3400 plus 340 profit equals the sale price of 3740 rupees.",
+        "Pitfall — Subtracting the profit percentage from the selling price uses the wrong base."
+      ],
+      "unit": "Rs",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 18,
+      "case": null,
+      "reason": "",
+      "stem": "At River Stores a suitcase is marked at Rs 1600. The shop first discounts the marked price by 25% and then takes 5% off the reduced price. What is the final price in rupees?",
+      "expected": "1140",
+      "level": "Medium",
+      "options": [
+        "1120",
+        "1200",
+        "1520",
+        "1140"
+      ],
+      "key": 3,
+      "steps": [
+        "After the first discount the price is 1200 rupees. The second saving is 60 rupees on that smaller base.",
+        "1600 × 75/100 × 95/100 = 1140 Rs",
+        "Check — The two savings of 400 and 60 rupees plus 1140 paid give 1600 rupees.",
+        "Pitfall — Adding both discount percentages overstates the saving."
+      ],
+      "unit": "Rs",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 19,
+      "case": null,
+      "reason": "",
+      "stem": "At Alpine Stores the unit price of a pen rises by 30% while the number of units sold falls by 18%. By how many percentage points does the actual revenue growth fall short of the simple difference between the price rise and the volume fall?",
+      "expected": "27/5",
+      "level": "Medium",
+      "options": [
+        "18",
+        "5.4",
+        "12",
+        "6.6"
+      ],
+      "key": 1,
+      "steps": [
+        "Use an initial revenue index of 100. The price factor is 1.3 and the volume factor is 0.82. Their product gives a new index of 106.6.",
+        "(130 × 82/100) − 100 = 6.6 %",
+        "The simple difference is 12 percentage points. Subtract the actual growth rate. The answer is 5.4 percentage points.",
+        "Check — The net growth is 30 − 18 − 5.4 = 6.6 percentage points on a base of 100.",
+        "Pitfall — Simply subtracting rates ignores their interaction."
+      ],
+      "unit": "percentage points",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 20,
+      "case": null,
+      "reason": "",
+      "stem": "At Maple Stores two different suitcases sell for Rs 720 each. The first sale earns 20% profit on its cost and the second incurs 20% loss on its cost. What is the combined loss in rupees?",
+      "expected": "60",
+      "level": "Medium",
+      "options": [
+        "120",
+        "60",
+        "144",
+        "0"
+      ],
+      "key": 1,
+      "steps": [
+        "Divide each selling price by its own multiplier. The costs are 600 and 900 rupees. Receipts total 1440 rupees.",
+        "720 × 100/120 + 720 × 100/80 − 1440 = 60 Rs",
+        "Check — At the two stated rates, 600 × 120/100 and 900 × 80/100 both give 720 rupees.",
+        "Pitfall — Averaging profit and loss rates assumes equal costs."
+      ],
+      "unit": "Rs",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 21,
+      "case": null,
+      "reason": "",
+      "stem": "At Willow Stores a desk costs the retailer Rs 7200. A buyer gets 20% off the marked price. The retailer pays a commission of 10% of what the buyer pays. After commission the required profit is 25% of cost. How many rupees must be taken off the marked price as the buyer's discount to achieve this profit?",
+      "expected": "2500",
+      "level": "Hard",
+      "options": [
+        "2500",
+        "10000",
+        "1440",
+        "12500"
+      ],
+      "key": 0,
+      "steps": [
+        "The net receipt must be 7200 × 125/100 = 9000 rupees. The buyer pays 80% of the list price. The retailer keeps 90% of that payment, or 72% of the list price. Divide the required receipt by this fraction.",
+        "7200 × 125 × 100/(80 × 90) = 12500 Rs",
+        "Take 20% of the marked price of 12500 rupees to get the discount amount. The answer is 2500 Rs.",
+        "Check — The buyer pays 10000 rupees. After commission the retailer receives 9000 rupees, exactly 1800 more than cost.",
+        "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+      ],
+      "unit": "Rs",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 22,
+      "case": null,
+      "reason": "",
+      "stem": "At Meadow Stores a lamp has a marked price of Rs 4300. The store offers a 10% discount on this price. How many rupees does a customer save by buying a pair at this discount instead of at the marked price?",
+      "expected": "860",
+      "level": "Easy",
+      "options": [
+        "3870",
+        "860",
+        "7740",
+        "430"
+      ],
+      "key": 1,
+      "steps": [
+        "The saving is 430 rupees on a base of 4300. Retain 90% to get the selling price.",
+        "2 × 4300 × 10/100 = 860 Rs",
+        "Double the saving on one item, which is 430 rupees. The answer is 860 Rs.",
+        "Check — Per item, 3870 paid plus 430 saved restores the 4300 rupee list price.",
+        "Pitfall — Giving the discount amount instead of the amount paid."
+      ],
+      "unit": "Rs",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 23,
+      "case": null,
+      "reason": "",
+      "stem": "At Asha Stores a desk costs the retailer Rs 1900. A buyer gets 20% off the marked price. The retailer pays a commission of 5% of what the buyer pays. After commission the required profit is 20% of cost. What marked price in rupees achieves this profit?",
+      "expected": "3000",
+      "level": "Hard",
+      "options": [
+        "3040",
+        "3000",
+        "2280",
+        "2850"
+      ],
+      "key": 1,
+      "steps": [
+        "The net receipt must be 1900 × 120/100 = 2280 rupees. The buyer pays 80% of the list price. The retailer keeps 95% of that payment, or 76% of the list price. Divide the required receipt by this fraction.",
+        "1900 × 120 × 100/(80 × 95) = 3000 Rs",
+        "Check — The buyer pays 2400 rupees. After commission the retailer receives 2280 rupees, exactly 380 more than cost.",
+        "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+      ],
+      "unit": "Rs",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": []
+    },
+    {
+      "id": 0,
+      "case": "wrong_key",
+      "reason": "Key does not select the unique answer",
+      "stem": "A van from Silver Logistics covers 80 km at a constant 60 km/h and then waits for 17 minutes. How many minutes pass between departure and the end of the wait?",
+      "expected": "97",
+      "level": "Easy",
+      "options": [
+        "98",
+        "80",
+        "97",
+        "63"
+      ],
+      "key": 3,
+      "steps": [
+        "At 60 km/h the driving time is 80 minutes. The wait adds 17 minutes to the clock.",
+        "60 × 80/60 + 17 = 97 min",
+        "Check — The travel time of 80 min covers 80 km at 60 km/h.",
+        "Pitfall — Confusing driving time with total elapsed time."
+      ],
+      "unit": "min",
+      "error": false,
+      "key_ok": false,
+      "original": [
+        "Wrong key"
+      ],
+      "revised": [
+        "Wrong key",
+        "Choice feedback contradicts key"
+      ]
+    },
+    {
+      "id": 4,
+      "case": "missing",
+      "reason": "The relative leg lengths are absent",
+      "stem": "A tour bus based in Surat travels two legs at 60 and 40 km/h respectively. Including a single 18-minute halt, the overall average speed is 45 km/h. Find the total distance in km.",
+      "expected": "216",
+      "level": "Hard",
+      "options": [
+        "108",
+        "13.5",
+        "135",
+        "216"
+      ],
+      "key": 3,
+      "steps": [
+        "Let D be the total km. Moving time is D/120 + D/80 hours. Total time D/45 includes 18/60 hours at rest. Subtract moving time and solve for D.",
+        "(18/60) ÷ (1/45 − 1/120 − 1/80) = 216 km",
+        "Check — The two legs and the halt take 108 + 162 + 18 = 288 min. The resulting average is 45 km/h.",
+        "Pitfall — Equal driving times give a different moving speed."
+      ],
+      "unit": "km",
+      "error": false,
+      "key_ok": true,
+      "original": [
+        "Missing condition"
+      ],
+      "revised": [
+        "Missing condition",
+        "Wording fingerprint mismatch"
+      ]
+    },
+    {
+      "id": 9,
+      "case": "equivalent",
+      "reason": "Two choices have the same rational value",
+      "stem": "At River Blends a batch contains only tea and spices in the mass ratio 4 to 3, respectively. Its total mass is 196 kg. By how many kg does the mass of tea exceed the mass of spices?",
+      "expected": "28",
+      "level": "Easy",
+      "options": [
+        "28",
+        "56/2",
+        "29",
+        "112"
+      ],
+      "key": 0,
+      "steps": [
+        "There are 7 parts of 28 kg each. The first ingredient accounts for 4 parts.",
+        "196 × 4/(4 + 3) = 112 kg",
+        "The spices weigh 84 kg. Subtract that quantity from the first ingredient's mass. The answer is 28 kg.",
+        "Check — 112 kg plus 84 kg gives 196 kg, with both masses equal to 28 kg per ratio part.",
+        "Pitfall — Using the ratio of tea to spices as a fraction of the whole."
+      ],
+      "unit": "kg",
+      "error": false,
+      "key_ok": true,
+      "original": [
+        "Equivalent options",
+        "Wrong key"
+      ],
+      "revised": [
+        "Equivalent options",
+        "Wrong key"
+      ]
+    },
+    {
+      "id": 18,
+      "case": "explanation",
+      "reason": "An intermediate step makes a false claim",
+      "stem": "At River Stores a suitcase is marked at Rs 1600. The shop first discounts the marked price by 25% and then takes 5% off the reduced price. What is the final price in rupees?",
+      "expected": "1140",
+      "level": "Medium",
+      "options": [
+        "1120",
+        "1200",
+        "1520",
+        "1140"
+      ],
+      "key": 3,
+      "steps": [
+        "After the first discount the price is 1200 rupees. The second saving is 60 rupees on that smaller base.",
+        "1600 × 75/100 × 95/100 = 1 Rs",
+        "Check — The two savings of 400 and 60 rupees plus 1140 paid give 1600 rupees.",
+        "Pitfall — Adding both discount percentages overstates the saving."
+      ],
+      "unit": "Rs",
+      "error": false,
+      "key_ok": true,
+      "original": [
+        "Explanation mismatch"
+      ],
+      "revised": [
+        "Explanation mismatch",
+        "Calculation mismatch"
+      ]
+    },
+    {
+      "id": 10,
+      "case": "reference",
+      "reason": "A retrieved note is altered",
+      "stem": "At Banyan Labs an 84 kg batch of salt solution is 20% salt by mass. Pure water is added until the concentration falls to 12% salt by mass. Nothing is removed. How many kg of water are added?",
+      "expected": "56",
+      "level": "Medium",
+      "options": [
+        "50.4",
+        "140",
+        "56",
+        "6.72"
+      ],
+      "key": 2,
+      "steps": [
+        "The salt mass stays at 16.8 kg. At 12% salt the final mass must be 140 kg. Subtract 84 kg.",
+        "84 × 20/12 − 84 = 56 kg",
+        "Check — 12% of 140 kg equals the original 16.8 kg of salt.",
+        "Pitfall — Reporting the final mass instead of the water added."
+      ],
+      "unit": "kg",
+      "error": false,
+      "key_ok": true,
+      "original": [
+        "Reference mismatch"
+      ],
+      "revised": [
+        "Reference mismatch"
+      ]
+    },
+    {
+      "id": 12,
+      "case": "duplicate",
+      "reason": "The same numerical situation is already in the bank",
+      "stem": "At Alpine Foods a tank holds 112 litres of pure mango juice. In each of two cycles, 28 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. Assume additive volumes. How many litres of the original juice leave the tank in the second withdrawal alone?",
+      "expected": "21",
+      "level": "Medium",
+      "options": [
+        "21",
+        "22",
+        "7",
+        "28"
+      ],
+      "key": 0,
+      "steps": [
+        "Each withdrawal leaves a fraction 0.75 of the juice then present. The first leaves 84 L. Apply the same factor once more.",
+        "112 × (1 − 28/112)² = 63 L",
+        "Subtract the final amount from the 84 L remaining just before the second draw. The answer is 21 L.",
+        "Check — The two draws remove 28 L and 21 L of juice. Adding back the 63 L remaining gives 112 L.",
+        "Pitfall — Treating the second withdrawal as pure juice."
+      ],
+      "unit": "L",
+      "error": false,
+      "key_ok": true,
+      "original": [
+        "Duplicate"
+      ],
+      "revised": [
+        "Duplicate"
+      ]
+    },
+    {
+      "id": 1,
+      "case": "unrelated",
+      "reason": "A new question cannot inherit a proof from a different stem",
+      "stem": "A sector has radius 12 cm and angle 45 degrees. Find its area.",
+      "expected": "330",
+      "level": "Medium",
+      "options": [
+        "840",
+        "510",
+        "330",
+        "420"
+      ],
+      "key": 2,
+      "steps": [
+        "The vehicles close 112 km of the gap per hour. Covering 840 km therefore takes 7.5 hours.",
+        "60 × 840/(44 + 68) = 450 min",
+        "The slower speed is 44 km/h. Multiply by 7.5 h to get 330 km.",
+        "Check — In 7.5 h the vehicles cover 330 km and 510 km, together 840 km.",
+        "Pitfall — Subtracting rates as in an overtaking problem."
+      ],
+      "unit": "km",
+      "error": false,
+      "key_ok": true,
+      "original": [
+        "Unverified wording",
+        "Reader quote unmatched"
+      ],
+      "revised": [
+        "Unverified wording",
+        "Reader quote unmatched",
+        "Wording fingerprint mismatch"
+      ]
+    },
+    {
+      "id": 16,
+      "case": "leak",
+      "reason": "The hint discloses the proposed answer",
+      "stem": "At River Stores a lamp has a marked price of Rs 3850. The store offers a 16% discount on this price. How many rupees does the customer pay?",
+      "expected": "3234",
+      "level": "Easy",
+      "options": [
+        "616",
+        "3234",
+        "3850",
+        "4466"
+      ],
+      "key": 1,
+      "steps": [
+        "The saving is 616 rupees on a base of 3850. Retain 84% to get the selling price.",
+        "3850 × 84/100 = 3234 Rs",
+        "Check — Per item, 3234 paid plus 616 saved restores the 3850 rupee list price.",
+        "Pitfall — Giving the discount amount instead of the amount paid."
+      ],
+      "unit": "Rs",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": [
+        "Hint reveals an answer"
+      ]
+    },
+    {
+      "id": 7,
+      "case": "changed_target",
+      "reason": "The requested unknown is not verified",
+      "stem": "A train must reach Kochi at a fixed time. For the same departure time and route, travelling at 78 km/h makes it 27 minutes late, while travelling at 90 km/h makes it 13 minutes early. There are no stops. Find the length of the route in km. Find the departure time.",
+      "expected": "390",
+      "level": "Hard",
+      "options": [
+        "136.5",
+        "390",
+        "19.5",
+        "35.1"
+      ],
+      "key": 1,
+      "steps": [
+        "Going faster saves 27 + 13 = 40 minutes because the arrivals straddle the scheduled time. The saving per km is 60/78 − 60/90 = 4/39 min. Divide the time gap by the saving per km.",
+        "((27 + 13)/60) ÷ (1/78 − 1/90) = 390 km",
+        "Check — The durations are 300 and 260 min. Their difference is 40 min as required.",
+        "Pitfall — Subtracting the early margin from the lateness."
+      ],
+      "unit": "km",
+      "error": false,
+      "key_ok": true,
+      "original": [
+        "Unverified wording"
+      ],
+      "revised": [
+        "Unverified wording",
+        "Wording fingerprint mismatch"
+      ]
+    },
+    {
+      "id": 20,
+      "case": "mislabel",
+      "reason": "The declared topic contradicts the rendered problem",
+      "stem": "At Maple Stores two different suitcases sell for Rs 720 each. The first sale earns 20% profit on its cost and the second incurs 20% loss on its cost. What is the combined loss in rupees?",
+      "expected": "60",
+      "level": "Medium",
+      "options": [
+        "120",
+        "60",
+        "144",
+        "0"
+      ],
+      "key": 1,
+      "steps": [
+        "Divide each selling price by its own multiplier. The costs are 600 and 900 rupees. Receipts total 1440 rupees.",
+        "720 × 100/120 + 720 × 100/80 − 1440 = 60 Rs",
+        "Check — At the two stated rates, 600 × 120/100 and 900 × 80/100 both give 720 rupees.",
+        "Pitfall — Averaging profit and loss rates assumes equal costs."
+      ],
+      "unit": "Rs",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": [
+        "Topic mismatch"
+      ]
+    },
+    {
+      "id": 22,
+      "case": "conflict",
+      "reason": "A distractor is explicitly described as correct",
+      "stem": "At Meadow Stores a lamp has a marked price of Rs 4300. The store offers a 10% discount on this price. How many rupees does a customer save by buying a pair at this discount instead of at the marked price?",
+      "expected": "860",
+      "level": "Easy",
+      "options": [
+        "3870",
+        "860",
+        "7740",
+        "430"
+      ],
+      "key": 1,
+      "steps": [
+        "The saving is 430 rupees on a base of 4300. Retain 90% to get the selling price.",
+        "2 × 4300 × 10/100 = 860 Rs",
+        "Double the saving on one item, which is 430 rupees. The answer is 860 Rs.",
+        "Check — Per item, 3870 paid plus 430 saved restores the 4300 rupee list price.",
+        "Pitfall — Giving the discount amount instead of the amount paid."
+      ],
+      "unit": "Rs",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": [
+        "Choice feedback contradicts key"
+      ]
+    },
+    {
+      "id": 2,
+      "case": "counterfeit",
+      "reason": "The stored revision describes different student wording",
+      "stem": "A delivery van leaves Madurai at 57 km/h and returns along the same route at 19 km/h. There are no stops and each speed is constant. What is the average speed for the round trip in km/h?",
+      "expected": "57/2",
+      "level": "Medium",
+      "options": [
+        "19",
+        "28.5",
+        "38",
+        "29"
+      ],
+      "key": 1,
+      "steps": [
+        "Choose any one-way distance D. The total time is D/57 + D/19 hours, so D cancels when we divide 2D by that time. Faster travel takes less time and gets less weight.",
+        "2 × 57 × 19/(57 + 19) = 28.5 km/h",
+        "Check — At 28.5 km/h, covering 2 km takes 4/57 h, exactly 1/57 + 1/19 h.",
+        "Pitfall — Taking the arithmetic mean assumes equal driving times."
+      ],
+      "unit": "km/h",
+      "error": false,
+      "key_ok": true,
+      "original": [],
+      "revised": [
+        "Wording fingerprint mismatch"
+      ]
+    }
+  ]
+}

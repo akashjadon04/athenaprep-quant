@@ -1,0 +1,108 @@
+{
+  "pipeline": 2,
+  "rule": 5,
+  "args": [
+    36,
+    29,
+    90,
+    23
+  ],
+  "variant": 0,
+  "topic": "Motion",
+  "level": "Hard",
+  "skill": "Schedule gap",
+  "unit": "km",
+  "stem": "A delivery van must reach Bengaluru at a fixed time. For the same departure time and route, travelling at 36 km/h makes it 29 minutes late, while travelling at 90 km/h makes it 23 minutes early. There are no stops. Find the length of the route in km.",
+  "options": [
+    "6",
+    "34.5",
+    "52",
+    "17.4"
+  ],
+  "key": 2,
+  "hint": "The fixed schedule time is the common anchor; the difference between the two travel durations equals the sum of the late and early margins. Since distance remains constant, the slower speed yields a longer travel time, while the faster speed yields a shorter one. The gap between these two travel times can be calculated directly from the given margins, and this gap is also equal to the difference between the reciprocals of the two speeds multiplied by the distance.",
+  "steps": [
+    "The faster trip saves 52 minutes. One km saves 1 minutes. Divide the time saved by the saving per km.",
+    "((29 + 23)/60) ÷ (1/36 − 1/90) = 52 km",
+    "Pitfall — Subtracting the early margin from the lateness."
+  ],
+  "option_notes": [
+    "Subtract the early and late margins",
+    "Use only the early margin",
+    "Correct result",
+    "Use only the late margin"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-02",
+        "name": "Closing speed",
+        "method": "When vehicles approach each other, the gap closes at the sum of their speeds.",
+        "trap": "Subtracting rates as in an overtaking problem.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 156.02,
+    "query": "Schedule gap A coach must reach Delhi at a fixed time. For the same departure time and route, travelling at 48 km/h makes it 11 minutes late, while travelling at 54 km/h makes it 18 minutes early. There are no stops. Find the length of the route in km.",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Hard",
+    "fact": 1,
+    "support": "For the same departure time and route, travelling at 36 km/h makes it 29 minutes late, while travelling at 90 km/h makes it 23 minutes early."
+  },
+  "read_hash": "d4c374ed1af833977a5f597c0d20a115140344f944b6ac1a4e2125cc946a4041",
+  "seed": 641746142,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Hard · Schedule gap\nVerified reference: The difference between the two journey times equals the sum of the early and late margins. Distances match. Subtracting the early margin from the lateness. Related retrieved comparisons: Subtracting rates as in an overtaking problem. Confusing driving time with total elapsed time.\nCandidates: 0. A coach must reach Delhi at a fixed time. For the same departure time and route, travelling at 48 km/h makes it 11 minutes late, while travelling at 54 km/h makes it 18 minutes early. There are no stops. Find the length of the route in km.\n1. A train must reach Jaipur at a fixed time. For the same departure time and route, travelling at 36 km/h makes it 17 minutes late, while travelling at 72 km/h makes it 26 minutes early. There are no stops. Find the length of the route in km.\n2. A delivery van must reach Bengaluru at a fixed time. For the same departure time and route, travelling at 36 km/h makes it 29 minutes late, while travelling at 90 km/h makes it 23 minutes early. There are no stops. Find the length of the route in km.\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "19a454a268e824c87f8e829e9c0b19b93a54af4f72f29f73c4b38827c75e7237",
+      "response": "{\n  \"candidate\": 2,\n  \"context\": \"delivery van\",\n  \"hint\": \"The fixed schedule time is the common anchor; the difference between the two travel durations equals the sum of the late and early margins. Since distance remains constant, the slower speed yields a longer travel time, while the faster speed yields a shorter one. The gap between these two travel times can be calculated directly from the given margins, and this gap is also equal to the difference between the reciprocals of the two speeds multiplied by the distance.\",\"name\": \"Bengaluru\"}",
+      "seconds": 4.452,
+      "tokens": 514
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. A delivery van must reach Bengaluru at a fixed time. 1. For the same departure time and route, travelling at 36 km/h makes it 29 minutes late, while travelling at 90 km/h makes it 23 minutes early. 2. There are no stops.\nQuestion: Find the length of the route in km.",
+      "prompt_hash": "3ca47f1bca88a6ad2411570afc316273080c4ea74d87c263156da876148ab9aa",
+      "response": "{\n  \"fact\": 1,\n  \"level\": \"Hard\",\n  \"sufficient\": true\n}",
+      "seconds": 1.438,
+      "tokens": 214
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [],
+    "substitution": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "witnesses": [
+      "52"
+    ],
+    "nearest": {
+      "stem": "A train must reach Udaipur at a fixed time. For the same departure time and route, travelling at 54 km/h makes it 30 minutes late, while travelling at 66 km/h makes it 15 minutes early. There are no stops. Find the length of the route in km.",
+      "score": 0.82198
+    }
+  }
+}

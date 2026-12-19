@@ -1,0 +1,123 @@
+{
+  "stats": {
+    "before": {
+      "assigned": 8,
+      "produced": 7,
+      "correct": 5,
+      "unflagged": 3,
+      "wrong_unflagged": 1
+    },
+    "after": {
+      "assigned": 8,
+      "produced": 7,
+      "correct": 7,
+      "unflagged": 2,
+      "wrong_unflagged": 0
+    }
+  },
+  "rows": [
+    {
+      "id": 0,
+      "expected": 94,
+      "before": 94,
+      "after": 94,
+      "old_flags": [
+        "Different answers. Writer 94, separate reader 1406, recheck 1406. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "flags": [
+        "Different answers. Writer 94, separate reader 1406, recheck 1406. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "proof": null
+    },
+    {
+      "id": 1,
+      "expected": 15,
+      "failure": "ValueError"
+    },
+    {
+      "id": 2,
+      "expected": 3,
+      "before": 3,
+      "after": 3,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    },
+    {
+      "id": 3,
+      "expected": 19,
+      "before": 2,
+      "after": 19,
+      "old_flags": [],
+      "flags": [
+        "Model disagreement with the independent calculation. Review the corrected solution."
+      ],
+      "proof": "moves",
+      "steps": [
+        "Let i count 1-step moves and j count 2-step moves. The distance requires 1 × i + 2 × j = 8.",
+        "Place the i unrestricted moves first. Their i + 1 gaps can each hold at most one 2-step move. Choose j of those gaps.",
+        "Feasible (i, j) counts give (8, 0) → 1, (6, 1) → 7, (4, 2) → 10, (2, 3) → 1. The total is 19.",
+        "Cross-check by the last move. There are 13 sequences ending with a 1-step move and 6 ending with a 2-step move."
+      ]
+    },
+    {
+      "id": 4,
+      "expected": 20,
+      "before": 30,
+      "after": 20,
+      "old_flags": [
+        "Different answers. Writer 30, separate reader 20, recheck 20. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "flags": [
+        "Different answers. Writer 30, separate reader 20, recheck 20. Verify the conditions manually. A repeated answer cannot override a conflict.",
+        "Model disagreement with the independent calculation. Review the corrected solution."
+      ],
+      "proof": "digit",
+      "steps": [
+        "Count each occurrence of 4 separately, even if the same number contains it twice. Ignore leading zeroes.",
+        "At place value p each complete block of 10 × p contributes p matches, excluding leading zeroes. Count any partial block and subtract the prefix before the interval.",
+        "From 1 through 99, the counts from units upwards are 10, 10. Their sum is 20."
+      ]
+    },
+    {
+      "id": 5,
+      "expected": 66,
+      "before": 66,
+      "after": 66,
+      "old_flags": [
+        "Different answers. Writer 66, separate reader -9, recheck 48. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "flags": [
+        "Different answers. Writer 66, separate reader -9, recheck 48. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "proof": null
+    },
+    {
+      "id": 6,
+      "expected": 15,
+      "before": 15,
+      "after": 15,
+      "old_flags": [
+        "Different answers. Writer 15, separate reader 30, recheck 15. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "flags": [
+        "Different answers. Writer 15, separate reader 30, recheck 15. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "proof": null
+    },
+    {
+      "id": 7,
+      "expected": 36,
+      "before": 36,
+      "after": 36,
+      "old_flags": [],
+      "flags": [],
+      "proof": "cube",
+      "steps": [
+        "There are 5 ÷ 1 = 5 small cubes along each axis.",
+        "Choose 2 of the 3 axes on which a cube touches the outside. Each chosen axis has 2 boundary positions. Each other axis has 3 interior positions.",
+        "The number with exactly 2 painted faces is 3 × 4 × 3 = 36."
+      ]
+    }
+  ]
+}

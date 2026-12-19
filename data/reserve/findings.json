@@ -1,0 +1,51 @@
+{
+  "original": {
+    "5": {
+      "explanation": "Only five rows precede the target. The method mentions five but the expression counts six."
+    },
+    "15": {
+      "explanation": "Adding all three pair rates counts every worker twice. That sum needs to be halved before inversion."
+    },
+    "22": {
+      "explanation": "The calculation uses a mean of five. The actual mean is six."
+    },
+    "25": {
+      "explanation": "The common multiple for 9 and 25 is 225. Subtracting every multiple of 9 removes too many cases."
+    },
+    "26": {
+      "explanation": "The last two terms admit fewer than two painters. Only 2 + 3 and 3 + 2 meet the composition requirements."
+    },
+    "32": {
+      "explanation": "With b blanks, five times the number correct is 90 minus b. The displayed calculation uses 60 plus b and obtains the same count by coincidence."
+    },
+    "33": {
+      "explanation": "The prose gives the union rule. Counting exactly one membership requires subtracting twice each pair count and adding three times the triple count."
+    }
+  },
+  "revised": {
+    "5": {
+      "explanation": "Only five rows precede the target. The method mentions five but the expression counts six."
+    },
+    "15": {
+      "explanation": "Adding all three pair rates counts every worker twice. That sum needs to be halved before inversion."
+    },
+    "22": {
+      "explanation": "The calculation uses a mean of five. The actual mean is six."
+    },
+    "25": {
+      "explanation": "The common multiple for 9 and 25 is 225. Subtracting every multiple of 9 removes too many cases."
+    },
+    "26": {
+      "explanation": "The last two terms admit fewer than two painters. Only 2 + 3 and 3 + 2 meet the composition requirements."
+    },
+    "32": {
+      "explanation": "With b blanks, five times the number correct is 90 minus b. The displayed calculation uses 60 plus b and obtains the same count by coincidence."
+    },
+    "6": {
+      "explanation": "The calculation evaluates 3 to the fourth power. It does not find the exponent that gives 6561. That exponent is 8."
+    },
+    "30": {
+      "explanation": "Only the one-centimetre cut was tested. A three-centimetre cut yields 480 cubic centimetres."
+    }
+  }
+}

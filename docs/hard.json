@@ -1,0 +1,2335 @@
+{
+  "batch": 10,
+  "started": 1797703129.9996958,
+  "initial": 122,
+  "config": {
+    "key": "6df3883e-1bbd-462c-98a5-e795582858fe",
+    "grid": [
+      0,
+      0,
+      16,
+      0,
+      0,
+      16,
+      0,
+      0,
+      16
+    ],
+    "model": "athena:4b",
+    "mode": "Rerank",
+    "focus": "Regional trade, public infrastructure and logistics"
+  },
+  "poll_errors": [],
+  "peak": 2,
+  "rows": [
+    {
+      "id": 170,
+      "slot_id": 103,
+      "stem": "A delivery van must reach Ahmedabad at a fixed time. For the same departure time and route, travelling at 48 km/h makes it 23 minutes late, while travelling at 60 km/h makes it 18 minutes early. There are no stops. Find the length of the route in km.",
+      "level": "Hard",
+      "level_reason": "Solve the same route under two different schedule constraints.",
+      "topic": "Motion",
+      "variant": 0,
+      "skill": "Schedule gap",
+      "rule": 5,
+      "unit": "km",
+      "digest": "d3c44e4383bba003f122feeed81e2d7be173763c02626f524be32fbb12679877",
+      "status": "review",
+      "steps": [
+        "Going faster saves 23 + 18 = 41 minutes because the arrivals straddle the scheduled time. The saving per km is 60/48 − 60/60 = 0.25 min. Divide the time gap by the saving per km.",
+        "((23 + 18)/60) ÷ (1/48 − 1/60) = 164 km",
+        "Check — The durations are 205 and 164 min. Their difference is 41 min as required.",
+        "Pitfall — Subtracting the early margin from the lateness."
+      ],
+      "key": 0,
+      "options": [
+        "164",
+        "20",
+        "18",
+        "18.4"
+      ],
+      "flags": [],
+      "witnesses": [
+        "164"
+      ],
+      "tokens": [
+        524,
+        214
+      ],
+      "verified": true
+    },
+    {
+      "id": 169,
+      "slot_id": 104,
+      "stem": "A train must reach Ranchi at a fixed time. For the same departure time and route, travelling at 36 km/h makes it 28 minutes late, while travelling at 72 km/h makes it 16 minutes early. There are no stops. How many minutes are available between departure and the scheduled arrival?",
+      "level": "Hard",
+      "level_reason": "Reconcile both arrival offsets with a common schedule.",
+      "topic": "Motion",
+      "variant": 1,
+      "skill": "Schedule gap",
+      "rule": 5,
+      "unit": "min",
+      "digest": "18b9aeafd89e6e8e53e2080f256eb0354f818eddc03916a0bf0811c7fffe0a21",
+      "status": "review",
+      "steps": [
+        "Going faster saves 28 + 16 = 44 minutes because the arrivals straddle the scheduled time. The saving per km is 60/36 − 60/72 = 5/6 min. Divide the time gap by the saving per km.",
+        "((28 + 16)/60) ÷ (1/36 − 1/72) = 52.8 km",
+        "The slow journey takes 88 minutes. Remove its 28 minutes of lateness. The answer is 60 min.",
+        "Check — The durations are 88 and 44 min. Their difference is 44 min as required.",
+        "Pitfall — Subtracting the early margin from the lateness."
+      ],
+      "key": 3,
+      "options": [
+        "116",
+        "44",
+        "88",
+        "60"
+      ],
+      "flags": [],
+      "witnesses": [
+        "60"
+      ],
+      "tokens": [
+        475,
+        216
+      ],
+      "verified": true
+    },
+    {
+      "id": 168,
+      "slot_id": 102,
+      "stem": "At Willow Stores a desk costs the retailer Rs 9520. A buyer gets 15% off the marked price. The retailer pays a commission of 8% of what the buyer pays. After commission the required profit is 15% of cost. How many rupees must be taken off the marked price as the buyer's discount to achieve this profit?",
+      "level": "Hard",
+      "level_reason": "Find the list price from a required net profit before finding the discount.",
+      "topic": "Percentages",
+      "variant": 1,
+      "skill": "Target margin",
+      "rule": 17,
+      "unit": "Rs",
+      "digest": "5f2de3b0c04827d77519c702f0c82fae49cae39148111b0542384b0e8e9b175f",
+      "status": "review",
+      "steps": [
+        "The net receipt must be 9520 × 115/100 = 10948 rupees. The buyer pays 85% of the list price. The retailer keeps 92% of that payment, or 78.2% of the list price. Divide the required receipt by this fraction.",
+        "9520 × 115 × 100/(85 × 92) = 14000 Rs",
+        "Take 15% of the marked price of 14000 rupees to get the discount amount. The answer is 2100 Rs.",
+        "Check — The buyer pays 11900 rupees. After commission the retailer receives 10948 rupees, exactly 1428 more than cost.",
+        "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+      ],
+      "key": 2,
+      "options": [
+        "1428",
+        "11900",
+        "2100",
+        "14000"
+      ],
+      "flags": [],
+      "witnesses": [
+        "2100"
+      ],
+      "tokens": [
+        392,
+        228
+      ],
+      "verified": true
+    },
+    {
+      "id": 167,
+      "slot_id": 101,
+      "stem": "A train must reach Jaipur at a fixed time. For the same departure time and route, travelling at 36 km/h makes it 30 minutes late, while travelling at 42 km/h makes it 16 minutes early. There are no stops. How many minutes are available between departure and the scheduled arrival?",
+      "level": "Hard",
+      "level_reason": "Reconcile both arrival offsets with a common schedule.",
+      "topic": "Motion",
+      "variant": 1,
+      "skill": "Schedule gap",
+      "rule": 5,
+      "unit": "min",
+      "digest": "33b1dc0f248ffe12a019fe92b834f02a9f940a7983f49b3d6033cf02b0bf6aed",
+      "status": "review",
+      "steps": [
+        "Going faster saves 30 + 16 = 46 minutes because the arrivals straddle the scheduled time. The saving per km is 60/36 − 60/42 = 5/21 min. Divide the time gap by the saving per km.",
+        "((30 + 16)/60) ÷ (1/36 − 1/42) = 193.2 km",
+        "The slow journey takes 322 minutes. Remove its 30 minutes of lateness. The answer is 292 min.",
+        "Check — The durations are 322 and 276 min. Their difference is 46 min as required.",
+        "Pitfall — Subtracting the early margin from the lateness."
+      ],
+      "key": 3,
+      "options": [
+        "322",
+        "276",
+        "352",
+        "292"
+      ],
+      "flags": [],
+      "witnesses": [
+        "292"
+      ],
+      "tokens": [
+        538,
+        216
+      ],
+      "verified": true
+    },
+    {
+      "id": 166,
+      "slot_id": 100,
+      "stem": "A shuttle based in Mumbai travels two legs of equal distance at 84 and 60 km/h respectively. Including a single 18-minute halt, the overall average speed is 63 km/h. Find the total distance in km.",
+      "level": "Hard",
+      "level_reason": "Infer an unknown distance from a stop and two unequal time rates.",
+      "topic": "Motion",
+      "variant": 0,
+      "skill": "Hidden distance",
+      "rule": 4,
+      "unit": "km",
+      "digest": "bef2746c30cf57351590b8c9af1f3ea9ed1141ab21a2045e19a9641f3eea6121",
+      "status": "review",
+      "steps": [
+        "Let D be the total km. Moving time is D/168 + D/120 hours. Total time D/63 includes 18/60 hours at rest. Subtract moving time and solve for D.",
+        "(18/60) ÷ (1/63 − 1/168 − 1/120) = 189 km",
+        "Check — The two legs and the halt take 67.5 + 94.5 + 18 = 180 min. The resulting average is 63 km/h.",
+        "Pitfall — Equal driving times give a different moving speed."
+      ],
+      "key": 1,
+      "options": [
+        "18.9",
+        "189",
+        "151.2",
+        "94.5"
+      ],
+      "flags": [],
+      "witnesses": [
+        "189"
+      ],
+      "tokens": [
+        487,
+        196
+      ],
+      "verified": true
+    },
+    {
+      "id": 165,
+      "slot_id": 99,
+      "stem": "At Tara Labs a tank contains 120 litres of a uniform mixture of juice and water. A 12-litre sample is removed and replaced with an equal volume of pure water. The result contains 36% juice by volume. Assume additive volumes. How many litres of juice were lost in the withdrawn sample?",
+      "level": "Hard",
+      "level_reason": "Recover a hidden concentration before measuring what left the tank.",
+      "topic": "Mixtures",
+      "variant": 1,
+      "skill": "Reverse concentration",
+      "rule": 11,
+      "unit": "L",
+      "digest": "4e39ce11a49614a2d1a643768c0fdf8954fb2b7b0ee0ecff3fdf2c209e90d8cb",
+      "status": "review",
+      "steps": [
+        "The sample removes 0.1 of the original juice. The final volume is unchanged, so 36% equals 0.9 of the initial concentration.",
+        "36 × 120/(120 − 12) = 40 %",
+        "The withdrawn 12 L had the initial concentration of 40%. The answer is 4.8 L.",
+        "Check — After losing 4.8 L, 43.2 L of the original ingredient remains, or 36% of the tank.",
+        "Pitfall — Multiplying by the retention factor a second time."
+      ],
+      "key": 2,
+      "options": [
+        "5.8",
+        "12",
+        "4.8",
+        "4.32"
+      ],
+      "flags": [],
+      "witnesses": [
+        "4.8"
+      ],
+      "tokens": [
+        494,
+        218
+      ],
+      "verified": true
+    },
+    {
+      "id": 164,
+      "slot_id": 98,
+      "stem": "At Olive Foods, two batches of nectar contain 6% and 21% sugar by mass. Only these batches are mixed to obtain 50 kg of a blend with 9% sugar by mass. How many kg of sugar does the weaker batch contribute to the blend?",
+      "level": "Hard",
+      "level_reason": "Infer both blend weights and isolate one component's contribution.",
+      "topic": "Mixtures",
+      "variant": 1,
+      "skill": "Blending strengths",
+      "rule": 9,
+      "unit": "kg",
+      "digest": "0b020e8e733c1af18799e2e074ffbe56289f171ed9b4ff4e85d30a1486f4e6ee",
+      "status": "review",
+      "steps": [
+        "Using only the weaker solution would supply 3 kg of sugar. The deficit is 1.5 kg. Each kg switched to the stronger batch adds 0.15 kg of sugar.",
+        "50 × (9 − 6)/(21 − 6) = 10 kg",
+        "The weaker batch contributes 40 kg of mixture at 6% sugar. The answer is 2.4 kg.",
+        "Check — Sugar from the two batches totals 2.4 + 2.1 = 4.5 kg, exactly 9% of 50 kg.",
+        "Pitfall — Reversing the weights gives the quantity of the weaker solution."
+      ],
+      "key": 2,
+      "options": [
+        "4.5",
+        "0.6",
+        "2.4",
+        "2.1"
+      ],
+      "flags": [],
+      "witnesses": [
+        "2.4"
+      ],
+      "tokens": [
+        518,
+        204
+      ],
+      "verified": true
+    },
+    {
+      "id": 163,
+      "slot_id": 97,
+      "stem": "A taxi based in Mysuru travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 21-minute halt, the overall average speed is 45 km/h. How many more minutes does the slower leg take than the faster leg, excluding the halt?",
+      "level": "Hard",
+      "level_reason": "Reconstruct the moving time from the average before comparing both legs.",
+      "topic": "Motion",
+      "variant": 1,
+      "skill": "Hidden distance",
+      "rule": 4,
+      "unit": "min",
+      "digest": "97a39b9d7eef45bdc8b20cc306b329380ff2884129830cbbea2e13707840c5e1",
+      "status": "review",
+      "steps": [
+        "Let D be the total km. Moving time is D/120 + D/80 hours. Total time D/45 includes 21/60 hours at rest. Subtract moving time and solve for D.",
+        "(21/60) ÷ (1/45 − 1/120 − 1/80) = 252 km",
+        "Each leg is 126 km. The two driving times are 126 and 189 minutes. Take the difference. The answer is 63 min.",
+        "Check — The two legs and the halt take 126 + 189 + 21 = 336 min. The resulting average is 45 km/h.",
+        "Pitfall — Equal driving times give a different moving speed."
+      ],
+      "key": 1,
+      "options": [
+        "126",
+        "63",
+        "189",
+        "84"
+      ],
+      "flags": [],
+      "witnesses": [
+        "63"
+      ],
+      "tokens": [
+        488,
+        208
+      ],
+      "verified": true
+    },
+    {
+      "id": 162,
+      "slot_id": 95,
+      "stem": "At Palm Stores a desk costs the retailer Rs 4800. A buyer gets 30% off the marked price. The retailer pays a commission of 20% of what the buyer pays. After commission the required profit is 40% of cost. How many rupees must be taken off the marked price as the buyer's discount to achieve this profit?",
+      "level": "Hard",
+      "level_reason": "Find the list price from a required net profit before finding the discount.",
+      "topic": "Percentages",
+      "variant": 1,
+      "skill": "Target margin",
+      "rule": 17,
+      "unit": "Rs",
+      "digest": "243aba4f0557f0dd7de22337289c5eb16c86eb61f260c8c352a119b0fd6e7f65",
+      "status": "held",
+      "steps": [
+        "The net receipt must be 4800 × 140/100 = 6720 rupees. The buyer pays 70% of the list price. The retailer keeps 80% of that payment, or 56% of the list price. Divide the required receipt by this fraction.",
+        "4800 × 140 × 100/(70 × 80) = 12000 Rs",
+        "Take 30% of the marked price of 12000 rupees to get the discount amount. The answer is 3600 Rs.",
+        "Check — The buyer pays 8400 rupees. After commission the retailer receives 6720 rupees, exactly 1920 more than cost.",
+        "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+      ],
+      "key": 2,
+      "options": [
+        "1440",
+        "12000",
+        "3600",
+        "8400"
+      ],
+      "flags": [
+        "Similar wording"
+      ],
+      "witnesses": [
+        "3600"
+      ],
+      "tokens": [
+        382,
+        229
+      ],
+      "verified": false
+    },
+    {
+      "id": 161,
+      "slot_id": 96,
+      "stem": "At Pearl Stores a desk costs the retailer Rs 9450. A buyer gets 10% off the marked price. The retailer pays a commission of 20% of what the buyer pays. After commission the required profit is 20% of cost. What marked price in rupees achieves this profit?",
+      "level": "Hard",
+      "level_reason": "Work backwards through profit, commission and a discount.",
+      "topic": "Percentages",
+      "variant": 0,
+      "skill": "Target margin",
+      "rule": 17,
+      "unit": "Rs",
+      "digest": "ded55ae17a87120f00eb5d0b562d58582cebd05507ee63f50d514be2cdae7882",
+      "status": "review",
+      "steps": [
+        "The net receipt must be 9450 × 120/100 = 11340 rupees. The buyer pays 90% of the list price. The retailer keeps 80% of that payment, or 72% of the list price. Divide the required receipt by this fraction.",
+        "9450 × 120 × 100/(90 × 80) = 15750 Rs",
+        "Check — The buyer pays 14175 rupees. After commission the retailer receives 11340 rupees, exactly 1890 more than cost.",
+        "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+      ],
+      "key": 3,
+      "options": [
+        "16200",
+        "12600",
+        "11340",
+        "15750"
+      ],
+      "flags": [],
+      "witnesses": [
+        "15750"
+      ],
+      "tokens": [
+        354,
+        218
+      ],
+      "verified": true
+    },
+    {
+      "id": 160,
+      "slot_id": 93,
+      "stem": "A shuttle based in Nashik travels two legs of equal distance at 60 and 45 km/h respectively. Including a single 19-minute halt, the overall average speed is 48 km/h. Find the total distance in km.",
+      "level": "Hard",
+      "level_reason": "Infer an unknown distance from a stop and two unequal time rates.",
+      "topic": "Motion",
+      "variant": 0,
+      "skill": "Hidden distance",
+      "rule": 4,
+      "unit": "km",
+      "digest": "848814f7b61bd023d2d7f6e2a2591b6a9f62961be2e07f57b1e6720a461e3d1d",
+      "status": "review",
+      "steps": [
+        "Let D be the total km. Moving time is D/120 + D/90 hours. Total time D/48 includes 19/60 hours at rest. Subtract moving time and solve for D.",
+        "(19/60) ÷ (1/48 − 1/120 − 1/90) = 228 km",
+        "Check — The two legs and the halt take 114 + 152 + 19 = 285 min. The resulting average is 48 km/h.",
+        "Pitfall — Equal driving times give a different moving speed."
+      ],
+      "key": 0,
+      "options": [
+        "228",
+        "114",
+        "229",
+        "15.2"
+      ],
+      "flags": [],
+      "witnesses": [
+        "228"
+      ],
+      "tokens": [
+        452,
+        197
+      ],
+      "verified": true
+    },
+    {
+      "id": 159,
+      "slot_id": 94,
+      "stem": "At Topaz Stores a desk costs the retailer Rs 1900. A buyer gets 20% off the marked price. The retailer pays a commission of 5% of what the buyer pays. After commission the required profit is 20% of cost. How many rupees must be taken off the marked price as the buyer's discount to achieve this profit?",
+      "level": "Hard",
+      "level_reason": "Find the list price from a required net profit before finding the discount.",
+      "topic": "Percentages",
+      "variant": 1,
+      "skill": "Target margin",
+      "rule": 17,
+      "unit": "Rs",
+      "digest": "b1519d3d8e320018961e2d26b8c356b33c1628e70c0dbcef346402c9552fb582",
+      "status": "review",
+      "steps": [
+        "The net receipt must be 1900 × 120/100 = 2280 rupees. The buyer pays 80% of the list price. The retailer keeps 95% of that payment, or 76% of the list price. Divide the required receipt by this fraction.",
+        "1900 × 120 × 100/(80 × 95) = 3000 Rs",
+        "Take 20% of the marked price of 3000 rupees to get the discount amount. The answer is 600 Rs.",
+        "Check — The buyer pays 2400 rupees. After commission the retailer receives 2280 rupees, exactly 380 more than cost.",
+        "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+      ],
+      "key": 1,
+      "options": [
+        "2400",
+        "600",
+        "3000",
+        "380"
+      ],
+      "flags": [],
+      "witnesses": [
+        "600"
+      ],
+      "tokens": [
+        368,
+        229
+      ],
+      "verified": true
+    },
+    {
+      "id": 158,
+      "slot_id": 91,
+      "stem": "At Topaz Stores a desk costs the retailer Rs 3520. A buyer gets 12% off the marked price. The retailer pays a commission of 20% of what the buyer pays. After commission the required profit is 20% of cost. What marked price in rupees achieves this profit?",
+      "level": "Hard",
+      "level_reason": "Work backwards through profit, commission and a discount.",
+      "topic": "Percentages",
+      "variant": 0,
+      "skill": "Target margin",
+      "rule": 17,
+      "unit": "Rs",
+      "digest": "d751c1da511ed0ecad64ecd48dbf36b86be2cf834a342d383ad1a79242fae7cb",
+      "status": "review",
+      "steps": [
+        "The net receipt must be 3520 × 120/100 = 4224 rupees. The buyer pays 88% of the list price. The retailer keeps 80% of that payment, or 70.4% of the list price. Divide the required receipt by this fraction.",
+        "3520 × 120 × 100/(88 × 80) = 6000 Rs",
+        "Check — The buyer pays 5280 rupees. After commission the retailer receives 4224 rupees, exactly 704 more than cost.",
+        "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+      ],
+      "key": 0,
+      "options": [
+        "6000",
+        "4224",
+        "5280",
+        "4800"
+      ],
+      "flags": [],
+      "witnesses": [
+        "6000"
+      ],
+      "tokens": [
+        368,
+        219
+      ],
+      "verified": true
+    },
+    {
+      "id": 157,
+      "slot_id": 92,
+      "stem": "A train must reach Agra at a fixed time. For the same departure time and route, travelling at 72 km/h makes it 8 minutes late, while travelling at 90 km/h makes it 6 minutes early. There are no stops. How many minutes are available between departure and the scheduled arrival?",
+      "level": "Hard",
+      "level_reason": "Reconcile both arrival offsets with a common schedule.",
+      "topic": "Motion",
+      "variant": 1,
+      "skill": "Schedule gap",
+      "rule": 5,
+      "unit": "min",
+      "digest": "425afbbaff7b6d23d6cce89e0664674ce750d879dc76b21d78b2dec9246fa71a",
+      "status": "review",
+      "steps": [
+        "Going faster saves 8 + 6 = 14 minutes because the arrivals straddle the scheduled time. The saving per km is 60/72 − 60/90 = 1/6 min. Divide the time gap by the saving per km.",
+        "((8 + 6)/60) ÷ (1/72 − 1/90) = 84 km",
+        "The slow journey takes 70 minutes. Remove its 8 minutes of lateness. The answer is 62 min.",
+        "Check — The durations are 70 and 56 min. Their difference is 14 min as required.",
+        "Pitfall — Subtracting the early margin from the lateness."
+      ],
+      "key": 1,
+      "options": [
+        "70",
+        "62",
+        "78",
+        "56"
+      ],
+      "flags": [],
+      "witnesses": [
+        "62"
+      ],
+      "tokens": [
+        468,
+        214
+      ],
+      "verified": true
+    },
+    {
+      "id": 156,
+      "slot_id": 89,
+      "stem": "At Aspen Foods, two batches of nectar contain 8% and 33% sugar by mass. Only these batches are mixed to obtain 205 kg of a blend with 28% sugar by mass. How many kg of sugar does the weaker batch contribute to the blend?",
+      "level": "Hard",
+      "level_reason": "Infer both blend weights and isolate one component's contribution.",
+      "topic": "Mixtures",
+      "variant": 1,
+      "skill": "Blending strengths",
+      "rule": 9,
+      "unit": "kg",
+      "digest": "9dd33d85e1183d2f4f6c28079e2ac83905be782e093e8629491c824b717086e6",
+      "status": "review",
+      "steps": [
+        "Using only the weaker solution would supply 16.4 kg of sugar. The deficit is 41 kg. Each kg switched to the stronger batch adds 0.25 kg of sugar.",
+        "205 × (28 − 8)/(33 − 8) = 164 kg",
+        "The weaker batch contributes 41 kg of mixture at 8% sugar. The answer is 3.28 kg.",
+        "Check — Sugar from the two batches totals 3.28 + 54.12 = 57.4 kg, exactly 28% of 205 kg.",
+        "Pitfall — Reversing the weights gives the quantity of the weaker solution."
+      ],
+      "key": 1,
+      "options": [
+        "54.12",
+        "3.28",
+        "57.4",
+        "13.12"
+      ],
+      "flags": [],
+      "witnesses": [
+        "3.28"
+      ],
+      "tokens": [
+        474,
+        206
+      ],
+      "verified": true
+    },
+    {
+      "id": 155,
+      "slot_id": 90,
+      "stem": "At Regal Stores a desk costs the retailer Rs 2380. A buyer gets 16% off the marked price. The retailer pays a commission of 10% of what the buyer pays. After commission the required profit is 35% of cost. How many rupees must be taken off the marked price as the buyer's discount to achieve this profit?",
+      "level": "Hard",
+      "level_reason": "Find the list price from a required net profit before finding the discount.",
+      "topic": "Percentages",
+      "variant": 1,
+      "skill": "Target margin",
+      "rule": 17,
+      "unit": "Rs",
+      "digest": "6ca0545f77f0b01adfe3354daa2d4517f949b12bfca0932851284652ea5e3ba3",
+      "status": "review",
+      "steps": [
+        "The net receipt must be 2380 × 135/100 = 3213 rupees. The buyer pays 84% of the list price. The retailer keeps 90% of that payment, or 75.6% of the list price. Divide the required receipt by this fraction.",
+        "2380 × 135 × 100/(84 × 90) = 4250 Rs",
+        "Take 16% of the marked price of 4250 rupees to get the discount amount. The answer is 680 Rs.",
+        "Check — The buyer pays 3570 rupees. After commission the retailer receives 3213 rupees, exactly 833 more than cost.",
+        "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+      ],
+      "key": 0,
+      "options": [
+        "680",
+        "380.8",
+        "4250",
+        "3570"
+      ],
+      "flags": [],
+      "witnesses": [
+        "680"
+      ],
+      "tokens": [
+        370,
+        230
+      ],
+      "verified": true
+    },
+    {
+      "id": 154,
+      "slot_id": 88,
+      "stem": "A train must reach Chennai at a fixed time. For the same departure time and route, travelling at 54 km/h makes it 31 minutes late, while travelling at 84 km/h makes it 10 minutes early. There are no stops. Find the length of the route in km.",
+      "level": "Hard",
+      "level_reason": "Solve the same route under two different schedule constraints.",
+      "topic": "Motion",
+      "variant": 0,
+      "skill": "Schedule gap",
+      "rule": 5,
+      "unit": "km",
+      "digest": "dad19b5ce94b37fb869028ea3625ca285723b0d7105af164a8b660b443b31b8d",
+      "status": "review",
+      "steps": [
+        "Going faster saves 31 + 10 = 41 minutes because the arrivals straddle the scheduled time. The saving per km is 60/54 − 60/84 = 25/63 min. Divide the time gap by the saving per km.",
+        "((31 + 10)/60) ÷ (1/54 − 1/84) = 103.32 km",
+        "Check — The durations are 114.8 and 73.8 min. Their difference is 41 min as required.",
+        "Pitfall — Subtracting the early margin from the lateness."
+      ],
+      "key": 1,
+      "options": [
+        "27.9",
+        "103.32",
+        "52.92",
+        "14"
+      ],
+      "flags": [],
+      "witnesses": [
+        "103.32"
+      ],
+      "tokens": [
+        461,
+        212
+      ],
+      "verified": true
+    },
+    {
+      "id": 153,
+      "slot_id": 87,
+      "stem": "At Aster Labs a tank contains 84 litres of a uniform mixture of concentrate and water. A 21-litre sample is removed and replaced with an equal volume of pure water. The result contains 18% concentrate by volume. Assume additive volumes. How many litres of concentrate were lost in the withdrawn sample?",
+      "level": "Hard",
+      "level_reason": "Recover a hidden concentration before measuring what left the tank.",
+      "topic": "Mixtures",
+      "variant": 1,
+      "skill": "Reverse concentration",
+      "rule": 11,
+      "unit": "L",
+      "digest": "49faf028e0c69cc9e7100a5e75192bce48760a4c7758175d8bfe323dc4ccfd0e",
+      "status": "review",
+      "steps": [
+        "The sample removes 0.25 of the original concentrate. The final volume is unchanged, so 18% equals 0.75 of the initial concentration.",
+        "18 × 84/(84 − 21) = 24 %",
+        "The withdrawn 21 L had the initial concentration of 24%. The answer is 5.04 L.",
+        "Check — After losing 5.04 L, 15.12 L of the original ingredient remains, or 18% of the tank.",
+        "Pitfall — Multiplying by the retention factor a second time."
+      ],
+      "key": 0,
+      "options": [
+        "5.04",
+        "3.78",
+        "20.16",
+        "21"
+      ],
+      "flags": [],
+      "witnesses": [
+        "5.04"
+      ],
+      "tokens": [
+        473,
+        217
+      ],
+      "verified": true
+    },
+    {
+      "id": 152,
+      "slot_id": 86,
+      "stem": "At Pearl Stores a desk costs the retailer Rs 2160. A buyer gets 10% off the marked price. The retailer pays a commission of 20% of what the buyer pays. After commission the required profit is 25% of cost. How many rupees must be taken off the marked price as the buyer's discount to achieve this profit?",
+      "level": "Hard",
+      "level_reason": "Find the list price from a required net profit before finding the discount.",
+      "topic": "Percentages",
+      "variant": 1,
+      "skill": "Target margin",
+      "rule": 17,
+      "unit": "Rs",
+      "digest": "f4822a70fc50c0fe1704248c99585d7430987702ee9461b8c79fc8f4d7d93e04",
+      "status": "review",
+      "steps": [
+        "The net receipt must be 2160 × 125/100 = 2700 rupees. The buyer pays 90% of the list price. The retailer keeps 80% of that payment, or 72% of the list price. Divide the required receipt by this fraction.",
+        "2160 × 125 × 100/(90 × 80) = 3750 Rs",
+        "Take 10% of the marked price of 3750 rupees to get the discount amount. The answer is 375 Rs.",
+        "Check — The buyer pays 3375 rupees. After commission the retailer receives 2700 rupees, exactly 540 more than cost.",
+        "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+      ],
+      "key": 3,
+      "options": [
+        "216",
+        "3375",
+        "3750",
+        "375"
+      ],
+      "flags": [],
+      "witnesses": [
+        "375"
+      ],
+      "tokens": [
+        371,
+        229
+      ],
+      "verified": true
+    },
+    {
+      "id": 151,
+      "slot_id": 85,
+      "stem": "At Juniper Stores a desk costs the retailer Rs 2240. A buyer gets 16% off the marked price. The retailer pays a commission of 20% of what the buyer pays. After commission the required profit is 35% of cost. What marked price in rupees achieves this profit?",
+      "level": "Hard",
+      "level_reason": "Work backwards through profit, commission and a discount.",
+      "topic": "Percentages",
+      "variant": 0,
+      "skill": "Target margin",
+      "rule": 17,
+      "unit": "Rs",
+      "digest": "4ba3d8f4f37b7cd08d2e3619e0bcd0b18ea801f1e16d772ceb175a8b9e030b26",
+      "status": "review",
+      "steps": [
+        "The net receipt must be 2240 × 135/100 = 3024 rupees. The buyer pays 84% of the list price. The retailer keeps 80% of that payment, or 67.2% of the list price. Divide the required receipt by this fraction.",
+        "2240 × 135 × 100/(84 × 80) = 4500 Rs",
+        "Check — The buyer pays 3780 rupees. After commission the retailer receives 3024 rupees, exactly 784 more than cost.",
+        "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+      ],
+      "key": 2,
+      "options": [
+        "3600",
+        "4725",
+        "4500",
+        "3024"
+      ],
+      "flags": [],
+      "witnesses": [
+        "4500"
+      ],
+      "tokens": [
+        357,
+        219
+      ],
+      "verified": true
+    },
+    {
+      "id": 150,
+      "slot_id": 83,
+      "stem": "At Orchid Foods, two batches of syrup contain 20% and 50% sugar by mass. Only these batches are mixed to obtain 65 kg of a blend with 26% sugar by mass. How many kg of sugar does the weaker batch contribute to the blend?",
+      "level": "Hard",
+      "level_reason": "Infer both blend weights and isolate one component's contribution.",
+      "topic": "Mixtures",
+      "variant": 1,
+      "skill": "Blending strengths",
+      "rule": 9,
+      "unit": "kg",
+      "digest": "03f29bcf92373538a6d5ae74b72a280906c1d48fdf38fef18ebde0e4e0b0de08",
+      "status": "review",
+      "steps": [
+        "Using only the weaker solution would supply 13 kg of sugar. The deficit is 3.9 kg. Each kg switched to the stronger batch adds 0.3 kg of sugar.",
+        "65 × (26 − 20)/(50 − 20) = 13 kg",
+        "The weaker batch contributes 52 kg of mixture at 20% sugar. The answer is 10.4 kg.",
+        "Check — Sugar from the two batches totals 10.4 + 6.5 = 16.9 kg, exactly 26% of 65 kg.",
+        "Pitfall — Reversing the weights gives the quantity of the weaker solution."
+      ],
+      "key": 0,
+      "options": [
+        "10.4",
+        "6.5",
+        "2.6",
+        "16.9"
+      ],
+      "flags": [],
+      "witnesses": [
+        "10.4"
+      ],
+      "tokens": [
+        491,
+        206
+      ],
+      "verified": true
+    },
+    {
+      "id": 149,
+      "slot_id": 84,
+      "stem": "At Lotus Labs a tank contains 42 litres of a uniform mixture of juice and water. A 7-litre sample is removed and replaced with an equal volume of pure water. The result contains 30% juice by volume. Assume additive volumes. How many litres of juice were lost in the withdrawn sample?",
+      "level": "Hard",
+      "level_reason": "Recover a hidden concentration before measuring what left the tank.",
+      "topic": "Mixtures",
+      "variant": 1,
+      "skill": "Reverse concentration",
+      "rule": 11,
+      "unit": "L",
+      "digest": "cb336c7904f918b2c43faf5f65008a01954c2bcaf1c9055d840840350b819ff0",
+      "status": "review",
+      "steps": [
+        "The sample removes 1/6 of the original juice. The final volume is unchanged, so 30% equals 5/6 of the initial concentration.",
+        "30 × 42/(42 − 7) = 36 %",
+        "The withdrawn 7 L had the initial concentration of 36%. The answer is 2.52 L.",
+        "Check — After losing 2.52 L, 12.6 L of the original ingredient remains, or 30% of the tank.",
+        "Pitfall — Multiplying by the retention factor a second time."
+      ],
+      "key": 2,
+      "options": [
+        "2.1",
+        "7",
+        "2.52",
+        "3.52"
+      ],
+      "flags": [],
+      "witnesses": [
+        "2.52"
+      ],
+      "tokens": [
+        489,
+        216
+      ],
+      "verified": true
+    },
+    {
+      "id": 148,
+      "slot_id": 81,
+      "stem": "A taxi based in Ranchi travels two legs of equal distance at 96 and 64 km/h respectively. Including a single 22-minute halt, the overall average speed is 72 km/h. How many more minutes does the slower leg take than the faster leg, excluding the halt?",
+      "level": "Hard",
+      "level_reason": "Reconstruct the moving time from the average before comparing both legs.",
+      "topic": "Motion",
+      "variant": 1,
+      "skill": "Hidden distance",
+      "rule": 4,
+      "unit": "min",
+      "digest": "3bd72468018094a8ee63c128febef7b3f08cdd5122854b371e9afa9d98736e9c",
+      "status": "review",
+      "steps": [
+        "Let D be the total km. Moving time is D/192 + D/128 hours. Total time D/72 includes 22/60 hours at rest. Subtract moving time and solve for D.",
+        "(22/60) ÷ (1/72 − 1/192 − 1/128) = 422.4 km",
+        "Each leg is 211.2 km. The two driving times are 132 and 198 minutes. Take the difference. The answer is 66 min.",
+        "Check — The two legs and the halt take 132 + 198 + 22 = 352 min. The resulting average is 72 km/h.",
+        "Pitfall — Equal driving times give a different moving speed."
+      ],
+      "key": 1,
+      "options": [
+        "132",
+        "66",
+        "198",
+        "88"
+      ],
+      "flags": [],
+      "witnesses": [
+        "66"
+      ],
+      "tokens": [
+        497,
+        208
+      ],
+      "verified": true
+    },
+    {
+      "id": 147,
+      "slot_id": 82,
+      "stem": "At River Stores a desk costs the retailer Rs 3520. A buyer gets 20% off the marked price. The retailer pays a commission of 12% of what the buyer pays. After commission the required profit is 20% of cost. What marked price in rupees achieves this profit?",
+      "level": "Hard",
+      "level_reason": "Work backwards through profit, commission and a discount.",
+      "topic": "Percentages",
+      "variant": 0,
+      "skill": "Target margin",
+      "rule": 17,
+      "unit": "Rs",
+      "digest": "0219c5fcc6bcbd681155213ddec9ea33a27c3724f1425a49db9e6fadef4a7542",
+      "status": "held",
+      "steps": [
+        "The net receipt must be 3520 × 120/100 = 4224 rupees. The buyer pays 80% of the list price. The retailer keeps 88% of that payment, or 70.4% of the list price. Divide the required receipt by this fraction.",
+        "3520 × 120 × 100/(80 × 88) = 6000 Rs",
+        "Check — The buyer pays 4800 rupees. After commission the retailer receives 4224 rupees, exactly 704 more than cost.",
+        "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+      ],
+      "key": 3,
+      "options": [
+        "4224",
+        "4800",
+        "5280",
+        "6000"
+      ],
+      "flags": [
+        "Similar wording"
+      ],
+      "witnesses": [
+        "6000"
+      ],
+      "tokens": [
+        370,
+        218
+      ],
+      "verified": false
+    },
+    {
+      "id": 146,
+      "slot_id": 79,
+      "stem": "At Cedar Foods, two batches of nectar contain 10% and 25% sugar by mass. Only these batches are mixed to obtain 115 kg of a blend with 16% sugar by mass. How many kg of sugar does the weaker batch contribute to the blend?",
+      "level": "Hard",
+      "level_reason": "Infer both blend weights and isolate one component's contribution.",
+      "topic": "Mixtures",
+      "variant": 1,
+      "skill": "Blending strengths",
+      "rule": 9,
+      "unit": "kg",
+      "digest": "f764f181d7c1145a0c6327de92c0c14d3014018b67e940f70574860cd91f59af",
+      "status": "review",
+      "steps": [
+        "Using only the weaker solution would supply 11.5 kg of sugar. The deficit is 6.9 kg. Each kg switched to the stronger batch adds 0.15 kg of sugar.",
+        "115 × (16 − 10)/(25 − 10) = 46 kg",
+        "The weaker batch contributes 69 kg of mixture at 10% sugar. The answer is 6.9 kg.",
+        "Check — Sugar from the two batches totals 6.9 + 11.5 = 18.4 kg, exactly 16% of 115 kg.",
+        "Pitfall — Reversing the weights gives the quantity of the weaker solution."
+      ],
+      "key": 2,
+      "options": [
+        "18.4",
+        "11.5",
+        "6.9",
+        "4.6"
+      ],
+      "flags": [],
+      "witnesses": [
+        "6.9"
+      ],
+      "tokens": [
+        478,
+        207
+      ],
+      "verified": true
+    },
+    {
+      "id": 145,
+      "slot_id": 80,
+      "stem": "At River Stores a desk costs the retailer Rs 3200. A buyer gets 20% off the marked price. The retailer pays a commission of 20% of what the buyer pays. After commission the required profit is 10% of cost. What marked price in rupees achieves this profit?",
+      "level": "Hard",
+      "level_reason": "Work backwards through profit, commission and a discount.",
+      "topic": "Percentages",
+      "variant": 0,
+      "skill": "Target margin",
+      "rule": 17,
+      "unit": "Rs",
+      "digest": "3c3400604acedce666b4146a054b1120969045aaa90a8669bc718955ca0a6251",
+      "status": "review",
+      "steps": [
+        "The net receipt must be 3200 × 110/100 = 3520 rupees. The buyer pays 80% of the list price. The retailer keeps 80% of that payment, or 64% of the list price. Divide the required receipt by this fraction.",
+        "3200 × 110 × 100/(80 × 80) = 5500 Rs",
+        "Check — The buyer pays 4400 rupees. After commission the retailer receives 3520 rupees, exactly 320 more than cost.",
+        "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+      ],
+      "key": 0,
+      "options": [
+        "5500",
+        "4400",
+        "5501",
+        "3520"
+      ],
+      "flags": [],
+      "witnesses": [
+        "5500"
+      ],
+      "tokens": [
+        353,
+        218
+      ],
+      "verified": true
+    },
+    {
+      "id": 144,
+      "slot_id": 78,
+      "stem": "A delivery van must reach Chennai at a fixed time. For the same departure time and route, travelling at 54 km/h makes it 8 minutes late, while travelling at 90 km/h makes it 20 minutes early. There are no stops. Find the length of the route in km.",
+      "level": "Hard",
+      "level_reason": "Solve the same route under two different schedule constraints.",
+      "topic": "Motion",
+      "variant": 0,
+      "skill": "Schedule gap",
+      "rule": 5,
+      "unit": "km",
+      "digest": "fc1ac1dcbb53d420eece2afe50aea23e4073764495df981d74855da34d8e88d8",
+      "status": "review",
+      "steps": [
+        "Going faster saves 8 + 20 = 28 minutes because the arrivals straddle the scheduled time. The saving per km is 60/54 − 60/90 = 4/9 min. Divide the time gap by the saving per km.",
+        "((8 + 20)/60) ÷ (1/54 − 1/90) = 63 km",
+        "Check — The durations are 70 and 42 min. Their difference is 28 min as required.",
+        "Pitfall — Subtracting the early margin from the lateness."
+      ],
+      "key": 0,
+      "options": [
+        "63",
+        "27",
+        "7.2",
+        "30"
+      ],
+      "flags": [],
+      "witnesses": [
+        "63"
+      ],
+      "tokens": [
+        476,
+        212
+      ],
+      "verified": true
+    },
+    {
+      "id": 143,
+      "slot_id": 77,
+      "stem": "At Maple Foods, two batches of syrup contain 16% and 51% sugar by mass. Only these batches are mixed to obtain 95 kg of a blend with 23% sugar by mass. How many kg of sugar does the weaker batch contribute to the blend?",
+      "level": "Hard",
+      "level_reason": "Infer both blend weights and isolate one component's contribution.",
+      "topic": "Mixtures",
+      "variant": 1,
+      "skill": "Blending strengths",
+      "rule": 9,
+      "unit": "kg",
+      "digest": "cd2b9016cbc6fd9b12c512143a79c7e52a7e84837691d60827b7244965ca25a8",
+      "status": "review",
+      "steps": [
+        "Using only the weaker solution would supply 15.2 kg of sugar. The deficit is 6.65 kg. Each kg switched to the stronger batch adds 0.35 kg of sugar.",
+        "95 × (23 − 16)/(51 − 16) = 19 kg",
+        "The weaker batch contributes 76 kg of mixture at 16% sugar. The answer is 12.16 kg.",
+        "Check — Sugar from the two batches totals 12.16 + 9.69 = 21.85 kg, exactly 23% of 95 kg.",
+        "Pitfall — Reversing the weights gives the quantity of the weaker solution."
+      ],
+      "key": 2,
+      "options": [
+        "21.85",
+        "9.69",
+        "12.16",
+        "3.04"
+      ],
+      "flags": [],
+      "witnesses": [
+        "12.16"
+      ],
+      "tokens": [
+        487,
+        205
+      ],
+      "verified": true
+    },
+    {
+      "id": 142,
+      "slot_id": 76,
+      "stem": "A delivery van must reach Vadodara at a fixed time. For the same departure time and route, travelling at 60 km/h makes it 5 minutes late, while travelling at 72 km/h makes it 18 minutes early. There are no stops. How many minutes are available between departure and the scheduled arrival?",
+      "level": "Hard",
+      "level_reason": "Reconcile both arrival offsets with a common schedule.",
+      "topic": "Motion",
+      "variant": 1,
+      "skill": "Schedule gap",
+      "rule": 5,
+      "unit": "min",
+      "digest": "2773b7586211f3acedf50faf083ee325b02896392ab95f8d069961bc0ad23b4d",
+      "status": "review",
+      "steps": [
+        "Going faster saves 5 + 18 = 23 minutes because the arrivals straddle the scheduled time. The saving per km is 60/60 − 60/72 = 1/6 min. Divide the time gap by the saving per km.",
+        "((5 + 18)/60) ÷ (1/60 − 1/72) = 138 km",
+        "The slow journey takes 138 minutes. Remove its 5 minutes of lateness. The answer is 133 min.",
+        "Check — The durations are 138 and 115 min. Their difference is 23 min as required.",
+        "Pitfall — Subtracting the early margin from the lateness."
+      ],
+      "key": 1,
+      "options": [
+        "115",
+        "133",
+        "138",
+        "143"
+      ],
+      "flags": [],
+      "witnesses": [
+        "133"
+      ],
+      "tokens": [
+        508,
+        217
+      ],
+      "verified": true
+    },
+    {
+      "id": 141,
+      "slot_id": 75,
+      "stem": "A shuttle based in Udaipur travels two legs of equal distance at 75 and 50 km/h respectively. Including a single 10-minute halt, the overall average speed is 56 km/h. How many more minutes does the slower leg take than the faster leg, excluding the halt?",
+      "level": "Hard",
+      "level_reason": "Reconstruct the moving time from the average before comparing both legs.",
+      "topic": "Motion",
+      "variant": 1,
+      "skill": "Hidden distance",
+      "rule": 4,
+      "unit": "min",
+      "digest": "914ec7d55e96313ad26c4c40a4a2700126784a1a5813bcfab58d1140350fd44f",
+      "status": "review",
+      "steps": [
+        "Let D be the total km. Moving time is D/150 + D/100 hours. Total time D/56 includes 10/60 hours at rest. Subtract moving time and solve for D.",
+        "(10/60) ÷ (1/56 − 1/150 − 1/100) = 140 km",
+        "Each leg is 70 km. The two driving times are 56 and 84 minutes. Take the difference. The answer is 28 min.",
+        "Check — The two legs and the halt take 56 + 84 + 10 = 150 min. The resulting average is 56 km/h.",
+        "Pitfall — Equal driving times give a different moving speed."
+      ],
+      "key": 3,
+      "options": [
+        "56",
+        "38",
+        "84",
+        "28"
+      ],
+      "flags": [],
+      "witnesses": [
+        "28"
+      ],
+      "tokens": [
+        499,
+        209
+      ],
+      "verified": true
+    },
+    {
+      "id": 140,
+      "slot_id": 74,
+      "stem": "At Summit Stores a desk costs the retailer Rs 4830. A buyer gets 16% off the marked price. The retailer pays a commission of 8% of what the buyer pays. After commission the required profit is 40% of cost. How many rupees must be taken off the marked price as the buyer's discount to achieve this profit?",
+      "level": "Hard",
+      "level_reason": "Find the list price from a required net profit before finding the discount.",
+      "topic": "Percentages",
+      "variant": 1,
+      "skill": "Target margin",
+      "rule": 17,
+      "unit": "Rs",
+      "digest": "6b06b15447192b40f226c67741905c08705dbfac64c2c9295672eef1ea01e2e2",
+      "status": "review",
+      "steps": [
+        "The net receipt must be 4830 × 140/100 = 6762 rupees. The buyer pays 84% of the list price. The retailer keeps 92% of that payment, or 77.28% of the list price. Divide the required receipt by this fraction.",
+        "4830 × 140 × 100/(84 × 92) = 8750 Rs",
+        "Take 16% of the marked price of 8750 rupees to get the discount amount. The answer is 1400 Rs.",
+        "Check — The buyer pays 7350 rupees. After commission the retailer receives 6762 rupees, exactly 1932 more than cost.",
+        "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+      ],
+      "key": 2,
+      "options": [
+        "8750",
+        "772.8",
+        "1400",
+        "7350"
+      ],
+      "flags": [],
+      "witnesses": [
+        "1400"
+      ],
+      "tokens": [
+        383,
+        228
+      ],
+      "verified": true
+    },
+    {
+      "id": 139,
+      "slot_id": 73,
+      "stem": "At Horizon Labs a tank contains 39 litres of a uniform mixture of concentrate and water. A 13-litre sample is removed and replaced with an equal volume of pure water. The result contains 12% concentrate by volume. Assume additive volumes. How many litres of concentrate were lost in the withdrawn sample?",
+      "level": "Hard",
+      "level_reason": "Recover a hidden concentration before measuring what left the tank.",
+      "topic": "Mixtures",
+      "variant": 1,
+      "skill": "Reverse concentration",
+      "rule": 11,
+      "unit": "L",
+      "digest": "cb3c6ba85c0d4009042dc17e36a240b2e89837ac4852db4970989a004b92cfd6",
+      "status": "review",
+      "steps": [
+        "The sample removes 1/3 of the original concentrate. The final volume is unchanged, so 12% equals 2/3 of the initial concentration.",
+        "12 × 39/(39 − 13) = 18 %",
+        "The withdrawn 13 L had the initial concentration of 18%. The answer is 2.34 L.",
+        "Check — After losing 2.34 L, 4.68 L of the original ingredient remains, or 12% of the tank.",
+        "Pitfall — Multiplying by the retention factor a second time."
+      ],
+      "key": 1,
+      "options": [
+        "7.02",
+        "2.34",
+        "13",
+        "1.56"
+      ],
+      "flags": [],
+      "witnesses": [
+        "2.34"
+      ],
+      "tokens": [
+        488,
+        217
+      ],
+      "verified": true
+    },
+    {
+      "id": 138,
+      "slot_id": 72,
+      "stem": "At Palm Stores a desk costs the retailer Rs 4100. A buyer gets 30% off the marked price. The retailer pays a commission of 20% of what the buyer pays. After commission the required profit is 40% of cost. How many rupees must be taken off the marked price as the buyer's discount to achieve this profit?",
+      "level": "Hard",
+      "level_reason": "Find the list price from a required net profit before finding the discount.",
+      "topic": "Percentages",
+      "variant": 1,
+      "skill": "Target margin",
+      "rule": 17,
+      "unit": "Rs",
+      "digest": "d2f8e08ac72c3ebf1aca52bdfd9699b8412f3c59d6f22e32f532146f521becdb",
+      "status": "review",
+      "steps": [
+        "The net receipt must be 4100 × 140/100 = 5740 rupees. The buyer pays 70% of the list price. The retailer keeps 80% of that payment, or 56% of the list price. Divide the required receipt by this fraction.",
+        "4100 × 140 × 100/(70 × 80) = 10250 Rs",
+        "Take 30% of the marked price of 10250 rupees to get the discount amount. The answer is 3075 Rs.",
+        "Check — The buyer pays 7175 rupees. After commission the retailer receives 5740 rupees, exactly 1640 more than cost.",
+        "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+      ],
+      "key": 1,
+      "options": [
+        "1230",
+        "3075",
+        "10250",
+        "7175"
+      ],
+      "flags": [],
+      "witnesses": [
+        "3075"
+      ],
+      "tokens": [
+        372,
+        229
+      ],
+      "verified": true
+    },
+    {
+      "id": 137,
+      "slot_id": 71,
+      "stem": "A shuttle based in Mysuru travels two legs of equal distance at 96 and 64 km/h respectively. Including a single 16-minute halt, the overall average speed is 72 km/h. How many more minutes does the slower leg take than the faster leg, excluding the halt?",
+      "level": "Hard",
+      "level_reason": "Reconstruct the moving time from the average before comparing both legs.",
+      "topic": "Motion",
+      "variant": 1,
+      "skill": "Hidden distance",
+      "rule": 4,
+      "unit": "min",
+      "digest": "3a266278364553550dd17d06a216d98f6d1a41245fd7e603d54d906dd54a1ccf",
+      "status": "review",
+      "steps": [
+        "Let D be the total km. Moving time is D/192 + D/128 hours. Total time D/72 includes 16/60 hours at rest. Subtract moving time and solve for D.",
+        "(16/60) ÷ (1/72 − 1/192 − 1/128) = 307.2 km",
+        "Each leg is 153.6 km. The two driving times are 96 and 144 minutes. Take the difference. The answer is 48 min.",
+        "Check — The two legs and the halt take 96 + 144 + 16 = 256 min. The resulting average is 72 km/h.",
+        "Pitfall — Equal driving times give a different moving speed."
+      ],
+      "key": 0,
+      "options": [
+        "48",
+        "144",
+        "96",
+        "64"
+      ],
+      "flags": [],
+      "witnesses": [
+        "48"
+      ],
+      "tokens": [
+        517,
+        208
+      ],
+      "verified": true
+    },
+    {
+      "id": 136,
+      "slot_id": 70,
+      "stem": "At Palm Stores a desk costs the retailer Rs 4600. A buyer gets 30% off the marked price. The retailer pays a commission of 20% of what the buyer pays. After commission the required profit is 40% of cost. What marked price in rupees achieves this profit?",
+      "level": "Hard",
+      "level_reason": "Work backwards through profit, commission and a discount.",
+      "topic": "Percentages",
+      "variant": 0,
+      "skill": "Target margin",
+      "rule": 17,
+      "unit": "Rs",
+      "digest": "6e6bb2998d3ba6473a0013326d22a11f3ff6a14079ef46093263f3ebf8757245",
+      "status": "review",
+      "steps": [
+        "The net receipt must be 4600 × 140/100 = 6440 rupees. The buyer pays 70% of the list price. The retailer keeps 80% of that payment, or 56% of the list price. Divide the required receipt by this fraction.",
+        "4600 × 140 × 100/(70 × 80) = 11500 Rs",
+        "Check — The buyer pays 8050 rupees. After commission the retailer receives 6440 rupees, exactly 1840 more than cost.",
+        "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+      ],
+      "key": 0,
+      "options": [
+        "11500",
+        "6440",
+        "9200",
+        "12880"
+      ],
+      "flags": [],
+      "witnesses": [
+        "11500"
+      ],
+      "tokens": [
+        372,
+        218
+      ],
+      "verified": true
+    },
+    {
+      "id": 135,
+      "slot_id": 69,
+      "stem": "A train must reach Mysuru at a fixed time. For the same departure time and route, travelling at 48 km/h makes it 12 minutes late, while travelling at 72 km/h makes it 29 minutes early. There are no stops. Find the length of the route in km.",
+      "level": "Hard",
+      "level_reason": "Solve the same route under two different schedule constraints.",
+      "topic": "Motion",
+      "variant": 0,
+      "skill": "Schedule gap",
+      "rule": 5,
+      "unit": "km",
+      "digest": "84743a24b98fd3968eaaac82d046f1852d7bb91c975ad5936a1960c32cd5ebe1",
+      "status": "review",
+      "steps": [
+        "Going faster saves 12 + 29 = 41 minutes because the arrivals straddle the scheduled time. The saving per km is 60/48 − 60/72 = 5/12 min. Divide the time gap by the saving per km.",
+        "((12 + 29)/60) ÷ (1/48 − 1/72) = 98.4 km",
+        "Check — The durations are 123 and 82 min. Their difference is 41 min as required.",
+        "Pitfall — Subtracting the early margin from the lateness."
+      ],
+      "key": 0,
+      "options": [
+        "98.4",
+        "9.6",
+        "40.8",
+        "34.8"
+      ],
+      "flags": [],
+      "witnesses": [
+        "98.4"
+      ],
+      "tokens": [
+        480,
+        213
+      ],
+      "verified": true
+    },
+    {
+      "id": 134,
+      "slot_id": 68,
+      "stem": "At Tulip Stores a desk costs the retailer Rs 8000. A buyer gets 25% off the marked price. The retailer pays a commission of 10% of what the buyer pays. After commission the required profit is 35% of cost. What marked price in rupees achieves this profit?",
+      "level": "Hard",
+      "level_reason": "Work backwards through profit, commission and a discount.",
+      "topic": "Percentages",
+      "variant": 0,
+      "skill": "Target margin",
+      "rule": 17,
+      "unit": "Rs",
+      "digest": "9e55a102143327a61e46be30021dd00b1b4d782dd64a163a85b5fa48ff6d7821",
+      "status": "review",
+      "steps": [
+        "The net receipt must be 8000 × 135/100 = 10800 rupees. The buyer pays 75% of the list price. The retailer keeps 90% of that payment, or 67.5% of the list price. Divide the required receipt by this fraction.",
+        "8000 × 135 × 100/(75 × 90) = 16000 Rs",
+        "Check — The buyer pays 12000 rupees. After commission the retailer receives 10800 rupees, exactly 2800 more than cost.",
+        "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+      ],
+      "key": 3,
+      "options": [
+        "10800",
+        "12000",
+        "14400",
+        "16000"
+      ],
+      "flags": [],
+      "witnesses": [
+        "16000"
+      ],
+      "tokens": [
+        356,
+        219
+      ],
+      "verified": true
+    },
+    {
+      "id": 133,
+      "slot_id": 67,
+      "stem": "At Indigo Foods, two batches of syrup contain 18% and 48% sugar by mass. Only these batches are mixed to obtain 120 kg of a blend with 36% sugar by mass. How many kg of sugar does the weaker batch contribute to the blend?",
+      "level": "Hard",
+      "level_reason": "Infer both blend weights and isolate one component's contribution.",
+      "topic": "Mixtures",
+      "variant": 1,
+      "skill": "Blending strengths",
+      "rule": 9,
+      "unit": "kg",
+      "digest": "103d763254888905391a440b7c54e050d125ec624106f7e4d6c797f57fbd3351",
+      "status": "review",
+      "steps": [
+        "Using only the weaker solution would supply 21.6 kg of sugar. The deficit is 21.6 kg. Each kg switched to the stronger batch adds 0.3 kg of sugar.",
+        "120 × (36 − 18)/(48 − 18) = 72 kg",
+        "The weaker batch contributes 48 kg of mixture at 18% sugar. The answer is 8.64 kg.",
+        "Check — Sugar from the two batches totals 8.64 + 34.56 = 43.2 kg, exactly 36% of 120 kg.",
+        "Pitfall — Reversing the weights gives the quantity of the weaker solution."
+      ],
+      "key": 0,
+      "options": [
+        "8.64",
+        "43.2",
+        "34.56",
+        "12.96"
+      ],
+      "flags": [],
+      "witnesses": [
+        "8.64"
+      ],
+      "tokens": [
+        471,
+        207
+      ],
+      "verified": true
+    },
+    {
+      "id": 132,
+      "slot_id": 66,
+      "stem": "At Aspen Labs a tank contains 150 litres of a uniform mixture of concentrate and water. A 15-litre sample is removed and replaced with an equal volume of pure water. The result contains 63% concentrate by volume. Assume additive volumes. How many litres of concentrate were lost in the withdrawn sample?",
+      "level": "Hard",
+      "level_reason": "Recover a hidden concentration before measuring what left the tank.",
+      "topic": "Mixtures",
+      "variant": 1,
+      "skill": "Reverse concentration",
+      "rule": 11,
+      "unit": "L",
+      "digest": "4af6626742f37b071ce37672f437de8749df1e18b6d45549e4c39c6cc81052fa",
+      "status": "review",
+      "steps": [
+        "The sample removes 0.1 of the original concentrate. The final volume is unchanged, so 63% equals 0.9 of the initial concentration.",
+        "63 × 150/(150 − 15) = 70 %",
+        "The withdrawn 15 L had the initial concentration of 70%. The answer is 10.5 L.",
+        "Check — After losing 10.5 L, 94.5 L of the original ingredient remains, or 63% of the tank.",
+        "Pitfall — Multiplying by the retention factor a second time."
+      ],
+      "key": 2,
+      "options": [
+        "11.5",
+        "15",
+        "10.5",
+        "9.45"
+      ],
+      "flags": [],
+      "witnesses": [
+        "10.5"
+      ],
+      "tokens": [
+        485,
+        218
+      ],
+      "verified": true
+    },
+    {
+      "id": 131,
+      "slot_id": 65,
+      "stem": "At Asha Foods, two batches of nectar contain 20% and 55% sugar by mass. Only these batches are mixed to obtain 70 kg of a blend with 41% sugar by mass. How many kg of sugar does the weaker batch contribute to the blend?",
+      "level": "Hard",
+      "level_reason": "Infer both blend weights and isolate one component's contribution.",
+      "topic": "Mixtures",
+      "variant": 1,
+      "skill": "Blending strengths",
+      "rule": 9,
+      "unit": "kg",
+      "digest": "e26363a289961a4905599770dcca1aca02af8d394af1bb2465a51176009e9c30",
+      "status": "review",
+      "steps": [
+        "Using only the weaker solution would supply 14 kg of sugar. The deficit is 14.7 kg. Each kg switched to the stronger batch adds 0.35 kg of sugar.",
+        "70 × (41 − 20)/(55 − 20) = 42 kg",
+        "The weaker batch contributes 28 kg of mixture at 20% sugar. The answer is 5.6 kg.",
+        "Check — Sugar from the two batches totals 5.6 + 23.1 = 28.7 kg, exactly 41% of 70 kg.",
+        "Pitfall — Reversing the weights gives the quantity of the weaker solution."
+      ],
+      "key": 1,
+      "options": [
+        "23.1",
+        "5.6",
+        "28.7",
+        "8.4"
+      ],
+      "flags": [],
+      "witnesses": [
+        "5.6"
+      ],
+      "tokens": [
+        486,
+        207
+      ],
+      "verified": true
+    },
+    {
+      "id": 130,
+      "slot_id": 64,
+      "stem": "At River Labs a tank contains 75 litres of a uniform mixture of concentrate and water. A 15-litre sample is removed and replaced with an equal volume of pure water. The result contains 52% concentrate by volume. Assume additive volumes. How many litres of concentrate were lost in the withdrawn sample?",
+      "level": "Hard",
+      "level_reason": "Recover a hidden concentration before measuring what left the tank.",
+      "topic": "Mixtures",
+      "variant": 1,
+      "skill": "Reverse concentration",
+      "rule": 11,
+      "unit": "L",
+      "digest": "b3c6ac03c99643f17b0784012aeacc1f2647472ffbf458544df9a93cea6d1210",
+      "status": "review",
+      "steps": [
+        "The sample removes 0.2 of the original concentrate. The final volume is unchanged, so 52% equals 0.8 of the initial concentration.",
+        "52 × 75/(75 − 15) = 65 %",
+        "The withdrawn 15 L had the initial concentration of 65%. The answer is 9.75 L.",
+        "Check — After losing 9.75 L, 39 L of the original ingredient remains, or 52% of the tank.",
+        "Pitfall — Multiplying by the retention factor a second time."
+      ],
+      "key": 0,
+      "options": [
+        "9.75",
+        "7.8",
+        "15",
+        "10.75"
+      ],
+      "flags": [],
+      "witnesses": [
+        "9.75"
+      ],
+      "tokens": [
+        494,
+        217
+      ],
+      "verified": true
+    },
+    {
+      "id": 129,
+      "slot_id": 63,
+      "stem": "At Indigo Stores a desk costs the retailer Rs 2875. A buyer gets 30% off the marked price. The retailer pays a commission of 8% of what the buyer pays. After commission the required profit is 12% of cost. What marked price in rupees achieves this profit?",
+      "level": "Hard",
+      "level_reason": "Work backwards through profit, commission and a discount.",
+      "topic": "Percentages",
+      "variant": 0,
+      "skill": "Target margin",
+      "rule": 17,
+      "unit": "Rs",
+      "digest": "b4aab3005aa726082b2dc9c3bb80fbeafc24cf1cfd8c9836647ec2634c69ed48",
+      "status": "review",
+      "steps": [
+        "The net receipt must be 2875 × 112/100 = 3220 rupees. The buyer pays 70% of the list price. The retailer keeps 92% of that payment, or 64.4% of the list price. Divide the required receipt by this fraction.",
+        "2875 × 112 × 100/(70 × 92) = 5000 Rs",
+        "Check — The buyer pays 3500 rupees. After commission the retailer receives 3220 rupees, exactly 345 more than cost.",
+        "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+      ],
+      "key": 3,
+      "options": [
+        "3500",
+        "3220",
+        "4600",
+        "5000"
+      ],
+      "flags": [],
+      "witnesses": [
+        "5000"
+      ],
+      "tokens": [
+        359,
+        218
+      ],
+      "verified": true
+    },
+    {
+      "id": 128,
+      "slot_id": 62,
+      "stem": "At Palm Labs a tank contains 32 litres of a uniform mixture of concentrate and water. A 4-litre sample is removed and replaced with an equal volume of pure water. The result contains 35% concentrate by volume. Assume additive volumes. How many litres of concentrate were lost in the withdrawn sample?",
+      "level": "Hard",
+      "level_reason": "Recover a hidden concentration before measuring what left the tank.",
+      "topic": "Mixtures",
+      "variant": 1,
+      "skill": "Reverse concentration",
+      "rule": 11,
+      "unit": "L",
+      "digest": "3324eb3adeb912a66a9aea45ee0a03dc5e7906738a9e4e9f20ebe92ccc5aaf82",
+      "status": "review",
+      "steps": [
+        "The sample removes 0.125 of the original concentrate. The final volume is unchanged, so 35% equals 0.875 of the initial concentration.",
+        "35 × 32/(32 − 4) = 40 %",
+        "The withdrawn 4 L had the initial concentration of 40%. The answer is 1.6 L.",
+        "Check — After losing 1.6 L, 11.2 L of the original ingredient remains, or 35% of the tank.",
+        "Pitfall — Multiplying by the retention factor a second time."
+      ],
+      "key": 0,
+      "options": [
+        "1.6",
+        "2.6",
+        "4",
+        "1.4"
+      ],
+      "flags": [],
+      "witnesses": [
+        "1.6"
+      ],
+      "tokens": [
+        498,
+        216
+      ],
+      "verified": true
+    },
+    {
+      "id": 127,
+      "slot_id": 60,
+      "stem": "A shuttle based in Bhopal travels two legs of equal distance at 84 and 60 km/h respectively. Including a single 12-minute halt, the overall average speed is 63 km/h. Find the total distance in km.",
+      "level": "Hard",
+      "level_reason": "Infer an unknown distance from a stop and two unequal time rates.",
+      "topic": "Motion",
+      "variant": 0,
+      "skill": "Hidden distance",
+      "rule": 4,
+      "unit": "km",
+      "digest": "5145b5a6c52ba845d1656d57241cd96f6c2b1c4cb7e91cd2febe474d85016f79",
+      "status": "review",
+      "steps": [
+        "Let D be the total km. Moving time is D/168 + D/120 hours. Total time D/63 includes 12/60 hours at rest. Subtract moving time and solve for D.",
+        "(12/60) ÷ (1/63 − 1/168 − 1/120) = 126 km",
+        "Check — The two legs and the halt take 45 + 63 + 12 = 120 min. The resulting average is 63 km/h.",
+        "Pitfall — Equal driving times give a different moving speed."
+      ],
+      "key": 2,
+      "options": [
+        "100.8",
+        "63",
+        "126",
+        "12.6"
+      ],
+      "flags": [],
+      "witnesses": [
+        "126"
+      ],
+      "tokens": [
+        483,
+        198
+      ],
+      "verified": true
+    },
+    {
+      "id": 126,
+      "slot_id": 61,
+      "stem": "At Summit Foods, two batches of fruit puree contain 6% and 41% sugar by mass. Only these batches are mixed to obtain 100 kg of a blend with 13% sugar by mass. How many kg of sugar does the weaker batch contribute to the blend?",
+      "level": "Hard",
+      "level_reason": "Infer both blend weights and isolate one component's contribution.",
+      "topic": "Mixtures",
+      "variant": 1,
+      "skill": "Blending strengths",
+      "rule": 9,
+      "unit": "kg",
+      "digest": "e1429f476475428b579ef61e9b4a4837889298054200fe6e8cc1663ebcdf75fd",
+      "status": "review",
+      "steps": [
+        "Using only the weaker solution would supply 6 kg of sugar. The deficit is 7 kg. Each kg switched to the stronger batch adds 0.35 kg of sugar.",
+        "100 × (13 − 6)/(41 − 6) = 20 kg",
+        "The weaker batch contributes 80 kg of mixture at 6% sugar. The answer is 4.8 kg.",
+        "Check — Sugar from the two batches totals 4.8 + 8.2 = 13 kg, exactly 13% of 100 kg.",
+        "Pitfall — Reversing the weights gives the quantity of the weaker solution."
+      ],
+      "key": 1,
+      "options": [
+        "1.2",
+        "4.8",
+        "8.2",
+        "13"
+      ],
+      "flags": [],
+      "witnesses": [
+        "4.8"
+      ],
+      "tokens": [
+        461,
+        207
+      ],
+      "verified": true
+    },
+    {
+      "id": 125,
+      "slot_id": 59,
+      "stem": "At Banyan Labs a tank contains 18 litres of a uniform mixture of juice and water. A 6-litre sample is removed and replaced with an equal volume of pure water. The result contains 48% juice by volume. Assume additive volumes. How many litres of juice were lost in the withdrawn sample?",
+      "level": "Hard",
+      "level_reason": "Recover a hidden concentration before measuring what left the tank.",
+      "topic": "Mixtures",
+      "variant": 1,
+      "skill": "Reverse concentration",
+      "rule": 11,
+      "unit": "L",
+      "digest": "c74ff0b6d9731f6eb6d949e780e008cfed5c5ea981cc166e00c55e5a1a88cb0a",
+      "status": "review",
+      "steps": [
+        "The sample removes 1/3 of the original juice. The final volume is unchanged, so 48% equals 2/3 of the initial concentration.",
+        "48 × 18/(18 − 6) = 72 %",
+        "The withdrawn 6 L had the initial concentration of 72%. The answer is 4.32 L.",
+        "Check — After losing 4.32 L, 8.64 L of the original ingredient remains, or 48% of the tank.",
+        "Pitfall — Multiplying by the retention factor a second time."
+      ],
+      "key": 0,
+      "options": [
+        "4.32",
+        "5.32",
+        "2.88",
+        "6"
+      ],
+      "flags": [],
+      "witnesses": [
+        "4.32"
+      ],
+      "tokens": [
+        504,
+        217
+      ],
+      "verified": true
+    },
+    {
+      "id": 124,
+      "slot_id": 57,
+      "stem": "A shuttle based in Udaipur travels two legs of equal distance at 84 and 60 km/h respectively. Including a single 29-minute halt, the overall average speed is 63 km/h. Find the total distance in km.",
+      "level": "Hard",
+      "level_reason": "Infer an unknown distance from a stop and two unequal time rates.",
+      "topic": "Motion",
+      "variant": 0,
+      "skill": "Hidden distance",
+      "rule": 4,
+      "unit": "km",
+      "digest": "d802a922d75c2fef991182a55e3f56858db6d7b635b9dfc624c86218c1eca017",
+      "status": "review",
+      "steps": [
+        "Let D be the total km. Moving time is D/168 + D/120 hours. Total time D/63 includes 29/60 hours at rest. Subtract moving time and solve for D.",
+        "(29/60) ÷ (1/63 − 1/168 − 1/120) = 304.5 km",
+        "Check — The two legs and the halt take 108.75 + 152.25 + 29 = 290 min. The resulting average is 63 km/h.",
+        "Pitfall — Equal driving times give a different moving speed."
+      ],
+      "key": 3,
+      "options": [
+        "243.6",
+        "30.45",
+        "152.25",
+        "304.5"
+      ],
+      "flags": [],
+      "witnesses": [
+        "304.5"
+      ],
+      "tokens": [
+        468,
+        198
+      ],
+      "verified": true
+    },
+    {
+      "id": 123,
+      "slot_id": 58,
+      "stem": "At Aster Stores a desk costs the retailer Rs 3080. A buyer gets 30% off the marked price. The retailer pays a commission of 12% of what the buyer pays. After commission the required profit is 30% of cost. How many rupees must be taken off the marked price as the buyer's discount to achieve this profit?",
+      "level": "Hard",
+      "level_reason": "Find the list price from a required net profit before finding the discount.",
+      "topic": "Percentages",
+      "variant": 1,
+      "skill": "Target margin",
+      "rule": 17,
+      "unit": "Rs",
+      "digest": "908e65ae52a3354fedcef2ab1a619a557e5933a0380a098b17e0568f9ba41f7d",
+      "status": "review",
+      "steps": [
+        "The net receipt must be 3080 × 130/100 = 4004 rupees. The buyer pays 70% of the list price. The retailer keeps 88% of that payment, or 61.6% of the list price. Divide the required receipt by this fraction.",
+        "3080 × 130 × 100/(70 × 88) = 6500 Rs",
+        "Take 30% of the marked price of 6500 rupees to get the discount amount. The answer is 1950 Rs.",
+        "Check — The buyer pays 4550 rupees. After commission the retailer receives 4004 rupees, exactly 924 more than cost.",
+        "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+      ],
+      "key": 1,
+      "options": [
+        "6500",
+        "1950",
+        "4550",
+        "924"
+      ],
+      "flags": [],
+      "witnesses": [
+        "1950"
+      ],
+      "tokens": [
+        371,
+        229
+      ],
+      "verified": true
+    }
+  ],
+  "progress": {
+    "done": 48
+  },
+  "seconds": 340.75,
+  "slots": [
+    {
+      "id": 57,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 0,
+      "rule": 4,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 58,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 1,
+      "rule": 17,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 59,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 2,
+      "rule": 11,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 60,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 3,
+      "rule": 4,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 61,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 4,
+      "rule": 9,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 62,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 5,
+      "rule": 11,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 63,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 6,
+      "rule": 17,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 64,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 7,
+      "rule": 11,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 65,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 8,
+      "rule": 9,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 66,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 9,
+      "rule": 11,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 67,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 10,
+      "rule": 9,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 68,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 11,
+      "rule": 17,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 69,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 12,
+      "rule": 5,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 70,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 13,
+      "rule": 17,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 71,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 14,
+      "rule": 4,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 72,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 15,
+      "rule": 17,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 73,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 16,
+      "rule": 11,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 74,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 17,
+      "rule": 17,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 75,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 18,
+      "rule": 4,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 76,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 19,
+      "rule": 5,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 77,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 20,
+      "rule": 9,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 78,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 21,
+      "rule": 5,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 79,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 22,
+      "rule": 9,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 80,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 23,
+      "rule": 17,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 81,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 24,
+      "rule": 4,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 82,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 25,
+      "rule": 17,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 83,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 26,
+      "rule": 9,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 84,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 27,
+      "rule": 11,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 85,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 28,
+      "rule": 17,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 86,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 29,
+      "rule": 17,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 87,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 30,
+      "rule": 11,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 88,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 31,
+      "rule": 5,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 89,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 32,
+      "rule": 9,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 90,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 33,
+      "rule": 17,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 91,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 34,
+      "rule": 17,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 92,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 35,
+      "rule": 5,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 93,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 36,
+      "rule": 4,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 94,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 37,
+      "rule": 17,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 95,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 38,
+      "rule": 17,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 96,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 39,
+      "rule": 17,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 97,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 40,
+      "rule": 4,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 98,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 41,
+      "rule": 9,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 99,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 42,
+      "rule": 11,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 100,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 43,
+      "rule": 4,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 101,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 44,
+      "rule": 5,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 102,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 45,
+      "rule": 17,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 103,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 46,
+      "rule": 5,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    },
+    {
+      "id": 104,
+      "created": "2026-12-19T17:58:50.145397+00:00",
+      "batch": 10,
+      "position": 47,
+      "rule": 5,
+      "status": "done",
+      "attempt": 1,
+      "lease": null,
+      "error": null
+    }
+  ],
+  "levels": {
+    "Hard": 48
+  },
+  "topics": {
+    "Motion": 16,
+    "Percentages": 16,
+    "Mixtures": 16
+  },
+  "distinct": 48,
+  "verified": 46,
+  "calls": 96
+}

@@ -1,0 +1,2511 @@
+[
+  {
+    "kind": "Clean controls",
+    "input": {
+      "stem": "A vehicle covers 126 km at 54 km/h and then stops for 18 minutes. How many minutes elapse from departure to the end of the stop?",
+      "rule": 0,
+      "args": [
+        126,
+        54,
+        18
+      ],
+      "options": [
+        "140",
+        "122",
+        "158",
+        "144"
+      ],
+      "key": 2,
+      "steps": [
+        "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "60 × 126/54 + 18 = 158 min",
+        "Pitfall — Confusing driving time with total elapsed time."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "A vehicle covers 84 km at 48 km/h and then stops for 12 minutes. How many minutes elapse from departure to the end of the stop?",
+        "rule": 0,
+        "args": [
+          84,
+          48,
+          12
+        ]
+      }
+    ],
+    "expected": null,
+    "flags": [],
+    "correct": true
+  },
+  {
+    "kind": "Wrong key",
+    "input": {
+      "stem": "A vehicle covers 126 km at 54 km/h and then stops for 18 minutes. How many minutes elapse from departure to the end of the stop?",
+      "rule": 0,
+      "args": [
+        126,
+        54,
+        18
+      ],
+      "options": [
+        "140",
+        "122",
+        "158",
+        "144"
+      ],
+      "key": 3,
+      "steps": [
+        "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "60 × 126/54 + 18 = 158 min",
+        "Pitfall — Confusing driving time with total elapsed time."
+      ]
+    },
+    "bank": [],
+    "expected": "Wrong key",
+    "flags": [
+      "Wrong key"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Equivalent options",
+    "input": {
+      "stem": "A vehicle covers 126 km at 54 km/h and then stops for 18 minutes. How many minutes elapse from departure to the end of the stop?",
+      "rule": 0,
+      "args": [
+        126,
+        54,
+        18
+      ],
+      "options": [
+        "140",
+        "122",
+        "158",
+        "316/2"
+      ],
+      "key": 2,
+      "steps": [
+        "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "60 × 126/54 + 18 = 158 min",
+        "Pitfall — Confusing driving time with total elapsed time."
+      ]
+    },
+    "bank": [],
+    "expected": "Equivalent options",
+    "flags": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Faulty reasoning",
+    "input": {
+      "stem": "A vehicle covers 126 km at 54 km/h and then stops for 18 minutes. How many minutes elapse from departure to the end of the stop?",
+      "rule": 0,
+      "args": [
+        126,
+        54,
+        18
+      ],
+      "options": [
+        "140",
+        "122",
+        "158",
+        "144"
+      ],
+      "key": 2,
+      "steps": [
+        "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "60 × 127/54 + 18 = 158 min",
+        "Pitfall — Confusing driving time with total elapsed time."
+      ]
+    },
+    "bank": [],
+    "expected": "Explanation mismatch",
+    "flags": [
+      "Explanation mismatch"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Clean controls",
+    "input": {
+      "stem": "Two vehicles start simultaneously from opposite ends of a 150 km road, travelling towards each other at 45 and 55 km/h. After how many minutes do they meet?",
+      "rule": 1,
+      "args": [
+        150,
+        45,
+        55
+      ],
+      "options": [
+        "200",
+        "90",
+        "1800/11",
+        "900"
+      ],
+      "key": 1,
+      "steps": [
+        "When vehicles approach each other, the gap closes at the sum of their speeds.",
+        "60 × 150/(45 + 55) = 90 min",
+        "Pitfall — Subtracting rates as in an overtaking problem."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "Two vehicles start simultaneously from opposite ends of a 189 km road, travelling towards each other at 54 and 72 km/h. After how many minutes do they meet?",
+        "rule": 1,
+        "args": [
+          189,
+          54,
+          72
+        ]
+      }
+    ],
+    "expected": null,
+    "flags": [],
+    "correct": true
+  },
+  {
+    "kind": "Changed fact",
+    "input": {
+      "stem": "Two vehicles start simultaneously from opposite ends of a 151 km road, travelling towards each other at 45 and 55 km/h. After how many minutes do they meet?",
+      "rule": 1,
+      "args": [
+        150,
+        45,
+        55
+      ],
+      "options": [
+        "200",
+        "90",
+        "1800/11",
+        "900"
+      ],
+      "key": 1,
+      "steps": [
+        "When vehicles approach each other, the gap closes at the sum of their speeds.",
+        "60 × 150/(45 + 55) = 90 min",
+        "Pitfall — Subtracting rates as in an overtaking problem."
+      ]
+    },
+    "bank": [],
+    "expected": "Constraint drift",
+    "flags": [
+      "Constraint drift"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Omitted fact",
+    "input": {
+      "stem": "Two vehicles start simultaneously from opposite ends of a  km road, travelling towards each other at 45 and 55 km/h. After how many minutes do they meet?",
+      "rule": 1,
+      "args": [
+        150,
+        45,
+        55
+      ],
+      "options": [
+        "200",
+        "90",
+        "1800/11",
+        "900"
+      ],
+      "key": 1,
+      "steps": [
+        "When vehicles approach each other, the gap closes at the sum of their speeds.",
+        "60 × 150/(45 + 55) = 90 min",
+        "Pitfall — Subtracting rates as in an overtaking problem."
+      ]
+    },
+    "bank": [],
+    "expected": "Unverified wording",
+    "flags": [
+      "Unverified wording"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Paraphrase",
+    "input": {
+      "stem": "Two vehicles start simultaneously from opposite ends of a 150 km road, travelling towards each other at 45 and 55 km/h. After how many minutes do they meet?",
+      "rule": 1,
+      "args": [
+        150,
+        45,
+        55
+      ],
+      "options": [
+        "200",
+        "90",
+        "1800/11",
+        "900"
+      ],
+      "key": 1,
+      "steps": [
+        "When vehicles approach each other, the gap closes at the sum of their speeds.",
+        "60 × 150/(45 + 55) = 90 min",
+        "Pitfall — Subtracting rates as in an overtaking problem."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "Consider the following case. Two vehicles start simultaneously from opposite ends of a 150 km road, travelling towards each other at 45 and 55 km/h. After how many minutes do they meet?",
+        "rule": 1,
+        "args": [
+          150,
+          45,
+          55
+        ],
+        "options": [
+          "200",
+          "90",
+          "1800/11",
+          "900"
+        ],
+        "key": 1,
+        "steps": [
+          "When vehicles approach each other, the gap closes at the sum of their speeds.",
+          "60 × 150/(45 + 55) = 90 min",
+          "Pitfall — Subtracting rates as in an overtaking problem."
+        ]
+      }
+    ],
+    "expected": "Duplicate",
+    "flags": [
+      "Duplicate"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Clean controls",
+    "input": {
+      "stem": "A vehicle travels out at 60 km/h and returns along the same route at 40 km/h without stopping. What is its average speed over the round trip?",
+      "rule": 2,
+      "args": [
+        60,
+        40
+      ],
+      "options": [
+        "50",
+        "60",
+        "48",
+        "40"
+      ],
+      "key": 2,
+      "steps": [
+        "Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times.",
+        "2 × 60 × 40/(60 + 40) = 48 km/h",
+        "Pitfall — Taking the arithmetic mean assumes equal driving times."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "A vehicle travels out at 72 km/h and returns along the same route at 48 km/h without stopping. What is its average speed over the round trip?",
+        "rule": 2,
+        "args": [
+          72,
+          48
+        ]
+      }
+    ],
+    "expected": null,
+    "flags": [],
+    "correct": true
+  },
+  {
+    "kind": "Wrong key",
+    "input": {
+      "stem": "A vehicle travels out at 60 km/h and returns along the same route at 40 km/h without stopping. What is its average speed over the round trip?",
+      "rule": 2,
+      "args": [
+        60,
+        40
+      ],
+      "options": [
+        "50",
+        "60",
+        "48",
+        "40"
+      ],
+      "key": 3,
+      "steps": [
+        "Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times.",
+        "2 × 60 × 40/(60 + 40) = 48 km/h",
+        "Pitfall — Taking the arithmetic mean assumes equal driving times."
+      ]
+    },
+    "bank": [],
+    "expected": "Wrong key",
+    "flags": [
+      "Wrong key"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Equivalent options",
+    "input": {
+      "stem": "A vehicle travels out at 60 km/h and returns along the same route at 40 km/h without stopping. What is its average speed over the round trip?",
+      "rule": 2,
+      "args": [
+        60,
+        40
+      ],
+      "options": [
+        "50",
+        "60",
+        "48",
+        "96/2"
+      ],
+      "key": 2,
+      "steps": [
+        "Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times.",
+        "2 × 60 × 40/(60 + 40) = 48 km/h",
+        "Pitfall — Taking the arithmetic mean assumes equal driving times."
+      ]
+    },
+    "bank": [],
+    "expected": "Equivalent options",
+    "flags": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Faulty reasoning",
+    "input": {
+      "stem": "A vehicle travels out at 60 km/h and returns along the same route at 40 km/h without stopping. What is its average speed over the round trip?",
+      "rule": 2,
+      "args": [
+        60,
+        40
+      ],
+      "options": [
+        "50",
+        "60",
+        "48",
+        "40"
+      ],
+      "key": 2,
+      "steps": [
+        "Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times.",
+        "2 × 61 × 40/(60 + 40) = 48 km/h",
+        "Pitfall — Taking the arithmetic mean assumes equal driving times."
+      ]
+    },
+    "bank": [],
+    "expected": "Explanation mismatch",
+    "flags": [
+      "Explanation mismatch"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Clean controls",
+    "input": {
+      "stem": "A van sets out at 48 km/h. After 25 minutes a car leaves the same point on the same road at 68 km/h in pursuit. How many minutes after the car starts does it catch the van?",
+      "rule": 3,
+      "args": [
+        48,
+        25,
+        68
+      ],
+      "options": [
+        "85",
+        "60",
+        "300/17",
+        "45"
+      ],
+      "key": 1,
+      "steps": [
+        "Compute the van's head start. Divide it by the difference in speeds to find the pursuit time.",
+        "48 × 25/(68 − 48) = 60 min",
+        "Pitfall — Including the initial delay in the requested time."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "A van sets out at 54 km/h. After 40 minutes a car leaves the same point on the same road at 78 km/h in pursuit. How many minutes after the car starts does it catch the van?",
+        "rule": 3,
+        "args": [
+          54,
+          40,
+          78
+        ]
+      }
+    ],
+    "expected": null,
+    "flags": [],
+    "correct": true
+  },
+  {
+    "kind": "Changed fact",
+    "input": {
+      "stem": "A van sets out at 49 km/h. After 25 minutes a car leaves the same point on the same road at 68 km/h in pursuit. How many minutes after the car starts does it catch the van?",
+      "rule": 3,
+      "args": [
+        48,
+        25,
+        68
+      ],
+      "options": [
+        "85",
+        "60",
+        "300/17",
+        "45"
+      ],
+      "key": 1,
+      "steps": [
+        "Compute the van's head start. Divide it by the difference in speeds to find the pursuit time.",
+        "48 × 25/(68 − 48) = 60 min",
+        "Pitfall — Including the initial delay in the requested time."
+      ]
+    },
+    "bank": [],
+    "expected": "Constraint drift",
+    "flags": [
+      "Constraint drift"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Omitted fact",
+    "input": {
+      "stem": "A van sets out at  km/h. After 25 minutes a car leaves the same point on the same road at 68 km/h in pursuit. How many minutes after the car starts does it catch the van?",
+      "rule": 3,
+      "args": [
+        48,
+        25,
+        68
+      ],
+      "options": [
+        "85",
+        "60",
+        "300/17",
+        "45"
+      ],
+      "key": 1,
+      "steps": [
+        "Compute the van's head start. Divide it by the difference in speeds to find the pursuit time.",
+        "48 × 25/(68 − 48) = 60 min",
+        "Pitfall — Including the initial delay in the requested time."
+      ]
+    },
+    "bank": [],
+    "expected": "Unverified wording",
+    "flags": [
+      "Unverified wording"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Paraphrase",
+    "input": {
+      "stem": "A van sets out at 48 km/h. After 25 minutes a car leaves the same point on the same road at 68 km/h in pursuit. How many minutes after the car starts does it catch the van?",
+      "rule": 3,
+      "args": [
+        48,
+        25,
+        68
+      ],
+      "options": [
+        "85",
+        "60",
+        "300/17",
+        "45"
+      ],
+      "key": 1,
+      "steps": [
+        "Compute the van's head start. Divide it by the difference in speeds to find the pursuit time.",
+        "48 × 25/(68 − 48) = 60 min",
+        "Pitfall — Including the initial delay in the requested time."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "Consider the following case. A van sets out at 48 km/h. After 25 minutes a car leaves the same point on the same road at 68 km/h in pursuit. How many minutes after the car starts does it catch the van?",
+        "rule": 3,
+        "args": [
+          48,
+          25,
+          68
+        ],
+        "options": [
+          "85",
+          "60",
+          "300/17",
+          "45"
+        ],
+        "key": 1,
+        "steps": [
+          "Compute the van's head start. Divide it by the difference in speeds to find the pursuit time.",
+          "48 × 25/(68 − 48) = 60 min",
+          "Pitfall — Including the initial delay in the requested time."
+        ]
+      }
+    ],
+    "expected": "Duplicate",
+    "flags": [
+      "Duplicate"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Clean controls",
+    "input": {
+      "stem": "A vehicle travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 15-minute stop, its average speed is 45 km/h. What is the total distance in km?",
+      "rule": 4,
+      "args": [
+        60,
+        40,
+        15,
+        45
+      ],
+      "options": [
+        "180",
+        "90",
+        "11.25",
+        "112.5"
+      ],
+      "key": 0,
+      "steps": [
+        "Equal lengths require the harmonic mean while moving. Elapsed time includes the pause. Solve the resulting linear equation for the distance.",
+        "(15/60) ÷ (1/45 − 1/120 − 1/80) = 180 km",
+        "Pitfall — Equal driving times give a different moving speed."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "A vehicle travels two legs of equal distance at 72 and 48 km/h respectively. Including a single 20-minute stop, its average speed is 54 km/h. What is the total distance in km?",
+        "rule": 4,
+        "args": [
+          72,
+          48,
+          20,
+          54
+        ]
+      }
+    ],
+    "expected": null,
+    "flags": [],
+    "correct": true
+  },
+  {
+    "kind": "Wrong key",
+    "input": {
+      "stem": "A vehicle travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 15-minute stop, its average speed is 45 km/h. What is the total distance in km?",
+      "rule": 4,
+      "args": [
+        60,
+        40,
+        15,
+        45
+      ],
+      "options": [
+        "180",
+        "90",
+        "11.25",
+        "112.5"
+      ],
+      "key": 1,
+      "steps": [
+        "Equal lengths require the harmonic mean while moving. Elapsed time includes the pause. Solve the resulting linear equation for the distance.",
+        "(15/60) ÷ (1/45 − 1/120 − 1/80) = 180 km",
+        "Pitfall — Equal driving times give a different moving speed."
+      ]
+    },
+    "bank": [],
+    "expected": "Wrong key",
+    "flags": [
+      "Wrong key"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Equivalent options",
+    "input": {
+      "stem": "A vehicle travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 15-minute stop, its average speed is 45 km/h. What is the total distance in km?",
+      "rule": 4,
+      "args": [
+        60,
+        40,
+        15,
+        45
+      ],
+      "options": [
+        "180",
+        "360/2",
+        "11.25",
+        "112.5"
+      ],
+      "key": 0,
+      "steps": [
+        "Equal lengths require the harmonic mean while moving. Elapsed time includes the pause. Solve the resulting linear equation for the distance.",
+        "(15/60) ÷ (1/45 − 1/120 − 1/80) = 180 km",
+        "Pitfall — Equal driving times give a different moving speed."
+      ]
+    },
+    "bank": [],
+    "expected": "Equivalent options",
+    "flags": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Faulty reasoning",
+    "input": {
+      "stem": "A vehicle travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 15-minute stop, its average speed is 45 km/h. What is the total distance in km?",
+      "rule": 4,
+      "args": [
+        60,
+        40,
+        15,
+        45
+      ],
+      "options": [
+        "180",
+        "90",
+        "11.25",
+        "112.5"
+      ],
+      "key": 0,
+      "steps": [
+        "Equal lengths require the harmonic mean while moving. Elapsed time includes the pause. Solve the resulting linear equation for the distance.",
+        "(15/61) ÷ (1/45 − 1/120 − 1/80) = 180 km",
+        "Pitfall — Equal driving times give a different moving speed."
+      ]
+    },
+    "bank": [],
+    "expected": "Explanation mismatch",
+    "flags": [
+      "Explanation mismatch"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Clean controls",
+    "input": {
+      "stem": "At 40 km/h a driver would arrive 12 minutes late. At 60 km/h the driver would arrive 8 minutes early for the same appointment, leaving at the same time. How long is the route in km?",
+      "rule": 5,
+      "args": [
+        40,
+        12,
+        60,
+        8
+      ],
+      "options": [
+        "30",
+        "50",
+        "8",
+        "40"
+      ],
+      "key": 3,
+      "steps": [
+        "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "((12 + 8)/60) ÷ (1/40 − 1/60) = 40 km",
+        "Pitfall — Subtracting the early margin from the lateness."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "At 48 km/h a driver would arrive 18 minutes late. At 72 km/h the driver would arrive 7 minutes early for the same appointment, leaving at the same time. How long is the route in km?",
+        "rule": 5,
+        "args": [
+          48,
+          18,
+          72,
+          7
+        ]
+      }
+    ],
+    "expected": null,
+    "flags": [],
+    "correct": true
+  },
+  {
+    "kind": "Changed fact",
+    "input": {
+      "stem": "At 41 km/h a driver would arrive 12 minutes late. At 60 km/h the driver would arrive 8 minutes early for the same appointment, leaving at the same time. How long is the route in km?",
+      "rule": 5,
+      "args": [
+        40,
+        12,
+        60,
+        8
+      ],
+      "options": [
+        "30",
+        "50",
+        "8",
+        "40"
+      ],
+      "key": 3,
+      "steps": [
+        "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "((12 + 8)/60) ÷ (1/40 − 1/60) = 40 km",
+        "Pitfall — Subtracting the early margin from the lateness."
+      ]
+    },
+    "bank": [],
+    "expected": "Constraint drift",
+    "flags": [
+      "Constraint drift"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Omitted fact",
+    "input": {
+      "stem": "At  km/h a driver would arrive 12 minutes late. At 60 km/h the driver would arrive 8 minutes early for the same appointment, leaving at the same time. How long is the route in km?",
+      "rule": 5,
+      "args": [
+        40,
+        12,
+        60,
+        8
+      ],
+      "options": [
+        "30",
+        "50",
+        "8",
+        "40"
+      ],
+      "key": 3,
+      "steps": [
+        "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "((12 + 8)/60) ÷ (1/40 − 1/60) = 40 km",
+        "Pitfall — Subtracting the early margin from the lateness."
+      ]
+    },
+    "bank": [],
+    "expected": "Unverified wording",
+    "flags": [
+      "Unverified wording"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Paraphrase",
+    "input": {
+      "stem": "At 40 km/h a driver would arrive 12 minutes late. At 60 km/h the driver would arrive 8 minutes early for the same appointment, leaving at the same time. How long is the route in km?",
+      "rule": 5,
+      "args": [
+        40,
+        12,
+        60,
+        8
+      ],
+      "options": [
+        "30",
+        "50",
+        "8",
+        "40"
+      ],
+      "key": 3,
+      "steps": [
+        "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "((12 + 8)/60) ÷ (1/40 − 1/60) = 40 km",
+        "Pitfall — Subtracting the early margin from the lateness."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "Consider the following case. At 40 km/h a driver would arrive 12 minutes late. At 60 km/h the driver would arrive 8 minutes early for the same appointment, leaving at the same time. How long is the route in km?",
+        "rule": 5,
+        "args": [
+          40,
+          12,
+          60,
+          8
+        ],
+        "options": [
+          "30",
+          "50",
+          "8",
+          "40"
+        ],
+        "key": 3,
+        "steps": [
+          "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+          "((12 + 8)/60) ÷ (1/40 − 1/60) = 40 km",
+          "Pitfall — Subtracting the early margin from the lateness."
+        ]
+      }
+    ],
+    "expected": "Duplicate",
+    "flags": [
+      "Duplicate"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Clean controls",
+    "input": {
+      "stem": "A 80 kg blend contains 35% sugar by mass. If 6 kg of pure sugar is added without loss, how many kg of sugar are present?",
+      "rule": 6,
+      "args": [
+        80,
+        35,
+        6
+      ],
+      "options": [
+        "86",
+        "34",
+        "28",
+        "30.1"
+      ],
+      "key": 1,
+      "steps": [
+        "Multiply the original mass by the sugar fraction. Add only the new pure sugar.",
+        "80 × 35/100 + 6 = 34 kg",
+        "Pitfall — Applying the original percentage to the enlarged mass."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "A 120 kg blend contains 15% sugar by mass. If 14 kg of pure sugar is added without loss, how many kg of sugar are present?",
+        "rule": 6,
+        "args": [
+          120,
+          15,
+          14
+        ]
+      }
+    ],
+    "expected": null,
+    "flags": [],
+    "correct": true
+  },
+  {
+    "kind": "Wrong key",
+    "input": {
+      "stem": "A 80 kg blend contains 35% sugar by mass. If 6 kg of pure sugar is added without loss, how many kg of sugar are present?",
+      "rule": 6,
+      "args": [
+        80,
+        35,
+        6
+      ],
+      "options": [
+        "86",
+        "34",
+        "28",
+        "30.1"
+      ],
+      "key": 2,
+      "steps": [
+        "Multiply the original mass by the sugar fraction. Add only the new pure sugar.",
+        "80 × 35/100 + 6 = 34 kg",
+        "Pitfall — Applying the original percentage to the enlarged mass."
+      ]
+    },
+    "bank": [],
+    "expected": "Wrong key",
+    "flags": [
+      "Wrong key"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Equivalent options",
+    "input": {
+      "stem": "A 80 kg blend contains 35% sugar by mass. If 6 kg of pure sugar is added without loss, how many kg of sugar are present?",
+      "rule": 6,
+      "args": [
+        80,
+        35,
+        6
+      ],
+      "options": [
+        "86",
+        "34",
+        "68/2",
+        "30.1"
+      ],
+      "key": 1,
+      "steps": [
+        "Multiply the original mass by the sugar fraction. Add only the new pure sugar.",
+        "80 × 35/100 + 6 = 34 kg",
+        "Pitfall — Applying the original percentage to the enlarged mass."
+      ]
+    },
+    "bank": [],
+    "expected": "Equivalent options",
+    "flags": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Faulty reasoning",
+    "input": {
+      "stem": "A 80 kg blend contains 35% sugar by mass. If 6 kg of pure sugar is added without loss, how many kg of sugar are present?",
+      "rule": 6,
+      "args": [
+        80,
+        35,
+        6
+      ],
+      "options": [
+        "86",
+        "34",
+        "28",
+        "30.1"
+      ],
+      "key": 1,
+      "steps": [
+        "Multiply the original mass by the sugar fraction. Add only the new pure sugar.",
+        "81 × 35/100 + 6 = 34 kg",
+        "Pitfall — Applying the original percentage to the enlarged mass."
+      ]
+    },
+    "bank": [],
+    "expected": "Explanation mismatch",
+    "flags": [
+      "Explanation mismatch"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Clean controls",
+    "input": {
+      "stem": "A blend contains only tea and spices in the mass ratio 5 to 3. The blend weighs 96 kg. How many kilograms of tea does it contain?",
+      "rule": 7,
+      "args": [
+        5,
+        3,
+        96
+      ],
+      "options": [
+        "36",
+        "60",
+        "12",
+        "160"
+      ],
+      "key": 1,
+      "steps": [
+        "Divide the total mass by the sum of ratio parts. Multiply by the parts of tea.",
+        "96 × 5/(5 + 3) = 60 kg",
+        "Pitfall — Using the ratio of tea to spices as a fraction of the whole."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "A blend contains only tea and spices in the mass ratio 7 to 4. The blend weighs 99 kg. How many kilograms of tea does it contain?",
+        "rule": 7,
+        "args": [
+          7,
+          4,
+          99
+        ]
+      }
+    ],
+    "expected": null,
+    "flags": [],
+    "correct": true
+  },
+  {
+    "kind": "Changed fact",
+    "input": {
+      "stem": "A blend contains only tea and spices in the mass ratio 6 to 3. The blend weighs 96 kg. How many kilograms of tea does it contain?",
+      "rule": 7,
+      "args": [
+        5,
+        3,
+        96
+      ],
+      "options": [
+        "36",
+        "60",
+        "12",
+        "160"
+      ],
+      "key": 1,
+      "steps": [
+        "Divide the total mass by the sum of ratio parts. Multiply by the parts of tea.",
+        "96 × 5/(5 + 3) = 60 kg",
+        "Pitfall — Using the ratio of tea to spices as a fraction of the whole."
+      ]
+    },
+    "bank": [],
+    "expected": "Constraint drift",
+    "flags": [
+      "Constraint drift"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Omitted fact",
+    "input": {
+      "stem": "A blend contains only tea and spices in the mass ratio  to 3. The blend weighs 96 kg. How many kilograms of tea does it contain?",
+      "rule": 7,
+      "args": [
+        5,
+        3,
+        96
+      ],
+      "options": [
+        "36",
+        "60",
+        "12",
+        "160"
+      ],
+      "key": 1,
+      "steps": [
+        "Divide the total mass by the sum of ratio parts. Multiply by the parts of tea.",
+        "96 × 5/(5 + 3) = 60 kg",
+        "Pitfall — Using the ratio of tea to spices as a fraction of the whole."
+      ]
+    },
+    "bank": [],
+    "expected": "Unverified wording",
+    "flags": [
+      "Unverified wording"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Paraphrase",
+    "input": {
+      "stem": "A blend contains only tea and spices in the mass ratio 5 to 3. The blend weighs 96 kg. How many kilograms of tea does it contain?",
+      "rule": 7,
+      "args": [
+        5,
+        3,
+        96
+      ],
+      "options": [
+        "36",
+        "60",
+        "12",
+        "160"
+      ],
+      "key": 1,
+      "steps": [
+        "Divide the total mass by the sum of ratio parts. Multiply by the parts of tea.",
+        "96 × 5/(5 + 3) = 60 kg",
+        "Pitfall — Using the ratio of tea to spices as a fraction of the whole."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "Consider the following case. A blend contains only tea and spices in the mass ratio 5 to 3. The blend weighs 96 kg. How many kilograms of tea does it contain?",
+        "rule": 7,
+        "args": [
+          5,
+          3,
+          96
+        ],
+        "options": [
+          "36",
+          "60",
+          "12",
+          "160"
+        ],
+        "key": 1,
+        "steps": [
+          "Divide the total mass by the sum of ratio parts. Multiply by the parts of tea.",
+          "96 × 5/(5 + 3) = 60 kg",
+          "Pitfall — Using the ratio of tea to spices as a fraction of the whole."
+        ]
+      }
+    ],
+    "expected": "Duplicate",
+    "flags": [
+      "Duplicate"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Clean controls",
+    "input": {
+      "stem": "A 48 kg solution is 25% salt by mass. How many kg of pure water must be added to make it 15% salt without removing any solution?",
+      "rule": 8,
+      "args": [
+        48,
+        25,
+        15
+      ],
+      "options": [
+        "4.8",
+        "80",
+        "28.8",
+        "32"
+      ],
+      "key": 3,
+      "steps": [
+        "Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.",
+        "48 × 25/15 − 48 = 32 kg",
+        "Pitfall — Reporting the final mass instead of the water added."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "A 60 kg solution is 32% salt by mass. How many kg of pure water must be added to make it 24% salt without removing any solution?",
+        "rule": 8,
+        "args": [
+          60,
+          32,
+          24
+        ]
+      }
+    ],
+    "expected": null,
+    "flags": [],
+    "correct": true
+  },
+  {
+    "kind": "Wrong key",
+    "input": {
+      "stem": "A 48 kg solution is 25% salt by mass. How many kg of pure water must be added to make it 15% salt without removing any solution?",
+      "rule": 8,
+      "args": [
+        48,
+        25,
+        15
+      ],
+      "options": [
+        "4.8",
+        "80",
+        "28.8",
+        "32"
+      ],
+      "key": 0,
+      "steps": [
+        "Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.",
+        "48 × 25/15 − 48 = 32 kg",
+        "Pitfall — Reporting the final mass instead of the water added."
+      ]
+    },
+    "bank": [],
+    "expected": "Wrong key",
+    "flags": [
+      "Wrong key"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Equivalent options",
+    "input": {
+      "stem": "A 48 kg solution is 25% salt by mass. How many kg of pure water must be added to make it 15% salt without removing any solution?",
+      "rule": 8,
+      "args": [
+        48,
+        25,
+        15
+      ],
+      "options": [
+        "64/2",
+        "80",
+        "28.8",
+        "32"
+      ],
+      "key": 3,
+      "steps": [
+        "Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.",
+        "48 × 25/15 − 48 = 32 kg",
+        "Pitfall — Reporting the final mass instead of the water added."
+      ]
+    },
+    "bank": [],
+    "expected": "Equivalent options",
+    "flags": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Faulty reasoning",
+    "input": {
+      "stem": "A 48 kg solution is 25% salt by mass. How many kg of pure water must be added to make it 15% salt without removing any solution?",
+      "rule": 8,
+      "args": [
+        48,
+        25,
+        15
+      ],
+      "options": [
+        "4.8",
+        "80",
+        "28.8",
+        "32"
+      ],
+      "key": 3,
+      "steps": [
+        "Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.",
+        "49 × 25/15 − 48 = 32 kg",
+        "Pitfall — Reporting the final mass instead of the water added."
+      ]
+    },
+    "bank": [],
+    "expected": "Explanation mismatch",
+    "flags": [
+      "Explanation mismatch"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Clean controls",
+    "input": {
+      "stem": "Two solutions containing 10% and 40% sugar by mass are blended to make 90 kg at 20% sugar. How many kg of the stronger solution are needed?",
+      "rule": 9,
+      "args": [
+        10,
+        40,
+        90,
+        20
+      ],
+      "options": [
+        "60",
+        "18",
+        "45",
+        "30"
+      ],
+      "key": 3,
+      "steps": [
+        "Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution.",
+        "90 × (20 − 10)/(40 − 10) = 30 kg",
+        "Pitfall — Reversing the weights gives the quantity of the weaker solution."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "Two solutions containing 15% and 45% sugar by mass are blended to make 120 kg at 35% sugar. How many kg of the stronger solution are needed?",
+        "rule": 9,
+        "args": [
+          15,
+          45,
+          120,
+          35
+        ]
+      }
+    ],
+    "expected": null,
+    "flags": [],
+    "correct": true
+  },
+  {
+    "kind": "Changed fact",
+    "input": {
+      "stem": "Two solutions containing 11% and 40% sugar by mass are blended to make 90 kg at 20% sugar. How many kg of the stronger solution are needed?",
+      "rule": 9,
+      "args": [
+        10,
+        40,
+        90,
+        20
+      ],
+      "options": [
+        "60",
+        "18",
+        "45",
+        "30"
+      ],
+      "key": 3,
+      "steps": [
+        "Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution.",
+        "90 × (20 − 10)/(40 − 10) = 30 kg",
+        "Pitfall — Reversing the weights gives the quantity of the weaker solution."
+      ]
+    },
+    "bank": [],
+    "expected": "Constraint drift",
+    "flags": [
+      "Constraint drift"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Omitted fact",
+    "input": {
+      "stem": "Two solutions containing % and 40% sugar by mass are blended to make 90 kg at 20% sugar. How many kg of the stronger solution are needed?",
+      "rule": 9,
+      "args": [
+        10,
+        40,
+        90,
+        20
+      ],
+      "options": [
+        "60",
+        "18",
+        "45",
+        "30"
+      ],
+      "key": 3,
+      "steps": [
+        "Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution.",
+        "90 × (20 − 10)/(40 − 10) = 30 kg",
+        "Pitfall — Reversing the weights gives the quantity of the weaker solution."
+      ]
+    },
+    "bank": [],
+    "expected": "Unverified wording",
+    "flags": [
+      "Unverified wording",
+      "Percentage unit mismatch"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Paraphrase",
+    "input": {
+      "stem": "Two solutions containing 10% and 40% sugar by mass are blended to make 90 kg at 20% sugar. How many kg of the stronger solution are needed?",
+      "rule": 9,
+      "args": [
+        10,
+        40,
+        90,
+        20
+      ],
+      "options": [
+        "60",
+        "18",
+        "45",
+        "30"
+      ],
+      "key": 3,
+      "steps": [
+        "Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution.",
+        "90 × (20 − 10)/(40 − 10) = 30 kg",
+        "Pitfall — Reversing the weights gives the quantity of the weaker solution."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "Consider the following case. Two solutions containing 10% and 40% sugar by mass are blended to make 90 kg at 20% sugar. How many kg of the stronger solution are needed?",
+        "rule": 9,
+        "args": [
+          10,
+          40,
+          90,
+          20
+        ],
+        "options": [
+          "60",
+          "18",
+          "45",
+          "30"
+        ],
+        "key": 3,
+        "steps": [
+          "Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution.",
+          "90 × (20 − 10)/(40 − 10) = 30 kg",
+          "Pitfall — Reversing the weights gives the quantity of the weaker solution."
+        ]
+      }
+    ],
+    "expected": "Duplicate",
+    "flags": [
+      "Duplicate"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Clean controls",
+    "input": {
+      "stem": "A tank contains 80 litres of pure juice. Each time, 20 litres of the well-mixed contents are removed and replaced by water. After two such cycles, how many litres of the original juice remain? Assume additive volumes.",
+      "rule": 10,
+      "args": [
+        80,
+        20
+      ],
+      "options": [
+        "45",
+        "60",
+        "40",
+        "35"
+      ],
+      "key": 0,
+      "steps": [
+        "Each cycle retains the same fraction of the juice then present. Apply the retention factor twice.",
+        "80 × (1 − 20/80)² = 45 L",
+        "Pitfall — Treating the second withdrawal as pure juice."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "A tank contains 100 litres of pure juice. Each time, 10 litres of the well-mixed contents are removed and replaced by water. After two such cycles, how many litres of the original juice remain? Assume additive volumes.",
+        "rule": 10,
+        "args": [
+          100,
+          10
+        ]
+      }
+    ],
+    "expected": null,
+    "flags": [],
+    "correct": true
+  },
+  {
+    "kind": "Wrong key",
+    "input": {
+      "stem": "A tank contains 80 litres of pure juice. Each time, 20 litres of the well-mixed contents are removed and replaced by water. After two such cycles, how many litres of the original juice remain? Assume additive volumes.",
+      "rule": 10,
+      "args": [
+        80,
+        20
+      ],
+      "options": [
+        "45",
+        "60",
+        "40",
+        "35"
+      ],
+      "key": 1,
+      "steps": [
+        "Each cycle retains the same fraction of the juice then present. Apply the retention factor twice.",
+        "80 × (1 − 20/80)² = 45 L",
+        "Pitfall — Treating the second withdrawal as pure juice."
+      ]
+    },
+    "bank": [],
+    "expected": "Wrong key",
+    "flags": [
+      "Wrong key"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Equivalent options",
+    "input": {
+      "stem": "A tank contains 80 litres of pure juice. Each time, 20 litres of the well-mixed contents are removed and replaced by water. After two such cycles, how many litres of the original juice remain? Assume additive volumes.",
+      "rule": 10,
+      "args": [
+        80,
+        20
+      ],
+      "options": [
+        "45",
+        "90/2",
+        "40",
+        "35"
+      ],
+      "key": 0,
+      "steps": [
+        "Each cycle retains the same fraction of the juice then present. Apply the retention factor twice.",
+        "80 × (1 − 20/80)² = 45 L",
+        "Pitfall — Treating the second withdrawal as pure juice."
+      ]
+    },
+    "bank": [],
+    "expected": "Equivalent options",
+    "flags": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Faulty reasoning",
+    "input": {
+      "stem": "A tank contains 80 litres of pure juice. Each time, 20 litres of the well-mixed contents are removed and replaced by water. After two such cycles, how many litres of the original juice remain? Assume additive volumes.",
+      "rule": 10,
+      "args": [
+        80,
+        20
+      ],
+      "options": [
+        "45",
+        "60",
+        "40",
+        "35"
+      ],
+      "key": 0,
+      "steps": [
+        "Each cycle retains the same fraction of the juice then present. Apply the retention factor twice.",
+        "81 × (1 − 20/80)² = 45 L",
+        "Pitfall — Treating the second withdrawal as pure juice."
+      ]
+    },
+    "bank": [],
+    "expected": "Explanation mismatch",
+    "flags": [
+      "Explanation mismatch"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Clean controls",
+    "input": {
+      "stem": "A tank holds 60 litres of a uniform syrup solution. A 15-litre sample is removed and replaced with water. The mixed solution is now 36% syrup by volume. What was the original syrup percentage? Assume additive volumes.",
+      "rule": 11,
+      "args": [
+        60,
+        15,
+        36
+      ],
+      "options": [
+        "61",
+        "36",
+        "48",
+        "27"
+      ],
+      "key": 2,
+      "steps": [
+        "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+        "36 × 60/(60 − 15) = 48 %",
+        "Pitfall — Multiplying by the retention factor a second time."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "A tank holds 80 litres of a uniform syrup solution. A 24-litre sample is removed and replaced with water. The mixed solution is now 35% syrup by volume. What was the original syrup percentage? Assume additive volumes.",
+        "rule": 11,
+        "args": [
+          80,
+          24,
+          35
+        ]
+      }
+    ],
+    "expected": null,
+    "flags": [],
+    "correct": true
+  },
+  {
+    "kind": "Changed fact",
+    "input": {
+      "stem": "A tank holds 61 litres of a uniform syrup solution. A 15-litre sample is removed and replaced with water. The mixed solution is now 36% syrup by volume. What was the original syrup percentage? Assume additive volumes.",
+      "rule": 11,
+      "args": [
+        60,
+        15,
+        36
+      ],
+      "options": [
+        "61",
+        "36",
+        "48",
+        "27"
+      ],
+      "key": 2,
+      "steps": [
+        "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+        "36 × 60/(60 − 15) = 48 %",
+        "Pitfall — Multiplying by the retention factor a second time."
+      ]
+    },
+    "bank": [],
+    "expected": "Constraint drift",
+    "flags": [
+      "Constraint drift"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Omitted fact",
+    "input": {
+      "stem": "A tank holds  litres of a uniform syrup solution. A 15-litre sample is removed and replaced with water. The mixed solution is now 36% syrup by volume. What was the original syrup percentage? Assume additive volumes.",
+      "rule": 11,
+      "args": [
+        60,
+        15,
+        36
+      ],
+      "options": [
+        "61",
+        "36",
+        "48",
+        "27"
+      ],
+      "key": 2,
+      "steps": [
+        "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+        "36 × 60/(60 − 15) = 48 %",
+        "Pitfall — Multiplying by the retention factor a second time."
+      ]
+    },
+    "bank": [],
+    "expected": "Unverified wording",
+    "flags": [
+      "Unverified wording"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Paraphrase",
+    "input": {
+      "stem": "A tank holds 60 litres of a uniform syrup solution. A 15-litre sample is removed and replaced with water. The mixed solution is now 36% syrup by volume. What was the original syrup percentage? Assume additive volumes.",
+      "rule": 11,
+      "args": [
+        60,
+        15,
+        36
+      ],
+      "options": [
+        "61",
+        "36",
+        "48",
+        "27"
+      ],
+      "key": 2,
+      "steps": [
+        "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+        "36 × 60/(60 − 15) = 48 %",
+        "Pitfall — Multiplying by the retention factor a second time."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "Consider the following case. A tank holds 60 litres of a uniform syrup solution. A 15-litre sample is removed and replaced with water. The mixed solution is now 36% syrup by volume. What was the original syrup percentage? Assume additive volumes.",
+        "rule": 11,
+        "args": [
+          60,
+          15,
+          36
+        ],
+        "options": [
+          "61",
+          "36",
+          "48",
+          "27"
+        ],
+        "key": 2,
+        "steps": [
+          "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+          "36 × 60/(60 − 15) = 48 %",
+          "Pitfall — Multiplying by the retention factor a second time."
+        ]
+      }
+    ],
+    "expected": "Duplicate",
+    "flags": [
+      "Duplicate"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Clean controls",
+    "input": {
+      "stem": "An item marked at Rs 1250 sells after a 16% discount. What is the selling price in rupees?",
+      "rule": 12,
+      "args": [
+        1250,
+        16
+      ],
+      "options": [
+        "1450",
+        "1050",
+        "1250",
+        "200"
+      ],
+      "key": 1,
+      "steps": [
+        "A discount subtracts a fraction of the marked price. Multiply by the retained percentage.",
+        "1250 × 84/100 = 1050 Rs",
+        "Pitfall — Giving the discount amount instead of the amount paid."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "An item marked at Rs 2400 sells after a 18% discount. What is the selling price in rupees?",
+        "rule": 12,
+        "args": [
+          2400,
+          18
+        ]
+      }
+    ],
+    "expected": null,
+    "flags": [],
+    "correct": true
+  },
+  {
+    "kind": "Wrong key",
+    "input": {
+      "stem": "An item marked at Rs 1250 sells after a 16% discount. What is the selling price in rupees?",
+      "rule": 12,
+      "args": [
+        1250,
+        16
+      ],
+      "options": [
+        "1450",
+        "1050",
+        "1250",
+        "200"
+      ],
+      "key": 2,
+      "steps": [
+        "A discount subtracts a fraction of the marked price. Multiply by the retained percentage.",
+        "1250 × 84/100 = 1050 Rs",
+        "Pitfall — Giving the discount amount instead of the amount paid."
+      ]
+    },
+    "bank": [],
+    "expected": "Wrong key",
+    "flags": [
+      "Wrong key"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Equivalent options",
+    "input": {
+      "stem": "An item marked at Rs 1250 sells after a 16% discount. What is the selling price in rupees?",
+      "rule": 12,
+      "args": [
+        1250,
+        16
+      ],
+      "options": [
+        "1450",
+        "1050",
+        "2100/2",
+        "200"
+      ],
+      "key": 1,
+      "steps": [
+        "A discount subtracts a fraction of the marked price. Multiply by the retained percentage.",
+        "1250 × 84/100 = 1050 Rs",
+        "Pitfall — Giving the discount amount instead of the amount paid."
+      ]
+    },
+    "bank": [],
+    "expected": "Equivalent options",
+    "flags": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Faulty reasoning",
+    "input": {
+      "stem": "An item marked at Rs 1250 sells after a 16% discount. What is the selling price in rupees?",
+      "rule": 12,
+      "args": [
+        1250,
+        16
+      ],
+      "options": [
+        "1450",
+        "1050",
+        "1250",
+        "200"
+      ],
+      "key": 1,
+      "steps": [
+        "A discount subtracts a fraction of the marked price. Multiply by the retained percentage.",
+        "1251 × 84/100 = 1050 Rs",
+        "Pitfall — Giving the discount amount instead of the amount paid."
+      ]
+    },
+    "bank": [],
+    "expected": "Explanation mismatch",
+    "flags": [
+      "Explanation mismatch"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Clean controls",
+    "input": {
+      "stem": "An item sells for Rs 1260 at a profit of 20% on cost. What was its cost in rupees?",
+      "rule": 13,
+      "args": [
+        1260,
+        20
+      ],
+      "options": [
+        "1008",
+        "1512",
+        "1050",
+        "1260"
+      ],
+      "key": 2,
+      "steps": [
+        "Express the sale as a multiple of cost. Invert the profit multiplier.",
+        "1260 × 100/120 = 1050 Rs",
+        "Pitfall — Subtracting the profit percentage from the selling price uses the wrong base."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "An item sells for Rs 1625 at a profit of 25% on cost. What was its cost in rupees?",
+        "rule": 13,
+        "args": [
+          1625,
+          25
+        ]
+      }
+    ],
+    "expected": null,
+    "flags": [],
+    "correct": true
+  },
+  {
+    "kind": "Changed fact",
+    "input": {
+      "stem": "An item sells for Rs 1261 at a profit of 20% on cost. What was its cost in rupees?",
+      "rule": 13,
+      "args": [
+        1260,
+        20
+      ],
+      "options": [
+        "1008",
+        "1512",
+        "1050",
+        "1260"
+      ],
+      "key": 2,
+      "steps": [
+        "Express the sale as a multiple of cost. Invert the profit multiplier.",
+        "1260 × 100/120 = 1050 Rs",
+        "Pitfall — Subtracting the profit percentage from the selling price uses the wrong base."
+      ]
+    },
+    "bank": [],
+    "expected": "Constraint drift",
+    "flags": [
+      "Constraint drift"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Omitted fact",
+    "input": {
+      "stem": "An item sells for Rs  at a profit of 20% on cost. What was its cost in rupees?",
+      "rule": 13,
+      "args": [
+        1260,
+        20
+      ],
+      "options": [
+        "1008",
+        "1512",
+        "1050",
+        "1260"
+      ],
+      "key": 2,
+      "steps": [
+        "Express the sale as a multiple of cost. Invert the profit multiplier.",
+        "1260 × 100/120 = 1050 Rs",
+        "Pitfall — Subtracting the profit percentage from the selling price uses the wrong base."
+      ]
+    },
+    "bank": [],
+    "expected": "Unverified wording",
+    "flags": [
+      "Unverified wording"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Paraphrase",
+    "input": {
+      "stem": "An item sells for Rs 1260 at a profit of 20% on cost. What was its cost in rupees?",
+      "rule": 13,
+      "args": [
+        1260,
+        20
+      ],
+      "options": [
+        "1008",
+        "1512",
+        "1050",
+        "1260"
+      ],
+      "key": 2,
+      "steps": [
+        "Express the sale as a multiple of cost. Invert the profit multiplier.",
+        "1260 × 100/120 = 1050 Rs",
+        "Pitfall — Subtracting the profit percentage from the selling price uses the wrong base."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "Consider the following case. An item sells for Rs 1260 at a profit of 20% on cost. What was its cost in rupees?",
+        "rule": 13,
+        "args": [
+          1260,
+          20
+        ],
+        "options": [
+          "1008",
+          "1512",
+          "1050",
+          "1260"
+        ],
+        "key": 2,
+        "steps": [
+          "Express the sale as a multiple of cost. Invert the profit multiplier.",
+          "1260 × 100/120 = 1050 Rs",
+          "Pitfall — Subtracting the profit percentage from the selling price uses the wrong base."
+        ]
+      }
+    ],
+    "expected": "Duplicate",
+    "flags": [
+      "Duplicate"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Clean controls",
+    "input": {
+      "stem": "An item marked at Rs 2500 receives successive discounts of 20% and 12% on the reduced price. How much is paid in rupees?",
+      "rule": 14,
+      "args": [
+        2500,
+        20,
+        12
+      ],
+      "options": [
+        "1760",
+        "1700",
+        "2200",
+        "2000"
+      ],
+      "key": 0,
+      "steps": [
+        "Apply both retained fractions in order because the second discount uses a smaller base.",
+        "2500 × 80/100 × 88/100 = 1760 Rs",
+        "Pitfall — Adding both discount percentages overstates the saving."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "An item marked at Rs 3200 receives successive discounts of 15% and 10% on the reduced price. How much is paid in rupees?",
+        "rule": 14,
+        "args": [
+          3200,
+          15,
+          10
+        ]
+      }
+    ],
+    "expected": null,
+    "flags": [],
+    "correct": true
+  },
+  {
+    "kind": "Wrong key",
+    "input": {
+      "stem": "An item marked at Rs 2500 receives successive discounts of 20% and 12% on the reduced price. How much is paid in rupees?",
+      "rule": 14,
+      "args": [
+        2500,
+        20,
+        12
+      ],
+      "options": [
+        "1760",
+        "1700",
+        "2200",
+        "2000"
+      ],
+      "key": 1,
+      "steps": [
+        "Apply both retained fractions in order because the second discount uses a smaller base.",
+        "2500 × 80/100 × 88/100 = 1760 Rs",
+        "Pitfall — Adding both discount percentages overstates the saving."
+      ]
+    },
+    "bank": [],
+    "expected": "Wrong key",
+    "flags": [
+      "Wrong key"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Equivalent options",
+    "input": {
+      "stem": "An item marked at Rs 2500 receives successive discounts of 20% and 12% on the reduced price. How much is paid in rupees?",
+      "rule": 14,
+      "args": [
+        2500,
+        20,
+        12
+      ],
+      "options": [
+        "1760",
+        "3520/2",
+        "2200",
+        "2000"
+      ],
+      "key": 0,
+      "steps": [
+        "Apply both retained fractions in order because the second discount uses a smaller base.",
+        "2500 × 80/100 × 88/100 = 1760 Rs",
+        "Pitfall — Adding both discount percentages overstates the saving."
+      ]
+    },
+    "bank": [],
+    "expected": "Equivalent options",
+    "flags": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Faulty reasoning",
+    "input": {
+      "stem": "An item marked at Rs 2500 receives successive discounts of 20% and 12% on the reduced price. How much is paid in rupees?",
+      "rule": 14,
+      "args": [
+        2500,
+        20,
+        12
+      ],
+      "options": [
+        "1760",
+        "1700",
+        "2200",
+        "2000"
+      ],
+      "key": 0,
+      "steps": [
+        "Apply both retained fractions in order because the second discount uses a smaller base.",
+        "2501 × 80/100 × 88/100 = 1760 Rs",
+        "Pitfall — Adding both discount percentages overstates the saving."
+      ]
+    },
+    "bank": [],
+    "expected": "Explanation mismatch",
+    "flags": [
+      "Explanation mismatch"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Clean controls",
+    "input": {
+      "stem": "The unit price rises by 25% while units sold fall by 12%. By what percentage does revenue rise over its original value?",
+      "rule": 15,
+      "args": [
+        25,
+        12
+      ],
+      "options": [
+        "3",
+        "37",
+        "10",
+        "13"
+      ],
+      "key": 2,
+      "steps": [
+        "Revenue equals price times volume. Multiply their growth factors and subtract one to recover the relative change.",
+        "(125 × 88/100) − 100 = 10 %",
+        "Pitfall — Simply subtracting rates ignores their interaction."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "The unit price rises by 40% while units sold fall by 20%. By what percentage does revenue rise over its original value?",
+        "rule": 15,
+        "args": [
+          40,
+          20
+        ]
+      }
+    ],
+    "expected": null,
+    "flags": [],
+    "correct": true
+  },
+  {
+    "kind": "Changed fact",
+    "input": {
+      "stem": "The unit price rises by 26% while units sold fall by 12%. By what percentage does revenue rise over its original value?",
+      "rule": 15,
+      "args": [
+        25,
+        12
+      ],
+      "options": [
+        "3",
+        "37",
+        "10",
+        "13"
+      ],
+      "key": 2,
+      "steps": [
+        "Revenue equals price times volume. Multiply their growth factors and subtract one to recover the relative change.",
+        "(125 × 88/100) − 100 = 10 %",
+        "Pitfall — Simply subtracting rates ignores their interaction."
+      ]
+    },
+    "bank": [],
+    "expected": "Constraint drift",
+    "flags": [
+      "Constraint drift"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Omitted fact",
+    "input": {
+      "stem": "The unit price rises by % while units sold fall by 12%. By what percentage does revenue rise over its original value?",
+      "rule": 15,
+      "args": [
+        25,
+        12
+      ],
+      "options": [
+        "3",
+        "37",
+        "10",
+        "13"
+      ],
+      "key": 2,
+      "steps": [
+        "Revenue equals price times volume. Multiply their growth factors and subtract one to recover the relative change.",
+        "(125 × 88/100) − 100 = 10 %",
+        "Pitfall — Simply subtracting rates ignores their interaction."
+      ]
+    },
+    "bank": [],
+    "expected": "Unverified wording",
+    "flags": [
+      "Unverified wording",
+      "Percentage unit mismatch"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Paraphrase",
+    "input": {
+      "stem": "The unit price rises by 25% while units sold fall by 12%. By what percentage does revenue rise over its original value?",
+      "rule": 15,
+      "args": [
+        25,
+        12
+      ],
+      "options": [
+        "3",
+        "37",
+        "10",
+        "13"
+      ],
+      "key": 2,
+      "steps": [
+        "Revenue equals price times volume. Multiply their growth factors and subtract one to recover the relative change.",
+        "(125 × 88/100) − 100 = 10 %",
+        "Pitfall — Simply subtracting rates ignores their interaction."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "Consider the following case. The unit price rises by 25% while units sold fall by 12%. By what percentage does revenue rise over its original value?",
+        "rule": 15,
+        "args": [
+          25,
+          12
+        ],
+        "options": [
+          "3",
+          "37",
+          "10",
+          "13"
+        ],
+        "key": 2,
+        "steps": [
+          "Revenue equals price times volume. Multiply their growth factors and subtract one to recover the relative change.",
+          "(125 × 88/100) − 100 = 10 %",
+          "Pitfall — Simply subtracting rates ignores their interaction."
+        ]
+      }
+    ],
+    "expected": "Duplicate",
+    "flags": [
+      "Duplicate"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Clean controls",
+    "input": {
+      "stem": "Two items sell for the same amount, Rs 1200 each. The first earns 20% profit on cost and the second incurs 20% loss on cost. What is the combined loss in rupees?",
+      "rule": 16,
+      "args": [
+        1200,
+        20,
+        20
+      ],
+      "options": [
+        "240",
+        "0",
+        "75",
+        "100"
+      ],
+      "key": 3,
+      "steps": [
+        "Recover both costs independently by inverting their sale multipliers. Compare their sum with total sales.",
+        "1200 × 100/120 + 1200 × 100/80 − 2400 = 100 Rs",
+        "Pitfall — Averaging profit and loss rates assumes equal costs."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "Two items sell for the same amount, Rs 1500 each. The first earns 25% profit on cost and the second incurs 25% loss on cost. What is the combined loss in rupees?",
+        "rule": 16,
+        "args": [
+          1500,
+          25,
+          25
+        ]
+      }
+    ],
+    "expected": null,
+    "flags": [],
+    "correct": true
+  },
+  {
+    "kind": "Wrong key",
+    "input": {
+      "stem": "Two items sell for the same amount, Rs 1200 each. The first earns 20% profit on cost and the second incurs 20% loss on cost. What is the combined loss in rupees?",
+      "rule": 16,
+      "args": [
+        1200,
+        20,
+        20
+      ],
+      "options": [
+        "240",
+        "0",
+        "75",
+        "100"
+      ],
+      "key": 0,
+      "steps": [
+        "Recover both costs independently by inverting their sale multipliers. Compare their sum with total sales.",
+        "1200 × 100/120 + 1200 × 100/80 − 2400 = 100 Rs",
+        "Pitfall — Averaging profit and loss rates assumes equal costs."
+      ]
+    },
+    "bank": [],
+    "expected": "Wrong key",
+    "flags": [
+      "Wrong key"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Equivalent options",
+    "input": {
+      "stem": "Two items sell for the same amount, Rs 1200 each. The first earns 20% profit on cost and the second incurs 20% loss on cost. What is the combined loss in rupees?",
+      "rule": 16,
+      "args": [
+        1200,
+        20,
+        20
+      ],
+      "options": [
+        "200/2",
+        "0",
+        "75",
+        "100"
+      ],
+      "key": 3,
+      "steps": [
+        "Recover both costs independently by inverting their sale multipliers. Compare their sum with total sales.",
+        "1200 × 100/120 + 1200 × 100/80 − 2400 = 100 Rs",
+        "Pitfall — Averaging profit and loss rates assumes equal costs."
+      ]
+    },
+    "bank": [],
+    "expected": "Equivalent options",
+    "flags": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Faulty reasoning",
+    "input": {
+      "stem": "Two items sell for the same amount, Rs 1200 each. The first earns 20% profit on cost and the second incurs 20% loss on cost. What is the combined loss in rupees?",
+      "rule": 16,
+      "args": [
+        1200,
+        20,
+        20
+      ],
+      "options": [
+        "240",
+        "0",
+        "75",
+        "100"
+      ],
+      "key": 3,
+      "steps": [
+        "Recover both costs independently by inverting their sale multipliers. Compare their sum with total sales.",
+        "1201 × 100/120 + 1200 × 100/80 − 2400 = 100 Rs",
+        "Pitfall — Averaging profit and loss rates assumes equal costs."
+      ]
+    },
+    "bank": [],
+    "expected": "Explanation mismatch",
+    "flags": [
+      "Explanation mismatch"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Clean controls",
+    "input": {
+      "stem": "A retailer pays Rs 720 for an item. After a discount of 20% on the marked price and a commission of 10% on the discounted price, the retailer must earn 25% on cost. What marked price in rupees achieves this?",
+      "rule": 17,
+      "args": [
+        720,
+        20,
+        10,
+        25
+      ],
+      "options": [
+        "1250",
+        "9000/7",
+        "1125",
+        "900"
+      ],
+      "key": 0,
+      "steps": [
+        "Work backwards from the target net receipt through both commission and discount factors.",
+        "720 × 125 × 100/(80 × 90) = 1250 Rs",
+        "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "A retailer pays Rs 1140 for an item. After a discount of 20% on the marked price and a commission of 5% on the discounted price, the retailer must earn 20% on cost. What marked price in rupees achieves this?",
+        "rule": 17,
+        "args": [
+          1140,
+          20,
+          5,
+          20
+        ]
+      }
+    ],
+    "expected": null,
+    "flags": [],
+    "correct": true
+  },
+  {
+    "kind": "Changed fact",
+    "input": {
+      "stem": "A retailer pays Rs 721 for an item. After a discount of 20% on the marked price and a commission of 10% on the discounted price, the retailer must earn 25% on cost. What marked price in rupees achieves this?",
+      "rule": 17,
+      "args": [
+        720,
+        20,
+        10,
+        25
+      ],
+      "options": [
+        "1250",
+        "9000/7",
+        "1125",
+        "900"
+      ],
+      "key": 0,
+      "steps": [
+        "Work backwards from the target net receipt through both commission and discount factors.",
+        "720 × 125 × 100/(80 × 90) = 1250 Rs",
+        "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+      ]
+    },
+    "bank": [],
+    "expected": "Constraint drift",
+    "flags": [
+      "Constraint drift"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Omitted fact",
+    "input": {
+      "stem": "A retailer pays Rs  for an item. After a discount of 20% on the marked price and a commission of 10% on the discounted price, the retailer must earn 25% on cost. What marked price in rupees achieves this?",
+      "rule": 17,
+      "args": [
+        720,
+        20,
+        10,
+        25
+      ],
+      "options": [
+        "1250",
+        "9000/7",
+        "1125",
+        "900"
+      ],
+      "key": 0,
+      "steps": [
+        "Work backwards from the target net receipt through both commission and discount factors.",
+        "720 × 125 × 100/(80 × 90) = 1250 Rs",
+        "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+      ]
+    },
+    "bank": [],
+    "expected": "Unverified wording",
+    "flags": [
+      "Unverified wording"
+    ],
+    "correct": true
+  },
+  {
+    "kind": "Paraphrase",
+    "input": {
+      "stem": "A retailer pays Rs 720 for an item. After a discount of 20% on the marked price and a commission of 10% on the discounted price, the retailer must earn 25% on cost. What marked price in rupees achieves this?",
+      "rule": 17,
+      "args": [
+        720,
+        20,
+        10,
+        25
+      ],
+      "options": [
+        "1250",
+        "9000/7",
+        "1125",
+        "900"
+      ],
+      "key": 0,
+      "steps": [
+        "Work backwards from the target net receipt through both commission and discount factors.",
+        "720 × 125 × 100/(80 × 90) = 1250 Rs",
+        "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+      ]
+    },
+    "bank": [
+      {
+        "stem": "Consider the following case. A retailer pays Rs 720 for an item. After a discount of 20% on the marked price and a commission of 10% on the discounted price, the retailer must earn 25% on cost. What marked price in rupees achieves this?",
+        "rule": 17,
+        "args": [
+          720,
+          20,
+          10,
+          25
+        ],
+        "options": [
+          "1250",
+          "9000/7",
+          "1125",
+          "900"
+        ],
+        "key": 0,
+        "steps": [
+          "Work backwards from the target net receipt through both commission and discount factors.",
+          "720 × 125 × 100/(80 × 90) = 1250 Rs",
+          "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+        ]
+      }
+    ],
+    "expected": "Duplicate",
+    "flags": [
+      "Duplicate"
+    ],
+    "correct": true
+  }
+]

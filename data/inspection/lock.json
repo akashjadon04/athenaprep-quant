@@ -1,0 +1,11 @@
+{
+  "epoch": 1797684060.9622478,
+  "sha256": {
+    "atlas/briefs.json": "64a8ce4b66171031063898f4b86becb14c4f696f54b9ce8306ee5f2b4cf50fbb",
+    "atlas/levels.json": "867c732cd58362dbcd56afb858d02f652fde9a978c8382631ba28e66550d0497",
+    "atlas/answers.json": "823b1981617440c1bb410954fd6edcf226f830c780f0196b103980097026fbba",
+    "inspection/protocol.json": "79f7077d8413d7879ed2d7d8d117dd6aba9772335213c3c05d60925488f589d0",
+    "inspection/answers.json": "4ce4311ad1cd3477726ad444f75cd35bb4624a44b22fa3880bd53a72e37c1684",
+    "inspection/criteria.md": "c978dd7ec358039f3d499425f30f67dd3be78b28ea0f5a2a0d624fddf5016e81"
+  }
+}

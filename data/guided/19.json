@@ -1,0 +1,35 @@
+{
+  "stem": "What is the least positive integer that leaves a remainder of 2 when divided by 5, a remainder of 3 when divided by 7, and a remainder of 4 when divided by 9?",
+  "options": [
+    1687,
+    157,
+    1258,
+    157
+  ],
+  "key": 1,
+  "answer": 157,
+  "flags": [
+    "Equivalent options"
+  ],
+  "level": "Hard",
+  "reason": "Use Chinese Remainder Theorem with case splitting for LCM(5,7,9).",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Least positive integer that leaves remainders 2, 3 and 4 when divided by 5, 7 and 9 respectively.\nVerified integer key for distractor design only: 157",
+      "prompt_hash": "f9b3ac5b09deb4db8ff3d87649491ebc41f8494eb76b91cca6c48624271382ee",
+      "response": "{\n  \"first_error\": 157,\n  \"question\": \"What is the least positive integer that leaves a remainder of 2 when divided by 5, a remainder of 3 when divided by 7, and a remainder of 4 when divided by 9?\",\n  \"second_error\": 1258,\n  \"third_error\": 1687\n}",
+      "seconds": 3.174,
+      "tokens": 216
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: What is the least positive integer that leaves a remainder of 2 when divided by 5, a remainder of 3 when divided by 7, and a remainder of 4 when divided by 9?",
+      "prompt_hash": "01495a4de2e9f98d2a57aa2939c2e3c88610cb08c7d5d2b884f6294cf57bfc0e",
+      "response": "{\n  \"route\": \"Interacting\",\n  \"shortest_method\": \"Use Chinese Remainder Theorem with case splitting for LCM(5,7,9).\"}",
+      "seconds": 1.621,
+      "tokens": 180
+    }
+  },
+  "steps": [
+    "Doubling and adding 1 gives a multiple of 5, 7 and 9. The least positive common multiple is 315. Halve 314 for 157."
+  ]
+}

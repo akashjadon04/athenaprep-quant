@@ -1,0 +1,398 @@
+[
+  {
+    "id": 0,
+    "stem": "At Topaz Stores a bicycle costs the retailer Rs 3800. A buyer gets 20% off the marked price. The retailer pays a commission of 5% of what the buyer pays. After commission the required profit is 20% of cost. How many rupees must be taken off the marked price as the buyer's discount to achieve this profit?",
+    "unit": "Rs",
+    "options": [
+      "4800",
+      "1200",
+      "760",
+      "6000"
+    ]
+  },
+  {
+    "id": 1,
+    "stem": "At Alpine Stores a speaker is marked at Rs 8000. The shop first discounts the marked price by 10% and then takes 5% off the reduced price. What is the final price in rupees?",
+    "unit": "Rs",
+    "options": [
+      "7200",
+      "7600",
+      "6840",
+      "6800"
+    ]
+  },
+  {
+    "id": 2,
+    "stem": "At Olive Blends a batch contains only flour and spices in the mass ratio 7 to 4, respectively. Its total mass is 220 kg. How many kg of flour are in the batch?",
+    "unit": "kg",
+    "options": [
+      "20",
+      "60",
+      "140",
+      "80"
+    ]
+  },
+  {
+    "id": 3,
+    "stem": "At Olive Stores two different watches sell for Rs 3360 each. The first sale earns 12% profit on its cost and the second incurs 20% loss on its cost. By how many rupees does the cost of the second item exceed that of the first?",
+    "unit": "Rs",
+    "options": [
+      "480",
+      "1075.2",
+      "1200",
+      "840"
+    ]
+  },
+  {
+    "id": 4,
+    "stem": "At Asha Foods, two batches of nectar contain 14% and 44% sugar by mass. Only these batches are mixed to obtain 175 kg of a blend with 26% sugar by mass. How many kg are taken from the stronger batch?",
+    "unit": "kg",
+    "options": [
+      "87.5",
+      "70",
+      "45.5",
+      "105"
+    ]
+  },
+  {
+    "id": 5,
+    "stem": "At River Foods a tank holds 192 litres of pure apple juice. In each of two cycles, 24 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. Assume additive volumes. How many litres of the original juice remain after both cycles?",
+    "unit": "L",
+    "options": [
+      "144",
+      "168",
+      "147",
+      "45"
+    ]
+  },
+  {
+    "id": 6,
+    "stem": "A taxi leaves Ranchi at 90 km/h and returns along the same route at 54 km/h. There are no stops and each speed is constant. What is the average speed for the round trip in km/h?",
+    "unit": "km/h",
+    "options": [
+      "67.5",
+      "72",
+      "68",
+      "66"
+    ]
+  },
+  {
+    "id": 7,
+    "stem": "At Tulip Foods, a 40 kg batch of jam contains 16% sugar by mass. A further 20 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?",
+    "unit": "kg",
+    "options": [
+      "9.6",
+      "6.4",
+      "60",
+      "26.4"
+    ]
+  },
+  {
+    "id": 8,
+    "stem": "At Aspen Stores a jacket sells for Rs 3596 at a profit of 24% on its cost price. How many rupees of profit did the store make?",
+    "unit": "Rs",
+    "options": [
+      "696",
+      "863.04",
+      "3596",
+      "2900"
+    ]
+  },
+  {
+    "id": 9,
+    "stem": "At Cedar Stores a speaker is marked at Rs 1600. The shop first discounts the marked price by 5% and then takes 15% off the reduced price. How many rupees more would the buyer save with a single discount equal to the sum of the two rates on the marked price?",
+    "unit": "Rs",
+    "options": [
+      "12",
+      "6",
+      "24",
+      "9.6"
+    ]
+  },
+  {
+    "id": 10,
+    "stem": "A minibus from Palm Logistics covers 96 km at a constant 72 km/h and then waits for 15 minutes. How many minutes pass between departure and the end of the wait?",
+    "unit": "min",
+    "options": [
+      "95",
+      "111",
+      "65",
+      "80"
+    ]
+  },
+  {
+    "id": 11,
+    "stem": "At Coral Blends a batch contains only flour and spices in the mass ratio 7 to 3, respectively. Its total mass is 50 kg. By how many kg does the mass of flour exceed the mass of spices?",
+    "unit": "kg",
+    "options": [
+      "20",
+      "35",
+      "5",
+      "15"
+    ]
+  },
+  {
+    "id": 12,
+    "stem": "A van leaves Bhopal at 44 km/h. Exactly 48 minutes later, a car leaves the same point in the same direction at 76 km/h. Both maintain their speeds on the same road. How far from the starting point, in km, does the car catch up?",
+    "unit": "km",
+    "options": [
+      "35.2",
+      "144.4",
+      "83.6",
+      "48.4"
+    ]
+  },
+  {
+    "id": 13,
+    "stem": "At Aspen Foods, a 60 kg batch of fruit concentrate contains 20% sugar by mass. A further 10 kg of pure sugar is mixed in without loss. How many kg of the final batch are ingredients other than sugar?",
+    "unit": "kg",
+    "options": [
+      "38",
+      "48",
+      "70",
+      "22"
+    ]
+  },
+  {
+    "id": 14,
+    "stem": "At Topaz Labs a tank contains 95 litres of a uniform mixture of juice and water. A 19-litre sample is removed and replaced with an equal volume of pure water. The result contains 52% juice by volume. Assume additive volumes. What was the original percentage of juice by volume?",
+    "unit": "%",
+    "options": [
+      "72",
+      "65",
+      "41.6",
+      "52"
+    ]
+  },
+  {
+    "id": 15,
+    "stem": "A shuttle based in Indore travels two legs of equal distance at 72 and 48 km/h respectively. Including a single 27-minute halt, the overall average speed is 54 km/h. How many more minutes does the slower leg take than the faster leg, excluding the halt?",
+    "unit": "min",
+    "options": [
+      "243",
+      "108",
+      "162",
+      "81"
+    ]
+  },
+  {
+    "id": 16,
+    "stem": "A train must reach Ranchi at a fixed time. For the same departure time and route, travelling at 54 km/h makes it 29 minutes late, while travelling at 66 km/h makes it 23 minutes early. There are no stops. How many minutes are available between departure and the scheduled arrival?",
+    "unit": "min",
+    "options": [
+      "234",
+      "315",
+      "286",
+      "257"
+    ]
+  },
+  {
+    "id": 17,
+    "stem": "At Orchid Stores a watch costs the retailer Rs 3825. A buyer gets 10% off the marked price. The retailer pays a commission of 15% of what the buyer pays. After commission the required profit is 25% of cost. What marked price in rupees achieves this profit?",
+    "unit": "Rs",
+    "options": [
+      "6375",
+      "4781.25",
+      "6250",
+      "5312.5"
+    ]
+  },
+  {
+    "id": 18,
+    "stem": "Two trains leave opposite ends of a 132 km route near Kanpur at the same time. They travel towards each other at constant speeds of 40 and 92 km/h. How many minutes after departure do they meet?",
+    "unit": "min",
+    "options": [
+      "30",
+      "198",
+      "120",
+      "60"
+    ]
+  },
+  {
+    "id": 19,
+    "stem": "A taxi based in Lucknow travels two legs of equal distance at 75 and 50 km/h respectively. Including a single 27-minute halt, the overall average speed is 56 km/h. Find the total distance in km.",
+    "unit": "km",
+    "options": [
+      "25.2",
+      "378",
+      "379",
+      "189"
+    ]
+  },
+  {
+    "id": 20,
+    "stem": "At Coral Stores the unit price of a notebook rises by 38% while the number of units sold falls by 17%. By what percentage does revenue from this product rise over its original value?",
+    "unit": "%",
+    "options": [
+      "14.54",
+      "21",
+      "6.46",
+      "55"
+    ]
+  },
+  {
+    "id": 21,
+    "stem": "At Mango Stores the unit price of a scarf rises by 48% while the number of units sold falls by 11%. By how many percentage points does the actual revenue growth fall short of the simple difference between the price rise and the volume fall?",
+    "unit": "percentage points",
+    "options": [
+      "37",
+      "5.28",
+      "31.72",
+      "11"
+    ]
+  },
+  {
+    "id": 22,
+    "stem": "Two trains leave opposite ends of a 340 km route near Nagpur at the same time. They travel towards each other at constant speeds of 52 and 84 km/h. How many kilometres has the slower one covered when they meet?",
+    "unit": "km",
+    "options": [
+      "130",
+      "170",
+      "340",
+      "210"
+    ]
+  },
+  {
+    "id": 23,
+    "stem": "At Regal Stores a stool sells for Rs 2436 at a profit of 16% on its cost price. What was the cost price in rupees?",
+    "unit": "Rs",
+    "options": [
+      "2046.24",
+      "2100",
+      "2825.76",
+      "2436"
+    ]
+  },
+  {
+    "id": 24,
+    "stem": "A van leaves Agra at 32 km/h. Exactly 20 minutes later, a car leaves the same point in the same direction at 52 km/h. Both maintain their speeds on the same road. How many minutes after the car starts does it catch up?",
+    "unit": "min",
+    "options": [
+      "33",
+      "32",
+      "31",
+      "52"
+    ]
+  },
+  {
+    "id": 25,
+    "stem": "At Meadow Stores two different suitcases sell for Rs 3375 each. The first sale earns 25% profit on its cost and the second incurs 25% loss on its cost. What is the combined loss in rupees?",
+    "unit": "Rs",
+    "options": [
+      "675",
+      "0",
+      "843.75",
+      "450"
+    ]
+  },
+  {
+    "id": 26,
+    "stem": "A delivery van must reach Bengaluru at a fixed time. For the same departure time and route, travelling at 36 km/h makes it 29 minutes late, while travelling at 90 km/h makes it 23 minutes early. There are no stops. Find the length of the route in km.",
+    "unit": "km",
+    "options": [
+      "6",
+      "34.5",
+      "52",
+      "17.4"
+    ]
+  },
+  {
+    "id": 27,
+    "stem": "At Palm Labs a tank contains 180 litres of a uniform mixture of concentrate and water. A 18-litre sample is removed and replaced with an equal volume of pure water. The result contains 63% concentrate by volume. Assume additive volumes. How many litres of concentrate were lost in the withdrawn sample?",
+    "unit": "L",
+    "options": [
+      "11.34",
+      "13.6",
+      "18",
+      "12.6"
+    ]
+  },
+  {
+    "id": 28,
+    "stem": "At Kesar Foods a tank holds 600 litres of pure grape juice. In each of two cycles, 60 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. Assume additive volumes. How many litres of the original juice leave the tank in the second withdrawal alone?",
+    "unit": "L",
+    "options": [
+      "54",
+      "6",
+      "55",
+      "60"
+    ]
+  },
+  {
+    "id": 29,
+    "stem": "A minibus from Palm Logistics covers 72 km at a constant 72 km/h and then waits for 32 minutes. How many minutes less would the trip take if the speed doubled and the wait stayed the same?",
+    "unit": "min",
+    "options": [
+      "46",
+      "60",
+      "62",
+      "30"
+    ]
+  },
+  {
+    "id": 30,
+    "stem": "At Meadow Foods, two batches of nectar contain 20% and 55% sugar by mass. Only these batches are mixed to obtain 205 kg of a blend with 48% sugar by mass. How many kg of sugar does the weaker batch contribute to the blend?",
+    "unit": "kg",
+    "options": [
+      "32.8",
+      "90.2",
+      "98.4",
+      "8.2"
+    ]
+  },
+  {
+    "id": 31,
+    "stem": "At Meadow Labs a 126 kg batch of salt solution is 24% salt by mass. Pure water is added until the concentration falls to 15% salt by mass. Nothing is removed. What percentage of the final mass is the newly added water?",
+    "unit": "%",
+    "options": [
+      "37.5",
+      "60",
+      "9",
+      "62.5"
+    ]
+  },
+  {
+    "id": 32,
+    "stem": "At Palm Stores a lamp has a marked price of Rs 3750. The store offers a 8% discount on this price. How many rupees does a customer save by buying a pair at this discount instead of at the marked price?",
+    "unit": "Rs",
+    "options": [
+      "6900",
+      "3450",
+      "600",
+      "300"
+    ]
+  },
+  {
+    "id": 33,
+    "stem": "A tour bus leaves Indore at 84 km/h and returns along the same route at 36 km/h. There are no stops and each speed is constant. What percentage of the total travel time is spent on the return leg?",
+    "unit": "%",
+    "options": [
+      "71",
+      "50",
+      "30",
+      "70"
+    ]
+  },
+  {
+    "id": 34,
+    "stem": "At Palm Stores a backpack has a marked price of Rs 3600. The store offers a 24% discount on this price. How many rupees does the customer pay?",
+    "unit": "Rs",
+    "options": [
+      "864",
+      "4464",
+      "3600",
+      "2736"
+    ]
+  },
+  {
+    "id": 35,
+    "stem": "At Mango Labs a 24 kg batch of salt solution is 12% salt by mass. Pure water is added until the concentration falls to 8% salt by mass. Nothing is removed. How many kg of water are added?",
+    "unit": "kg",
+    "options": [
+      "12",
+      "36",
+      "0.96",
+      "16"
+    ]
+  }
+]

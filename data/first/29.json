@@ -1,0 +1,94 @@
+{
+  "rule": 11,
+  "args": [
+    60,
+    15,
+    36
+  ],
+  "topic": "Mixtures",
+  "level": "Hard",
+  "skill": "Reverse concentration",
+  "unit": "%",
+  "stem": "Rajesh has 60 litres of a uniform concentrate in his shop. He removes 15 litres and replaces it with water. The mixture is now 36% concentrate by volume. What was the original percentage?",
+  "options": [
+    "61",
+    "36",
+    "48",
+    "27"
+  ],
+  "key": 2,
+  "hint": "The remaining syrup fraction determines the original concentration.",
+  "steps": [
+    "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+    "36 × 60/(60 − 15) = 48 %",
+    "Pitfall — Multiplying by the retention factor a second time."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-12",
+        "name": "Reverse concentration",
+        "method": "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+        "trap": "Multiplying by the retention factor a second time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-10",
+        "name": "Blending strengths",
+        "method": "Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution.",
+        "trap": "Reversing the weights gives the quantity of the weaker solution.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-09",
+        "name": "Dilution",
+        "method": "Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.",
+        "trap": "Reporting the final mass instead of the water added.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 22.93
+  },
+  "reading": {
+    "method": 10,
+    "support": "He removes 15 litres and replaces it with water",
+    "sufficient": true,
+    "givens": [
+      60,
+      15,
+      36
+    ],
+    "relation": "other"
+  },
+  "read_hash": "9b5c7a5823e31f975080ba9fe2de6b9f60caa2fc11241afd340b7fb56fb5506b",
+  "seed": 240,
+  "model": "athena:4b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: A tank holds 60 litres of a uniform syrup solution. A 15-litre sample is removed and replaced with water. The mixed solution is now 36% syrup by volume. What was the original syrup percentage? Assume additive volumes.\nOptional reference notes: The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction. Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution. Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.\nEditorial focus: ",
+      "prompt_hash": "1460b28b2393d80f1f4c41f47b11f68b1895a191b2affe8da740202843eb05b6",
+      "response": "{\n      \"hint\": \"The remaining syrup fraction determines the original concentration.\",\n      \"question\": \"Rajesh has 60 litres of a uniform concentrate in his shop. He removes 15 litres and replaces it with water. The mixture is now 36% concentrate by volume. What was the original percentage?\"\n    }",
+      "seconds": 3.394,
+      "tokens": 326
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: Rajesh has 60 litres of a uniform concentrate in his shop. He removes 15 litres and replaces it with water. The mixture is now 36% concentrate by volume. What was the original percentage?",
+      "prompt_hash": "2e51df1c9877b925e497a1e7486e17bac45e60e20e9fc46a98964999c4a634d5",
+      "response": "{\n  \"method\": 10,\n  \"sufficient\": true,\n  \"support\": \"He removes 15 litres and replaces it with water\"\n}",
+      "seconds": 1.738,
+      "tokens": 251
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [
+      "Constraint drift"
+    ],
+    "witnesses": [
+      "48"
+    ],
+    "nearest": null
+  }
+}

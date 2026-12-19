@@ -1,0 +1,547 @@
+{
+  "name": "Fourth run · no key",
+  "matrix": [
+    [
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      3,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      3,
+      1
+    ]
+  ],
+  "n": 12,
+  "correct": 11,
+  "agreement": 10,
+  "usable": 11,
+  "produced": 11,
+  "extra_calls": 2,
+  "calls": 26,
+  "without_repair": 10,
+  "macro_f1": 0.868,
+  "rows": [
+    {
+      "id": 0,
+      "type": "Face aggregation",
+      "brief": "A regular octahedron has 8 identical triangular faces of area 27 square cm each. Ask for its total surface area in square cm.",
+      "answer": 216,
+      "note": "Multiply a known face area by the face count.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A regular octahedron has 8 identical triangular faces, each with an area of 27 square cm. What is the total surface area of the octahedron in square cm?",
+        "options": [
+          35,
+          216,
+          13,
+          45
+        ],
+        "key": 1,
+        "answer": 216,
+        "steps": [
+          "Multiply the number of faces by the area of one face to find the total area.",
+          "8*27 = 216"
+        ],
+        "level": "Easy",
+        "reason": "The quantities can be used in one direct operation.",
+        "flags": [],
+        "reader": {
+          "answer": 216,
+          "unique": true,
+          "route": "formula",
+          "reason": "Multiply the area of one face by the total number of faces to get the surface area.",
+          "solution": "Multiply the area of one face by the total number of faces to get the surface area. 27 * 8 = 216"
+        },
+        "proposed": [
+          13,
+          45,
+          35,
+          20
+        ],
+        "model": "athena:9b",
+        "seed": 95831
+      }
+    },
+    {
+      "id": 1,
+      "type": "Signed displacement",
+      "brief": "A lift moves from floor -4 to floor 13 without stopping. Ask how many floor intervals it travels upward.",
+      "answer": 17,
+      "note": "Subtract the starting floor from the ending floor.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A lift moves from floor -4 to floor 13 without stopping. How many floor intervals does it travel upward?",
+        "options": [
+          27,
+          18,
+          17,
+          9
+        ],
+        "key": 2,
+        "answer": 17,
+        "steps": [
+          "Subtract the starting floor from the ending floor to find the total number of intervals between them.",
+          "13 - (-4) = 17"
+        ],
+        "level": "Easy",
+        "reason": "The quantities can be used in one direct operation.",
+        "flags": [],
+        "reader": {
+          "answer": 17,
+          "unique": true,
+          "route": "formula",
+          "reason": "Subtract the starting floor from the ending floor to find the total number of intervals.",
+          "solution": "Subtract the starting floor from the ending floor to find the total number of intervals. 13 - (-4) = 17"
+        },
+        "proposed": [
+          9,
+          17,
+          18,
+          27
+        ],
+        "model": "athena:9b",
+        "seed": 95841
+      }
+    },
+    {
+      "id": 2,
+      "type": "Annual compounding",
+      "brief": "An investment of 10000 rupees earns compound interest at 10 percent per year, compounded annually for 2 years with no deposits or withdrawals. Ask for the final amount in rupees.",
+      "answer": 12100,
+      "note": "All inputs to the compound amount formula are supplied.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "An investment of 10000 rupees earns compound interest at 10 percent per year, compounded annually for 2 years with no deposits or withdrawals. What is the final amount in rupees?",
+        "options": [
+          12000,
+          11000,
+          12100,
+          12200
+        ],
+        "key": 2,
+        "answer": 12100,
+        "steps": [
+          "Calculate the growth factor by raising 1 plus the rate to the power of years, then multiply by the principal.",
+          "1 + 0.1 = 11/10",
+          "(1 + 0.1) ** 2 = 121/100",
+          "10000*(1+0.10)**2 = 12100"
+        ],
+        "level": "Easy",
+        "reason": "A direct formula, definition or substitution is sufficient.",
+        "flags": [],
+        "reader": {
+          "answer": 12100,
+          "unique": true,
+          "route": "formula",
+          "reason": "Calculate the future value by multiplying the principal by the growth factor raised to the number of years.",
+          "solution": "Calculate the future value by multiplying the principal by the growth factor raised to the number of years. 10000 * (1 + 0.10) ** 2 = 12100"
+        },
+        "proposed": [
+          12000,
+          12100,
+          12200,
+          11000
+        ],
+        "model": "athena:9b",
+        "seed": 95851
+      }
+    },
+    {
+      "id": 3,
+      "type": "Single random draw",
+      "brief": "A bag contains 13 black marbles and 7 white marbles. One marble is drawn uniformly at random. Ask for the probability in percent that it is white.",
+      "answer": 35,
+      "note": "Use the proportion of favourable outcomes directly.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A bag contains 13 black marbles and 7 white marbles. If one marble is drawn uniformly at random, what is the probability in percent that it is white?",
+        "options": [
+          43,
+          100,
+          35,
+          70
+        ],
+        "key": 2,
+        "answer": 35,
+        "steps": [
+          "Divide the count of white marbles by the total number of marbles to find the fraction, then multiply by 100.",
+          "13 + 7 = 20",
+          "7 / (13 + 7) = 7/20",
+          "7/(13+7)*100 = 35"
+        ],
+        "level": "Easy",
+        "reason": "A direct formula, definition or substitution is sufficient.",
+        "flags": [],
+        "reader": {
+          "answer": 35,
+          "unique": true,
+          "route": "formula",
+          "reason": "Divide the count of white marbles by the total number of marbles and multiply by 100 to convert to a percentage.",
+          "solution": "Divide the count of white marbles by the total number of marbles and multiply by 100 to convert to a percentage. 7 / (13 + 7) * 100 = 35"
+        },
+        "proposed": [
+          43,
+          70,
+          100,
+          130
+        ],
+        "model": "athena:9b",
+        "seed": 95861
+      }
+    },
+    {
+      "id": 4,
+      "type": "Hall occupancy",
+      "brief": "A school hall has 24 rows with 18 chairs per row. During an event 57 chairs remain empty. Each other chair seats one visitor, and nobody stands. Ask how many visitors are seated.",
+      "answer": 375,
+      "note": "Determine capacity before accounting for empty places.",
+      "level": "Medium",
+      "valid": true,
+      "issue": "",
+      "calls": 3,
+      "result": {
+        "stem": "A school hall has 24 rows with 18 chairs per row. During an event 57 chairs remain empty. Each other chair seats one visitor, and nobody stands. How many visitors are seated?",
+        "options": [
+          432,
+          123,
+          275,
+          375
+        ],
+        "key": 3,
+        "answer": 375,
+        "steps": [
+          "Calculate the total chairs by multiplying rows by chairs per row, then subtract the empty chairs to find the seated visitors.",
+          "24 * 18 = 432",
+          "24*18-57 = 375"
+        ],
+        "level": "Easy",
+        "reason": "A direct formula, definition or substitution is sufficient.",
+        "flags": [],
+        "reader": {
+          "answer": 375,
+          "unique": true,
+          "route": "formula",
+          "reason": "Subtract the empty chairs from the total capacity to find the number of seated visitors.",
+          "solution": "Subtract the empty chairs from the total capacity to find the number of seated visitors. 24 * 18 - 57 = 375"
+        },
+        "proposed": [
+          432,
+          123,
+          275,
+          189
+        ],
+        "model": "athena:9b",
+        "seed": 95871
+      }
+    },
+    {
+      "id": 5,
+      "type": "Ingredient reserve",
+      "brief": "A bakery uses 300 grams of flour per loaf. A sack has 12 kilograms of flour. Exactly 1800 grams must be kept aside. Ask how many complete loaves can be made from the rest.",
+      "answer": 34,
+      "note": "Normalise units, set aside the reserve, then divide by the recipe.",
+      "level": "Medium",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A bakery uses 300 grams of flour per loaf. A sack has 12 kilograms of flour. Exactly 1800 grams must be kept aside. How many complete loaves can be made from the rest?",
+        "options": [
+          32,
+          30,
+          34,
+          36
+        ],
+        "key": 2,
+        "answer": 34,
+        "steps": [
+          "Convert the sack weight to grams, subtract the reserved amount, then divide by the flour needed per loaf.",
+          "12 * 1000 = 12000",
+          "12 * 1000 - 1800 = 10200",
+          "(12*1000-1800)//300 = 34"
+        ],
+        "level": "Medium",
+        "reason": "The shortest explanation links two separate operations.",
+        "flags": [],
+        "reader": {
+          "answer": 34,
+          "unique": true,
+          "route": "formula",
+          "reason": "Subtract the reserved flour from the total sack weight to find the available amount, then divide by the flour needed per loaf.",
+          "solution": "Subtract the reserved flour from the total sack weight to find the available amount, then divide by the flour needed per loaf. (12 * 1000 - 1800) // 300 = 34"
+        },
+        "proposed": [
+          30,
+          32,
+          34,
+          36
+        ],
+        "model": "athena:9b",
+        "seed": 95881
+      }
+    },
+    {
+      "id": 6,
+      "type": "Right triangle boundary",
+      "brief": "A right triangle has perpendicular legs of 9 cm and 12 cm. Ask for its perimeter in cm.",
+      "answer": 36,
+      "note": "Find the hypotenuse before adding all three sides.",
+      "level": "Medium",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A right triangle has perpendicular legs of 9 cm and 12 cm. What is its perimeter in cm?",
+        "options": [
+          21,
+          36,
+          25,
+          30
+        ],
+        "key": 1,
+        "answer": 36,
+        "steps": [
+          "Find the hypotenuse using the Pythagorean theorem, then add all three side lengths together.",
+          "9 + 12 = 21",
+          "9 ** 2 = 81",
+          "12 ** 2 = 144",
+          "9 ** 2 + 12 ** 2 = 225",
+          "9+12+sqrt(9**2+12**2) = 36"
+        ],
+        "level": "Medium",
+        "reason": "The shortest explanation links two separate operations.",
+        "flags": [],
+        "reader": {
+          "answer": 36,
+          "unique": true,
+          "route": "formula",
+          "reason": "Calculate the hypotenuse using the Pythagorean theorem, then add all three side lengths to find the perimeter.",
+          "solution": "Calculate the hypotenuse using the Pythagorean theorem, then add all three side lengths to find the perimeter. 9 + 12 + (9**2 + 12**2)**0.5 = 36"
+        },
+        "proposed": [
+          21,
+          25,
+          30,
+          33
+        ],
+        "model": "athena:9b",
+        "seed": 95891
+      }
+    },
+    {
+      "id": 7,
+      "type": "Two reading phases",
+      "brief": "A reading group finishes 18 pages per day for the first 5 days and then 12 pages per day until a 234 page novel is finished. Ask for the total number of days required.",
+      "answer": 17,
+      "note": "Find the remaining work, convert to days and include elapsed time.",
+      "level": "Medium",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A reading group finishes 18 pages per day for the first 5 days and then 12 pages per day until a 234 page novel is finished. How many total days are required?",
+        "options": [
+          15,
+          16,
+          18,
+          17
+        ],
+        "key": 3,
+        "answer": 17,
+        "steps": [
+          "Calculate pages read in the first 5 days, subtract from the total, then divide the remainder by the new daily rate and add the initial days.",
+          "18 * 5 = 90",
+          "234 - 18 * 5 = 144",
+          "(234 - 18 * 5) / 12 = 12",
+          "5 + (234 - 18*5)/12 = 17"
+        ],
+        "level": "Medium",
+        "reason": "The shortest explanation links two separate operations.",
+        "flags": [],
+        "reader": {
+          "answer": 17,
+          "unique": true,
+          "route": "formula",
+          "reason": "Calculate pages read in the first 5 days, subtract from total, divide remainder by daily rate, then add the initial days.",
+          "solution": "Calculate pages read in the first 5 days, subtract from total, divide remainder by daily rate, then add the initial days. 5 + (234 - 18*5) / 12 = 17"
+        },
+        "proposed": [
+          15,
+          16,
+          18,
+          20
+        ],
+        "model": "athena:9b",
+        "seed": 95901
+      }
+    },
+    {
+      "id": 8,
+      "type": "Divisible products",
+      "brief": "Ask for the number of integer pairs (x, y) where 1 <= x <= 9 and 1 <= y <= 9, such that x is strictly less than y and x*y is divisible by 6.",
+      "answer": 14,
+      "note": "Count unordered pairs with interacting factors and a strict ordering.",
+      "level": "Hard",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "How many integer pairs (x, y) exist where 1 ≤ x ≤ 9, 1 ≤ y ≤ 9, x < y, and x*y is divisible by 6?",
+        "options": [
+          24,
+          36,
+          14,
+          30
+        ],
+        "key": 2,
+        "answer": 14,
+        "steps": [
+          "Count valid pairs by iterating through all possible x and y values, checking the strict inequality and divisibility condition for each.",
+          "Count one for each match. Exactly 14 candidates meet all the conditions.",
+          "sum(1 for x in range(1,10) for y in range(1,10) if x < y and (x*y)%6==0) = 14"
+        ],
+        "level": "Hard",
+        "reason": "The route involves interacting constraints, case analysis or optimisation.",
+        "flags": [],
+        "reader": {
+          "answer": 14,
+          "unique": true,
+          "route": "sum",
+          "reason": "Count pairs with x < y where x*y is a multiple of 6 by summing valid counts for each x from 1 to 9.",
+          "solution": "Count pairs with x < y where x*y is a multiple of 6 by summing valid counts for each x from 1 to 9. sum(len([y for y in range(x+1, 10) if (x*y)%6==0]) for x in range(1, 10)) = 14"
+        },
+        "proposed": [
+          24,
+          30,
+          36,
+          42
+        ],
+        "model": "athena:9b",
+        "seed": 95911
+      }
+    },
+    {
+      "id": 9,
+      "type": "Competing tariffs under budget",
+      "brief": "A delivery firm pays 9 rupees per kilometre plus a fixed 20 rupees to driver A. Driver B charges 5 rupees per kilometre plus a fixed 60 rupees. Ask for the count of whole kilometre trip lengths from 1 to 30 inclusive where B is strictly cheaper and costs at most 150 rupees.",
+      "answer": 8,
+      "note": "Intersect a strict break-even constraint with an inclusive budget cap.",
+      "level": "Hard",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A delivery firm pays 9 rupees per kilometre plus a fixed 20 rupees to driver A, while driver B charges 5 rupees per kilometre plus a fixed 60 rupees. How many whole kilometre trip lengths from 1 to 30 inclusive result in driver B being strictly cheaper and costing at most 150 rupees?",
+        "options": [
+          12,
+          16,
+          14,
+          8
+        ],
+        "key": 3,
+        "answer": 8,
+        "steps": [
+          "Calculate the cost for each driver as a function of distance, then count the integer distances within the range where B's cost is lower than A's and does not exceed 150.",
+          "Count one for each match. Exactly 8 candidates meet all the conditions.",
+          "sum(1 for d in range(1,31) if (5*d+60) < (9*d+20) and (5*d+60) <= 150) = 8"
+        ],
+        "level": "Hard",
+        "reason": "Several restrictions must be satisfied simultaneously.",
+        "flags": [],
+        "reader": {
+          "answer": 8,
+          "unique": true,
+          "route": "cases",
+          "reason": "Compare the cost functions of both drivers to find the range where driver B is cheaper, then intersect this range with the condition that the total cost is at most 150.",
+          "solution": "Compare the cost functions of both drivers to find the range where driver B is cheaper, then intersect this range with the condition that the total cost is at most 150. sum(1 for d in range(1, 31) if (5*d + 60) < (9*d + 20) and (5*d + 60) <= 150) = 8"
+        },
+        "proposed": [
+          12,
+          14,
+          16,
+          18
+        ],
+        "model": "athena:9b",
+        "seed": 95921
+      }
+    },
+    {
+      "id": 10,
+      "type": "Quadratic residue with factor condition",
+      "brief": "An integer n is between 1 and 150 inclusive. Its square leaves remainder 1 when divided by 8 and n is divisible by 5. Ask how many values of n meet both requirements.",
+      "answer": 15,
+      "note": "Combine a residue restriction with a separate divisibility condition.",
+      "level": "Hard",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "An integer n is between 1 and 150 inclusive. Its square leaves a remainder of 1 when divided by 8, and n is divisible by 5. How many such values of n exist?",
+        "options": [
+          4,
+          6,
+          8,
+          15
+        ],
+        "key": 3,
+        "answer": 15,
+        "steps": [
+          "Find numbers divisible by 5 within the range, then count how many of their squares satisfy the remainder condition.",
+          "Count one for each match. Exactly 15 candidates meet all the conditions.",
+          "sum(1 for i in range(1,151) if i%5==0 and (i**2)%8==1) = 15"
+        ],
+        "level": "Hard",
+        "reason": "The route involves interacting constraints, case analysis or optimisation.",
+        "flags": [],
+        "reader": {
+          "answer": 15,
+          "unique": true,
+          "route": "cases",
+          "reason": "Find integers between 1 and 150 divisible by 5 whose squares leave a remainder of 1 when divided by 8.",
+          "solution": "Find integers between 1 and 150 divisible by 5 whose squares leave a remainder of 1 when divided by 8. sum(1 for n in range(1, 151) if n % 5 == 0 and (n ** 2) % 8 == 1) = 15"
+        },
+        "proposed": [
+          4,
+          6,
+          8,
+          10
+        ],
+        "model": "athena:9b",
+        "seed": 95931
+      }
+    },
+    {
+      "id": 11,
+      "type": "Separated integer cuts",
+      "brief": "A carpenter cuts 2 positive integer lengths in cm from a 30 cm strip, with no waste. One piece must have even length, and the longer piece must be at least 4 cm longer than the shorter. Ask for the maximum product of the two lengths in square cm.",
+      "answer": 216,
+      "note": "Optimise under a gap, sum and parity constraint.",
+      "level": "Hard",
+      "valid": false,
+      "issue": "No draft passed the calculator or schema checks. invalid arithmetic",
+      "calls": 3
+    }
+  ],
+  "criteria": "One pipeline invocation per brief. Up to two calls per stage on validation errors. Blind third solve on disagreement. Count every failure. Check the key with an offline solution only after generating, require four distinct options, unique meaning, preserved constraints, correct teaching and calculation, no unresolved flags. Grade difficulty against precommitted routes on every assignment."
+}

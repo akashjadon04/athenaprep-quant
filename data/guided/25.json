@@ -1,0 +1,33 @@
+{
+  "stem": "At exactly 4 o'clock on a standard analogue clock, what is the smaller angle in degrees between the hour hand and the minute hand?",
+  "options": [
+    130,
+    120,
+    140,
+    110
+  ],
+  "key": 1,
+  "answer": 120,
+  "flags": [],
+  "level": "Easy",
+  "reason": "At 4:00, the hour hand is at 4 and minute hand at 12. The angle is 4 hours × 30°/hour = 120°.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: On an accurate analogue clock at exactly 4 o'clock ask for the smaller angle between hour and minute hands in degrees.\nVerified integer key for distractor design only: 120",
+      "prompt_hash": "798540313cac9ed0f89dca695d79938a6486345a077d9e1d5f20ad0c772925db",
+      "response": "{\n  \"first_error\": 110,\n  \"question\": \"At exactly 4 o'clock on a standard analogue clock, what is the smaller angle in degrees between the hour hand and the minute hand?\",\n  \"second_error\": 130,\n  \"third_error\": 140\n}",
+      "seconds": 2.428,
+      "tokens": 187
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: At exactly 4 o'clock on a standard analogue clock, what is the smaller angle in degrees between the hour hand and the minute hand?",
+      "prompt_hash": "27d19b358e5e46029938ce1faff18e2e4b716e74585f34da2cb8cc7a9540ea19",
+      "response": "{\n  \"route\": \"Direct\",\n  \"shortest_method\": \"At 4:00, the hour hand is at 4 and minute hand at 12. The angle is 4 hours × 30°/hour = 120°.\"\n}",
+      "seconds": 2.12,
+      "tokens": 189
+    }
+  },
+  "steps": [
+    "The hands are four hour marks apart. Each mark spans 360/12 = 30 degrees. The smaller angle is 4 × 30 = 120 degrees."
+  ]
+}

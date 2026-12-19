@@ -1,0 +1,111 @@
+{
+  "pipeline": 2,
+  "rule": 3,
+  "args": [
+    40,
+    20,
+    60
+  ],
+  "variant": 1,
+  "topic": "Motion",
+  "level": "Medium",
+  "skill": "Delayed pursuit",
+  "unit": "km",
+  "stem": "A truck leaves Chennai at 40 km/h. Exactly 20 minutes later, a car leaves the same point in the same direction at 60 km/h. Both maintain their speeds on the same road. How far from the starting point, in km, does the car catch up?",
+  "options": [
+    "40",
+    "39",
+    "60",
+    "41"
+  ],
+  "key": 0,
+  "hint": "Calculate the distance the first vehicle travels alone, then determine how much faster the second vehicle is closing that gap per minute.",
+  "steps": [
+    "The lead is 40/3 km when the car leaves. It closes that gap at 20 km/h.",
+    "40 × 20/(60 − 40) = 40 min",
+    "Multiply the car's 60 km/h by 2/3 hours. The answer is 40 km.",
+    "Check — The first vehicle and the car are both 40 km from departure after travelling for 60 and 40 min respectively.",
+    "Pitfall — The car travels only during the chase, not during the earlier head start."
+  ],
+  "option_notes": [
+    "Correct result",
+    "Arithmetic slip in the final operation",
+    "Give both vehicles the longer travel time",
+    "Arithmetic slip in the final operation"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-04",
+        "name": "Delayed pursuit",
+        "method": "Compute the van's head start. Divide it by the difference in speeds to find the pursuit time.",
+        "trap": "Including the initial delay in the requested time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-02",
+        "name": "Closing speed",
+        "method": "When vehicles approach each other, the gap closes at the sum of their speeds.",
+        "trap": "Subtracting rates as in an overtaking problem.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 202.13,
+    "query": "Delayed pursuit A truck leaves Chennai at 40 km/h. Exactly 20 minutes later, a car leaves the same point in the same direction at 60 km/h. Both maintain their speeds on the same road. How far from the starting point, in km, does the car catch up?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Easy",
+    "fact": 1,
+    "support": "Exactly 20 minutes later, a car leaves the same point in the same direction at 60 km/h."
+  },
+  "read_hash": "c0938f72a1efe7d1740e9bdf8b8c3b70414a59bd9f2f87ebec4f76b091c30748",
+  "seed": 208258,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: Original Indian business or travel context\nIntended level and method: Medium · Delayed pursuit\nVerified reference: Compute the van's head start. Divide it by the difference in speeds to find the pursuit time. Including the initial delay in the requested time. Related retrieved comparisons: Subtracting rates as in an overtaking problem. Subtracting the early margin from the lateness.\nCandidates: 0. A truck leaves Chennai at 40 km/h. Exactly 20 minutes later, a car leaves the same point in the same direction at 60 km/h. Both maintain their speeds on the same road. How far from the starting point, in km, does the car catch up?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "5e939cacefc5175c9ccf943d9f2e8fc131f57b9ab8ebfdaeb7cfb6688380e79c",
+      "response": "{\n  \"candidate\": 0,\n  \"context\": \"truck\",\n  \"hint\": \"Calculate the distance the first vehicle travels alone, then determine how much faster the second vehicle is closing that gap per minute.\",\n  \"name\": \"Chennai\"\n}",
+      "seconds": 3.779,
+      "tokens": 320
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. A truck leaves Chennai at 40 km/h. 1. Exactly 20 minutes later, a car leaves the same point in the same direction at 60 km/h. 2. Both maintain their speeds on the same road.\nQuestion: How far from the starting point, in km, does the car catch up?",
+      "prompt_hash": "355f0174c75adee6133fdc91ffe969f1124b5ada8ce7100ebf45d0bebca21448",
+      "response": "{\n  \"fact\": 1,\n  \"level\": \"Easy\",\n  \"sufficient\": true\n}",
+      "seconds": 2.737,
+      "tokens": 209
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement"
+    ],
+    "substitution": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "witnesses": [
+      "40"
+    ],
+    "nearest": null
+  },
+  "edition": 1,
+  "target_level": "Medium",
+  "level_reason": "Use the lead and relative speed before finding the distance."
+}

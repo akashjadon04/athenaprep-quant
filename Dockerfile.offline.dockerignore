@@ -1,0 +1,11 @@
+*
+!app/
+!scripts/
+!migrations/
+!web/dist/
+!data/
+!alembic.ini
+!uv.lock
+!pyproject.toml
+**/__pycache__
+**/*.pyc

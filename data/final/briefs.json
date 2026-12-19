@@ -1,0 +1,146 @@
+[
+  {
+    "type": "Rhombus",
+    "brief": "Rhombus diagonals are 12 and 16 cm. Ask for its area in square cm.",
+    "answer": 96,
+    "note": "The diagonals split the rhombus into four right triangles, each with legs 6 and 8. Their areas add to 4 × 24 = 96 square cm.",
+    "alternates": [
+      192,
+      48,
+      80
+    ],
+    "level": "Easy"
+  },
+  {
+    "type": "One logarithm",
+    "brief": "Ask for the base 2 logarithm of 128.",
+    "answer": 7,
+    "note": "The logarithm asks for the exponent. Since 2 multiplied by itself seven times gives 128, the exponent is 7.",
+    "alternates": [
+      6,
+      8,
+      64
+    ],
+    "level": "Easy"
+  },
+  {
+    "type": "Simple interest",
+    "brief": "Invest 5000 rupees at 7 percent annual simple interest for 3 years. Ask for interest earned in rupees.",
+    "answer": 1050,
+    "note": "Each year adds 5000 × 7/100 = 350 rupees. The principal stays fixed. Three equal interest payments give 1050 rupees.",
+    "alternates": [
+      350,
+      6050,
+      1500
+    ],
+    "level": "Easy"
+  },
+  {
+    "type": "Periodic schedules",
+    "brief": "A bell rings every 12 minutes and a second every 18 minutes. Both just rang. Ask minutes until they next ring together.",
+    "answer": 36,
+    "note": "The next coincidence is the least common multiple. The first bell rings at 12, 24, 36 and the second at 18, 36. The first match is 36.",
+    "alternates": [
+      6,
+      30,
+      72
+    ],
+    "level": "Easy"
+  },
+  {
+    "type": "Chord length",
+    "brief": "A circle of radius 13 cm has a chord whose perpendicular distance from the centre is 5 cm. Ask for chord length in cm.",
+    "answer": 24,
+    "note": "The perpendicular from the centre bisects the chord. The half chord is the square root of 169 − 25, or 12 cm. Double this for 24 cm.",
+    "alternates": [
+      12,
+      16,
+      26
+    ],
+    "level": "Medium"
+  },
+  {
+    "type": "Age comparison",
+    "brief": "A mother is currently four times as old as her daughter. In 12 years she will be twice as old as her daughter. Ask for the present age of the mother in years.",
+    "answer": 24,
+    "note": "For daughter age d, the mother is 4d. In twelve years 4d + 12 = 2(d + 12), giving d = 6. The mother is 24, and 36 is twice 18.",
+    "alternates": [
+      6,
+      12,
+      36
+    ],
+    "level": "Medium"
+  },
+  {
+    "type": "Reciprocal identity",
+    "brief": "Positive real x satisfies x + 1/x = 5. Ask for x cubed plus the reciprocal of x cubed.",
+    "answer": 110,
+    "note": "Cubing the sum gives 125. The two cross terms sum to 3(x + 1/x) = 15. Subtracting leaves 110.",
+    "alternates": [
+      125,
+      115,
+      100
+    ],
+    "level": "Medium"
+  },
+  {
+    "type": "Handshakes",
+    "brief": "Every pair of people in a room shakes hands exactly once. Exactly 78 handshakes occur. Ask number of people.",
+    "answer": 13,
+    "note": "With n people, each meets n − 1 others. Halve to avoid double counting. The equation n(n − 1) = 156 has positive solution 13.",
+    "alternates": [
+      12,
+      14,
+      26
+    ],
+    "level": "Medium"
+  },
+  {
+    "type": "Overtaking on a circle",
+    "brief": "Two runners start together from the same point and run in the same direction around a 400 metre track at constant speeds of 7 and 5 metres per second. Ask how many times after the start they are together at the starting point within the first 25 minutes, including the endpoint.",
+    "answer": 3,
+    "note": "For simultaneous returns, both 7t and 5t must be multiples of 400. Since 7 and 5 are coprime this requires t to be a multiple of 400 seconds. Up to 1500 seconds these are 400, 800 and 1200.",
+    "alternates": [
+      7,
+      4,
+      2
+    ],
+    "level": "Hard"
+  },
+  {
+    "type": "Domino tiling",
+    "brief": "Count tilings of a two by eight rectangular board using identical one by two dominoes. Rotations are allowed. Count different placements separately, with no gaps or overlap.",
+    "answer": 34,
+    "note": "The left edge is covered by one vertical tile or a pair of horizontal ones. The remaining widths are one and two less. Starting with one way at widths 0 and 1, the counts through width 8 are 2, 3, 5, 8, 13, 21, 34.",
+    "alternates": [
+      21,
+      55,
+      16
+    ],
+    "level": "Hard"
+  },
+  {
+    "type": "Fixed points",
+    "brief": "Five different letters and five envelopes, each addressed to one distinct letter's recipient. Put one random letter in each envelope. Ask for number of assignments with exactly two letters correctly placed.",
+    "answer": 20,
+    "note": "Choose the two correct letters in 10 ways. The other three must form one of the two cycles with no fixed points. This gives 10 × 2 = 20 assignments.",
+    "alternates": [
+      10,
+      60,
+      30
+    ],
+    "level": "Hard"
+  },
+  {
+    "type": "Path with a border",
+    "brief": "An outer rectangle is 30 by 20 metres. A uniform path lies entirely inside all four edges. Its area is 264 square metres. Ask path width in metres.",
+    "answer": 3,
+    "note": "The inside rectangle has area 336. For width w, (30 − 2w)(20 − 2w) = 336, giving (w − 3)(w − 22) = 0. Only 3 is below 10. The inner sides 24 and 14 verify the area.",
+    "alternates": [
+      6,
+      4,
+      22
+    ],
+    "level": "Hard"
+  }
+]

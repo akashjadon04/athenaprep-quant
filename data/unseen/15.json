@@ -1,0 +1,109 @@
+{
+  "pipeline": 2,
+  "rule": 4,
+  "args": [
+    72,
+    48,
+    27,
+    54
+  ],
+  "variant": 1,
+  "topic": "Motion",
+  "level": "Hard",
+  "skill": "Hidden distance",
+  "unit": "min",
+  "stem": "A shuttle based in Indore travels two legs of equal distance at 72 and 48 km/h respectively. Including a single 27-minute halt, the overall average speed is 54 km/h. How many more minutes does the slower leg take than the faster leg, excluding the halt?",
+  "options": [
+    "243",
+    "108",
+    "162",
+    "81"
+  ],
+  "key": 3,
+  "hint": "The total elapsed time is the sum of the driving durations and the halt. Since the distances are equal, the time taken for each leg is inversely proportional to the speed; specifically, the time for the slower leg is the harmonic mean of the two driving times, while the faster leg takes the arithmetic mean of those two values. Subtract the halt from the total time to find the combined driving time, then solve for the unknown leg duration using the relationship between the harmonic and arithmetic means.",
+  "steps": [
+    "Let D be the total km. Moving time is D/144 + D/96 hours. Total time D/54 includes 27/60 hours at rest. Subtract moving time and solve for D.",
+    "(27/60) ÷ (1/54 − 1/144 − 1/96) = 388.8 km",
+    "Each leg is 194.4 km. The two driving times are 162 and 243 minutes. Take the difference. The answer is 81 min.",
+    "Pitfall — Equal driving times give a different moving speed."
+  ],
+  "option_notes": [
+    "Report the slower leg",
+    "Count the stop as extra driving time",
+    "Report the faster leg",
+    "Correct result"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-05",
+        "name": "Hidden distance",
+        "method": "Equal lengths require the harmonic mean while moving. Elapsed time includes the pause. Solve the resulting linear equation for the distance.",
+        "trap": "Equal driving times give a different moving speed.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-03",
+        "name": "Return journey",
+        "method": "Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times.",
+        "trap": "Taking the arithmetic mean assumes equal driving times.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 182.46,
+    "query": "Hidden distance A tour bus based in Surat travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 17-minute halt, the overall average speed is 45 km/h. How many more minutes does the slower leg take than the faster leg, excluding the halt?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Hard",
+    "fact": 1,
+    "support": "Including a single 27-minute halt, the overall average speed is 54 km/h."
+  },
+  "read_hash": "acfecdf16cf38c829c031893ed38f15f0d6c295c93716123e6459e7db5dcc566",
+  "seed": 738718339,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Hard · Hidden distance\nVerified reference: Equal lengths require the harmonic mean while moving. Elapsed time includes the pause. Solve the resulting linear equation for the distance. Equal driving times give a different moving speed. Related retrieved comparisons: Taking the arithmetic mean assumes equal driving times. Subtracting the early margin from the lateness.\nCandidates: 0. A tour bus based in Surat travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 17-minute halt, the overall average speed is 45 km/h. How many more minutes does the slower leg take than the faster leg, excluding the halt?\n1. A shuttle based in Indore travels two legs of equal distance at 72 and 48 km/h respectively. Including a single 27-minute halt, the overall average speed is 54 km/h. How many more minutes does the slower leg take than the faster leg, excluding the halt?\n2. A taxi based in Lucknow travels two legs of equal distance at 75 and 50 km/h respectively. Including a single 19-minute halt, the overall average speed is 56 km/h. How many more minutes does the slower leg take than the faster leg, excluding the halt?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "0dbc895e38a6d1adcb3ee04c5e5b181011427ddd142f8ae3940c9b344f2548b2",
+      "response": "{\n  \"candidate\": 1,\n  \"context\": \"shuttle\",\n  \"hint\": \"The total elapsed time is the sum of the driving durations and the halt. Since the distances are equal, the time taken for each leg is inversely proportional to the speed; specifically, the time for the slower leg is the harmonic mean of the two driving times, while the faster leg takes the arithmetic mean of those two values. Subtract the halt from the total time to find the combined driving time, then solve for the unknown leg duration using the relationship between the harmonic and arithmetic means.\",\"name\": \"Indore\"\n}",
+      "seconds": 5.3,
+      "tokens": 520
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. A shuttle based in Indore travels two legs of equal distance at 72 and 48 km/h respectively. 1. Including a single 27-minute halt, the overall average speed is 54 km/h.\nQuestion: How many more minutes does the slower leg take than the faster leg, excluding the halt?",
+      "prompt_hash": "7858ad5e6f511245f44841bc21d92c01a4d28bd7df8621ec706a10f41cfe2331",
+      "response": "{\n  \"fact\": 1,\n  \"level\": \"Hard\",\n  \"sufficient\": true\n}",
+      "seconds": 1.558,
+      "tokens": 208
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [],
+    "substitution": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "witnesses": [
+      "81"
+    ],
+    "nearest": {
+      "stem": "A shuttle based in Bhopal travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 31-minute halt, the overall average speed is 45 km/h. How many more minutes does the slower leg take than the faster leg, excluding the halt?",
+      "score": 0.93485
+    }
+  }
+}

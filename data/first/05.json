@@ -1,0 +1,96 @@
+{
+  "rule": 5,
+  "args": [
+    48,
+    20,
+    72,
+    7
+  ],
+  "topic": "Motion",
+  "level": "Hard",
+  "skill": "Schedule gap",
+  "unit": "km",
+  "stem": "A driver traveling at 48 km/h reaches the appointment 20 minutes late. If he travels at 72 km/h instead, he arrives 7 minutes early. How many kilometers is the route?",
+  "options": [
+    "64.8",
+    "31.2",
+    "8.4",
+    "16"
+  ],
+  "key": 0,
+  "hint": "Distance equals speed multiplied by time.",
+  "steps": [
+    "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+    "((20 + 7)/60) ÷ (1/48 − 1/72) = 64.8 km",
+    "Pitfall — Subtracting the early margin from the lateness."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-02",
+        "name": "Closing speed",
+        "method": "When vehicles approach each other, the gap closes at the sum of their speeds.",
+        "trap": "Subtracting rates as in an overtaking problem.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 37.2
+  },
+  "reading": {
+    "method": 0,
+    "support": "A driver traveling at 48 km/h reaches the appointment 20 minutes late. If he travels at 72 km/h instead, he arrives 7 minutes early. How many kilometers is the route?",
+    "sufficient": true,
+    "givens": [
+      48,
+      20,
+      72,
+      7
+    ],
+    "relation": "other"
+  },
+  "read_hash": "d1c0c36288a7a405456f6092ba969fe6c6cc2ef9882a0102f489691e676dac70",
+  "seed": 216,
+  "model": "athena:4b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: At 48 km/h a driver would arrive 20 minutes late. At 72 km/h the driver would arrive 7 minutes early for the same appointment, leaving at the same time. How long is the route in km?\nOptional reference notes: The difference between the two journey times equals the sum of the early and late margins. Distances match. Divide distance by speed to obtain hours. Convert to minutes before adding the stop. When vehicles approach each other, the gap closes at the sum of their speeds.\nEditorial focus: ",
+      "prompt_hash": "6889312e81366ba0f6d755143142cb47162f0be56079ebf61fe7e6ed9e31a553",
+      "response": "{\n  \"hint\": \"Distance equals speed multiplied by time.\",\n  \"question\": \"A driver traveling at 48 km/h reaches the appointment 20 minutes late. If he travels at 72 km/h instead, he arrives 7 minutes early. How many kilometers is the route?\"\n}",
+      "seconds": 4.923,
+      "tokens": 294
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: A driver traveling at 48 km/h reaches the appointment 20 minutes late. If he travels at 72 km/h instead, he arrives 7 minutes early. How many kilometers is the route?",
+      "prompt_hash": "b5fe08f985dc5795ebf1d7e69e2826b5b81dd1ef3b033a92d8e968fb39978a78",
+      "response": "{\n  \"method\": 0,\n  \"sufficient\": true,\n  \"support\": \"A driver traveling at 48 km/h reaches the appointment 20 minutes late. If he travels at 72 km/h instead, he arrives 7 minutes early. How many kilometers is the route?\"\n}",
+      "seconds": 5.419,
+      "tokens": 279
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [
+      "Constraint drift"
+    ],
+    "witnesses": [
+      "64.8"
+    ],
+    "nearest": null
+  }
+}

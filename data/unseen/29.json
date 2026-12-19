@@ -1,0 +1,108 @@
+{
+  "pipeline": 2,
+  "rule": 0,
+  "args": [
+    72,
+    72,
+    32
+  ],
+  "variant": 1,
+  "topic": "Motion",
+  "level": "Easy",
+  "skill": "Journey duration",
+  "unit": "min",
+  "stem": "A minibus from Palm Logistics covers 72 km at a constant 72 km/h and then waits for 32 minutes. How many minutes less would the trip take if the speed doubled and the wait stayed the same?",
+  "options": [
+    "46",
+    "60",
+    "62",
+    "30"
+  ],
+  "key": 3,
+  "hint": "Recall that doubling the speed halves the travel time. Calculate the original travel duration, subtract half of that value to find the new travel time, then subtract the difference from the original total time to isolate the reduction in travel duration.",
+  "steps": [
+    "At 72 km/h the driving time is 60 minutes. The wait adds 32 minutes to the clock.",
+    "60 × 72/72 + 32 = 92 min",
+    "Doubling speed halves driving time. The saving is half of 60 minutes. The answer is 30 min.",
+    "Pitfall — Confusing driving time with total elapsed time."
+  ],
+  "option_notes": [
+    "Halve the wait too",
+    "Report the old driving time",
+    "Include the wait in the saving",
+    "Correct result"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-04",
+        "name": "Delayed pursuit",
+        "method": "Compute the van's head start. Divide it by the difference in speeds to find the pursuit time.",
+        "trap": "Including the initial delay in the requested time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 142.65,
+    "query": "Journey duration A van from Maple Logistics covers 36 km at a constant 36 km/h and then waits for 29 minutes. How many minutes less would the trip take if the speed doubled and the wait stayed the same?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Easy",
+    "fact": 0,
+    "support": "A minibus from Palm Logistics covers 72 km at a constant 72 km/h and then waits for 32 minutes."
+  },
+  "read_hash": "8565e3f5b4982007819ddece24d269c538d517f6288e53e14647af6202490f50",
+  "seed": 75823563,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Easy · Journey duration\nVerified reference: Divide distance by speed to obtain hours. Convert to minutes before adding the stop. Confusing driving time with total elapsed time. Related retrieved comparisons: Including the initial delay in the requested time. Subtracting the early margin from the lateness.\nCandidates: 0. A van from Maple Logistics covers 36 km at a constant 36 km/h and then waits for 29 minutes. How many minutes less would the trip take if the speed doubled and the wait stayed the same?\n1. A truck from Tara Logistics covers 165 km at a constant 45 km/h and then waits for 33 minutes. How many minutes less would the trip take if the speed doubled and the wait stayed the same?\n2. A minibus from Palm Logistics covers 72 km at a constant 72 km/h and then waits for 32 minutes. How many minutes less would the trip take if the speed doubled and the wait stayed the same?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "38c4ab2c2433455748249dbe8bf0dbeb371e044e777307b5f8425e9b4b7e08ed",
+      "response": "{\n  \"candidate\": 2,\n  \"context\": \"minibus\",\n  \"hint\": \"Recall that doubling the speed halves the travel time. Calculate the original travel duration, subtract half of that value to find the new travel time, then subtract the difference from the original total time to isolate the reduction in travel duration.\",\"name\": \"Palm\"\n}",
+      "seconds": 3.213,
+      "tokens": 414
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. A minibus from Palm Logistics covers 72 km at a constant 72 km/h and then waits for 32 minutes.\nQuestion: How many minutes less would the trip take if the speed doubled and the wait stayed the same?",
+      "prompt_hash": "81fbf0d011a0ae08831d8aab60ceccefa2db95822dbaa107e9d3304fdd2ec892",
+      "response": "{\n  \"fact\": 0,\n  \"level\": \"Easy\",\n  \"sufficient\": true\n}",
+      "seconds": 1.403,
+      "tokens": 190
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [],
+    "substitution": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "witnesses": [
+      "30"
+    ],
+    "nearest": {
+      "stem": "A minibus from Juniper Logistics covers 264 km at a constant 72 km/h and then waits for 28 minutes. How many minutes less would the trip take if the speed doubled and the wait stayed the same?",
+      "score": 0.91009
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "pipeline": 2,
+  "rule": 3,
+  "args": [
+    44,
+    48,
+    76
+  ],
+  "variant": 1,
+  "topic": "Motion",
+  "level": "Medium",
+  "skill": "Delayed pursuit",
+  "unit": "km",
+  "stem": "A van leaves Bhopal at 44 km/h. Exactly 48 minutes later, a car leaves the same point in the same direction at 76 km/h. Both maintain their speeds on the same road. How far from the starting point, in km, does the car catch up?",
+  "options": [
+    "35.2",
+    "144.4",
+    "83.6",
+    "48.4"
+  ],
+  "key": 2,
+  "hint": "Calculate the distance the van travels during its head start using its speed and time. Then determine the relative speed at which the car closes that gap. Finally, divide the head start distance by the relative speed to find the time until the catch-up point.",
+  "steps": [
+    "The lead is 35.2 km when the car leaves. It closes that gap at 32 km/h.",
+    "44 × 48/(76 − 44) = 66 min",
+    "Multiply the car's 76 km/h by 1.1 hours. The answer is 83.6 km.",
+    "Pitfall — Including the initial delay in the requested time."
+  ],
+  "option_notes": [
+    "Report only the lead",
+    "Give both vehicles the longer travel time",
+    "Correct result",
+    "Ignore the head start"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-04",
+        "name": "Delayed pursuit",
+        "method": "Compute the van's head start. Divide it by the difference in speeds to find the pursuit time.",
+        "trap": "Including the initial delay in the requested time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-02",
+        "name": "Closing speed",
+        "method": "When vehicles approach each other, the gap closes at the sum of their speeds.",
+        "trap": "Subtracting rates as in an overtaking problem.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 338.39,
+    "query": "Delayed pursuit A truck leaves Jodhpur at 52 km/h. Exactly 12 minutes later, a car leaves the same point in the same direction at 68 km/h. Both maintain their speeds on the same road. How far from the starting point, in km, does the car catch up?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Medium",
+    "fact": 1,
+    "support": "Exactly 48 minutes later, a car leaves the same point in the same direction at 76 km/h."
+  },
+  "read_hash": "6c75dc3bb301f4f062cbc3a3452193eaf244e5ca26eb28a41b0c22adbccbf94a",
+  "seed": 1255733987,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Medium · Delayed pursuit\nVerified reference: Compute the van's head start. Divide it by the difference in speeds to find the pursuit time. Including the initial delay in the requested time. Related retrieved comparisons: Subtracting rates as in an overtaking problem. Subtracting the early margin from the lateness.\nCandidates: 0. A truck leaves Jodhpur at 52 km/h. Exactly 12 minutes later, a car leaves the same point in the same direction at 68 km/h. Both maintain their speeds on the same road. How far from the starting point, in km, does the car catch up?\n1. A coach leaves Jaipur at 36 km/h. Exactly 15 minutes later, a car leaves the same point in the same direction at 48 km/h. Both maintain their speeds on the same road. How far from the starting point, in km, does the car catch up?\n2. A van leaves Bhopal at 44 km/h. Exactly 48 minutes later, a car leaves the same point in the same direction at 76 km/h. Both maintain their speeds on the same road. How far from the starting point, in km, does the car catch up?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "abfb4bc3867f4bbf2a8a916485761cebdb9bc371bb439305a307fcb14de4a2b5",
+      "response": "{\n  \"candidate\": 2,\n  \"context\": \"van\",\n  \"hint\": \"Calculate the distance the van travels during its head start using its speed and time. Then determine the relative speed at which the car closes that gap. Finally, divide the head start distance by the relative speed to find the time until the catch-up point.\",\"name\": \"Bhopal\"\n}",
+      "seconds": 3.868,
+      "tokens": 470
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. A van leaves Bhopal at 44 km/h. 1. Exactly 48 minutes later, a car leaves the same point in the same direction at 76 km/h. 2. Both maintain their speeds on the same road.\nQuestion: How far from the starting point, in km, does the car catch up?",
+      "prompt_hash": "30432a9c3cc43315711e7998602ede9e97030cb3c5f72790ed50edf0e9193523",
+      "response": "{\n  \"fact\": 1,\n  \"level\": \"Medium\",\n  \"sufficient\": true\n}",
+      "seconds": 1.487,
+      "tokens": 211
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [],
+    "substitution": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "witnesses": [
+      "83.6"
+    ],
+    "nearest": {
+      "stem": "A van leaves Pune at 56 km/h. Exactly 42 minutes later, a car leaves the same point in the same direction at 84 km/h. Both maintain their speeds on the same road. How many minutes after the car starts does it catch up?",
+      "score": 0.90284
+    }
+  }
+}

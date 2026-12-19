@@ -1,0 +1,12 @@
+{
+  "epoch": 1797685323.520084,
+  "code": {
+    "app/refinery.py": "9d78d4c0f279c062bbd9a4f76045550e0833befebd1c1f9bc2720bd1cf2b6740",
+    "app/checked_open.py": "90744e8bcd979be6e23643d78199403922495023eaa1031c4daa357f0dcf1ab3",
+    "app/open_math.py": "75758e31f7d6d0060e8a2b87121644aa5dff4c27e0888057b58d4870dee06916",
+    "app/calculator.py": "60fec8a37816987702b3b02765849b833d99b353c57c4c922cf262999f762878",
+    "app/count_bounds.py": "71c837a99adb169b505e002a8adadaf6fdb17896122f1512f776dada7c061516",
+    "scripts/paired_reserve.py": "49d50ff1ba265d7eebc940bb41e973d15e6ac90b1e239d1a0f63e2d02a651c76"
+  },
+  "input": "237e9a4f4ef70c2ce13bac0e2ce6431a7dc777e1a4885c7020f5c3f1d0dd4cff"
+}

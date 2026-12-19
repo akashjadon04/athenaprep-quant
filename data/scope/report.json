@@ -1,0 +1,409 @@
+{
+  "rows": [
+    {
+      "query": "A ferry travels at fixed speed and docks for tea. Total elapsed minutes including the pause?",
+      "expected": 0,
+      "ids": [
+        0,
+        4,
+        1
+      ],
+      "similarity": 0.6888,
+      "relevance": -3.8257,
+      "original": true,
+      "revised": true
+    },
+    {
+      "query": "Two cyclists from opposite ends head straight at one another. How long until they meet?",
+      "expected": 1,
+      "ids": [
+        1,
+        5,
+        0
+      ],
+      "similarity": 0.617,
+      "relevance": -10.5441,
+      "original": true,
+      "revised": false
+    },
+    {
+      "query": "Find average speed over the same stretch uphill and downhill at different uniform speeds.",
+      "expected": 2,
+      "ids": [
+        1,
+        4,
+        2
+      ],
+      "similarity": 0.728,
+      "relevance": -8.3572,
+      "original": true,
+      "revised": false
+    },
+    {
+      "query": "A faster scooter starts twenty minutes after a bus. How far before it catches the bus?",
+      "expected": 3,
+      "ids": [
+        3,
+        1,
+        0
+      ],
+      "similarity": 0.6499,
+      "relevance": -7.8916,
+      "original": true,
+      "revised": false
+    },
+    {
+      "query": "A truck crosses two equal stretches at different speeds and pauses once. Infer the route length from the overall average.",
+      "expected": 4,
+      "ids": [
+        4,
+        1,
+        2
+      ],
+      "similarity": 0.7311,
+      "relevance": 0.4672,
+      "original": true,
+      "revised": true
+    },
+    {
+      "query": "One pace makes a runner late and another makes her early. Work out the length of the course.",
+      "expected": 5,
+      "ids": [
+        5,
+        3,
+        4
+      ],
+      "similarity": 0.676,
+      "relevance": -4.5637,
+      "original": true,
+      "revised": true
+    },
+    {
+      "query": "A jar contains jam with a known sugar percentage. Extra sugar is stirred in. Find grams of sugar now.",
+      "expected": 6,
+      "ids": [
+        6,
+        11,
+        9
+      ],
+      "similarity": 0.7268,
+      "relevance": -6.3955,
+      "original": true,
+      "revised": true
+    },
+    {
+      "query": "The quantities of rice and lentils stand in a fixed ratio. Find the larger amount from the combined weight.",
+      "expected": 7,
+      "ids": [
+        7,
+        8,
+        9
+      ],
+      "similarity": 0.7322,
+      "relevance": -6.2612,
+      "original": true,
+      "revised": true
+    },
+    {
+      "query": "Compute how much fresh water will bring a salt solution to a lower concentration.",
+      "expected": 8,
+      "ids": [
+        8,
+        11,
+        9
+      ],
+      "similarity": 0.7738,
+      "relevance": -1.3562,
+      "original": true,
+      "revised": true
+    },
+    {
+      "query": "A drink is made from two syrups with different sugar strengths. What quantity of the sweeter syrup yields the desired strength?",
+      "expected": 9,
+      "ids": [
+        9,
+        6,
+        7
+      ],
+      "similarity": 0.713,
+      "relevance": -2.3908,
+      "original": true,
+      "revised": true
+    },
+    {
+      "query": "A full tank of nectar is partially emptied and topped up with water twice. What volume of nectar survives?",
+      "expected": 10,
+      "ids": [
+        10,
+        11,
+        6
+      ],
+      "similarity": 0.6313,
+      "relevance": -8.7997,
+      "original": true,
+      "revised": false
+    },
+    {
+      "query": "Concentration is known after one withdrawal and refill with pure water. Recover the initial concentration.",
+      "expected": 11,
+      "ids": [
+        11,
+        10,
+        8
+      ],
+      "similarity": 0.7764,
+      "relevance": -2.4396,
+      "original": true,
+      "revised": true
+    },
+    {
+      "query": "The price tag and one percentage rebate are given. Find the checkout price.",
+      "expected": 12,
+      "ids": [
+        12,
+        13,
+        11
+      ],
+      "similarity": 0.7582,
+      "relevance": -6.0038,
+      "original": true,
+      "revised": true
+    },
+    {
+      "query": "A dealer reports a selling price and a profit rate on cost. Recover the purchase cost.",
+      "expected": 13,
+      "ids": [
+        16,
+        13,
+        15
+      ],
+      "similarity": 0.7385,
+      "relevance": 3.4207,
+      "original": true,
+      "revised": true
+    },
+    {
+      "query": "Calculate the price after a shop rebate and then a coupon applied to the reduced bill.",
+      "expected": 14,
+      "ids": [
+        12,
+        15,
+        11
+      ],
+      "similarity": 0.7385,
+      "relevance": -7.3903,
+      "original": true,
+      "revised": false
+    },
+    {
+      "query": "The unit price rose and fewer pieces sold. Find the percent change in total sales receipts.",
+      "expected": 15,
+      "ids": [
+        16,
+        15,
+        13
+      ],
+      "similarity": 0.7294,
+      "relevance": -6.455,
+      "original": true,
+      "revised": true
+    },
+    {
+      "query": "Two devices sold for the same amount at a gain on one and loss on the other. Find the total loss.",
+      "expected": 16,
+      "ids": [
+        16,
+        13,
+        5
+      ],
+      "similarity": 0.7614,
+      "relevance": -3.6569,
+      "original": true,
+      "revised": true
+    },
+    {
+      "query": "What list price allows a target net profit after a discount to the customer and a sales commission?",
+      "expected": 17,
+      "ids": [
+        17,
+        12,
+        13
+      ],
+      "similarity": 0.7808,
+      "relevance": -1.4661,
+      "original": true,
+      "revised": true
+    },
+    {
+      "query": "How many different routes through a square grid go only north or east?",
+      "expected": null,
+      "ids": [
+        5,
+        2,
+        4
+      ],
+      "similarity": 0.6049,
+      "relevance": -11.2217,
+      "original": true,
+      "revised": false
+    },
+    {
+      "query": "A motorbike accelerates uniformly from rest. Find its speed after twelve seconds.",
+      "expected": null,
+      "ids": [
+        1,
+        4,
+        2
+      ],
+      "similarity": 0.682,
+      "relevance": -6.2488,
+      "original": true,
+      "revised": true
+    },
+    {
+      "query": "A triangle has perimeter 42. Find its largest possible area.",
+      "expected": null,
+      "ids": [
+        11,
+        8,
+        7
+      ],
+      "similarity": 0.5376,
+      "relevance": -11.3533,
+      "original": false,
+      "revised": false
+    },
+    {
+      "query": "A shop gives a discount on a randomly chosen invoice. What is the chance of winning twice?",
+      "expected": null,
+      "ids": [
+        14,
+        12,
+        17
+      ],
+      "similarity": 0.669,
+      "relevance": -6.577,
+      "original": true,
+      "revised": true
+    },
+    {
+      "query": "A sphere of ice melts into a cylinder. Find the new height.",
+      "expected": null,
+      "ids": [
+        8,
+        6,
+        11
+      ],
+      "similarity": 0.6075,
+      "relevance": -10.188,
+      "original": true,
+      "revised": false
+    },
+    {
+      "query": "Find the sum of a finite geometric progression.",
+      "expected": null,
+      "ids": [
+        5,
+        2,
+        11
+      ],
+      "similarity": 0.665,
+      "relevance": -9.1845,
+      "original": true,
+      "revised": false
+    },
+    {
+      "query": "A bus charges a fixed boarding fee and a variable price per kilometre. Work out the break-even fare.",
+      "expected": null,
+      "ids": [
+        16,
+        1,
+        17
+      ],
+      "similarity": 0.5959,
+      "relevance": -5.8778,
+      "original": true,
+      "revised": true
+    },
+    {
+      "query": "How many ways are there to distribute five identical sugar packets among three children?",
+      "expected": null,
+      "ids": [
+        6,
+        9,
+        10
+      ],
+      "similarity": 0.6079,
+      "relevance": -10.7926,
+      "original": true,
+      "revised": false
+    },
+    {
+      "query": "Which of two bank loans has a lower effective annual interest rate?",
+      "expected": null,
+      "ids": [
+        14,
+        10,
+        11
+      ],
+      "similarity": 0.5742,
+      "relevance": -11.2459,
+      "original": true,
+      "revised": false
+    },
+    {
+      "query": "Find the median price of these apartments after removing the most expensive one.",
+      "expected": null,
+      "ids": [
+        12,
+        16,
+        8
+      ],
+      "similarity": 0.6348,
+      "relevance": -11.2394,
+      "original": true,
+      "revised": false
+    },
+    {
+      "query": "A manufacturer produces two sizes using limited labour and steel. Maximise total profit subject to both limits.",
+      "expected": null,
+      "ids": [
+        16,
+        14,
+        13
+      ],
+      "similarity": 0.6669,
+      "relevance": -9.9711,
+      "original": true,
+      "revised": false
+    },
+    {
+      "query": "A rectangle is inscribed in a semicircle. Determine the ratio of its sides at maximum area.",
+      "expected": null,
+      "ids": [
+        7,
+        11,
+        1
+      ],
+      "similarity": 0.6169,
+      "relevance": -9.1179,
+      "original": true,
+      "revised": false
+    }
+  ],
+  "stats": {
+    "original": {
+      "held": 1,
+      "correct": 14,
+      "hit3": 17,
+      "declined": 0
+    },
+    "revised": {
+      "held": 9,
+      "correct": 11,
+      "hit3": 13,
+      "declined": 5
+    }
+  },
+  "cutoff": -7.25
+}

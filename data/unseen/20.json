@@ -1,0 +1,108 @@
+{
+  "pipeline": 2,
+  "rule": 15,
+  "args": [
+    38,
+    17
+  ],
+  "variant": 0,
+  "topic": "Percentages",
+  "level": "Medium",
+  "skill": "Revenue change",
+  "unit": "%",
+  "stem": "At Coral Stores the unit price of a notebook rises by 38% while the number of units sold falls by 17%. By what percentage does revenue from this product rise over its original value?",
+  "options": [
+    "14.54",
+    "21",
+    "6.46",
+    "55"
+  ],
+  "key": 0,
+  "hint": "Revenue is the product of price and quantity. To find the total percentage change, multiply the growth factor of the price by the growth factor of the quantity, then subtract 1 to convert back to a percentage change.",
+  "steps": [
+    "Use an initial revenue index of 100. The price factor is 1.38 and the volume factor is 0.83. Their product gives a new index of 114.54.",
+    "(138 × 83/100) − 100 = 14.54 %",
+    "Pitfall — Simply subtracting rates ignores their interaction."
+  ],
+  "option_notes": [
+    "Correct result",
+    "Subtract percentage points",
+    "Report only the interaction",
+    "Add both changes as positive"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-16",
+        "name": "Revenue change",
+        "method": "Revenue equals price times volume. Multiply their growth factors and subtract one to recover the relative change.",
+        "trap": "Simply subtracting rates ignores their interaction.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-14",
+        "name": "Reverse markup",
+        "method": "Express the sale as a multiple of cost. Invert the profit multiplier.",
+        "trap": "Subtracting the profit percentage from the selling price uses the wrong base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-12",
+        "name": "Reverse concentration",
+        "method": "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+        "trap": "Multiplying by the retention factor a second time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 242.77,
+    "query": "Revenue change At Coral Stores the unit price of a notebook rises by 38% while the number of units sold falls by 17%. By what percentage does revenue from this product rise over its original value?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Easy",
+    "fact": 0,
+    "support": "At Coral Stores the unit price of a notebook rises by 38% while the number of units sold falls by 17%."
+  },
+  "read_hash": "ad231df39559b6c957e9f48c67b24932d904cea620245071178d5ccad7fe7fc2",
+  "seed": 1736017639,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Medium · Revenue change\nVerified reference: Revenue equals price times volume. Multiply their growth factors and subtract one to recover the relative change. Simply subtracting rates ignores their interaction. Related retrieved comparisons: Subtracting the profit percentage from the selling price uses the wrong base. Multiplying by the retention factor a second time.\nCandidates: 0. At Coral Stores the unit price of a notebook rises by 38% while the number of units sold falls by 17%. By what percentage does revenue from this product rise over its original value?\n1. At Tulip Stores the unit price of a pen rises by 41% while the number of units sold falls by 10%. By what percentage does revenue from this product rise over its original value?\n2. At Mango Stores the unit price of a scarf rises by 46% while the number of units sold falls by 10%. By what percentage does revenue from this product rise over its original value?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "59094e2a68fd54151b01979ca8b1dcaed64fa2b9a0df5677586d7a8f71dedd03",
+      "response": "{\n  \"candidate\": 0,\n  \"context\": \"notebook\",\n  \"hint\": \"Revenue is the product of price and quantity. To find the total percentage change, multiply the growth factor of the price by the growth factor of the quantity, then subtract 1 to convert back to a percentage change.\",\"name\": \"Coral\"\n}",
+      "seconds": 3.357,
+      "tokens": 402
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. At Coral Stores the unit price of a notebook rises by 38% while the number of units sold falls by 17%.\nQuestion: By what percentage does revenue from this product rise over its original value?",
+      "prompt_hash": "6570aa3e52c3c1584f4b3da8552bf63c186f283add6c2f20fd8e509b20545f95",
+      "response": "{\n  \"fact\": 0,\n  \"level\": \"Easy\",\n  \"sufficient\": true\n}",
+      "seconds": 1.425,
+      "tokens": 184
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement"
+    ],
+    "substitution": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "witnesses": [
+      "14.54"
+    ],
+    "nearest": {
+      "stem": "In a Mumbai electronics shop, the unit price of a gadget rises by 37% while units sold fall by 18%. By what percentage does total revenue rise over its original value?",
+      "score": 0.81792
+    }
+  }
+}

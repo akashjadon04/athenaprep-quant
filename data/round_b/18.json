@@ -1,0 +1,111 @@
+{
+  "pipeline": 2,
+  "rule": 5,
+  "args": [
+    48,
+    22,
+    72,
+    8
+  ],
+  "variant": 1,
+  "topic": "Motion",
+  "level": "Hard",
+  "skill": "Schedule gap",
+  "unit": "min",
+  "stem": "A train must reach Vadodara at a fixed time. For the same departure time and route, travelling at 48 km/h makes it 22 minutes late, while travelling at 72 km/h makes it 8 minutes early. There are no stops. How many minutes are available between departure and the scheduled arrival?",
+  "options": [
+    "68",
+    "60",
+    "90",
+    "112"
+  ],
+  "key": 0,
+  "hint": "The difference between the two journey times equals the sum of the early and late margins.",
+  "steps": [
+    "The faster trip saves 30 minutes. One km saves 5/12 minutes. Divide the time saved by the saving per km.",
+    "((22 + 8)/60) ÷ (1/48 − 1/72) = 72 km",
+    "The slow journey takes 90 minutes. Remove its 22 minutes of lateness. The answer is 68 min.",
+    "Pitfall — Subtracting the early margin from the lateness."
+  ],
+  "option_notes": [
+    "Correct result",
+    "Report the fast trip time",
+    "Report the slow trip time",
+    "Add the lateness instead of subtracting"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-02",
+        "name": "Closing speed",
+        "method": "When vehicles approach each other, the gap closes at the sum of their speeds.",
+        "trap": "Subtracting rates as in an overtaking problem.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 219.28,
+    "query": "Schedule gap A coach must reach Mysuru at a fixed time. For the same departure time and route, travelling at 72 km/h makes it 15 minutes late, while travelling at 78 km/h makes it 20 minutes early. There are no stops. How many minutes are available between departure and the scheduled arrival?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "support": "The problem provides two distinct speed-time scenarios (48 km/h late by 22 min, 72 km/h early by 8 min) for the same distance, which allows calculating the time difference between the two speeds to solve for the fixed time. The necessary condition is that the distance is constant: 'For the same departure time and route'. This constraint links the two speed values to a single distance variable, enabling the solution without needing the actual distance or the fixed time directly.",
+    "level": "Medium"
+  },
+  "read_hash": "c88b1ea05b2df1c43c174609b149c0cdda618f4be52c3a1ea433a7cec14326a8",
+  "seed": 1179764828,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Hard · Schedule gap\nVerified reference: The difference between the two journey times equals the sum of the early and late margins. Distances match. Subtracting the early margin from the lateness. Related retrieved comparisons: Subtracting rates as in an overtaking problem. Confusing driving time with total elapsed time.\nCandidates: 0. A coach must reach Mysuru at a fixed time. For the same departure time and route, travelling at 72 km/h makes it 15 minutes late, while travelling at 78 km/h makes it 20 minutes early. There are no stops. How many minutes are available between departure and the scheduled arrival?\n1. A train must reach Vadodara at a fixed time. For the same departure time and route, travelling at 48 km/h makes it 22 minutes late, while travelling at 72 km/h makes it 8 minutes early. There are no stops. How many minutes are available between departure and the scheduled arrival?\n2. A delivery van must reach Kochi at a fixed time. For the same departure time and route, travelling at 54 km/h makes it 18 minutes late, while travelling at 78 km/h makes it 7 minutes early. There are no stops. How many minutes are available between departure and the scheduled arrival?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "949a63d63647b4c11cb0cc95cf8741bb7ae9a3fed5cd67ed431d66e493043a4f",
+      "response": "{\n  \"candidate\": 1,\n  \"context\": \"train\",\n  \"hint\": \"The difference between the two journey times equals the sum of the early and late margins.\",\"name\": \"Vadodara\"\n}",
+      "seconds": 2.946,
+      "tokens": 453
+    },
+    "reader": {
+      "prompt": "You are reviewing a CAT Quant question without seeing any solution or key. Determine if one answer follows. Quote a short exact fragment carrying a necessary condition. Grade by the shortest reasoning route: Easy for direct application, Medium for linked inputs, Hard for reverse or interacting constraints. Return no answer key. Question: A train must reach Vadodara at a fixed time. For the same departure time and route, travelling at 48 km/h makes it 22 minutes late, while travelling at 72 km/h makes it 8 minutes early. There are no stops. How many minutes are available between departure and the scheduled arrival?",
+      "prompt_hash": "053a8df46020ee0c5501c65fa414a49f8951842b312eb544ba033eb36cb080bb",
+      "response": "{\n  \"level\": \"Medium\",\n  \"sufficient\": true,\n  \"support\": \"The problem provides two distinct speed-time scenarios (48 km/h late by 22 min, 72 km/h early by 8 min) for the same distance, which allows calculating the time difference between the two speeds to solve for the fixed time. The necessary condition is that the distance is constant: 'For the same departure time and route'. This constraint links the two speed values to a single distance variable, enabling the solution without needing the actual distance or the fixed time directly.\"\n}",
+      "seconds": 4.368,
+      "tokens": 265
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement",
+      "Reader quote unmatched"
+    ],
+    "substitution": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "witnesses": [
+      "68"
+    ],
+    "nearest": {
+      "stem": "A train must reach Udaipur at a fixed time. For the same departure time and route, travelling at 54 km/h makes it 30 minutes late, while travelling at 66 km/h makes it 15 minutes early. There are no stops. Find the length of the route in km.",
+      "score": 0.81261
+    }
+  }
+}

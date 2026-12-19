@@ -1,0 +1,398 @@
+[
+  {
+    "id": 0,
+    "stem": "Two cars leave opposite ends of a 512 km route near Agra at the same time. They travel towards each other at constant speeds of 56 and 72 km/h. How many minutes after departure do they meet?",
+    "unit": "min",
+    "options": [
+      "1920",
+      "480",
+      "240",
+      "120"
+    ]
+  },
+  {
+    "id": 1,
+    "stem": "At Orchid Foods, a 60 kg batch of fruit concentrate contains 6% sugar by mass. A further 4 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?",
+    "unit": "kg",
+    "options": [
+      "7.6",
+      "64",
+      "3.84",
+      "3.6"
+    ]
+  },
+  {
+    "id": 2,
+    "stem": "At Cedar Foods, a 180 kg batch of fruit concentrate contains 10% sugar by mass. A further 24 kg of pure sugar is mixed in without loss. How many kg of the final batch are ingredients other than sugar?",
+    "unit": "kg",
+    "options": [
+      "162",
+      "138",
+      "42",
+      "204"
+    ]
+  },
+  {
+    "id": 3,
+    "stem": "A taxi based in Bhopal travels two legs of equal distance at 72 and 48 km/h respectively. Including a single 35-minute halt, the overall average speed is 54 km/h. Find the total distance in km.",
+    "unit": "km",
+    "options": [
+      "504",
+      "31.5",
+      "252",
+      "315"
+    ]
+  },
+  {
+    "id": 4,
+    "stem": "A tour bus leaves Jaipur at 45 km/h and returns along the same route at 30 km/h. There are no stops and each speed is constant. What percentage of the total travel time is spent on the return leg?",
+    "unit": "%",
+    "options": [
+      "50",
+      "61",
+      "60",
+      "40"
+    ]
+  },
+  {
+    "id": 5,
+    "stem": "Two cars leave opposite ends of a 136 km route near Pune at the same time. They travel towards each other at constant speeds of 48 and 88 km/h. How many kilometres has the slower one covered when they meet?",
+    "unit": "km",
+    "options": [
+      "88",
+      "68",
+      "136",
+      "48"
+    ]
+  },
+  {
+    "id": 6,
+    "stem": "A shuttle based in Bhopal travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 31-minute halt, the overall average speed is 45 km/h. How many more minutes does the slower leg take than the faster leg, excluding the halt?",
+    "unit": "min",
+    "options": [
+      "186",
+      "279",
+      "124",
+      "93"
+    ]
+  },
+  {
+    "id": 7,
+    "stem": "At Summit Stores two different chairs sell for Rs 6000 each. The first sale earns 20% profit on its cost and the second incurs 25% loss on its cost. By how many rupees does the cost of the second item exceed that of the first?",
+    "unit": "Rs",
+    "options": [
+      "2700",
+      "3000",
+      "1000",
+      "2000"
+    ]
+  },
+  {
+    "id": 8,
+    "stem": "At Asha Stores a backpack has a marked price of Rs 2850. The store offers a 20% discount on this price. How many rupees does the customer pay?",
+    "unit": "Rs",
+    "options": [
+      "2850",
+      "3420",
+      "570",
+      "2280"
+    ]
+  },
+  {
+    "id": 9,
+    "stem": "At Indigo Stores two different watches sell for Rs 6900 each. The first sale earns 15% profit on its cost and the second incurs 25% loss on its cost. What is the combined loss in rupees?",
+    "unit": "Rs",
+    "options": [
+      "1725",
+      "0",
+      "690",
+      "1400"
+    ]
+  },
+  {
+    "id": 10,
+    "stem": "At Meadow Stores a jacket sells for Rs 1150 at a profit of 15% on its cost price. How many rupees of profit did the store make?",
+    "unit": "Rs",
+    "options": [
+      "172.5",
+      "1150",
+      "1000",
+      "150"
+    ]
+  },
+  {
+    "id": 11,
+    "stem": "A coach leaves Ranchi at 36 km/h. Exactly 20 minutes later, a car leaves the same point in the same direction at 52 km/h. Both maintain their speeds on the same road. How far from the starting point, in km, does the car catch up?",
+    "unit": "km",
+    "options": [
+      "27",
+      "39",
+      "12",
+      "40"
+    ]
+  },
+  {
+    "id": 12,
+    "stem": "At Palm Labs a 150 kg batch of salt solution is 24% salt by mass. Pure water is added until the concentration falls to 16% salt by mass. Nothing is removed. How many kg of water are added?",
+    "unit": "kg",
+    "options": [
+      "100",
+      "225",
+      "12",
+      "75"
+    ]
+  },
+  {
+    "id": 13,
+    "stem": "At Olive Stores a jacket sells for Rs 1200 at a profit of 20% on its cost price. What was the cost price in rupees?",
+    "unit": "Rs",
+    "options": [
+      "1200",
+      "960",
+      "1000",
+      "1440"
+    ]
+  },
+  {
+    "id": 14,
+    "stem": "At Tulip Stores a bicycle costs the retailer Rs 5100. A buyer gets 15% off the marked price. The retailer pays a commission of 20% of what the buyer pays. After commission the required profit is 20% of cost. What marked price in rupees achieves this profit?",
+    "unit": "Rs",
+    "options": [
+      "6120",
+      "7650",
+      "7200",
+      "9000"
+    ]
+  },
+  {
+    "id": 15,
+    "stem": "A train must reach Udaipur at a fixed time. For the same departure time and route, travelling at 54 km/h makes it 30 minutes late, while travelling at 66 km/h makes it 15 minutes early. There are no stops. Find the length of the route in km.",
+    "unit": "km",
+    "options": [
+      "16.5",
+      "27",
+      "74.25",
+      "222.75"
+    ]
+  },
+  {
+    "id": 16,
+    "stem": "A van leaves Pune at 56 km/h. Exactly 42 minutes later, a car leaves the same point in the same direction at 84 km/h. Both maintain their speeds on the same road. How many minutes after the car starts does it catch up?",
+    "unit": "min",
+    "options": [
+      "126",
+      "28",
+      "84",
+      "85"
+    ]
+  },
+  {
+    "id": 17,
+    "stem": "At Meadow Stores a speaker is marked at Rs 8800. The shop first discounts the marked price by 25% and then takes 10% off the reduced price. How many rupees more would the buyer save with a single discount equal to the sum of the two rates on the marked price?",
+    "unit": "Rs",
+    "options": [
+      "176",
+      "110",
+      "220",
+      "440"
+    ]
+  },
+  {
+    "id": 18,
+    "stem": "A train must reach Vadodara at a fixed time. For the same departure time and route, travelling at 48 km/h makes it 22 minutes late, while travelling at 72 km/h makes it 8 minutes early. There are no stops. How many minutes are available between departure and the scheduled arrival?",
+    "unit": "min",
+    "options": [
+      "68",
+      "60",
+      "90",
+      "112"
+    ]
+  },
+  {
+    "id": 19,
+    "stem": "At Topaz Labs a tank contains 60 litres of a uniform mixture of concentrate and water. A 20-litre sample is removed and replaced with an equal volume of pure water. The result contains 38% concentrate by volume. Assume additive volumes. How many litres of concentrate were lost in the withdrawn sample?",
+    "unit": "L",
+    "options": [
+      "12.4",
+      "11.4",
+      "20",
+      "7.6"
+    ]
+  },
+  {
+    "id": 20,
+    "stem": "At Mango Stores a desk is marked at Rs 8400. The shop first discounts the marked price by 10% and then takes 30% off the reduced price. What is the final price in rupees?",
+    "unit": "Rs",
+    "options": [
+      "7560",
+      "5292",
+      "5040",
+      "5880"
+    ]
+  },
+  {
+    "id": 21,
+    "stem": "A minibus from Juniper Logistics covers 264 km at a constant 72 km/h and then waits for 28 minutes. How many minutes less would the trip take if the speed doubled and the wait stayed the same?",
+    "unit": "min",
+    "options": [
+      "220",
+      "138",
+      "110",
+      "124"
+    ]
+  },
+  {
+    "id": 22,
+    "stem": "At Maple Stores a watch costs the retailer Rs 6750. A buyer gets 25% off the marked price. The retailer pays a commission of 10% of what the buyer pays. After commission the required profit is 20% of cost. How many rupees must be taken off the marked price as the buyer's discount to achieve this profit?",
+    "unit": "Rs",
+    "options": [
+      "12000",
+      "9000",
+      "3000",
+      "1687.5"
+    ]
+  },
+  {
+    "id": 23,
+    "stem": "At Olive Foods, two batches of nectar contain 10% and 45% sugar by mass. Only these batches are mixed to obtain 115 kg of a blend with 24% sugar by mass. How many kg are taken from the stronger batch?",
+    "unit": "kg",
+    "options": [
+      "27.6",
+      "46",
+      "57.5",
+      "69"
+    ]
+  },
+  {
+    "id": 24,
+    "stem": "At Willow Foods a tank holds 256 litres of pure apple juice. In each of two cycles, 32 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. Assume additive volumes. How many litres of the original juice remain after both cycles?",
+    "unit": "L",
+    "options": [
+      "224",
+      "192",
+      "196",
+      "60"
+    ]
+  },
+  {
+    "id": 25,
+    "stem": "At Regal Stores a backpack has a marked price of Rs 1350. The store offers a 4% discount on this price. How many rupees does a customer save by buying a pair at this discount instead of at the marked price?",
+    "unit": "Rs",
+    "options": [
+      "2592",
+      "108",
+      "54",
+      "1296"
+    ]
+  },
+  {
+    "id": 26,
+    "stem": "At Aspen Stores the unit price of a pen rises by 45% while the number of units sold falls by 11%. By what percentage does revenue from this product rise over its original value?",
+    "unit": "%",
+    "options": [
+      "29.05",
+      "34",
+      "56",
+      "4.95"
+    ]
+  },
+  {
+    "id": 27,
+    "stem": "At Orchid Labs a 222 kg batch of salt solution is 20% salt by mass. Pure water is added until the concentration falls to 12% salt by mass. Nothing is removed. What percentage of the final mass is the newly added water?",
+    "unit": "%",
+    "options": [
+      "8",
+      "41",
+      "60",
+      "40"
+    ]
+  },
+  {
+    "id": 28,
+    "stem": "At Aspen Blends a batch contains only flour and spices in the mass ratio 11 to 3, respectively. Its total mass is 168 kg. How many kg of flour are in the batch?",
+    "unit": "kg",
+    "options": [
+      "96",
+      "36",
+      "132",
+      "12"
+    ]
+  },
+  {
+    "id": 29,
+    "stem": "At Olive Labs a tank contains 150 litres of a uniform mixture of juice and water. A 25-litre sample is removed and replaced with an equal volume of pure water. The result contains 35% juice by volume. Assume additive volumes. What was the original percentage of juice by volume?",
+    "unit": "%",
+    "options": [
+      "41",
+      "35",
+      "42",
+      "43"
+    ]
+  },
+  {
+    "id": 30,
+    "stem": "At Horizon Foods a tank holds 384 litres of pure apple juice. In each of two cycles, 48 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. Assume additive volumes. How many litres of the original juice leave the tank in the second withdrawal alone?",
+    "unit": "L",
+    "options": [
+      "6",
+      "48",
+      "43",
+      "42"
+    ]
+  },
+  {
+    "id": 31,
+    "stem": "At Silver Blends a batch contains only tea and spices in the mass ratio 4 to 3, respectively. Its total mass is 119 kg. By how many kg does the mass of tea exceed the mass of spices?",
+    "unit": "kg",
+    "options": [
+      "68",
+      "51",
+      "17",
+      "18"
+    ]
+  },
+  {
+    "id": 32,
+    "stem": "A minibus from Tulip Logistics covers 180 km at a constant 45 km/h and then waits for 19 minutes. How many minutes pass between departure and the end of the wait?",
+    "unit": "min",
+    "options": [
+      "199",
+      "259",
+      "221",
+      "240"
+    ]
+  },
+  {
+    "id": 33,
+    "stem": "At Banyan Foods, two batches of syrup contain 4% and 24% sugar by mass. Only these batches are mixed to obtain 90 kg of a blend with 8% sugar by mass. How many kg of sugar does the weaker batch contribute to the blend?",
+    "unit": "kg",
+    "options": [
+      "0.72",
+      "4.32",
+      "2.88",
+      "7.2"
+    ]
+  },
+  {
+    "id": 34,
+    "stem": "A taxi leaves Jaipur at 72 km/h and returns along the same route at 24 km/h. There are no stops and each speed is constant. What is the average speed for the round trip in km/h?",
+    "unit": "km/h",
+    "options": [
+      "40",
+      "48",
+      "36",
+      "56"
+    ]
+  },
+  {
+    "id": 35,
+    "stem": "At Palm Stores the unit price of a scarf rises by 27% while the number of units sold falls by 8%. By how many percentage points does the actual revenue growth fall short of the simple difference between the price rise and the volume fall?",
+    "unit": "percentage points",
+    "options": [
+      "8",
+      "16.84",
+      "2.16",
+      "19"
+    ]
+  }
+]

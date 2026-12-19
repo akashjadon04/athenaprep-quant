@@ -1,0 +1,68 @@
+{
+  "rule": 16,
+  "args": [
+    7200,
+    20,
+    25
+  ],
+  "topic": "Percentages",
+  "level": "Hard",
+  "skill": "Break-even sale",
+  "unit": "Rs",
+  "stem": "Mr. Sharma sold two watches for Rs 7200 each. The first watch earned a 20% profit while the second suffered a 25% loss. What is the total loss in rupees?",
+  "options": [
+    "0",
+    "1800",
+    "360",
+    "1200"
+  ],
+  "key": 3,
+  "hint": "Profit and loss on equal selling prices",
+  "steps": [
+    "Recover both costs independently by inverting their sale multipliers. Compare their sum with total sales.",
+    "7200 × 100/120 + 7200 × 100/75 − 14400 = 1200 Rs",
+    "Pitfall — Averaging profit and loss rates assumes equal costs."
+  ],
+  "evidence": null,
+  "reading": {
+    "method": 17,
+    "support": "What is the total loss in rupees?",
+    "sufficient": true,
+    "givens": [
+      7200,
+      20,
+      25
+    ],
+    "relation": "other"
+  },
+  "read_hash": "b0002b3cec4f72fafcf45ad1e7b469d008bd87e26e1c3097f2ed3092193cc9ac",
+  "seed": 456,
+  "model": "athena:4b",
+  "mode": "Off",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: Two items sell for the same amount, Rs 7200 each. The first earns 20% profit on cost and the second incurs 25% loss on cost. What is the combined loss in rupees?\nOptional reference notes: \nEditorial focus: ",
+      "prompt_hash": "bd715e631a7ea28d55c5e41fac64a0648ce23c39cfc48bb8161c1a1524add084",
+      "response": "{\n  \"hint\": \"Profit and loss on equal selling prices\",\n  \"question\": \"Mr. Sharma sold two watches for Rs 7200 each. The first watch earned a 20% profit while the second suffered a 25% loss. What is the total loss in rupees?\"\n}",
+      "seconds": 3.132,
+      "tokens": 240
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: Mr. Sharma sold two watches for Rs 7200 each. The first watch earned a 20% profit while the second suffered a 25% loss. What is the total loss in rupees?",
+      "prompt_hash": "bf3d96580c88e4ead695a2e99a792ec305efcb072fee6394c058b3e6ef4f9b35",
+      "response": "{\n  \"method\": 17,\n  \"sufficient\": true,\n  \"support\": \"What is the total loss in rupees?\"\n}",
+      "seconds": 1.885,
+      "tokens": 248
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [
+      "Constraint drift"
+    ],
+    "witnesses": [
+      "1200"
+    ],
+    "nearest": null
+  }
+}

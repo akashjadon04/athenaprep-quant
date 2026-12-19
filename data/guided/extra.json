@@ -1,0 +1,86 @@
+[
+  {
+    "type": "Cube surface",
+    "brief": "A closed cube has edge length 7 cm. Ask total outside surface area in square cm.",
+    "answer": 294,
+    "note": "Each of the six faces is a 7 by 7 square with area 49 cm². The six areas sum to 294 cm².",
+    "level": "Easy"
+  },
+  {
+    "type": "Clock angles",
+    "brief": "On an accurate analogue clock at exactly 4 o'clock ask for the smaller angle between hour and minute hands in degrees.",
+    "answer": 120,
+    "note": "The hands are four hour marks apart. Each mark spans 360/12 = 30 degrees. The smaller angle is 4 × 30 = 120 degrees.",
+    "level": "Easy"
+  },
+  {
+    "type": "Function inversion",
+    "brief": "Define f(x) = 7x − 9. Given f(t) = 68, ask for t.",
+    "answer": 11,
+    "note": "Undo the subtraction by adding 9 to obtain 7t = 77. Divide by 7 to find t = 11. Indeed 7 × 11 − 9 = 68.",
+    "level": "Easy"
+  },
+  {
+    "type": "Circle perimeter",
+    "brief": "A circular park has radius 14 metres. Use π = 22/7 and ask for the circumference in metres.",
+    "answer": 88,
+    "note": "The diameter is 28 metres. Multiply by 22/7 for a circumference of 88 metres.",
+    "level": "Easy"
+  },
+  {
+    "type": "Last digit",
+    "brief": "Ask for the units digit of 7 raised to the power 2026.",
+    "answer": 9,
+    "note": "The units digits repeat as 7, 9, 3, 1. The exponent 2026 leaves remainder 2 on division by 4. Take the second digit, 9.",
+    "level": "Medium"
+  },
+  {
+    "type": "Similar figures",
+    "brief": "Two similar triangles have corresponding sides in the ratio 3 to 5. The smaller triangle has area 63 square units. Ask larger area in square units.",
+    "answer": 175,
+    "note": "Both base and height scale by 5/3. Multiply 63 by 25/9 to obtain 175 square units.",
+    "level": "Medium"
+  },
+  {
+    "type": "Recurrence",
+    "brief": "Sequence begins with terms 2 and 5. From the third term each term equals twice the previous term minus the term before that plus 1. Ask for the sixth term.",
+    "answer": 27,
+    "note": "The first difference starts at 3 and increases by 1 each time. Add 3, 4, 5, 6 and 7 to the starting 2, giving 27.",
+    "level": "Medium"
+  },
+  {
+    "type": "Base conversion",
+    "brief": "Integer 243 in base 5. Ask for its value in base 10.",
+    "answer": 73,
+    "note": "The place weights from left to right are 25, 5 and 1. The three contributions are 50, 20 and 3, totalling 73.",
+    "level": "Medium"
+  },
+  {
+    "type": "Piecewise billing",
+    "brief": "For a positive whole number of units, the first 30 cost 4 rupees each, the next 20 cost 7 each and every remaining unit costs 11. A fixed fee of 25 applies. Total bill 428 rupees. Ask units consumed.",
+    "answer": 63,
+    "note": "After the fee, 403 rupees remain. The first 50 units cost 120 + 140 = 260. The remaining 143 buys 13 units at 11. The total is 63.",
+    "level": "Hard"
+  },
+  {
+    "type": "Cryptarithm",
+    "brief": "A two-digit number has nonzero digits. It exceeds its digit reversal by 36 and the product of its digits is 21. Ask original number.",
+    "answer": 73,
+    "note": "The difference of the numbers is nine times the difference of the digits. The digits differ by 4. Only 7 and 3 have product 21 among digits, and the larger is first. Verify 73 − 37 = 36.",
+    "level": "Hard"
+  },
+  {
+    "type": "Subsets with exclusions",
+    "brief": "Select a committee of four from ten distinct people. Two designated members cannot both be chosen. A third designated person must be chosen. Ask number of valid committees.",
+    "answer": 77,
+    "note": "With the required member fixed there are 9 choose 3 = 84 possibilities. Seven selections contain the forbidden pair. This leaves 77.",
+    "level": "Hard"
+  },
+  {
+    "type": "Rectangular grid",
+    "brief": "A grid of 4 rows and 5 columns of unit squares. Ask number of axis-aligned rectangles formed by grid lines that are not squares.",
+    "answer": 110,
+    "note": "Choose two of 5 horizontal lines and two of 6 vertical lines for 150 rectangles. There are 20 + 12 + 6 + 2 = 40 squares. Removing them leaves 110.",
+    "level": "Hard"
+  }
+]

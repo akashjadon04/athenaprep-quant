@@ -1,0 +1,108 @@
+{
+  "pipeline": 2,
+  "rule": 15,
+  "args": [
+    45,
+    11
+  ],
+  "variant": 0,
+  "topic": "Percentages",
+  "level": "Medium",
+  "skill": "Revenue change",
+  "unit": "%",
+  "stem": "At Aspen Stores the unit price of a pen rises by 45% while the number of units sold falls by 11%. By what percentage does revenue from this product rise over its original value?",
+  "options": [
+    "29.05",
+    "34",
+    "56",
+    "4.95"
+  ],
+  "key": 0,
+  "hint": "Let the original price be P and original quantity be Q. The new revenue is (1.45P) × (0.89Q). Calculate the ratio of new to old revenue, then subtract 1 to find the percentage change.",
+  "steps": [
+    "Use an initial revenue index of 100. The price factor is 1.45 and the volume factor is 0.89. Their product gives a new index of 129.05.",
+    "(145 × 89/100) − 100 = 29.05 %",
+    "Pitfall — Simply subtracting rates ignores their interaction."
+  ],
+  "option_notes": [
+    "Correct result",
+    "Subtract percentage points",
+    "Add both changes as positive",
+    "Report only the interaction"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-16",
+        "name": "Revenue change",
+        "method": "Revenue equals price times volume. Multiply their growth factors and subtract one to recover the relative change.",
+        "trap": "Simply subtracting rates ignores their interaction.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-14",
+        "name": "Reverse markup",
+        "method": "Express the sale as a multiple of cost. Invert the profit multiplier.",
+        "trap": "Subtracting the profit percentage from the selling price uses the wrong base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-12",
+        "name": "Reverse concentration",
+        "method": "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+        "trap": "Multiplying by the retention factor a second time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 187.87,
+    "query": "Revenue change At Cedar Stores the unit price of a notebook rises by 33% while the number of units sold falls by 18%. By what percentage does revenue from this product rise over its original value?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "support": "Let the original price be P and the original quantity be Q. The new price is 1.45P and the new quantity is 0.89Q. The new revenue is (1.45P)(0.89Q) = 1.2905PQ, which is a 29.05% increase over the original revenue PQ. Since the percentage change is positive, revenue rises.",
+    "level": "Easy"
+  },
+  "read_hash": "89bae619cba4eb539a89ddcab46a71ce8a40bc037754d2363ef45c71da57b434",
+  "seed": 767705497,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Medium · Revenue change\nVerified reference: Revenue equals price times volume. Multiply their growth factors and subtract one to recover the relative change. Simply subtracting rates ignores their interaction. Related retrieved comparisons: Subtracting the profit percentage from the selling price uses the wrong base. Multiplying by the retention factor a second time.\nCandidates: 0. At Cedar Stores the unit price of a notebook rises by 33% while the number of units sold falls by 18%. By what percentage does revenue from this product rise over its original value?\n1. At Aspen Stores the unit price of a pen rises by 45% while the number of units sold falls by 11%. By what percentage does revenue from this product rise over its original value?\n2. At Banyan Stores the unit price of a scarf rises by 37% while the number of units sold falls by 14%. By what percentage does revenue from this product rise over its original value?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "2b29522ea8aae0e5aeb35e747cbc3f24d0fc9b50a1b14b0cf9410bf3c8a651dc",
+      "response": "{\n  \"candidate\": 1,\n  \"context\": \"pen\",\n  \"hint\": \"Let the original price be P and original quantity be Q. The new revenue is (1.45P) × (0.89Q). Calculate the ratio of new to old revenue, then subtract 1 to find the percentage change.\",\"name\": \"Aspen\"\n}",
+      "seconds": 3.332,
+      "tokens": 408
+    },
+    "reader": {
+      "prompt": "You are reviewing a CAT Quant question without seeing any solution or key. Determine if one answer follows. Quote a short exact fragment carrying a necessary condition. Grade by the shortest reasoning route: Easy for direct application, Medium for linked inputs, Hard for reverse or interacting constraints. Return no answer key. Question: At Aspen Stores the unit price of a pen rises by 45% while the number of units sold falls by 11%. By what percentage does revenue from this product rise over its original value?",
+      "prompt_hash": "c4a7f4b8bb3dd4fb4cafdb92ea6559404322548483a973e5fb5f53f15f9328cf",
+      "response": "{\n  \"level\": \"Easy\",\n  \"sufficient\": true,\n  \"support\": \"Let the original price be P and the original quantity be Q. The new price is 1.45P and the new quantity is 0.89Q. The new revenue is (1.45P)(0.89Q) = 1.2905PQ, which is a 29.05% increase over the original revenue PQ. Since the percentage change is positive, revenue rises.\"\n}",
+      "seconds": 3.8,
+      "tokens": 233
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement",
+      "Reader quote unmatched"
+    ],
+    "substitution": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "witnesses": [
+      "29.05"
+    ],
+    "nearest": {
+      "stem": "In a Mumbai electronics shop, the unit price of a gadget rises by 37% while units sold fall by 18%. By what percentage does total revenue rise over its original value?",
+      "score": 0.75001
+    }
+  }
+}

@@ -1,0 +1,14 @@
+[
+  "A regular octahedron has 8 identical triangular faces of area 27 square cm each. Ask for its total surface area in square cm.",
+  "A lift moves from floor -4 to floor 13 without stopping. Ask how many floor intervals it travels upward.",
+  "An investment of 10000 rupees earns compound interest at 10 percent per year, compounded annually for 2 years with no deposits or withdrawals. Ask for the final amount in rupees.",
+  "A bag contains 13 black marbles and 7 white marbles. One marble is drawn uniformly at random. Ask for the probability in percent that it is white.",
+  "A school hall has 24 rows with 18 chairs per row. During an event 57 chairs remain empty. Each other chair seats one visitor, and nobody stands. Ask how many visitors are seated.",
+  "A bakery uses 300 grams of flour per loaf. A sack has 12 kilograms of flour. Exactly 1800 grams must be kept aside. Ask how many complete loaves can be made from the rest.",
+  "A right triangle has perpendicular legs of 9 cm and 12 cm. Ask for its perimeter in cm.",
+  "A reading group finishes 18 pages per day for the first 5 days and then 12 pages per day until a 234 page novel is finished. Ask for the total number of days required.",
+  "Ask for the number of integer pairs (x, y) where 1 <= x <= 9 and 1 <= y <= 9, such that x is strictly less than y and x*y is divisible by 6.",
+  "A delivery firm pays 9 rupees per kilometre plus a fixed 20 rupees to driver A. Driver B charges 5 rupees per kilometre plus a fixed 60 rupees. Ask for the count of whole kilometre trip lengths from 1 to 30 inclusive where B is strictly cheaper and costs at most 150 rupees.",
+  "An integer n is between 1 and 150 inclusive. Its square leaves remainder 1 when divided by 8 and n is divisible by 5. Ask how many values of n meet both requirements.",
+  "A carpenter cuts 2 positive integer lengths in cm from a 30 cm strip, with no waste. One piece must have even length, and the longer piece must be at least 4 cm longer than the shorter. Ask for the maximum product of the two lengths in square cm."
+]

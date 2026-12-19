@@ -1,0 +1,41 @@
+{
+  "port": 18765,
+  "bank": 36,
+  "extended": false,
+  "profiles": [
+    {
+      "concurrency": 1,
+      "requests": 60,
+      "errors": 0,
+      "seconds": 0.725,
+      "rps": 82.7,
+      "p50": 10.0,
+      "p95": 23.2,
+      "p99": 56.5,
+      "max": 56.5
+    },
+    {
+      "concurrency": 8,
+      "requests": 240,
+      "errors": 0,
+      "seconds": 3.062,
+      "rps": 78.4,
+      "p50": 69.5,
+      "p95": 253.2,
+      "p99": 407.0,
+      "max": 466.7
+    },
+    {
+      "concurrency": 24,
+      "requests": 480,
+      "errors": 0,
+      "seconds": 7.722,
+      "rps": 62.2,
+      "p50": 225.2,
+      "p95": 1037.1,
+      "p99": 1250.2,
+      "max": 1518.0
+    }
+  ],
+  "clock": "milliseconds, end to end, including JSON verification"
+}

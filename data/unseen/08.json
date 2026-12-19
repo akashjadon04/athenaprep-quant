@@ -1,0 +1,107 @@
+{
+  "pipeline": 2,
+  "rule": 13,
+  "args": [
+    3596,
+    24
+  ],
+  "variant": 1,
+  "topic": "Percentages",
+  "level": "Easy",
+  "skill": "Reverse markup",
+  "unit": "Rs",
+  "stem": "At Aspen Stores a jacket sells for Rs 3596 at a profit of 24% on its cost price. How many rupees of profit did the store make?",
+  "options": [
+    "696",
+    "863.04",
+    "3596",
+    "2900"
+  ],
+  "key": 0,
+  "hint": "To find the profit, first determine the cost price by dividing the selling price by one plus the profit percentage. The profit is then the difference between the selling price and this calculated cost price.",
+  "steps": [
+    "The selling price is 124% of cost. Divide 3596 by 1.24 to undo the markup.",
+    "3596 × 100/124 = 2900 Rs",
+    "Subtract the cost of 2900 rupees from the sale price of 3596. The answer is 696 Rs.",
+    "Pitfall — Subtracting the profit percentage from the selling price uses the wrong base."
+  ],
+  "option_notes": [
+    "Correct result",
+    "Use the sale price as base",
+    "Report total sales",
+    "Report the original cost"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-14",
+        "name": "Reverse markup",
+        "method": "Express the sale as a multiple of cost. Invert the profit multiplier.",
+        "trap": "Subtracting the profit percentage from the selling price uses the wrong base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-12",
+        "name": "Reverse concentration",
+        "method": "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+        "trap": "Multiplying by the retention factor a second time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-13",
+        "name": "Marked price",
+        "method": "A discount subtracts a fraction of the marked price. Multiply by the retained percentage.",
+        "trap": "Giving the discount amount instead of the amount paid.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 127.16,
+    "query": "Reverse markup At River Stores a watch sells for Rs 2304 at a profit of 28% on its cost price. How many rupees of profit did the store make?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Easy",
+    "fact": 0,
+    "support": "At Aspen Stores a jacket sells for Rs 3596 at a profit of 24% on its cost price."
+  },
+  "read_hash": "07b4c4589d441ff7c61188712ddebbef8b8091b0b12721a2b4ba888f2fd3b9bd",
+  "seed": 108360678,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Easy · Reverse markup\nVerified reference: Express the sale as a multiple of cost. Invert the profit multiplier. Subtracting the profit percentage from the selling price uses the wrong base. Related retrieved comparisons: Multiplying by the retention factor a second time. Giving the discount amount instead of the amount paid.\nCandidates: 0. At River Stores a watch sells for Rs 2304 at a profit of 28% on its cost price. How many rupees of profit did the store make?\n1. At Banyan Stores a stool sells for Rs 1430 at a profit of 30% on its cost price. How many rupees of profit did the store make?\n2. At Aspen Stores a jacket sells for Rs 3596 at a profit of 24% on its cost price. How many rupees of profit did the store make?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "8c8000c7a5c28a4f337ef89b133514387c4acc820bede0dd49f51bacd76c95c4",
+      "response": "{\n  \"candidate\": 2,\n  \"context\": \"jacket\",\n  \"hint\": \"To find the profit, first determine the cost price by dividing the selling price by one plus the profit percentage. The profit is then the difference between the selling price and this calculated cost price.\",\"name\": \"Aspen\"\n}",
+      "seconds": 3.294,
+      "tokens": 383
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. At Aspen Stores a jacket sells for Rs 3596 at a profit of 24% on its cost price.\nQuestion: How many rupees of profit did the store make?",
+      "prompt_hash": "9b451530b1b6a145010056d149c5288e877e3a8f58c80f0bcd4f2ef3375ad829",
+      "response": "{\n  \"fact\": 0,\n  \"level\": \"Easy\",\n  \"sufficient\": true\n}",
+      "seconds": 1.563,
+      "tokens": 180
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [],
+    "substitution": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "witnesses": [
+      "696"
+    ],
+    "nearest": {
+      "stem": "At Meadow Stores a jacket sells for Rs 1150 at a profit of 15% on its cost price. How many rupees of profit did the store make?",
+      "score": 0.84759
+    }
+  }
+}

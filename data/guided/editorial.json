@@ -1,0 +1,13 @@
+{
+  "5": "A craftsperson uses all 84 red beads and 126 blue beads to make identical packs, each with the same number of beads of each colour as every other pack. What is the largest possible number of packs?",
+  "17": "How many ordered triples of nonnegative integers (a, b, c) satisfy a + b + c = 14 if no entry exceeds 6?",
+  "20": "How many integers x satisfy |x − 2| + |x + 5| ≤ 13 and are divisible by 3?",
+  "21": "Among 100 people, 53 play chess, 46 play tennis and 41 swim. The pairwise counts, including those who do all three, are 22 for chess and tennis, 18 for chess and swimming, and 17 for tennis and swimming. Eight do none. How many do exactly one?",
+  "22": "A shortest path from (0,0) to (5,4) moves one unit right or up at each step. How many such paths visit neither (2,1) nor (3,3)?",
+  "31": "The integer written as 243 in base 5 is equal to what number in base 10?",
+  "37":"What is the base-2 logarithm of 128?",
+  "39":"One bell rings every 12 minutes and another every 18 minutes. Both just rang together. How many minutes will pass until they next ring together?",
+  "42":"A positive real x satisfies x + 1/x = 5. Find x³ + 1/x³.",
+  "44":"Two runners start together from the same point on a 400-metre circular track. Their speeds are 7 and 5 metres per second in the same direction. How many times after they start, up to and including the end of minute 25, are both at the starting point?",
+  "46":"Five letters have five distinct recipients and five correspondingly addressed envelopes. Place exactly one letter in each envelope. How many assignments put exactly two letters in the right envelopes?"
+}

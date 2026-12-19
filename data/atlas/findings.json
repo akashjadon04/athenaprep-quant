@@ -1,0 +1,48 @@
+{
+  "original": {
+    "13": {
+      "explanation": "The prose divides the last three factors by 10! a second time. Cancel the common factorial first."
+    },
+    "22": {
+      "explanation": "The method squares the sum of squares again. That sum already equals the squared diagonal."
+    },
+    "25": {
+      "explanation": "The calculation includes just one of the two longer walls."
+    },
+    "35": {
+      "explanation": "A width does not determine a unique height under these inequalities."
+    },
+    "44": {
+      "explanation": "Equal remainders can be nonzero. For example 3 works without being a multiple of 77."
+    }
+  },
+  "revised": {
+    "13": {
+      "explanation": "The prose divides the last three factors by 10! a second time. Cancel the common factorial first."
+    },
+    "22": {
+      "explanation": "The method squares the sum of squares again. That sum already equals the squared diagonal."
+    },
+    "25": {
+      "explanation": "The calculation includes just one of the two longer walls."
+    },
+    "35": {
+      "explanation": "A width does not determine a unique height under these inequalities."
+    },
+    "44": {
+      "explanation": "Equal remainders can be nonzero. For example 3 works without being a multiple of 77."
+    },
+    "29": {
+      "explanation": "9(x \u2212 y) = 27 is true, but solving both equations gives 7 and 4, not 8 and 3."
+    },
+    "38": {
+      "explanation": "The proposed count drops feasible gaps. Gap sizes 4, 8, 16 and 20 contribute 21 + 17 + 9 + 5."
+    },
+    "32": {
+      "explanation": "The shown total is unsupported. The solution hides both the matching divisors and the actual enumeration."
+    },
+    "45": {
+      "explanation": "The displayed steps give only the instruction to add and a total. No terms or calculation are visible."
+    }
+  }
+}

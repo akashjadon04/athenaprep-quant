@@ -1,0 +1,108 @@
+{
+  "pipeline": 2,
+  "rule": 2,
+  "args": [
+    72,
+    24
+  ],
+  "variant": 0,
+  "topic": "Motion",
+  "level": "Medium",
+  "skill": "Return journey",
+  "unit": "km/h",
+  "stem": "A taxi leaves Jaipur at 72 km/h and returns along the same route at 24 km/h. There are no stops and each speed is constant. What is the average speed for the round trip in km/h?",
+  "options": [
+    "40",
+    "48",
+    "36",
+    "56"
+  ],
+  "key": 2,
+  "hint": "Average speed is not the arithmetic mean of the two speeds. Instead, calculate the total distance traveled and divide it by the total time taken for the entire round trip.",
+  "steps": [
+    "Take 1728 km each way. The outward leg takes 24 hours and the return takes 72 hours. The total distance is 3456 km.",
+    "2 × 72 × 24/(72 + 24) = 36 km/h",
+    "Pitfall — Taking the arithmetic mean assumes equal driving times."
+  ],
+  "option_notes": [
+    "Count the return speed twice",
+    "Assume equal driving times",
+    "Correct result",
+    "Count the outward speed twice"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-03",
+        "name": "Return journey",
+        "method": "Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times.",
+        "trap": "Taking the arithmetic mean assumes equal driving times.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-04",
+        "name": "Delayed pursuit",
+        "method": "Compute the van's head start. Divide it by the difference in speeds to find the pursuit time.",
+        "trap": "Including the initial delay in the requested time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 249.66,
+    "query": "Return journey A delivery van leaves Jodhpur at 84 km/h and returns along the same route at 36 km/h. There are no stops and each speed is constant. What is the average speed for the round trip in km/h?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "support": "The average speed for a round trip with constant speeds is the harmonic mean of the two speeds, which requires only the two given values: 72 km/h and 24 km/h.",
+    "level": "Easy"
+  },
+  "read_hash": "3f0bac6a39b286f881f4b0a387603ed119dc115f1e47390ea3bf1b803036346b",
+  "seed": 1104424013,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Medium · Return journey\nVerified reference: Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times. Taking the arithmetic mean assumes equal driving times. Related retrieved comparisons: Including the initial delay in the requested time. Confusing driving time with total elapsed time.\nCandidates: 0. A delivery van leaves Jodhpur at 84 km/h and returns along the same route at 36 km/h. There are no stops and each speed is constant. What is the average speed for the round trip in km/h?\n1. A tour bus leaves Mysuru at 54 km/h and returns along the same route at 36 km/h. There are no stops and each speed is constant. What is the average speed for the round trip in km/h?\n2. A taxi leaves Jaipur at 72 km/h and returns along the same route at 24 km/h. There are no stops and each speed is constant. What is the average speed for the round trip in km/h?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "e79e0b922a08b9e78b7ae2a672836fa9070098854b8e52f1aad410947e26a727",
+      "response": "{\n  \"candidate\": 2,\n  \"context\": \"taxi\",\n  \"hint\": \"Average speed is not the arithmetic mean of the two speeds. Instead, calculate the total distance traveled and divide it by the total time taken for the entire round trip.\",\n  \"name\": \"Jaipur\"\n}",
+      "seconds": 3.963,
+      "tokens": 413
+    },
+    "reader": {
+      "prompt": "You are reviewing a CAT Quant question without seeing any solution or key. Determine if one answer follows. Quote a short exact fragment carrying a necessary condition. Grade by the shortest reasoning route: Easy for direct application, Medium for linked inputs, Hard for reverse or interacting constraints. Return no answer key. Question: A taxi leaves Jaipur at 72 km/h and returns along the same route at 24 km/h. There are no stops and each speed is constant. What is the average speed for the round trip in km/h?",
+      "prompt_hash": "491444076be46fda9d1ce946d67d27a94c3ec695e855193701a8222d53d6755a",
+      "response": "{\n  \"level\": \"Easy\",\n  \"sufficient\": true,\n  \"support\": \"The average speed for a round trip with constant speeds is the harmonic mean of the two speeds, which requires only the two given values: 72 km/h and 24 km/h.\"\n}",
+      "seconds": 2.823,
+      "tokens": 185
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement",
+      "Reader quote unmatched"
+    ],
+    "substitution": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "witnesses": [
+      "36"
+    ],
+    "nearest": {
+      "stem": "A driver leaves Delhi for Jaipur at 98 km/h and returns at 49 km/h without stopping. What is his average speed for the round trip?",
+      "score": 0.86362
+    }
+  }
+}

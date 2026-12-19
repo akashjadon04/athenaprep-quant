@@ -1,0 +1,92 @@
+{
+  "rule": 2,
+  "args": [
+    52,
+    26
+  ],
+  "topic": "Motion",
+  "level": "Medium",
+  "skill": "Return journey",
+  "unit": "km/h",
+  "stem": "Rajesh drives from Mumbai to Pune at 52 km/h and returns at 26 km/h. What is his average speed for the round trip?",
+  "options": [
+    "26",
+    "39",
+    "104/3",
+    "52"
+  ],
+  "key": 2,
+  "hint": "Average speed equals total distance divided by total time.",
+  "steps": [
+    "Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times.",
+    "2 × 52 × 26/(52 + 26) = 104/3 km/h",
+    "Pitfall — Taking the arithmetic mean assumes equal driving times."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-03",
+        "name": "Return journey",
+        "method": "Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times.",
+        "trap": "Taking the arithmetic mean assumes equal driving times.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-02",
+        "name": "Closing speed",
+        "method": "When vehicles approach each other, the gap closes at the sum of their speeds.",
+        "trap": "Subtracting rates as in an overtaking problem.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 35.27
+  },
+  "reading": {
+    "method": 1,
+    "support": "Rajesh drives from Mumbai to Pune at 52 km/h and returns at 26 km/h.",
+    "sufficient": true,
+    "givens": [
+      52,
+      26
+    ],
+    "relation": "other"
+  },
+  "read_hash": "6b0020bb80153f9d43eb90d96268351f4ed9680f07844cb2486125fb16039ebc",
+  "seed": 213,
+  "model": "athena:4b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: A vehicle travels out at 52 km/h and returns along the same route at 26 km/h without stopping. What is its average speed over the round trip?\nOptional reference notes: Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times. When vehicles approach each other, the gap closes at the sum of their speeds. Divide distance by speed to obtain hours. Convert to minutes before adding the stop.\nEditorial focus: ",
+      "prompt_hash": "f1b1a7541c63240a72813dc7125ccfd7fbbeaf658f68f570be172b2e98ee58c0",
+      "response": "{\n  \"hint\": \"Average speed equals total distance divided by total time.\",\n  \"question\": \"Rajesh drives from Mumbai to Pune at 52 km/h and returns at 26 km/h. What is his average speed for the round trip?\"\n}",
+      "seconds": 2.496,
+      "tokens": 270
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: Rajesh drives from Mumbai to Pune at 52 km/h and returns at 26 km/h. What is his average speed for the round trip?",
+      "prompt_hash": "94edea18021128e7ff4d91a10974f43a7ab9e3111327546a9403b4daba5c28dc",
+      "response": "{\n  \"method\": 1,\n  \"sufficient\": true,\n  \"support\": \"Rajesh drives from Mumbai to Pune at 52 km/h and returns at 26 km/h.\"\n}",
+      "seconds": 4.87,
+      "tokens": 248
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [
+      "Constraint drift"
+    ],
+    "witnesses": [
+      "104/3"
+    ],
+    "nearest": null
+  }
+}

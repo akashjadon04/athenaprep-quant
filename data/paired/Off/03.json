@@ -1,0 +1,65 @@
+{
+  "rule": 3,
+  "args": [
+    54,
+    40,
+    78
+  ],
+  "topic": "Motion",
+  "level": "Medium",
+  "skill": "Delayed pursuit",
+  "unit": "min",
+  "stem": "Rahul drives a van at 54 km/h. After two hours he leaves the same spot in a car at 78 km/h to catch the van. How many minutes after his departure does he catch it?",
+  "options": [
+    "67.5",
+    "90",
+    "130",
+    "360/13"
+  ],
+  "key": 1,
+  "hint": "Relative speed and time delay",
+  "steps": [
+    "Compute the van's head start. Divide it by the difference in speeds to find the pursuit time.",
+    "54 × 40/(78 − 54) = 90 min",
+    "Pitfall — Including the initial delay in the requested time."
+  ],
+  "evidence": null,
+  "reading": {
+    "method": 3,
+    "support": "leaves the same spot in a car at 78 km/h to catch the van",
+    "sufficient": true,
+    "givens": [
+      54,
+      78
+    ],
+    "relation": "other"
+  },
+  "read_hash": "980118befbf17652532ccef9379c85706ecee0a3df5e28671e5e10b5b0af9d5c",
+  "seed": 443,
+  "model": "athena:4b",
+  "mode": "Off",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: A van sets out at 54 km/h. After 40 minutes a car leaves the same point on the same road at 78 km/h in pursuit. How many minutes after the car starts does it catch the van?\nOptional reference notes: \nEditorial focus: ",
+      "prompt_hash": "18d71e3724227fcd542930d3194126b09fae079be86012f50f316d1dd7c683d3",
+      "response": "{\n        \"hint\": \"Relative speed and time delay\",\n        \"question\": \"Rahul drives a van at 54 km/h. After two hours he leaves the same spot in a car at 78 km/h to catch the van. How many minutes after his departure does he catch it?\"\n    }",
+      "seconds": 3.108,
+      "tokens": 257
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: Rahul drives a van at 54 km/h. After two hours he leaves the same spot in a car at 78 km/h to catch the van. How many minutes after his departure does he catch it?",
+      "prompt_hash": "6485ec65045ec389e97687f8bb5208e7809f8a1da8be697edceed5e5fc645126",
+      "response": "{\n  \"method\": 3,\n  \"sufficient\": true,\n  \"support\": \"leaves the same spot in a car at 78 km/h to catch the van\"\n}",
+      "seconds": 1.963,
+      "tokens": 256
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [
+      "Constraint drift"
+    ],
+    "witnesses": [],
+    "nearest": null
+  }
+}

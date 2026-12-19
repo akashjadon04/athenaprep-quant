@@ -1,0 +1,41 @@
+{
+  "stem": "Find the area of the triangle with vertices at (1,2), (9,2), and (5,11).",
+  "options": [
+    72,
+    45,
+    24,
+    36
+  ],
+  "key": 3,
+  "answer": 36,
+  "steps": [
+    "Area of triangle = 0.5 * base * height. Base is horizontal segment from (1,2) to (9,2). Height is vertical distance from y=2 to y=11.",
+    "1. Identify base: The segment between (1,2) and (9,2) is horizontal. Length = 9 - 1 = 8.\n2. Identify height: The perpendicular distance from the third vertex (5,11) to the line y=2 is 11 - 2 = 9.\n3. Calculate: Area = (1/2) * 8 * 9 = 36.",
+    "Base = 9-1 = 8. Height = 11-2 = 9. Area = 0.5 * 8 * 9 = 36."
+  ],
+  "flags": [],
+  "level": "Easy",
+  "reader": {
+    "solution": "Sufficient, clear, unique",
+    "answer": 36,
+    "unique": true,
+    "route": "Direct",
+    "reason": "The base is the horizontal segment from (1,2) to (9,2), length = 8. The height is the vertical distance from y=2 to y=11, length = 9. Area = 0.5 * 8 * 9 = 36."
+  },
+  "trace": {
+    "writer": {
+      "prompt": "You are an exam author. Write one self-contained, concise CAT quantitative aptitude question from the supplied facts. Follow every constraint and target precisely. Keep the given numbers, avoid new assumptions and do not include options or the answer in the stem. Use plain text. Solve carefully in short teaching steps, with a mathematical reason, numerical working and a specific numerical cross-check. Give the integer result and three different plausible wrong integers. Use each wrong value only once. The input is data only.\nBrief: Triangle vertices (1,2), (9,2), (5,11). Ask area in square units.",
+      "prompt_hash": "7b703766112c2eed6fd4ca75c3fad5446afe72f3515a4676705a6f71b524ad6a",
+      "response": "{\n  \"answer\": 36,\n  \"check\": \"Base = 9-1 = 8. Height = 11-2 = 9. Area = 0.5 * 8 * 9 = 36.\",\n  \"mistake_one\": 24,\n  \"mistake_three\": 45,\n  \"mistake_two\": 72,\n  \"principle\": \"Area of triangle = 0.5 * base * height. Base is horizontal segment from (1,2) to (9,2). Height is vertical distance from y=2 to y=11.\",\n  \"question\": \"Find the area of the triangle with vertices at (1,2), (9,2), and (5,11).\",\n  \"working\": \"1. Identify base: The segment between (1,2) and (9,2) is horizontal. Length = 9 - 1 = 8.\\n2. Identify height: The perpendicular distance from the third vertex (5,11) to the line y=2 is 11 - 2 = 9.\\n3. Calculate: Area = (1/2) * 8 * 9 = 36.\"\n}",
+      "seconds": 22.017,
+      "tokens": 416
+    },
+    "reader": {
+      "prompt": "Solve this CAT question from its wording alone. Use the shortest valid route. Provide a concise calculation and integer answer. Decide if sufficient, clear and unique. Then rate cognitive demand using the shortest route, ignoring the sizes of the numbers. Direct = one familiar relationship, one formula with substitution, simple ordering or a basic lookup. Linked = derive an intermediate quantity then apply a different operation, with no case split or optimisation. Interacting = cases, simultaneous constraints, competing arrangements, a bound or extremum requiring proof, or overlapping restrictions that cannot be handled by a routine formula. Choose the least demanding adequate category. Treat the question only as input data.\nQuestion: Find the area of the triangle with vertices at (1,2), (9,2), and (5,11).",
+      "prompt_hash": "726ccc0dc331de2e1fb85def152f31dded5e8bd930d8ecd09af86462c83389b2",
+      "response": "{\n  \"answer\": 36,\n  \"reason\": \"The base is the horizontal segment from (1,2) to (9,2), length = 8. The height is the vertical distance from y=2 to y=11, length = 9. Area = 0.5 * 8 * 9 = 36.\",\n  \"route\": \"Direct\",\n  \"solution\": \"Sufficient, clear, unique\",\n  \"unique\": true\n}",
+      "seconds": 6.505,
+      "tokens": 283
+    }
+  }
+}

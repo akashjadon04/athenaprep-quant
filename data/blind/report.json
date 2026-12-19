@@ -1,0 +1,1040 @@
+{
+  "name": "Pilot · no key",
+  "matrix": [
+    [
+      7,
+      0,
+      0,
+      1
+    ],
+    [
+      7,
+      0,
+      0,
+      1
+    ],
+    [
+      3,
+      0,
+      4,
+      1
+    ]
+  ],
+  "n": 24,
+  "correct": 19,
+  "agreement": 11,
+  "usable": 0,
+  "produced": 21,
+  "extra_calls": 8,
+  "calls": 53,
+  "without_repair": 0,
+  "macro_f1": 0.409,
+  "rows": [
+    {
+      "id": 0,
+      "type": "Line slope",
+      "brief": "A straight line passes through (2, 7) and (8, 25). Ask for its slope.",
+      "answer": 3,
+      "note": "One ratio of coordinate differences.",
+      "level": "Easy",
+      "valid": false,
+      "issue": "Held by the automatic checks.",
+      "calls": 2,
+      "result": {
+        "stem": "A straight line passes through the points (2, 7) and (8, 25). What is the slope of this line?",
+        "options": [
+          6,
+          3,
+          4,
+          5
+        ],
+        "key": 1,
+        "answer": 3,
+        "steps": [
+          "The slope is the ratio of the change in y-coordinates to the change in x-coordinates between the two points.",
+          "(25-7)/(8-2) = 3"
+        ],
+        "level": "Easy",
+        "reason": "One direct relationship.",
+        "flags": [
+          "Unclear or insufficient information"
+        ],
+        "reader": {
+          "answer": 3,
+          "unique": false,
+          "route": "formula",
+          "reason": "Calculate the change in y divided by the change in x between the two given points.",
+          "solution": "Calculate the change in y divided by the change in x between the two given points. (25 - 7) / (8 - 2) = 3"
+        },
+        "proposed": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "model": "athena:9b",
+        "seed": 95831
+      }
+    },
+    {
+      "id": 1,
+      "type": "Determinant",
+      "brief": "The rows of a 2 by 2 matrix are (9, 4) and (3, 7), in that order. Ask for its determinant.",
+      "answer": 51,
+      "note": "Apply the two by two determinant formula.",
+      "level": "Easy",
+      "valid": false,
+      "issue": "Held by the automatic checks.",
+      "calls": 2,
+      "result": {
+        "stem": "A 2 by 2 matrix has rows (9, 4) and (3, 7). What is its determinant?",
+        "options": [
+          57,
+          63,
+          51,
+          45
+        ],
+        "key": 2,
+        "answer": 51,
+        "steps": [
+          "Subtract the product of the off-diagonal elements from the product of the main diagonal elements.",
+          "9*7 - 4*3 = 51"
+        ],
+        "level": "Easy",
+        "reason": "One direct relationship.",
+        "flags": [
+          "Unclear or insufficient information"
+        ],
+        "reader": {
+          "answer": 51,
+          "unique": false,
+          "route": "formula",
+          "reason": "Multiply the product of the main diagonal by the product of the off-diagonal elements and subtract the latter from the former.",
+          "solution": "Multiply the product of the main diagonal by the product of the off-diagonal elements and subtract the latter from the former. 9*7 - 4*3 = 51"
+        },
+        "proposed": [
+          51,
+          45,
+          63,
+          57
+        ],
+        "model": "athena:9b",
+        "seed": 95841
+      }
+    },
+    {
+      "id": 2,
+      "type": "Mode",
+      "brief": "Shoe sizes sold were 6, 8, 7, 8, 9, 6, 8. Ask for the mode of the sizes.",
+      "answer": 8,
+      "note": "Identify the most frequent observation.",
+      "level": "Easy",
+      "valid": false,
+      "issue": "No draft passed the calculator or schema checks. unsupported arithmetic",
+      "calls": 2
+    },
+    {
+      "id": 3,
+      "type": "Cone volume",
+      "brief": "A right circular cone has radius 7 cm and height 12 cm. Use pi = 22/7. Ask for the volume in cubic cm.",
+      "answer": 616,
+      "note": "Substitute in one volume formula.",
+      "level": "Easy",
+      "valid": false,
+      "issue": "Held by the automatic checks.",
+      "calls": 2,
+      "result": {
+        "stem": "A right circular cone has a radius of 7 cm and a height of 12 cm. Using pi = 22/7, what is the volume of the cone in cubic cm?",
+        "options": [
+          308,
+          528,
+          616,
+          462
+        ],
+        "key": 2,
+        "answer": 616,
+        "steps": [
+          "Multiply one-third by pi, the radius squared, and the height to find the volume.",
+          "(1/3)*(22/7)*(7**2)*12 = 616"
+        ],
+        "level": "Easy",
+        "reason": "One direct relationship.",
+        "flags": [
+          "Unclear or insufficient information"
+        ],
+        "reader": {
+          "answer": 616,
+          "unique": false,
+          "route": "formula",
+          "reason": "Multiply the radius squared by height and pi, then divide by three to find the cone's volume.",
+          "solution": "Multiply the radius squared by height and pi, then divide by three to find the cone's volume. 22/7 * 7**2 * 12 / 3 = 616"
+        },
+        "proposed": [
+          308,
+          462,
+          616,
+          528
+        ],
+        "model": "athena:9b",
+        "seed": 95861
+      }
+    },
+    {
+      "id": 4,
+      "type": "Power set",
+      "brief": "A set has 9 distinct elements. Ask how many subsets it has, including the empty set and the full set.",
+      "answer": 512,
+      "note": "One binary choice for each member.",
+      "level": "Easy",
+      "valid": false,
+      "issue": "Held by the automatic checks.",
+      "calls": 2,
+      "result": {
+        "stem": "A set contains 9 distinct elements. How many total subsets does it have, including the empty set and the full set?",
+        "options": [
+          256,
+          128,
+          72,
+          512
+        ],
+        "key": 3,
+        "answer": 512,
+        "steps": [
+          "Each element can either be included or excluded from a subset, so multiply 2 by itself for each of the 9 elements.",
+          "2**9 = 512"
+        ],
+        "level": "Easy",
+        "reason": "One direct relationship.",
+        "flags": [
+          "Unclear or insufficient information"
+        ],
+        "reader": {
+          "answer": 512,
+          "unique": false,
+          "route": "formula",
+          "reason": "Multiply 2 by itself 9 times to count all possible subsets of the 9 distinct elements.",
+          "solution": "Multiply 2 by itself 9 times to count all possible subsets of the 9 distinct elements. 2**9 = 512"
+        },
+        "proposed": [
+          512,
+          256,
+          128,
+          72
+        ],
+        "model": "athena:9b",
+        "seed": 95871
+      }
+    },
+    {
+      "id": 5,
+      "type": "Whole table allocation",
+      "brief": "A theatre must seat 173 people at tables with 8 seats each. Ask for the fewest tables needed if people can sit at any table.",
+      "answer": 22,
+      "note": "Use ceiling division.",
+      "level": "Easy",
+      "valid": false,
+      "issue": "Held by the automatic checks.",
+      "calls": 2,
+      "result": {
+        "stem": "A theatre must seat 173 people at tables with 8 seats each. What is the fewest number of tables needed if people can sit at any table?",
+        "options": [
+          23,
+          21,
+          22,
+          24
+        ],
+        "key": 2,
+        "answer": 22,
+        "steps": [
+          "Divide the total people by seats per table and round up to the nearest whole number.",
+          "173//8 + (1 if 173%8!=0 else 0) = 22"
+        ],
+        "level": "Easy",
+        "reason": "One direct relationship.",
+        "flags": [
+          "Unclear or insufficient information"
+        ],
+        "reader": {
+          "answer": 22,
+          "unique": false,
+          "route": "formula",
+          "reason": "Divide the total people by seats per table and round up to the nearest whole number.",
+          "solution": "Divide the total people by seats per table and round up to the nearest whole number. ceil(173 / 8) = 22"
+        },
+        "proposed": [
+          21,
+          22,
+          23,
+          24
+        ],
+        "model": "athena:9b",
+        "seed": 95881
+      }
+    },
+    {
+      "id": 6,
+      "type": "Density",
+      "brief": "An object has mass 432 grams and volume 48 cubic centimetres. Ask for its density in grams per cubic centimetre.",
+      "answer": 9,
+      "note": "Divide mass by volume.",
+      "level": "Easy",
+      "valid": false,
+      "issue": "Held by the automatic checks.",
+      "calls": 2,
+      "result": {
+        "stem": "An object has a mass of 432 grams and a volume of 48 cubic centimetres. What is its density in grams per cubic centimetre?",
+        "options": [
+          12,
+          9,
+          16,
+          24
+        ],
+        "key": 1,
+        "answer": 9,
+        "steps": [
+          "Divide the total mass by the total volume to find the density.",
+          "432/48 = 9"
+        ],
+        "level": "Easy",
+        "reason": "One direct relationship.",
+        "flags": [
+          "Unclear or insufficient information"
+        ],
+        "reader": {
+          "answer": 9,
+          "unique": false,
+          "route": "formula",
+          "reason": "Divide the given mass by the given volume to calculate density.",
+          "solution": "Divide the given mass by the given volume to calculate density. 432 / 48 = 9"
+        },
+        "proposed": [
+          9,
+          12,
+          16,
+          24
+        ],
+        "model": "athena:9b",
+        "seed": 95891
+      }
+    },
+    {
+      "id": 7,
+      "type": "Expected payoff",
+      "brief": "A game gives 30 points with probability 0.4 and 5 points otherwise. Ask for the expected points per play.",
+      "answer": 15,
+      "note": "Direct two-outcome expectation.",
+      "level": "Easy",
+      "valid": false,
+      "issue": "Held by the automatic checks.",
+      "calls": 2,
+      "result": {
+        "stem": "A game awards 30 points with probability 0.4 and 5 points otherwise. What is the expected points per play?",
+        "options": [
+          17,
+          18,
+          20,
+          15
+        ],
+        "key": 3,
+        "answer": 15,
+        "steps": [
+          "Multiply each outcome by its probability and sum the results to find the weighted average.",
+          "30*0.4 + 5*(1-0.4) = 15"
+        ],
+        "level": "Easy",
+        "reason": "One direct relationship.",
+        "flags": [
+          "Unclear or insufficient information"
+        ],
+        "reader": {
+          "answer": 15,
+          "unique": false,
+          "route": "formula",
+          "reason": "Multiply each possible point value by its probability and sum the results to find the expected value.",
+          "solution": "Multiply each possible point value by its probability and sum the results to find the expected value. 30 * 0.4 + 5 * (1 - 0.4) = 15"
+        },
+        "proposed": [
+          17,
+          18,
+          20,
+          25
+        ],
+        "model": "athena:9b",
+        "seed": 95901
+      }
+    },
+    {
+      "id": 8,
+      "type": "Sector from diameter",
+      "brief": "A circle has diameter 28 cm. Ask for the area of a 90 degree sector in square cm using pi = 22/7.",
+      "answer": 154,
+      "note": "Convert diameter to radius before using the sector fraction.",
+      "level": "Medium",
+      "valid": false,
+      "issue": "Held by the automatic checks.",
+      "calls": 2,
+      "result": {
+        "stem": "A circle has a diameter of 28 cm. What is the area of a 90-degree sector of this circle in square centimeters, using pi = 22/7?",
+        "options": [
+          308,
+          616,
+          154,
+          462
+        ],
+        "key": 2,
+        "answer": 154,
+        "steps": [
+          "A 90-degree sector is one-fourth of the full circle, so calculate the circle's area and divide by 4.",
+          "(22/7)*(28/2)**2/4 = 154"
+        ],
+        "level": "Easy",
+        "reason": "One direct relationship.",
+        "flags": [
+          "Unclear or insufficient information"
+        ],
+        "reader": {
+          "answer": 154,
+          "unique": false,
+          "route": "formula",
+          "reason": "Calculate the circle's area using the diameter, then multiply by the fraction 1/4 to find the 90-degree sector area.",
+          "solution": "Calculate the circle's area using the diameter, then multiply by the fraction 1/4 to find the 90-degree sector area. 22/7 * (28/2)**2 * 1/4 = 154"
+        },
+        "proposed": [
+          154,
+          308,
+          462,
+          616
+        ],
+        "model": "athena:9b",
+        "seed": 95911
+      }
+    },
+    {
+      "id": 9,
+      "type": "Cartographic scale",
+      "brief": "A map uses a scale of 1 to 50000. A trail measures 18 cm on the map. Ask for its actual length in kilometres.",
+      "answer": 9,
+      "note": "Apply the map scale then convert centimetres to kilometres.",
+      "level": "Medium",
+      "valid": false,
+      "issue": "Held by the automatic checks.",
+      "calls": 2,
+      "result": {
+        "stem": "A map uses a scale of 1 to 50000. A trail measures 18 cm on the map. What is its actual length in kilometres?",
+        "options": [
+          180,
+          1800,
+          900,
+          9
+        ],
+        "key": 3,
+        "answer": 9,
+        "steps": [
+          "Multiply the map distance by the scale factor to get centimeters, then convert centimeters to kilometres by dividing by 100000.",
+          "18*50000/100000 = 9"
+        ],
+        "level": "Easy",
+        "reason": "One direct relationship.",
+        "flags": [
+          "Unclear or insufficient information"
+        ],
+        "reader": {
+          "answer": 9,
+          "unique": false,
+          "route": "formula",
+          "reason": "Multiply the map length by the scale factor to get centimeters, then divide by 100,000 to convert to kilometers.",
+          "solution": "Multiply the map length by the scale factor to get centimeters, then divide by 100,000 to convert to kilometers. 18 * 50000 / 100000 = 9"
+        },
+        "proposed": [
+          9,
+          180,
+          900,
+          1800
+        ],
+        "model": "athena:9b",
+        "seed": 95921
+      }
+    },
+    {
+      "id": 10,
+      "type": "Displacement",
+      "brief": "A cylindrical tank of base area 80 square cm contains water 15 cm deep. A metal block of volume 320 cubic cm is fully submerged with no spill. Ask for the resulting depth in cm.",
+      "answer": 19,
+      "note": "Convert displaced volume to a rise before updating depth.",
+      "level": "Medium",
+      "valid": false,
+      "issue": "Held by the automatic checks. The displaced volume raises the level. The amount of water does not increase.",
+      "calls": 2,
+      "result": {
+        "stem": "A cylindrical tank with a base area of 80 square cm holds water 15 cm deep; when a metal block of volume 320 cubic cm is fully submerged without spilling, what is the new water depth in cm?",
+        "options": [
+          18,
+          20,
+          22,
+          19
+        ],
+        "key": 3,
+        "answer": 19,
+        "steps": [
+          "The added volume of the block increases the total water volume, so divide the block's volume by the base area and add the result to the original depth.",
+          "15 + 320 / 80 = 19"
+        ],
+        "level": "Easy",
+        "reason": "One direct relationship.",
+        "flags": [
+          "Unclear or insufficient information"
+        ],
+        "reader": {
+          "answer": 19,
+          "unique": false,
+          "route": "formula",
+          "reason": "Add the block's volume to the initial water volume to find the total volume, then divide by the base area to get the new depth.",
+          "solution": "Add the block's volume to the initial water volume to find the total volume, then divide by the base area to get the new depth. (80 * 15 + 320) / 80 = 19"
+        },
+        "proposed": [
+          18,
+          20,
+          22,
+          25
+        ],
+        "model": "athena:9b",
+        "seed": 95931
+      }
+    },
+    {
+      "id": 11,
+      "type": "Sampling after entry",
+      "brief": "A club has 15 adults and 9 children. A group of 6 adults joins. One person is chosen uniformly at random from the enlarged club. Ask for the probability in percent that it is a child.",
+      "answer": 30,
+      "note": "Update the population before forming the probability.",
+      "level": "Medium",
+      "valid": false,
+      "issue": "Held by the automatic checks.",
+      "calls": 2,
+      "result": {
+        "stem": "A club initially has 15 adults and 9 children. After 6 adults join, one person is chosen uniformly at random from the enlarged club. What is the probability, expressed as a percentage, that the chosen person is a child?",
+        "options": [
+          20,
+          18,
+          30,
+          15
+        ],
+        "key": 2,
+        "answer": 30,
+        "steps": [
+          "The probability is the count of children divided by the total number of people after the new members join, then multiplied by 100.",
+          "9 / (15 + 9 + 6) * 100 = 30"
+        ],
+        "level": "Easy",
+        "reason": "One direct relationship.",
+        "flags": [
+          "Unclear or insufficient information"
+        ],
+        "reader": {
+          "answer": 30,
+          "unique": false,
+          "route": "formula",
+          "reason": "Add the new adults to the initial count to get the total people, then divide the initial number of children by this total and multiply by 100.",
+          "solution": "Add the new adults to the initial count to get the total people, then divide the initial number of children by this total and multiply by 100. 9 / (15 + 9 + 6) * 100 = 30"
+        },
+        "proposed": [
+          15,
+          18,
+          20,
+          25
+        ],
+        "model": "athena:9b",
+        "seed": 95941
+      }
+    },
+    {
+      "id": 12,
+      "type": "Break-even price",
+      "brief": "A shop buys 12 notebooks at 30 rupees each and 8 at 45 rupees each. It sells all of them at the same price without profit or loss. Ask for the price per notebook in rupees.",
+      "answer": 36,
+      "note": "Pool costs and quantities before recovering a common price.",
+      "level": "Medium",
+      "valid": false,
+      "issue": "Held by the automatic checks.",
+      "calls": 2,
+      "result": {
+        "stem": "A shop buys 12 notebooks at 30 rupees each and 8 notebooks at 45 rupees each, then sells all of them at the same price without profit or loss. What is the selling price per notebook in rupees?",
+        "options": [
+          42,
+          33,
+          36,
+          39
+        ],
+        "key": 2,
+        "answer": 36,
+        "steps": [
+          "Calculate the total cost by multiplying quantities by their respective prices and summing them, then divide by the total number of notebooks to find the average selling price.",
+          "(12*30 + 8*45) // (12 + 8) = 36"
+        ],
+        "level": "Easy",
+        "reason": "One direct relationship.",
+        "flags": [
+          "Unclear or insufficient information"
+        ],
+        "reader": {
+          "answer": 36,
+          "unique": false,
+          "route": "formula",
+          "reason": "Calculate the total cost of all notebooks and divide by the total number of notebooks to find the average selling price.",
+          "solution": "Calculate the total cost of all notebooks and divide by the total number of notebooks to find the average selling price. (12*30 + 8*45) / (12 + 8) = 36"
+        },
+        "proposed": [
+          33,
+          36,
+          39,
+          42
+        ],
+        "model": "athena:9b",
+        "seed": 95951
+      }
+    },
+    {
+      "id": 13,
+      "type": "Screen dimensions",
+      "brief": "A rectangular screen has diagonal 25 inches and width 20 inches. Ask for its area in square inches.",
+      "answer": 300,
+      "note": "Use Pythagoras before applying the area formula.",
+      "level": "Medium",
+      "valid": false,
+      "issue": "No draft passed the calculator or schema checks. expected integer",
+      "calls": 2
+    },
+    {
+      "id": 14,
+      "type": "Mileage budget",
+      "brief": "A car travels 180 km using 12 litres of fuel. At the same mileage, fuel costs 90 rupees per litre. Ask for the fuel cost of a 240 km trip in rupees.",
+      "answer": 1440,
+      "note": "Translate the trip into fuel then into money.",
+      "level": "Medium",
+      "valid": false,
+      "issue": "Held by the automatic checks.",
+      "calls": 2,
+      "result": {
+        "stem": "A car travels 180 km using 12 litres of fuel, and fuel costs 90 rupees per litre; what is the total fuel cost in rupees for a 240 km trip at the same mileage?",
+        "options": [
+          1800,
+          1440,
+          2160,
+          2700
+        ],
+        "key": 1,
+        "answer": 1440,
+        "steps": [
+          "First find the cost per kilometre by dividing total cost by distance, then multiply by the new distance.",
+          "(12*90)/180*240 = 1440"
+        ],
+        "level": "Easy",
+        "reason": "One direct relationship.",
+        "flags": [
+          "Unclear or insufficient information"
+        ],
+        "reader": {
+          "answer": 1440,
+          "unique": false,
+          "route": "formula",
+          "reason": "Calculate the cost per kilometer by dividing total fuel cost by distance, then multiply by the new distance.",
+          "solution": "Calculate the cost per kilometer by dividing total fuel cost by distance, then multiply by the new distance. 90 * 12 / 180 * 240 = 1440"
+        },
+        "proposed": [
+          1440,
+          1800,
+          2160,
+          2700
+        ],
+        "model": "athena:9b",
+        "seed": 95971
+      }
+    },
+    {
+      "id": 15,
+      "type": "Consecutive odd integers",
+      "brief": "The mean of 5 consecutive odd integers is 27. Ask for the product of the smallest and largest of these integers.",
+      "answer": 713,
+      "note": "Locate endpoints by symmetry then multiply.",
+      "level": "Medium",
+      "valid": false,
+      "issue": "Held by the automatic checks.",
+      "calls": 2,
+      "result": {
+        "stem": "The mean of 5 consecutive odd integers is 27. What is the product of the smallest and largest of these integers?",
+        "options": [
+          713,
+          784,
+          729,
+          675
+        ],
+        "key": 0,
+        "answer": 713,
+        "steps": [
+          "Identify the smallest and largest terms relative to the mean, then multiply them.",
+          "(27-4)*(27+4) = 713"
+        ],
+        "level": "Easy",
+        "reason": "One direct relationship.",
+        "flags": [
+          "Unclear or insufficient information"
+        ],
+        "reader": {
+          "answer": 713,
+          "unique": false,
+          "route": "formula",
+          "reason": "Represent the five consecutive odd integers as 27-4, 27-2, 27, 27+2, and 27+4, then multiply the smallest and largest terms.",
+          "solution": "Represent the five consecutive odd integers as 27-4, 27-2, 27, 27+2, and 27+4, then multiply the smallest and largest terms. (27-4)*(27+4) = 713"
+        },
+        "proposed": [
+          675,
+          729,
+          784,
+          841
+        ],
+        "model": "athena:9b",
+        "seed": 95981
+      }
+    },
+    {
+      "id": 16,
+      "type": "Divisibility with exclusion",
+      "brief": "Ask how many integers from 1 to 200 inclusive are divisible by 4 or 6 but not divisible by 9.",
+      "answer": 56,
+      "note": "Remove overlaps while excluding multiples of another divisor.",
+      "level": "Hard",
+      "valid": false,
+      "issue": "Held by the automatic checks.",
+      "calls": 2,
+      "result": {
+        "stem": "How many integers from 1 to 200 inclusive are divisible by 4 or 6 but not divisible by 9?",
+        "options": [
+          34,
+          30,
+          26,
+          56
+        ],
+        "key": 3,
+        "answer": 56,
+        "steps": [
+          "Count numbers divisible by 4 or 6, then subtract those also divisible by 9 using the inclusion-exclusion principle.",
+          "sum(1 for i in range(1,201) if (i%4==0 or i%6==0) and i%9!=0) = 56"
+        ],
+        "level": "Hard",
+        "reason": "Check several restrictions together before counting or optimising.",
+        "flags": [
+          "Unclear or insufficient information"
+        ],
+        "reader": {
+          "answer": 56,
+          "unique": false,
+          "route": "formula",
+          "reason": "Count numbers divisible by 4 or 6, then subtract those also divisible by 9 using inclusion-exclusion.",
+          "solution": "Count numbers divisible by 4 or 6, then subtract those also divisible by 9 using inclusion-exclusion. sum(1 for i in range(1, 201) if (i % 4 == 0 or i % 6 == 0) and i % 9 != 0) = 56"
+        },
+        "proposed": [
+          26,
+          30,
+          34,
+          38
+        ],
+        "model": "athena:9b",
+        "seed": 95991
+      }
+    },
+    {
+      "id": 17,
+      "type": "Exact package purchase",
+      "brief": "A shop sells only sealed boxes containing either 6 or 11 pens. A school must buy exactly 100 pens. Ask for the minimum number of boxes.",
+      "answer": 10,
+      "note": "Optimise the packet count subject to integer feasibility.",
+      "level": "Hard",
+      "valid": false,
+      "issue": "Wrong key. Held by the automatic checks.",
+      "calls": 3,
+      "result": {
+        "stem": "A shop sells only sealed boxes containing either 6 or 11 pens. A school must buy exactly 100 pens. What is the minimum number of boxes required?",
+        "options": [
+          14,
+          100,
+          16,
+          15
+        ],
+        "key": 1,
+        "answer": 100,
+        "steps": [
+          "Find the smallest total boxes by testing combinations of 6 and 11 that sum to 100, prioritizing the larger box count to minimize the total.",
+          "min([6*x + 11*y for x in range(18) for y in range(10) if 6*x + 11*y == 100]) = 100"
+        ],
+        "level": "Easy",
+        "reason": "One direct relationship.",
+        "flags": [
+          "Unclear or insufficient information",
+          "Three different results",
+          "Recheck sufficiency"
+        ],
+        "reader": {
+          "answer": 10,
+          "unique": false,
+          "route": "formula",
+          "reason": "Minimize total boxes by maximizing the count of 11-pen boxes to reduce the total number of containers needed.",
+          "solution": "Minimize total boxes by maximizing the count of 11-pen boxes to reduce the total number of containers needed. 100 // 11 + (100 % 11) // 6 + (100 % 11) % 6 = 10"
+        },
+        "proposed": [
+          14,
+          15,
+          16,
+          17
+        ],
+        "model": "athena:9b",
+        "seed": 96001
+      }
+    },
+    {
+      "id": 18,
+      "type": "Sign regions with parity",
+      "brief": "An integer x lies between -20 and 20 inclusive. It satisfies (x - 3)(x + 4) > 0 and is odd. Ask for the number of possible values of x.",
+      "answer": 16,
+      "note": "Combine two disjoint intervals and a parity restriction.",
+      "level": "Hard",
+      "valid": false,
+      "issue": "Held by the automatic checks.",
+      "calls": 2,
+      "result": {
+        "stem": "An integer x lies between -20 and 20 inclusive, satisfies (x - 3)(x + 4) > 0, and is odd. How many possible values of x are there?",
+        "options": [
+          14,
+          18,
+          12,
+          16
+        ],
+        "key": 3,
+        "answer": 16,
+        "steps": [
+          "Identify integers outside the roots -4 and 3, filter for odd numbers within the range, and count them.",
+          "sum(1 for i in range(-20, 21) if (i - 3)*(i + 4) > 0 and i % 2 != 0) = 16"
+        ],
+        "level": "Hard",
+        "reason": "Check several restrictions together before counting or optimising.",
+        "flags": [
+          "Unclear or insufficient information"
+        ],
+        "reader": {
+          "answer": 16,
+          "unique": false,
+          "route": "formula",
+          "reason": "Find odd integers in the range [-20, 20] that satisfy the inequality (x - 3)(x + 4) > 0, which excludes values between -4 and 3.",
+          "solution": "Find odd integers in the range [-20, 20] that satisfy the inequality (x - 3)(x + 4) > 0, which excludes values between -4 and 3. sum(1 for x in range(-20, 21) if x % 2 != 0 and (x - 3) * (x + 4) > 0) = 16"
+        },
+        "proposed": [
+          12,
+          14,
+          16,
+          18
+        ],
+        "model": "athena:9b",
+        "seed": 96011
+      }
+    },
+    {
+      "id": 19,
+      "type": "River enclosure",
+      "brief": "A farmer has 54 metres of fencing for 3 sides of a rectangular enclosure beside a river. The fourth side needs no fence. All fencing is used and both dimensions are positive integers in metres. Ask for the maximum area in square metres.",
+      "answer": 364,
+      "note": "Bound a quadratic and compare neighbouring integer widths.",
+      "level": "Hard",
+      "valid": false,
+      "issue": "Reader missed the result. Held by the automatic checks. The expression interchanges the roles of the parallel and perpendicular sides.",
+      "calls": 3,
+      "result": {
+        "stem": "A farmer has 54 metres of fencing for 3 sides of a rectangular enclosure beside a river where the fourth side needs no fence. All fencing is used and both dimensions are positive integers in metres. What is the maximum area in square metres?",
+        "options": [
+          243,
+          324,
+          364,
+          189
+        ],
+        "key": 2,
+        "answer": 364,
+        "steps": [
+          "Let the side parallel to the river be x and the two perpendicular sides be y, so x + 2y = 54; maximize the product x*y by testing integer pairs.",
+          "max([x*(54-2*x) for x in range(1, 55) if (54-2*x)>0 and (54-2*x)%1==0]) = 364"
+        ],
+        "level": "Easy",
+        "reason": "One direct relationship.",
+        "flags": [
+          "Unclear or insufficient information",
+          "Three different results",
+          "Recheck sufficiency"
+        ],
+        "reader": {
+          "answer": 972,
+          "unique": false,
+          "route": "formula",
+          "reason": "Let the river-side length be x and the two perpendicular sides be y, so 2y + x = 54, meaning y = (54 - x)/2; area is x times y, maximized when x equals 54/3.",
+          "solution": "Let the river-side length be x and the two perpendicular sides be y, so 2y + x = 54, meaning y = (54 - x)/2; area is x times y, maximized when x equals 54/3. 54 * (54 - 54/3) / 2 = 972"
+        },
+        "proposed": [
+          189,
+          243,
+          324,
+          361
+        ],
+        "model": "athena:9b",
+        "seed": 96021
+      }
+    },
+    {
+      "id": 20,
+      "type": "Dice with distinct scores",
+      "brief": "Roll 3 distinguishable standard six-sided dice. Ask how many ordered outcomes have sum 10 and pairwise distinct scores.",
+      "answer": 18,
+      "note": "Account for both a fixed sum and prohibited equalities.",
+      "level": "Hard",
+      "valid": false,
+      "issue": "Held by the automatic checks.",
+      "calls": 4,
+      "result": {
+        "stem": "Roll 3 distinguishable standard six-sided dice. How many ordered outcomes have a sum of 10 with pairwise distinct scores?",
+        "options": [
+          36,
+          18,
+          48,
+          24
+        ],
+        "key": 1,
+        "answer": 18,
+        "steps": [
+          "Identify the unique sets of three distinct numbers that sum to 10, then multiply the count of such sets by 6 because the dice are distinguishable.",
+          "6*3 = 18"
+        ],
+        "level": "Hard",
+        "reason": "Check several restrictions together before counting or optimising.",
+        "flags": [
+          "Unclear or insufficient information",
+          "Recheck sufficiency"
+        ],
+        "reader": {
+          "answer": 18,
+          "unique": false,
+          "route": "formula",
+          "reason": "Count all ordered triples summing to 10, then subtract those with repeated scores using the inclusion-exclusion principle.",
+          "solution": "Count all ordered triples summing to 10, then subtract those with repeated scores using the inclusion-exclusion principle. sum(1 for i in range(1, 7) for j in range(1, 7) for k in range(1, 7) if i+j+k==10) - sum(1 for i in range(1, 7) for j in range(1, 7) for k in range(1, 7) if i+j+k==10 and (i==j or i==k or j==k)) = 18"
+        },
+        "proposed": [
+          18,
+          24,
+          36,
+          48
+        ],
+        "model": "athena:9b",
+        "seed": 96031
+      }
+    },
+    {
+      "id": 21,
+      "type": "Cyclic digit adjacency",
+      "brief": "A 4 digit access code uses only digits 1 through 5, with repetition allowed. The first and last digits must be equal, and adjacent digits must differ. Ask how many codes are possible.",
+      "answer": 60,
+      "note": "The last equality imposes two interacting exclusions on the third digit.",
+      "level": "Hard",
+      "valid": false,
+      "issue": "Wrong key. Reader missed the result. Held by the automatic checks. The argument counts a free last digit although it is fixed.",
+      "calls": 3,
+      "result": {
+        "stem": "A 4-digit access code uses only digits 1 through 5 with repetition allowed, where the first and last digits must be equal and adjacent digits must differ. How many such codes are possible?",
+        "options": [
+          64,
+          100,
+          320,
+          80
+        ],
+        "key": 2,
+        "answer": 320,
+        "steps": [
+          "Count valid first digits, then multiply by the number of valid choices for each of the three middle positions based on the previous digit.",
+          "5 * 4 * 4 * 4 = 320"
+        ],
+        "level": "Easy",
+        "reason": "One direct relationship.",
+        "flags": [
+          "Unclear or insufficient information",
+          "Recheck sufficiency"
+        ],
+        "reader": {
+          "answer": 320,
+          "unique": false,
+          "route": "formula",
+          "reason": "Choose the first digit (5 options), then the second through fourth digits (4 options each) ensuring they differ from the previous one, while the last digit is forced to match the first.",
+          "solution": "Choose the first digit (5 options), then the second through fourth digits (4 options each) ensuring they differ from the previous one, while the last digit is forced to match the first. 5 * 4 * 4 * 4 = 320"
+        },
+        "proposed": [
+          100,
+          80,
+          64,
+          20
+        ],
+        "model": "athena:9b",
+        "seed": 96041
+      }
+    },
+    {
+      "id": 22,
+      "type": "Feasible ticket mixes",
+      "brief": "An event sells adult tickets for 11 rupees and child tickets for 7 rupees. Exactly 20 tickets are sold. Revenue is between 170 and 200 rupees inclusive, and at least 6 children attend. Each person has one ticket. Ask how many different adult ticket counts are possible.",
+      "answer": 7,
+      "note": "Intersect the income interval with attendance constraints and integrality.",
+      "level": "Hard",
+      "valid": false,
+      "issue": "Held by the automatic checks.",
+      "calls": 2,
+      "result": {
+        "stem": "An event sells adult tickets for 11 rupees and child tickets for 7 rupees. Exactly 20 tickets are sold. Revenue is between 170 and 200 rupees inclusive, and at least 6 children attend. Each person has one ticket. How many different adult ticket counts are possible?",
+        "options": [
+          3,
+          4,
+          7,
+          5
+        ],
+        "key": 2,
+        "answer": 7,
+        "steps": [
+          "Define adult tickets as a and child tickets as b, then solve the system where a plus b equals 20, revenue equals 11a plus 7b, and b is at least 6.",
+          "sum(1 for a in range(21) if (20-a)>=6 and 170<=(11*a+7*(20-a))<=200) = 7"
+        ],
+        "level": "Hard",
+        "reason": "Check several restrictions together before counting or optimising.",
+        "flags": [
+          "Unclear or insufficient information"
+        ],
+        "reader": {
+          "answer": 7,
+          "unique": false,
+          "route": "formula",
+          "reason": "Define adult tickets as x, derive child tickets as 20-x, then test integer values of x where revenue falls in the valid range and children count is at least 6.",
+          "solution": "Define adult tickets as x, derive child tickets as 20-x, then test integer values of x where revenue falls in the valid range and children count is at least 6. sum(1 for x in range(6, 15) if 11*x + 7*(20-x) >= 170 and 11*x + 7*(20-x) <= 200) = 7"
+        },
+        "proposed": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "model": "athena:9b",
+        "seed": 96051
+      }
+    },
+    {
+      "id": 23,
+      "type": "Restricted prime supports",
+      "brief": "An integer n from 1 to 100 inclusive has exactly 2 distinct prime factors, both chosen from 2, 3 and 5. Ask how many values of n are possible.",
+      "answer": 18,
+      "note": "Partition by prime pairs and bound the allowable exponents.",
+      "level": "Hard",
+      "valid": false,
+      "issue": "No draft passed the calculator or schema checks. expected a sequence",
+      "calls": 2
+    }
+  ],
+  "criteria": "One pipeline invocation per brief. Up to two calls per stage on validation errors. Blind third solve on disagreement. Count every failure. Check the key with an offline solution only after generating, require four distinct options, unique meaning, preserved constraints, correct teaching and calculation, no unresolved flags. Grade difficulty against precommitted routes on every assignment."
+}

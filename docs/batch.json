@@ -1,0 +1,17 @@
+{
+  "grid": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "mode": "Rerank",
+  "model": "athena:4b",
+  "focus": "A courier travels along a coastal route.",
+  "key": "demo-coastal-route-001"
+}

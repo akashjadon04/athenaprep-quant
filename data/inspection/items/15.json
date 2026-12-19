@@ -1,0 +1,109 @@
+{
+  "pipeline": 2,
+  "rule": 9,
+  "args": [
+    4,
+    34,
+    35,
+    16
+  ],
+  "variant": 0,
+  "topic": "Mixtures",
+  "level": "Medium",
+  "skill": "Blending strengths",
+  "unit": "kg",
+  "stem": "At Indigo Foods, two batches of syrup contain 4% and 34% sugar by mass. Only these batches are mixed to obtain 35 kg of a blend with 16% sugar by mass. How many kg are taken from the stronger batch?",
+  "options": [
+    "5.6",
+    "17.5",
+    "21",
+    "14"
+  ],
+  "key": 3,
+  "hint": "Calculate the total amount of pure sugar in the final mixture, then determine how much sugar is contributed by the stronger batch alone. The difference between the total sugar and the stronger batch's contribution reveals the mass of the weaker batch.",
+  "steps": [
+    "Using only the weaker solution would supply 1.4 kg of sugar. The deficit is 4.2 kg. Each kg switched to the stronger batch adds 0.3 kg of sugar.",
+    "35 × (16 − 4)/(34 − 4) = 14 kg",
+    "Check — Sugar from the two batches totals 0.84 + 4.76 = 5.6 kg, exactly 16% of 35 kg.",
+    "Pitfall — Reversing the weights gives the quantity of the weaker solution."
+  ],
+  "option_notes": [
+    "Report total sugar",
+    "Assume equal amounts",
+    "Reverse the two weights",
+    "Correct result"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-10",
+        "name": "Blending strengths",
+        "method": "Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution.",
+        "trap": "Reversing the weights gives the quantity of the weaker solution.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-07",
+        "name": "Dissolved mass",
+        "method": "Multiply the original mass by the sugar fraction. Add only the new pure sugar.",
+        "trap": "Applying the original percentage to the enlarged mass.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-12",
+        "name": "Reverse concentration",
+        "method": "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+        "trap": "Multiplying by the retention factor a second time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 148.15,
+    "query": "Blending strengths At Indigo Foods, two batches of syrup contain 4% and 34% sugar by mass. Only these batches are mixed to obtain 35 kg of a blend with 16% sugar by mass. How many kg are taken from the stronger batch?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Medium",
+    "fact": 1,
+    "support": "Only these batches are mixed to obtain 35 kg of a blend with 16% sugar by mass."
+  },
+  "read_hash": "127d7193d685db4c1db57fc330e07ad366c8e5dfb826355421da3e47ac3283b0",
+  "seed": 303286,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: Original Indian business or travel context\nIntended level and method: Medium · Blending strengths\nVerified reference: Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution. Reversing the weights gives the quantity of the weaker solution. Related retrieved comparisons: Applying the original percentage to the enlarged mass. Multiplying by the retention factor a second time.\nCandidates: 0. At Indigo Foods, two batches of syrup contain 4% and 34% sugar by mass. Only these batches are mixed to obtain 35 kg of a blend with 16% sugar by mass. How many kg are taken from the stronger batch?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "5822ff4bab8dc98609a392dfbe899836c118137caf46e5a9faca6b9b8cb34b0b",
+      "response": "{\n  \"candidate\": 0,\n  \"context\": \"syrup\",\n  \"hint\": \"Calculate the total amount of pure sugar in the final mixture, then determine how much sugar is contributed by the stronger batch alone. The difference between the total sugar and the stronger batch's contribution reveals the mass of the weaker batch.\",\"name\": \"Indigo\"\n}",
+      "seconds": 5.54,
+      "tokens": 337
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. At Indigo Foods, two batches of syrup contain 4% and 34% sugar by mass. 1. Only these batches are mixed to obtain 35 kg of a blend with 16% sugar by mass.\nQuestion: How many kg are taken from the stronger batch?",
+      "prompt_hash": "fd80cc1083481b8736cd4c6817cb28ef72cfe98a042e7caa00f1b5f6742cf575",
+      "response": "{\n  \"fact\": 1,\n  \"level\": \"Medium\",\n  \"sufficient\": true\n}",
+      "seconds": 2.163,
+      "tokens": 201
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [],
+    "substitution": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "witnesses": [
+      "14"
+    ],
+    "nearest": null
+  },
+  "edition": 1,
+  "target_level": "Medium",
+  "level_reason": "Use the concentration difference to recover a batch mass."
+}

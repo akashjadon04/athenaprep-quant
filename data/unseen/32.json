@@ -1,0 +1,107 @@
+{
+  "pipeline": 2,
+  "rule": 12,
+  "args": [
+    3750,
+    8
+  ],
+  "variant": 1,
+  "topic": "Percentages",
+  "level": "Easy",
+  "skill": "Marked price",
+  "unit": "Rs",
+  "stem": "At Palm Stores a lamp has a marked price of Rs 3750. The store offers a 8% discount on this price. How many rupees does a customer save by buying a pair at this discount instead of at the marked price?",
+  "options": [
+    "6900",
+    "3450",
+    "600",
+    "300"
+  ],
+  "key": 2,
+  "hint": "To find the savings, calculate the percentage of the marked price that is removed. Multiply the marked price by this percentage, treating the percentage as a decimal (dividing by 100). Do not subtract the discount rate from the price first; instead, apply the discount rate directly to the original amount.",
+  "steps": [
+    "The saving is 300 rupees on a base of 3750. Retain 92% to get the selling price.",
+    "3750 × 92/100 = 3450 Rs",
+    "Double the saving on one item, which is 300 rupees. The answer is 600 Rs.",
+    "Pitfall — Giving the discount amount instead of the amount paid."
+  ],
+  "option_notes": [
+    "Report the pair's sale price",
+    "Report one sale price",
+    "Correct result",
+    "Discount just one item"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-13",
+        "name": "Marked price",
+        "method": "A discount subtracts a fraction of the marked price. Multiply by the retained percentage.",
+        "trap": "Giving the discount amount instead of the amount paid.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-15",
+        "name": "Successive discounts",
+        "method": "Apply both retained fractions in order because the second discount uses a smaller base.",
+        "trap": "Adding both discount percentages overstates the saving.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-18",
+        "name": "Target margin",
+        "method": "Work backwards from the target net receipt through both commission and discount factors.",
+        "trap": "Adding commission to discount incorrectly treats them as sharing the same base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 158.66,
+    "query": "Marked price At Palm Stores a lamp has a marked price of Rs 3750. The store offers a 8% discount on this price. How many rupees does a customer save by buying a pair at this discount instead of at the marked price?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Easy",
+    "fact": 1,
+    "support": "The store offers a 8% discount on this price."
+  },
+  "read_hash": "bab83e99a8b5536b147e1e5f4bc13e8953bfa4cfa29356831bcbf2f56981fcc7",
+  "seed": 599753942,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Easy · Marked price\nVerified reference: A discount subtracts a fraction of the marked price. Multiply by the retained percentage. Giving the discount amount instead of the amount paid. Related retrieved comparisons: Adding both discount percentages overstates the saving. Adding commission to discount incorrectly treats them as sharing the same base.\nCandidates: 0. At Palm Stores a lamp has a marked price of Rs 3750. The store offers a 8% discount on this price. How many rupees does a customer save by buying a pair at this discount instead of at the marked price?\n1. At River Stores a chair has a marked price of Rs 3900. The store offers a 28% discount on this price. How many rupees does a customer save by buying a pair at this discount instead of at the marked price?\n2. At Alpine Stores a backpack has a marked price of Rs 3600. The store offers a 28% discount on this price. How many rupees does a customer save by buying a pair at this discount instead of at the marked price?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "09aa02f4e2f63be4df0b7f9f87f96c1b0b4e20242175bcf87ef1e9cfbad4f1b7",
+      "response": "{\n  \"candidate\": 0,\n  \"context\": \"lamp\",\n  \"hint\": \"To find the savings, calculate the percentage of the marked price that is removed. Multiply the marked price by this percentage, treating the percentage as a decimal (dividing by 100). Do not subtract the discount rate from the price first; instead, apply the discount rate directly to the original amount.\",\"name\": \"Palm\"\n}",
+      "seconds": 3.782,
+      "tokens": 450
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. At Palm Stores a lamp has a marked price of Rs 3750. 1. The store offers a 8% discount on this price.\nQuestion: How many rupees does a customer save by buying a pair at this discount instead of at the marked price?",
+      "prompt_hash": "edf3a8bd755baffd9ee8abf30922bc7374b3e9bfe57b22ac055699bb67e5df67",
+      "response": "{\n  \"fact\": 1,\n  \"level\": \"Easy\",\n  \"sufficient\": true\n}",
+      "seconds": 1.488,
+      "tokens": 197
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [],
+    "substitution": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "witnesses": [
+      "600"
+    ],
+    "nearest": {
+      "stem": "At Meadow Stores a speaker is marked at Rs 8800. The shop first discounts the marked price by 25% and then takes 10% off the reduced price. How many rupees more would the buyer save with a single discount equal to the sum of the two rates on the marked price?",
+      "score": 0.85522
+    }
+  }
+}

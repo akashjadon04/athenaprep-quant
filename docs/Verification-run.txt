@@ -1,0 +1,18 @@
+TARGET setup
+TARGET test
+88 passed in 9.36s
+TARGET browser
+Passed offline browser checks, all eight pages and desktop, tablet and phone layouts.
+TARGET evaluate
+Reproduced scorecard
+Reproduced retrieval
+Reproduced samples
+Reproduced challenge
+Reproduced comparisons
+Reproduced audit
+Reproduced unseen/report
+Reproduced unseen/mutations
+Reproduced transfer/report
+Reproduced transfer/practice
+Reproduced study
+All packaged checks passed

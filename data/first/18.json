@@ -1,0 +1,92 @@
+{
+  "rule": 0,
+  "args": [
+    168,
+    48,
+    12
+  ],
+  "topic": "Motion",
+  "level": "Easy",
+  "skill": "Journey duration",
+  "unit": "min",
+  "stem": "Rahul drives 168 km at 48 km/h from Jaipur before stopping for 12 minutes at a rest stop. How many minutes pass from his departure until the stop ends?",
+  "options": [
+    "180",
+    "222",
+    "210",
+    "198"
+  ],
+  "key": 1,
+  "hint": "Convert speed to minutes, then add the pause.",
+  "steps": [
+    "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+    "60 × 168/48 + 12 = 222 min",
+    "Pitfall — Confusing driving time with total elapsed time."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-05",
+        "name": "Hidden distance",
+        "method": "Equal lengths require the harmonic mean while moving. Elapsed time includes the pause. Solve the resulting linear equation for the distance.",
+        "trap": "Equal driving times give a different moving speed.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 22.85
+  },
+  "reading": {
+    "method": 0,
+    "support": "How many minutes pass from his departure until the stop ends?",
+    "sufficient": true,
+    "givens": [
+      168,
+      48,
+      12
+    ],
+    "relation": "other"
+  },
+  "read_hash": "39fe2a817dc8e5305ed146836f2b43e1e5a207fffb5715546d45a3c61009e443",
+  "seed": 229,
+  "model": "athena:4b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: A vehicle covers 168 km at 48 km/h and then stops for 12 minutes. How many minutes elapse from departure to the end of the stop?\nOptional reference notes: Divide distance by speed to obtain hours. Convert to minutes before adding the stop. Equal lengths require the harmonic mean while moving. Elapsed time includes the pause. Solve the resulting linear equation for the distance. The difference between the two journey times equals the sum of the early and late margins. Distances match.\nEditorial focus: ",
+      "prompt_hash": "63e7292f8bf60c9b4fae8d085a407a48a161ab55ad2306fcd26044194520811a",
+      "response": "{\n    \"hint\": \"Convert speed to minutes, then add the pause.\",\n    \"question\": \"Rahul drives 168 km at 48 km/h from Jaipur before stopping for 12 minutes at a rest stop. How many minutes pass from his departure until the stop ends?\"\n    }",
+      "seconds": 3.18,
+      "tokens": 308
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: Rahul drives 168 km at 48 km/h from Jaipur before stopping for 12 minutes at a rest stop. How many minutes pass from his departure until the stop ends?",
+      "prompt_hash": "0278e7b05313b2a8c6252f24b60fb37ccefbd9dd69c8951117f43b30b6495f59",
+      "response": "{\n  \"method\": 0,\n  \"sufficient\": true,\n  \"support\": \"How many minutes pass from his departure until the stop ends?\"\n}",
+      "seconds": 1.703,
+      "tokens": 245
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "witnesses": [
+      "222"
+    ],
+    "nearest": null
+  }
+}

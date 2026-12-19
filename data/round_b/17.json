@@ -1,0 +1,110 @@
+{
+  "pipeline": 2,
+  "rule": 14,
+  "args": [
+    8800,
+    25,
+    10
+  ],
+  "variant": 1,
+  "topic": "Percentages",
+  "level": "Medium",
+  "skill": "Successive discounts",
+  "unit": "Rs",
+  "stem": "At Meadow Stores a speaker is marked at Rs 8800. The shop first discounts the marked price by 25% and then takes 10% off the reduced price. How many rupees more would the buyer save with a single discount equal to the sum of the two rates on the marked price?",
+  "options": [
+    "176",
+    "110",
+    "220",
+    "440"
+  ],
+  "key": 2,
+  "hint": "Remember that a percentage discount applies to the current price, not the original marked price. Calculating the savings by simply adding the two percentages and applying that total to the original price ignores how the second discount reduces the base upon which the second percentage is calculated.",
+  "steps": [
+    "After the first discount the price is 6600 rupees. The second saving is 660 rupees on that smaller base.",
+    "8800 × 75/100 × 90/100 = 5940 Rs",
+    "A single 35% discount would leave a price of 5720 rupees. Subtract this from the successive-discount price. The answer is 220 Rs.",
+    "Pitfall — Adding both discount percentages overstates the saving."
+  ],
+  "option_notes": [
+    "Apply an extra one-fifth reduction",
+    "Halve the overlap",
+    "Correct result",
+    "Count the discount overlap twice"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-15",
+        "name": "Successive discounts",
+        "method": "Apply both retained fractions in order because the second discount uses a smaller base.",
+        "trap": "Adding both discount percentages overstates the saving.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-13",
+        "name": "Marked price",
+        "method": "A discount subtracts a fraction of the marked price. Multiply by the retained percentage.",
+        "trap": "Giving the discount amount instead of the amount paid.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-18",
+        "name": "Target margin",
+        "method": "Work backwards from the target net receipt through both commission and discount factors.",
+        "trap": "Adding commission to discount incorrectly treats them as sharing the same base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 243.83,
+    "query": "Successive discounts At Willow Stores a suitcase is marked at Rs 4400. The shop first discounts the marked price by 10% and then takes 5% off the reduced price. How many rupees more would the buyer save with a single discount equal to the sum of the two rates on the marked price?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "support": "The buyer saves Rs 2200 more with a single 35% discount compared to the sequential discounts.",
+    "level": "Easy"
+  },
+  "read_hash": "a4d7e7c56e9be9e405db7fefceed6dfb7d90753fec33fb6ee41f06d4d587138a",
+  "seed": 350886408,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Medium · Successive discounts\nVerified reference: Apply both retained fractions in order because the second discount uses a smaller base. Adding both discount percentages overstates the saving. Related retrieved comparisons: Giving the discount amount instead of the amount paid. Adding commission to discount incorrectly treats them as sharing the same base.\nCandidates: 0. At Willow Stores a suitcase is marked at Rs 4400. The shop first discounts the marked price by 10% and then takes 5% off the reduced price. How many rupees more would the buyer save with a single discount equal to the sum of the two rates on the marked price?\n1. At Tara Stores a desk is marked at Rs 7200. The shop first discounts the marked price by 15% and then takes 5% off the reduced price. How many rupees more would the buyer save with a single discount equal to the sum of the two rates on the marked price?\n2. At Meadow Stores a speaker is marked at Rs 8800. The shop first discounts the marked price by 25% and then takes 10% off the reduced price. How many rupees more would the buyer save with a single discount equal to the sum of the two rates on the marked price?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "7aff6c3af982c6936f3f8af6704ea0ff7c39dedf169ff535fbefcdc92b71d34f",
+      "response": "{\n  \"candidate\": 2,\n  \"context\": \"speaker\",\n  \"hint\": \"Remember that a percentage discount applies to the current price, not the original marked price. Calculating the savings by simply adding the two percentages and applying that total to the original price ignores how the second discount reduces the base upon which the second percentage is calculated.\",\"name\": \"Meadow\"\n}",
+      "seconds": 4.242,
+      "tokens": 476
+    },
+    "reader": {
+      "prompt": "You are reviewing a CAT Quant question without seeing any solution or key. Determine if one answer follows. Quote a short exact fragment carrying a necessary condition. Grade by the shortest reasoning route: Easy for direct application, Medium for linked inputs, Hard for reverse or interacting constraints. Return no answer key. Question: At Meadow Stores a speaker is marked at Rs 8800. The shop first discounts the marked price by 25% and then takes 10% off the reduced price. How many rupees more would the buyer save with a single discount equal to the sum of the two rates on the marked price?",
+      "prompt_hash": "d53346d4a0ddad6d993a605a752263d2286295821c2856da7a9e58fd21b4f3f4",
+      "response": "{\n  \"level\": \"Easy\",\n  \"sufficient\": true,\n  \"support\": \"The buyer saves Rs 2200 more with a single 35% discount compared to the sequential discounts.\"\n}",
+      "seconds": 2.007,
+      "tokens": 188
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement",
+      "Reader quote unmatched"
+    ],
+    "substitution": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "witnesses": [
+      "220"
+    ],
+    "nearest": {
+      "stem": "A retailer in Jaipur buys an item for Rs 720. After a 20% discount on the marked price and a 10% commission on the discounted price, the retailer must earn 25% on cost. What marked price in rupees achieves this?",
+      "score": 0.84232
+    }
+  }
+}

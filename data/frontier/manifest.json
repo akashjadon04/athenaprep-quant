@@ -1,0 +1,30 @@
+{
+  "tasks": [
+    11,
+    6,
+    8,
+    1,
+    3,
+    2,
+    0,
+    7,
+    4,
+    5,
+    9,
+    10
+  ],
+  "model": "athena:9b",
+  "digest": "63389498bd45a2809bb107f4ad93917158522efd9054dd4d6822a627d6931b0e",
+  "seed": 95831,
+  "hashes": {
+    "app/open_math.py": "3a6a3313a36c4542934878adae242b82cc08756aabcc5a0dd8116d447eb1eebb",
+    "app/calculator.py": "60fec8a37816987702b3b02765849b833d99b353c57c4c922cf262999f762878",
+    "app/engine.py": "a8f1b2878f34a4cf2a3378d73a4dddd3adc388069b0add0f6bbbb2fbb3cf3dc9",
+    "scripts/blind.py": "429ef4a51b4330f354db0577463b13a8c117f361b1bfbbd591555f81acfbef7e"
+  },
+  "inputs": "6252c86d66c124daac544b3a7b12c1d9d72b1e18bdc62fe40063ae5d8035546b",
+  "rubric": "982b7811e83697d0ce76500029cf5d3c788e45a497b86743dc3cd3d6f16a3361",
+  "parallel": 2,
+  "criteria": "One pipeline invocation per brief. Up to two calls per stage on validation errors. Blind third solve on disagreement. Count every failure. Check the key with an offline solution only after generating, require four distinct options, unique meaning, preserved constraints, correct teaching and calculation, no unresolved flags. Grade difficulty against precommitted routes on every assignment.",
+  "started": 1797664590.854756
+}

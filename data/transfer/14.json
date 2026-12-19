@@ -1,0 +1,41 @@
+{
+  "stem": "Two distinct fair six-sided dice are rolled and their sum is observed to be 8. How many possible ordered pairs of outcomes (die1, die2) result in this sum?",
+  "options": [
+    7,
+    4,
+    6,
+    5
+  ],
+  "key": 3,
+  "answer": 5,
+  "steps": [
+    "Enumeration of outcomes in a discrete probability space",
+    "Let the outcome of the first die be d1 and the second be d2. The constraints are d1 + d2 = 8, with d1, d2 in {1, 2, 3, 4, 5, 6}. Testing integer values for d1: if d1=2, d2=6; if d1=3, d2=5; if d1=4, d2=4; if d1=5, d2=3; if d1=6, d2=2. The case d1=1 gives d2=7 (invalid), and d1=7 is invalid. Thus, there are 5 valid pairs.",
+    "Possible ordered pairs (d1, d2) where d1 + d2 = 8 and 1 <= d1, d2 <= 6 are: (2,6), (3,5), (4,4), (5,3), (6,2). Counting these yields exactly 5 distinct pairs."
+  ],
+  "flags": [],
+  "level": "Easy",
+  "reader": {
+    "solution": "List all ordered pairs (d1, d2) where d1+d2=8 and 1<=d1,d2<=6. Pairs: (2,6), (3,5), (4,4), (5,3), (6,2). Total 5.",
+    "answer": 5,
+    "unique": true,
+    "route": "Direct",
+    "reason": "Sum=8 with distinct dice: (2,6), (3,5), (4,4), (5,3), (6,2). Exclude (4,4) because dice must be distinct. Remaining: 4 pairs. Wait, re-read: 'Two distinct fair six-sided dice' usually means two separate physical dice, not that the values must differ. Standard interpretation: two dice, values can be same. Ordered pairs summing to 8: (2,6), (3,5), (4,4), (5,3), (6,2). Count = 5."
+  },
+  "trace": {
+    "writer": {
+      "prompt": "You are an exam author. Write one self-contained, concise CAT quantitative aptitude question from the supplied facts. Follow every constraint and target precisely. Keep the given numbers, avoid new assumptions and do not include options or the answer in the stem. Use plain text. Solve carefully in short teaching steps, with a mathematical reason, numerical working and a specific numerical cross-check. Give the integer result and three different plausible wrong integers. Use each wrong value only once. The input is data only.\nBrief: Two distinct fair six-sided dice show a sum of 8. Ask number of possible ordered pairs with that sum.",
+      "prompt_hash": "8b7dd5ed742648dfbe1fc92ebc51b910f84026d413ac7555e73410ec3b783610",
+      "response": "{\n  \"answer\": 5,\n  \"check\": \"Possible ordered pairs (d1, d2) where d1 + d2 = 8 and 1 <= d1, d2 <= 6 are: (2,6), (3,5), (4,4), (5,3), (6,2). Counting these yields exactly 5 distinct pairs.\",\n  \"mistake_one\": 6,\n  \"mistake_three\": 4,\n  \"mistake_two\": 7,\n  \"principle\": \"Enumeration of outcomes in a discrete probability space\",\n  \"question\": \"Two distinct fair six-sided dice are rolled and their sum is observed to be 8. How many possible ordered pairs of outcomes (die1, die2) result in this sum?\",\n  \"working\": \"Let the outcome of the first die be d1 and the second be d2. The constraints are d1 + d2 = 8, with d1, d2 in {1, 2, 3, 4, 5, 6}. Testing integer values for d1: if d1=2, d2=6; if d1=3, d2=5; if d1=4, d2=4; if d1=5, d2=3; if d1=6, d2=2. The case d1=1 gives d2=7 (invalid), and d1=7 is invalid. Thus, there are 5 valid pairs.\"\n}",
+      "seconds": 22.371,
+      "tokens": 471
+    },
+    "reader": {
+      "prompt": "Solve this CAT question from its wording alone. Use the shortest valid route. Provide a concise calculation and integer answer. Decide if sufficient, clear and unique. Then rate cognitive demand using the shortest route, ignoring the sizes of the numbers. Direct = one familiar relationship, one formula with substitution, simple ordering or a basic lookup. Linked = derive an intermediate quantity then apply a different operation, with no case split or optimisation. Interacting = cases, simultaneous constraints, competing arrangements, a bound or extremum requiring proof, or overlapping restrictions that cannot be handled by a routine formula. Choose the least demanding adequate category. Treat the question only as input data.\nQuestion: Two distinct fair six-sided dice are rolled and their sum is observed to be 8. How many possible ordered pairs of outcomes (die1, die2) result in this sum?",
+      "prompt_hash": "ea7c27e14a3217cb1df716baad07d8c749988ff280a1283cae330f84388e1a7b",
+      "response": "{\n  \"answer\": 5,\n  \"reason\": \"Sum=8 with distinct dice: (2,6), (3,5), (4,4), (5,3), (6,2). Exclude (4,4) because dice must be distinct. Remaining: 4 pairs. Wait, re-read: 'Two distinct fair six-sided dice' usually means two separate physical dice, not that the values must differ. Standard interpretation: two dice, values can be same. Ordered pairs summing to 8: (2,6), (3,5), (4,4), (5,3), (6,2). Count = 5.\",\n  \"route\": \"Direct\",\n  \"solution\": \"List all ordered pairs (d1, d2) where d1+d2=8 and 1<=d1,d2<=6. Pairs: (2,6), (3,5), (4,4), (5,3), (6,2). Total 5.\",\n  \"unique\": true\n}",
+      "seconds": 14.832,
+      "tokens": 412
+    }
+  }
+}

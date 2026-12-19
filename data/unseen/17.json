@@ -1,0 +1,110 @@
+{
+  "pipeline": 2,
+  "rule": 17,
+  "args": [
+    3825,
+    10,
+    15,
+    25
+  ],
+  "variant": 0,
+  "topic": "Percentages",
+  "level": "Hard",
+  "skill": "Target margin",
+  "unit": "Rs",
+  "stem": "At Orchid Stores a watch costs the retailer Rs 3825. A buyer gets 10% off the marked price. The retailer pays a commission of 15% of what the buyer pays. After commission the required profit is 25% of cost. What marked price in rupees achieves this profit?",
+  "options": [
+    "6375",
+    "4781.25",
+    "6250",
+    "5312.5"
+  ],
+  "key": 2,
+  "hint": "Work backwards from the final net receipt to find the commission amount, then determine the buyer's payment, and finally calculate the marked price before applying the discount.",
+  "steps": [
+    "The net receipt must be 4781.25 rupees. After the discount and commission the retailer keeps 76.5% of the marked price.",
+    "3825 × 125 × 100/(90 × 85) = 6250 Rs",
+    "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+  ],
+  "option_notes": [
+    "Add discount and commission",
+    "Report the net receipt",
+    "Correct result",
+    "Omit commission"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-18",
+        "name": "Target margin",
+        "method": "Work backwards from the target net receipt through both commission and discount factors.",
+        "trap": "Adding commission to discount incorrectly treats them as sharing the same base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-13",
+        "name": "Marked price",
+        "method": "A discount subtracts a fraction of the marked price. Multiply by the retained percentage.",
+        "trap": "Giving the discount amount instead of the amount paid.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-14",
+        "name": "Reverse markup",
+        "method": "Express the sale as a multiple of cost. Invert the profit multiplier.",
+        "trap": "Subtracting the profit percentage from the selling price uses the wrong base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 180.57,
+    "query": "Target margin At Asha Stores a desk costs the retailer Rs 1700. A buyer gets 15% off the marked price. The retailer pays a commission of 20% of what the buyer pays. After commission the required profit is 20% of cost. What marked price in rupees achieves this profit?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Medium",
+    "fact": 2,
+    "support": "The retailer pays a commission of 15% of what the buyer pays."
+  },
+  "read_hash": "68a401ae54385dfa2d48e1d7dc0d69cc068dbd89484dd965189c3e830118f729",
+  "seed": 1620706172,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Hard · Target margin\nVerified reference: Work backwards from the target net receipt through both commission and discount factors. Adding commission to discount incorrectly treats them as sharing the same base. Related retrieved comparisons: Giving the discount amount instead of the amount paid. Subtracting the profit percentage from the selling price uses the wrong base.\nCandidates: 0. At Asha Stores a desk costs the retailer Rs 1700. A buyer gets 15% off the marked price. The retailer pays a commission of 20% of what the buyer pays. After commission the required profit is 20% of cost. What marked price in rupees achieves this profit?\n1. At Orchid Stores a watch costs the retailer Rs 3825. A buyer gets 10% off the marked price. The retailer pays a commission of 15% of what the buyer pays. After commission the required profit is 25% of cost. What marked price in rupees achieves this profit?\n2. At Cedar Stores a bicycle costs the retailer Rs 6800. A buyer gets 15% off the marked price. The retailer pays a commission of 20% of what the buyer pays. After commission the required profit is 20% of cost. What marked price in rupees achieves this profit?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "2cd279274fbf97249ae9ad42ccf129a66c429c2e49a65683b864fb826810e475",
+      "response": "{\n  \"candidate\": 1,\n  \"context\": \"watch\",\n  \"hint\": \"Work backwards from the final net receipt to find the commission amount, then determine the buyer's payment, and finally calculate the marked price before applying the discount.\",\"name\": \"Orchid\"}",
+      "seconds": 3.022,
+      "tokens": 464
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. At Orchid Stores a watch costs the retailer Rs 3825. 1. A buyer gets 10% off the marked price. 2. The retailer pays a commission of 15% of what the buyer pays. 3. After commission the required profit is 25% of cost.\nQuestion: What marked price in rupees achieves this profit?",
+      "prompt_hash": "23067f98081b23ee580556db410ae4e375939a4b0aadffe5bd40c17106525546",
+      "response": "{\n  \"fact\": 2,\n  \"level\": \"Medium\",\n  \"sufficient\": true\n}",
+      "seconds": 1.483,
+      "tokens": 219
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement"
+    ],
+    "substitution": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "witnesses": [
+      "6250"
+    ],
+    "nearest": {
+      "stem": "At Maple Stores a watch costs the retailer Rs 6750. A buyer gets 25% off the marked price. The retailer pays a commission of 10% of what the buyer pays. After commission the required profit is 20% of cost. How many rupees must be taken off the marked price as the buyer's discount to achieve this profit?",
+      "score": 0.9057
+    }
+  }
+}

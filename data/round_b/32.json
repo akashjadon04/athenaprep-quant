@@ -1,0 +1,108 @@
+{
+  "pipeline": 2,
+  "rule": 0,
+  "args": [
+    180,
+    45,
+    19
+  ],
+  "variant": 0,
+  "topic": "Motion",
+  "level": "Easy",
+  "skill": "Journey duration",
+  "unit": "min",
+  "stem": "A minibus from Tulip Logistics covers 180 km at a constant 45 km/h and then waits for 19 minutes. How many minutes pass between departure and the end of the wait?",
+  "options": [
+    "199",
+    "259",
+    "221",
+    "240"
+  ],
+  "key": 1,
+  "hint": "Calculate the travel duration by dividing distance by speed, then convert the result to minutes. Add the stop time to this duration to find the total elapsed time from departure.",
+  "steps": [
+    "At 45 km/h the driving time is 240 minutes. The wait adds 19 minutes to the clock.",
+    "60 × 180/45 + 19 = 259 min",
+    "Pitfall — Confusing driving time with total elapsed time."
+  ],
+  "option_notes": [
+    "Treat kilometres as minutes",
+    "Correct result",
+    "Subtract the wait",
+    "Exclude the waiting time"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-03",
+        "name": "Return journey",
+        "method": "Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times.",
+        "trap": "Taking the arithmetic mean assumes equal driving times.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-04",
+        "name": "Delayed pursuit",
+        "method": "Compute the van's head start. Divide it by the difference in speeds to find the pursuit time.",
+        "trap": "Including the initial delay in the requested time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 1128.83,
+    "query": "Journey duration A van from Meadow Logistics covers 180 km at a constant 45 km/h and then waits for 13 minutes. How many minutes pass between departure and the end of the wait?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "support": "The time taken to cover 180 km at 45 km/h is 4 hours, which equals 240 minutes. Adding the 19-minute wait gives 259 minutes total. The fragment '180 km at a constant 45 km/h' provides the necessary condition to calculate travel time.",
+    "level": "Easy"
+  },
+  "read_hash": "2bfa8abef7561a7973f2f9162bfa840ac4cd072c699ac07494e32199af2f7405",
+  "seed": 1336381741,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Easy · Journey duration\nVerified reference: Divide distance by speed to obtain hours. Convert to minutes before adding the stop. Confusing driving time with total elapsed time. Related retrieved comparisons: Taking the arithmetic mean assumes equal driving times. Including the initial delay in the requested time.\nCandidates: 0. A van from Meadow Logistics covers 180 km at a constant 45 km/h and then waits for 13 minutes. How many minutes pass between departure and the end of the wait?\n1. A truck from Alpine Logistics covers 42 km at a constant 42 km/h and then waits for 20 minutes. How many minutes pass between departure and the end of the wait?\n2. A minibus from Tulip Logistics covers 180 km at a constant 45 km/h and then waits for 19 minutes. How many minutes pass between departure and the end of the wait?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "633c385884bdd47699ed904c265df36697aa71163b0180420c26db37597377fc",
+      "response": "{\n  \"candidate\": 2,\n  \"context\": \"minibus\",\n  \"hint\": \"Calculate the travel duration by dividing distance by speed, then convert the result to minutes. Add the stop time to this duration to find the total elapsed time from departure.\",\"name\": \"Tulip\"\n}",
+      "seconds": 4.056,
+      "tokens": 385
+    },
+    "reader": {
+      "prompt": "You are reviewing a CAT Quant question without seeing any solution or key. Determine if one answer follows. Quote a short exact fragment carrying a necessary condition. Grade by the shortest reasoning route: Easy for direct application, Medium for linked inputs, Hard for reverse or interacting constraints. Return no answer key. Question: A minibus from Tulip Logistics covers 180 km at a constant 45 km/h and then waits for 19 minutes. How many minutes pass between departure and the end of the wait?",
+      "prompt_hash": "a212df840bc24a51076fa7830e29e34ba5b6910c4317c3d74fbbfdd87afc3ee9",
+      "response": "{\n  \"level\": \"Easy\",\n  \"sufficient\": true,\n  \"support\": \"The time taken to cover 180 km at 45 km/h is 4 hours, which equals 240 minutes. Adding the 19-minute wait gives 259 minutes total. The fragment '180 km at a constant 45 km/h' provides the necessary condition to calculate travel time.\"\n}",
+      "seconds": 3.51,
+      "tokens": 212
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Reader quote unmatched"
+    ],
+    "substitution": [
+      false,
+      true,
+      false,
+      false
+    ],
+    "witnesses": [
+      "259"
+    ],
+    "nearest": {
+      "stem": "A minibus from Juniper Logistics covers 264 km at a constant 72 km/h and then waits for 28 minutes. How many minutes less would the trip take if the speed doubled and the wait stayed the same?",
+      "score": 0.7997
+    }
+  }
+}

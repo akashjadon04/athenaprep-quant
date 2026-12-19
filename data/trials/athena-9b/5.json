@@ -1,0 +1,90 @@
+{
+  "rule": 10,
+  "args": [
+    80,
+    20
+  ],
+  "topic": "Mixtures",
+  "level": "Hard",
+  "skill": "Repeated replacement",
+  "unit": "L",
+  "stem": "At the Mumbai market, shopkeeper Raju has a 80 litres tank of pure mango juice. He removes 20 litres of the mix and fills it with water. After two such cycles, how many litres of the original juice remain?",
+  "options": [
+    "40",
+    "45",
+    "60",
+    "35"
+  ],
+  "key": 1,
+  "hint": "Retain the fraction of original liquid after each cycle",
+  "steps": [
+    "Each cycle retains the same fraction of the juice then present. Apply the retention factor twice.",
+    "80 × (1 − 20/80)² = 45 L",
+    "Pitfall — Treating the second withdrawal as pure juice."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-11",
+        "name": "Repeated replacement",
+        "method": "Each cycle retains the same fraction of the juice then present. Apply the retention factor twice.",
+        "trap": "Treating the second withdrawal as pure juice.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-07",
+        "name": "Dissolved mass",
+        "method": "Multiply the original mass by the sugar fraction. Add only the new pure sugar.",
+        "trap": "Applying the original percentage to the enlarged mass.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-09",
+        "name": "Dilution",
+        "method": "Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.",
+        "trap": "Reporting the final mass instead of the water added.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 41.81
+  },
+  "reading": {
+    "method": 10,
+    "support": "removes 20 litres of the mix and fills it with water",
+    "sufficient": true,
+    "givens": [
+      80,
+      20
+    ],
+    "relation": "other"
+  },
+  "read_hash": "d52d3b824855e05157411ad64946bf35106dab85bd93e188c9e7260f6f0ec9cf",
+  "seed": 905,
+  "model": "athena:9b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: A tank contains 80 litres of pure juice. Each time, 20 litres of the well-mixed contents are removed and replaced by water. After two such cycles, how many litres of the original juice remain? Assume additive volumes.\nOptional reference notes: Each cycle retains the same fraction of the juice then present. Apply the retention factor twice. Multiply the original mass by the sugar fraction. Add only the new pure sugar. Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.\nEditorial focus: ",
+      "prompt_hash": "660cf6cdc59a9dc9c58ba8a58b1f90fcd621715f4b11ed3ede4a3bb2c446b56e",
+      "response": "{\n  \"hint\": \"Retain the fraction of original liquid after each cycle\",\n  \"question\": \"At the Mumbai market, shopkeeper Raju has a 80 litres tank of pure mango juice. He removes 20 litres of the mix and fills it with water. After two such cycles, how many litres of the original juice remain?\"\n}",
+      "seconds": 6.137,
+      "tokens": 325
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: At the Mumbai market, shopkeeper Raju has a 80 litres tank of pure mango juice. He removes 20 litres of the mix and fills it with water. After two such cycles, how many litres of the original juice remain?",
+      "prompt_hash": "b3c5194f6bcb8cc7c25562acf71de3454b5edbfe11ca7c8ecbc4eab635259d33",
+      "response": "{\n  \"method\": 10,\n  \"sufficient\": true,\n  \"support\": \"removes 20 litres of the mix and fills it with water\"\n}",
+      "seconds": 3.314,
+      "tokens": 259
+    },
+    "digest": "63389498bd45a2809bb107f4ad93917158522efd9054dd4d6822a627d6931b0e"
+  },
+  "checks": {
+    "flags": [],
+    "witnesses": [
+      "45"
+    ],
+    "nearest": null
+  }
+}

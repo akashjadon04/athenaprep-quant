@@ -1,0 +1,112 @@
+{
+  "pipeline": 2,
+  "rule": 1,
+  "args": [
+    840,
+    44,
+    68
+  ],
+  "variant": 1,
+  "topic": "Motion",
+  "level": "Medium",
+  "skill": "Closing speed",
+  "unit": "km",
+  "stem": "Two buses leave opposite ends of an 840 km route near Indore at the same time. They travel towards each other at constant speeds of 44 and 68 km/h. How many kilometres has the slower one covered when they meet?",
+  "options": [
+    "840",
+    "510",
+    "330",
+    "420"
+  ],
+  "key": 2,
+  "hint": "When two objects move toward each other, their combined speed determines how fast the distance between them vanishes. Consider the total distance relative to the sum of their individual rates.",
+  "steps": [
+    "The vehicles close 112 km of the gap per hour. Covering 840 km therefore takes 7.5 hours.",
+    "60 × 840/(44 + 68) = 450 min",
+    "The slower speed is 44 km/h. Multiply by 7.5 h to get 330 km.",
+    "Check — In 7.5 h the vehicles cover 330 km and 510 km, together 840 km.",
+    "Pitfall — Subtracting rates as in an overtaking problem."
+  ],
+  "option_notes": [
+    "Use the entire road",
+    "Report the faster vehicle's distance",
+    "Correct result",
+    "Assume equal speeds"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-02",
+        "name": "Closing speed",
+        "method": "When vehicles approach each other, the gap closes at the sum of their speeds.",
+        "trap": "Subtracting rates as in an overtaking problem.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-03",
+        "name": "Return journey",
+        "method": "Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times.",
+        "trap": "Taking the arithmetic mean assumes equal driving times.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 282.66,
+    "query": "Closing speed Two buses leave opposite ends of a 840 km route near Indore at the same time. They travel towards each other at constant speeds of 44 and 68 km/h. How many kilometres has the slower one covered when they meet?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Easy",
+    "fact": 1,
+    "support": "They travel towards each other at constant speeds of 44 and 68 km/h."
+  },
+  "read_hash": "72df0e85279e6be7a87bb58b5cdb38ae492fead4a28ee687f69a4f2c8b542c86",
+  "seed": 192420,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: Original Indian business or travel context\nIntended level and method: Easy · Closing speed\nVerified reference: When vehicles approach each other, the gap closes at the sum of their speeds. Subtracting rates as in an overtaking problem. Related retrieved comparisons: Subtracting the early margin from the lateness. Taking the arithmetic mean assumes equal driving times.\nCandidates: 0. Two buses leave opposite ends of a 840 km route near Indore at the same time. They travel towards each other at constant speeds of 44 and 68 km/h. How many kilometres has the slower one covered when they meet?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "3016f814f5acfe300cff128c13331f1f804a79ec0a0e194d3f143746abaa9ae9",
+      "response": "{\n  \"candidate\": 0,\n  \"context\": \"buses\",\n  \"hint\": \"When two objects move toward each other, their combined speed determines how fast the distance between them vanishes. Consider the total distance relative to the sum of their individual rates.\",\"name\": \"Indore\"\n}",
+      "seconds": 10.489,
+      "tokens": 315
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. Two buses leave opposite ends of a 840 km route near Indore at the same time. 1. They travel towards each other at constant speeds of 44 and 68 km/h.\nQuestion: How many kilometres has the slower one covered when they meet?",
+      "prompt_hash": "93e403f02d2b013e7e30f518a24b58513a9c74dc610b53fe4460cfac4287bf88",
+      "response": "{\n  \"fact\": 1,\n  \"level\": \"Easy\",\n  \"sufficient\": true\n}",
+      "seconds": 2.697,
+      "tokens": 198
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement",
+      "Reclassified from Easy"
+    ],
+    "substitution": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "witnesses": [
+      "330"
+    ],
+    "nearest": null
+  },
+  "edition": 1,
+  "target_level": "Easy",
+  "level_reason": "Find the meeting time, then apply one vehicle's speed."
+}

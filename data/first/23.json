@@ -1,0 +1,96 @@
+{
+  "rule": 5,
+  "args": [
+    54,
+    19,
+    72,
+    10
+  ],
+  "topic": "Motion",
+  "level": "Hard",
+  "skill": "Schedule gap",
+  "unit": "km",
+  "stem": "At 54 km/h, the driver arrives 19 minutes late. At 72 km/h, he arrives 10 minutes early. How many kilometres is the route?",
+  "options": [
+    "104.4",
+    "32.4",
+    "17.1",
+    "12"
+  ],
+  "key": 0,
+  "hint": "Distance is constant; time difference equals speed ratio.",
+  "steps": [
+    "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+    "((19 + 10)/60) ÷ (1/54 − 1/72) = 104.4 km",
+    "Pitfall — Subtracting the early margin from the lateness."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-02",
+        "name": "Closing speed",
+        "method": "When vehicles approach each other, the gap closes at the sum of their speeds.",
+        "trap": "Subtracting rates as in an overtaking problem.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 30.26
+  },
+  "reading": {
+    "method": 0,
+    "support": "At 54 km/h, the driver arrives 19 minutes late. At 72 km/h, he arrives 10 minutes early.",
+    "sufficient": true,
+    "givens": [
+      54,
+      19,
+      72,
+      10
+    ],
+    "relation": "other"
+  },
+  "read_hash": "1b14daf05cd7c38b295016062aceeed6143f6bd18354c5c11245b19f4d2f2f37",
+  "seed": 234,
+  "model": "athena:4b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: At 54 km/h a driver would arrive 19 minutes late. At 72 km/h the driver would arrive 10 minutes early for the same appointment, leaving at the same time. How long is the route in km?\nOptional reference notes: The difference between the two journey times equals the sum of the early and late margins. Distances match. Divide distance by speed to obtain hours. Convert to minutes before adding the stop. When vehicles approach each other, the gap closes at the sum of their speeds.\nEditorial focus: ",
+      "prompt_hash": "7249468e5ddfb0c7b508e6b6552e26ad81e1f660bac8d248565833fc01c963bd",
+      "response": "{\n      \"hint\": \"Distance is constant; time difference equals speed ratio.\",\n      \"question\": \"At 54 km/h, the driver arrives 19 minutes late. At 72 km/h, he arrives 10 minutes early. How many kilometres is the route?\"\n    }",
+      "seconds": 2.69,
+      "tokens": 294
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: At 54 km/h, the driver arrives 19 minutes late. At 72 km/h, he arrives 10 minutes early. How many kilometres is the route?",
+      "prompt_hash": "a660087fd09dd00f9df7a6d429b7c507b815e0fed520fbf87db1845ff6ad3a8e",
+      "response": "{\n  \"method\": 0,\n  \"sufficient\": true,\n  \"support\": \"At 54 km/h, the driver arrives 19 minutes late. At 72 km/h, he arrives 10 minutes early.\"\n}",
+      "seconds": 2.263,
+      "tokens": 262
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [
+      "Constraint drift"
+    ],
+    "witnesses": [
+      "104.4"
+    ],
+    "nearest": null
+  }
+}

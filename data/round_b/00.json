@@ -1,0 +1,108 @@
+{
+  "pipeline": 2,
+  "rule": 1,
+  "args": [
+    512,
+    56,
+    72
+  ],
+  "variant": 0,
+  "topic": "Motion",
+  "level": "Easy",
+  "skill": "Closing speed",
+  "unit": "min",
+  "stem": "Two cars leave opposite ends of a 512 km route near Agra at the same time. They travel towards each other at constant speeds of 56 and 72 km/h. How many minutes after departure do they meet?",
+  "options": [
+    "1920",
+    "480",
+    "240",
+    "120"
+  ],
+  "key": 2,
+  "hint": "The time until they meet is the total distance divided by the sum of their speeds. Convert the final result to minutes.",
+  "steps": [
+    "The vehicles close 128 km of the gap per hour. Covering 512 km therefore takes 4 hours.",
+    "60 × 512/(56 + 72) = 240 min",
+    "Pitfall — Subtracting rates as in an overtaking problem."
+  ],
+  "option_notes": [
+    "Subtract the two speeds",
+    "Use the mean speed to close the whole gap",
+    "Correct result",
+    "Average the combined travel time across vehicles"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-02",
+        "name": "Closing speed",
+        "method": "When vehicles approach each other, the gap closes at the sum of their speeds.",
+        "trap": "Subtracting rates as in an overtaking problem.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-03",
+        "name": "Return journey",
+        "method": "Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times.",
+        "trap": "Taking the arithmetic mean assumes equal driving times.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 251.62,
+    "query": "Closing speed Two buses leave opposite ends of a 624 km route near Indore at the same time. They travel towards each other at constant speeds of 36 and 68 km/h. How many minutes after departure do they meet?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "support": "The sum of speeds is 56 + 72 = 128 km/h, and the time to meet is distance/speed = 512/128 = 4 hours = 240 minutes.",
+    "level": "Easy"
+  },
+  "read_hash": "480db9680fba97645f38c791df25ce489a6d70278af776e81bb22993236c67ed",
+  "seed": 1134880846,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Easy · Closing speed\nVerified reference: When vehicles approach each other, the gap closes at the sum of their speeds. Subtracting rates as in an overtaking problem. Related retrieved comparisons: Taking the arithmetic mean assumes equal driving times. Subtracting the early margin from the lateness.\nCandidates: 0. Two buses leave opposite ends of a 624 km route near Indore at the same time. They travel towards each other at constant speeds of 36 and 68 km/h. How many minutes after departure do they meet?\n1. Two trains leave opposite ends of a 576 km route near Kanpur at the same time. They travel towards each other at constant speeds of 56 and 88 km/h. How many minutes after departure do they meet?\n2. Two cars leave opposite ends of a 512 km route near Agra at the same time. They travel towards each other at constant speeds of 56 and 72 km/h. How many minutes after departure do they meet?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "ff71ed6cbe87fcb1c78a9dc663402b5e427290d7c01ec0762b703a826b98234d",
+      "response": "{\n  \"candidate\": 2,\n  \"context\": \"cars\",\n  \"hint\": \"The time until they meet is the total distance divided by the sum of their speeds. Convert the final result to minutes.\",\"name\": \"Agra\"\n}",
+      "seconds": 3.387,
+      "tokens": 399
+    },
+    "reader": {
+      "prompt": "You are reviewing a CAT Quant question without seeing any solution or key. Determine if one answer follows. Quote a short exact fragment carrying a necessary condition. Grade by the shortest reasoning route: Easy for direct application, Medium for linked inputs, Hard for reverse or interacting constraints. Return no answer key. Question: Two cars leave opposite ends of a 512 km route near Agra at the same time. They travel towards each other at constant speeds of 56 and 72 km/h. How many minutes after departure do they meet?",
+      "prompt_hash": "829468c48517854a12c22b655388d4bb2cf2341c64966f2f4948291e2d15ea50",
+      "response": "{\n  \"level\": \"Easy\",\n  \"sufficient\": true,\n  \"support\": \"The sum of speeds is 56 + 72 = 128 km/h, and the time to meet is distance/speed = 512/128 = 4 hours = 240 minutes.\"\n}",
+      "seconds": 3.022,
+      "tokens": 197
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Reader quote unmatched"
+    ],
+    "substitution": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "witnesses": [
+      "240"
+    ],
+    "nearest": {
+      "stem": "A van leaves Rameshpur at 45 km/h. After two hours a car departs from the same spot at 72 km/h to catch it. How many minutes after the car starts does it overtake the van?",
+      "score": 0.79708
+    }
+  }
+}

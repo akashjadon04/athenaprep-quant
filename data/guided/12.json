@@ -1,0 +1,35 @@
+{
+  "stem": "How many positive divisors does the number 360 have?",
+  "options": [
+    18,
+    24,
+    24,
+    32
+  ],
+  "key": 1,
+  "answer": 24,
+  "flags": [
+    "Equivalent options"
+  ],
+  "level": "Easy",
+  "reason": "Prime factorize 360 as 2^3 * 3^2 * 5^1, then multiply (3+1)(2+1)(1+1) = 24.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Ask how many positive divisors the number 360 has.\nVerified integer key for distractor design only: 24",
+      "prompt_hash": "855b13212550ae953ef2c1cd3aa42c60a3d6d7346ec5cf9a4f639f788ce8960e",
+      "response": "{\n  \"first_error\": 24,\n  \"question\": \"How many positive divisors does the number 360 have?\",\n  \"second_error\": 18,\n  \"third_error\": 32\n}",
+      "seconds": 2.077,
+      "tokens": 159
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: How many positive divisors does the number 360 have?",
+      "prompt_hash": "4368994aa96b1ec04543d05329812aa35fcafedf7623be2f3dce4e90e9f7840d",
+      "response": "{\n  \"route\": \"Direct\",\n  \"shortest_method\": \"Prime factorize 360 as 2^3 * 3^2 * 5^1, then multiply (3+1)(2+1)(1+1) = 24.\"\n}",
+      "seconds": 2.324,
+      "tokens": 176
+    }
+  },
+  "steps": [
+    "360 = 2³ × 3² × 5. The three exponents have 4, 3 and 2 choices. Their product is 24."
+  ]
+}

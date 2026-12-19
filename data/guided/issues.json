@@ -1,0 +1,11 @@
+{
+  "guided": {
+    "20": "The inequality lost its inclusive endpoint.",
+    "22": "Avoid passing through both is ambiguous. The requirement is to visit neither.",
+    "31": "The direction of conversion can be read both ways."
+  },
+  "final": {
+    "8": "The draft appears to count the initial meeting. Only subsequent returns should count.",
+    "10": "The omission of one letter per envelope permits other assignments."
+  }
+}

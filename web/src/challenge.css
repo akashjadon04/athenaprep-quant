@@ -1,0 +1,161 @@
+.paper-challenge .row {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.paper-challenge .row small {
+  color: var(--muted);
+}
+.paper-grid {
+  display: grid;
+  grid-template-columns: minmax(200px, 27%) minmax(0, 1fr);
+  gap: 27px;
+  margin-top: 20px;
+}
+.skill-band {
+  border-right: 1px solid var(--line);
+  padding-right: 20px;
+}
+.skill-band button,
+.night .skill-band button {
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+  white-space: normal;
+  padding: 12px;
+  text-align: left;
+  width: 100%;
+  border-color: transparent;
+  background: transparent;
+  color: var(--ink);
+  height: auto;
+  font-size: 14px;
+  line-height: 1.45;
+  margin-bottom: 3px;
+}
+.skill-band svg {
+  flex-shrink: 0;
+  color: #825ae8;
+}
+.skill-band button:is([aria-pressed="true"], :hover:enabled),
+.night .skill-band button[aria-pressed="true"] {
+  background: color-mix(in srgb, #8758e6 11%, var(--paper));
+  color: var(--ink);
+  border-color: #926cea5c;
+}
+.paper-credit {
+  padding: 19px 10px 0;
+  border-top: 1px solid var(--line);
+  margin-top: 17px;
+}
+.paper-credit b {
+  margin-left: 8px;
+}
+.paper-credit svg,
+.paper-draft .worked-answer svg {
+  display: inline;
+  vertical-align: middle;
+}
+.paper-credit a {
+  display: block;
+  color: var(--accent);
+  margin-top: 8px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.paper-credit p {
+  font-size: 14px;
+  line-height: 1.55;
+}
+.paper-draft .actions {
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.paper-draft .row button {
+  padding: 9px 11px;
+  font-size: 13px;
+}
+.paper-draft > .row > strong {
+  font: 500 12px "IBM Plex Mono";
+  color: var(--muted);
+}
+.challenge-question {
+  font-size: 18px;
+  line-height: 1.65;
+  color: var(--ink);
+  margin: 21px 0;
+  letter-spacing: -0.01em;
+}
+.paper-draft .worked-answer {
+  margin: 20px 0;
+}
+.paper-draft .worked-answer svg {
+  color: #139682;
+  margin-right: 7px;
+}
+.paper-draft .worked-answer ol {
+  padding-left: 22px;
+  list-style: decimal;
+}
+.paper-draft .worked-answer li {
+  line-height: 1.65;
+  margin: 9px 0;
+  padding-left: 5px;
+}
+.paper-draft .worked-answer li::marker {
+  color: var(--accent);
+  font-weight: bold;
+}
+.paper-draft details {
+  border-top: 1px solid var(--line);
+  padding: 14px 0;
+}
+.paper-draft summary {
+  color: var(--ink);
+  cursor: pointer;
+}
+.paper-draft .optgrid button {
+  white-space: normal;
+}
+@media (max-width: 850px) {
+  .paper-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .skill-band {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+    border: none;
+    padding: 0;
+  }
+  .skill-band button,
+  .night .skill-band button {
+    font-size: 12px;
+    padding: 8px;
+    gap: 6px;
+  }
+  .skill-band svg {
+    width: 14px;
+  }
+  .challenge-question {
+    font-size: 16px;
+  }
+  .paper-credit {
+    grid-column: span 2;
+    margin-top: 4px;
+    padding: 12px 0 0;
+  }
+  .paper-credit p {
+    font-size: 13px;
+    margin: 6px 0 0;
+  }
+  .paper-draft .optgrid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .paper-draft .optgrid button {
+    font-size: 13px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    padding: 10px;
+  }
+}

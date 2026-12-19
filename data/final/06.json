@@ -1,0 +1,40 @@
+{
+  "stem": "A positive real number $x$ satisfies the equation $x + \\frac{1}{x} = 5$. Determine the value of $x^3 + \\frac{1}{x^3}$.",
+  "options": [
+    110,
+    100,
+    105,
+    115
+  ],
+  "key": 0,
+  "answer": 110,
+  "flags": [],
+  "level": "Medium",
+  "reason": "Use identity $x^3 + 1/x^3 = (x+1/x)^3 - 3(x+1/x)$.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Positive real x satisfies x + 1/x = 5. Ask for x cubed plus the reciprocal of x cubed.\nVerified integer key for distractor design only: 110",
+      "prompt_hash": "2eedb31707d996387fbf948d6753f5b0794e8cf6f4ee4b6038dc9f1be56b1d68",
+      "response": "{\n  \"first_error\": 100,\n  \"question\": \"A positive real number $x$ satisfies the equation $x + \\\\frac{1}{x} = 5$. Determine the value of $x^3 + \\\\frac{1}{x^3}$.\",\n  \"second_error\": 105,\n  \"third_error\": 115\n}",
+      "seconds": 2.869,
+      "tokens": 204
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: A positive real number $x$ satisfies the equation $x + \\frac{1}{x} = 5$. Determine the value of $x^3 + \\frac{1}{x^3}$.",
+      "prompt_hash": "39997b0e7f3f0e0c717aca857297798bb29a00d2a7dbbceae922502157601a77",
+      "response": "{\n  \"route\": \"Linked\",\n  \"shortest_method\": \"Use identity $x^3 + 1/x^3 = (x+1/x)^3 - 3(x+1/x)$.\"\n}",
+      "seconds": 1.881,
+      "tokens": 191
+    }
+  },
+  "proposed": [
+    105,
+    100,
+    110,
+    115
+  ],
+  "proposal_flags": [],
+  "steps": [
+    "Cubing the sum gives 125. The two cross terms sum to 3(x + 1/x) = 15. Subtracting leaves 110."
+  ]
+}

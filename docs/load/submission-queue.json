@@ -1,0 +1,225 @@
+{
+  "port": 18868,
+  "model": "athena:4b",
+  "kind": "queue",
+  "started": 1797686185.09841,
+  "poll_errors": [],
+  "rows": [
+    {
+      "start": 0.004,
+      "skill": 0,
+      "batch": 3,
+      "accepted": 6.559,
+      "first_running": 212.493,
+      "finished": 221.958,
+      "slot": 7,
+      "attempts": 1,
+      "state": "done",
+      "item": 79,
+      "digest": "78dbeeaf883fe71e9d87c926139da76cd7138825ffe9443449d328a712479aeb",
+      "status": "review",
+      "flags": [],
+      "model_digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a",
+      "seconds": {
+        "writer": 5.378,
+        "reader": 3.279
+      },
+      "tokens": {
+        "writer": 387,
+        "reader": 185
+      },
+      "transport_ok": true,
+      "valid": true
+    },
+    {
+      "start": 0.046,
+      "skill": 2,
+      "batch": 5,
+      "accepted": 6.554,
+      "first_running": 201.589,
+      "finished": 212.491,
+      "slot": 5,
+      "attempts": 1,
+      "state": "done",
+      "item": 77,
+      "digest": "533d47c21d6b8810f4b06737983daf89fae2854e758a403aabe2b537ab5c75d8",
+      "status": "review",
+      "flags": [],
+      "model_digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a",
+      "seconds": {
+        "writer": 5.835,
+        "reader": 3.736
+      },
+      "tokens": {
+        "writer": 414,
+        "reader": 193
+      },
+      "transport_ok": true,
+      "valid": true
+    },
+    {
+      "start": 0.05,
+      "skill": 4,
+      "batch": 1,
+      "accepted": 6.573,
+      "first_running": 7.98,
+      "finished": 198.23,
+      "slot": 1,
+      "attempts": 1,
+      "state": "done",
+      "item": 74,
+      "digest": "5d24a3cce0d882f31ae8dc1f279fa2f0924cb85ee878570a8ac287f04ef7535d",
+      "status": "review",
+      "flags": [],
+      "model_digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a",
+      "seconds": {
+        "writer": 14.599,
+        "reader": 2.154
+      },
+      "tokens": {
+        "writer": 469,
+        "reader": 196
+      },
+      "transport_ok": true,
+      "valid": true
+    },
+    {
+      "start": 0.051,
+      "skill": 6,
+      "batch": 7,
+      "accepted": 6.559,
+      "first_running": 7.98,
+      "finished": 193.348,
+      "slot": 2,
+      "attempts": 1,
+      "state": "done",
+      "item": 73,
+      "digest": "6027df74699e93db2094fc9e8e74b01a9d15a4a6555763fbce3880ccc58cdeb3",
+      "status": "review",
+      "flags": [],
+      "model_digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a",
+      "seconds": {
+        "writer": 11.383,
+        "reader": 2.739
+      },
+      "tokens": {
+        "writer": 410,
+        "reader": 192
+      },
+      "transport_ok": true,
+      "valid": true
+    },
+    {
+      "start": 0.051,
+      "skill": 8,
+      "batch": 2,
+      "accepted": 6.562,
+      "first_running": 217.837,
+      "finished": 224.97,
+      "slot": 8,
+      "attempts": 1,
+      "state": "done",
+      "item": 80,
+      "digest": "422fa134d5611f3baf8101304e005f5eca42d4a3d6a4e6186e11a1ff42752200",
+      "status": "review",
+      "flags": [],
+      "model_digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a",
+      "seconds": {
+        "writer": 4.335,
+        "reader": 1.78
+      },
+      "tokens": {
+        "writer": 423,
+        "reader": 199
+      },
+      "transport_ok": true,
+      "valid": true
+    },
+    {
+      "start": 0.052,
+      "skill": 10,
+      "batch": 4,
+      "accepted": 6.56,
+      "first_running": 208.215,
+      "finished": 217.836,
+      "slot": 6,
+      "attempts": 1,
+      "state": "done",
+      "item": 78,
+      "digest": "d94a19bc6e9df053ecd61a59bba9b4198fb50ee29df85c0f403886a2bdf8635e",
+      "status": "review",
+      "flags": [],
+      "model_digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a",
+      "seconds": {
+        "writer": 6.829,
+        "reader": 2.473
+      },
+      "tokens": {
+        "writer": 464,
+        "reader": 207
+      },
+      "transport_ok": true,
+      "valid": true
+    },
+    {
+      "start": 0.052,
+      "skill": 12,
+      "batch": 6,
+      "accepted": 6.574,
+      "first_running": 198.229,
+      "finished": 208.213,
+      "slot": 4,
+      "attempts": 1,
+      "state": "done",
+      "item": 76,
+      "digest": "c64bdd7feb9c470ebdbab97a6c822c290606450f67b624aaf7380d98d9b91a25",
+      "status": "review",
+      "flags": [],
+      "model_digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a",
+      "seconds": {
+        "writer": 5.561,
+        "reader": 2.563
+      },
+      "tokens": {
+        "writer": 380,
+        "reader": 186
+      },
+      "transport_ok": true,
+      "valid": true
+    },
+    {
+      "start": 0.057,
+      "skill": 14,
+      "batch": 8,
+      "accepted": 6.561,
+      "first_running": 193.348,
+      "finished": 201.588,
+      "slot": 3,
+      "attempts": 1,
+      "state": "done",
+      "item": 75,
+      "digest": "57098e8baaeb90aa7e73b8ba2f3e7c735a85d9d8993e3f07563cb6b2ac03821b",
+      "status": "review",
+      "flags": [],
+      "model_digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a",
+      "seconds": {
+        "writer": 3.893,
+        "reader": 3.499
+      },
+      "tokens": {
+        "writer": 410,
+        "reader": 194
+      },
+      "transport_ok": true,
+      "valid": true
+    }
+  ],
+  "peak_running": 2,
+  "polls": 179,
+  "growth": 8,
+  "complete": 8,
+  "verified": 8,
+  "seconds": 225.581,
+  "p50": 210.3,
+  "p95": 224.92
+}

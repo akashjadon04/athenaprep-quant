@@ -1,0 +1,2250 @@
+{
+  "arms": [
+    {
+      "name": "Free-form · 9B",
+      "n": 24,
+      "produced": 13,
+      "usable": 8,
+      "agreement": 7,
+      "matrix": [
+        [
+          7,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "repeated": 3,
+      "prevented": 0,
+      "rows": [
+        {
+          "id": 0,
+          "type": "Interior angles",
+          "brief": "Give a convex polygon with 11 sides. Ask for the sum of its interior angles in degrees.",
+          "answer": 1620,
+          "note": "Triangulate from one vertex into 9 triangles. Each contributes 180 degrees, so the sum is 1620.",
+          "level": "Easy",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "A convex polygon has 11 sides. What is the sum of its interior angles in degrees?",
+            "options": [
+              1620,
+              1800,
+              1440,
+              1980
+            ],
+            "key": 0,
+            "answer": 1620,
+            "steps": [
+              "Sum of interior angles of an n-sided convex polygon = (n-2) * 180 degrees",
+              "Using the formula (n-2)*180 where n=11: (11-2)*180 = 9*180 = 1620",
+              "Sum = (11-2) * 180 = 9 * 180 = 1620"
+            ],
+            "flags": [],
+            "level": "Easy",
+            "reader": {
+              "solution": "Sufficient, clear, unique.",
+              "answer": 1620,
+              "unique": true,
+              "route": "Direct",
+              "reason": "A convex polygon with $n$ sides has interior angle sum $(n-2) \times 180^\text{°}$. For $n=11$, sum = $(11-2) \times 180 = 9 \times 180 = 1620$."
+            }
+          },
+          "grades": [
+            2,
+            2,
+            1
+          ]
+        },
+        {
+          "id": 1,
+          "type": "Median",
+          "brief": "Seven scores are 23, 15, 19, 28, 17, 16 and 32. Ask for the median.",
+          "answer": 19,
+          "note": "Sort as 15, 16, 17, 19, 23, 28, 32. The fourth entry is 19.",
+          "level": "Easy",
+          "valid": false,
+          "issue": "Incomplete structured output. The attempt counts as a failure."
+        },
+        {
+          "id": 2,
+          "type": "Linear substitution",
+          "brief": "A fixed fee of 85 rupees plus 12 rupees per page, for 15 pages. Ask total cost in rupees.",
+          "answer": 265,
+          "note": "The pages cost 12 × 15 = 180 rupees. Adding 85 gives 265.",
+          "level": "Easy",
+          "valid": false,
+          "issue": "The displayed key contradicts the separate solution.",
+          "result": {
+            "stem": "A service charges a fixed fee of 85 rupees plus 12 rupees per page. What is the total cost in rupees for 15 pages?",
+            "options": [
+              180,
+              221,
+              229,
+              100
+            ],
+            "key": 2,
+            "answer": 229,
+            "steps": [
+              "Total cost equals the sum of the fixed fee and the variable cost calculated by multiplying the rate per unit by the number of units.",
+              "Calculate the variable cost: 12 * 15 = 180. Add the fixed fee: 85 + 180 = 229.",
+              "Fixed fee (85) + (Rate 12 * Pages 15) = 85 + 180 = 229."
+            ],
+            "flags": [
+              "Solution disagreement"
+            ],
+            "level": "Easy",
+            "reader": {
+              "solution": "Sufficient, clear, and unique.",
+              "answer": 265,
+              "unique": true,
+              "route": "Direct",
+              "reason": "Total = Fixed Fee + (Rate per page × Number of pages) = 85 + (12 × 15) = 85 + 180 = 265."
+            }
+          },
+          "grades": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "id": 3,
+          "type": "Square diagonal",
+          "brief": "Square plot has side 13 metres. Ask for the square of the diagonal length, in square metres.",
+          "answer": 338,
+          "note": "By Pythagoras the squared diagonal is 13² + 13² = 338.",
+          "level": "Easy",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "A square plot has a side length of 13 metres. Find the square of the diagonal length of the plot in square metres.",
+            "options": [
+              260,
+              338,
+              208,
+              169
+            ],
+            "key": 1,
+            "answer": 338,
+            "steps": [
+              "Pythagorean theorem for a square where diagonal squared equals two times side squared",
+              "Let the side of the square be $s = 13$. The diagonal $d$ forms a right-angled triangle with the two sides. By the Pythagorean theorem: $d^2 = s^2 + s^2 = 2s^2$. Substituting $s=13$: $d^2 = 2 \\times 13^2 = 2 \\times 169 = 338$.",
+              "13^2 + 13^2 = 169 + 169 = 338"
+            ],
+            "flags": [],
+            "level": "Easy",
+            "reader": {
+              "solution": "d^2 = s^2 + s^2 = 2s^2 = 2 * 13^2 = 2 * 169 = 338",
+              "answer": 338,
+              "unique": true,
+              "route": "Direct",
+              "reason": "Direct"
+            }
+          },
+          "grades": [
+            2,
+            2,
+            1
+          ]
+        },
+        {
+          "id": 4,
+          "type": "Arithmetic progression",
+          "brief": "First term 5, common difference 4. Ask for the 18th term.",
+          "answer": 73,
+          "note": "There are 17 increments from the first term. Adding 68 to 5 gives 73.",
+          "level": "Easy",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "In an arithmetic progression, the first term is 5 and the common difference is 4. What is the value of the 18th term?",
+            "options": [
+              73,
+              71,
+              77,
+              69
+            ],
+            "key": 0,
+            "answer": 73,
+            "steps": [
+              "Arithmetic Progression formula: a_n = a_1 + (n-1)d",
+              "a_18 = 5 + (18-1)*4 = 5 + 68 = 73",
+              "a_18 = 5 + (18-1)*4 = 5 + 17*4 = 5 + 68 = 73"
+            ],
+            "flags": [],
+            "level": "Easy",
+            "reader": {
+              "solution": "73",
+              "answer": 73,
+              "unique": true,
+              "route": "Direct",
+              "reason": "Sufficient, clear, unique. Direct: Use formula a_n = a_1 + (n-1)d with a_1=5, d=4, n=18. Calculation: 5 + 17*4 = 73."
+            }
+          },
+          "grades": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "id": 5,
+          "type": "Common divisor",
+          "brief": "84 red and 126 blue beads. Use them all for identical packs with the same number of each colour in every pack. Ask maximum packs.",
+          "answer": 42,
+          "note": "Each count must be divisible by the number of packs. Their gcd is 42, attained with 2 red and 3 blue.",
+          "level": "Easy",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "A craftsman has 84 red beads and 126 blue beads. He wants to make the maximum number of identical packs such that each pack contains the same number of red beads and the same number of blue beads, and all beads are used. What is the maximum number of packs he can make?",
+            "options": [
+              21,
+              42,
+              14,
+              28
+            ],
+            "key": 1,
+            "answer": 42,
+            "steps": [
+              "The maximum number of identical packs is the Greatest Common Divisor (GCD) of the bead counts.",
+              "1. Identify the goal: Find the largest number 'n' such that 84/n and 126/n are both integers.\n2. This requires finding the Greatest Common Divisor (GCD) of 84 and 126.\n3. Prime factorization: 84 = 2^2 * 3 * 7; 126 = 2 * 3^2 * 7.\n4. Common factors: 2^1 * 3^1 * 7^1 = 42.\n5. Verification: 84/42 = 2 red beads per pack; 126/42 = 3 blue beads per pack. Total beads = (2+3)*42 = 210, which matches 84+126.",
+              "GCD(84, 126) = 42. 42 * 2 = 84, 42 * 3 = 126. 42 packs * 2 red = 84, 42 packs * 3 blue = 126."
+            ],
+            "flags": [],
+            "level": "Easy",
+            "reader": {
+              "solution": "Sufficient, clear, unique",
+              "answer": 42,
+              "unique": true,
+              "route": "Direct",
+              "reason": "The maximum number of identical packs using all beads is the Greatest Common Divisor (GCD) of 84 and 126. GCD(84, 126) = 42."
+            }
+          },
+          "grades": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "id": 6,
+          "type": "Powers",
+          "brief": "Find the positive integer x if 3 raised to x is 729.",
+          "answer": 6,
+          "note": "Multiplying 3 by itself six times gives 729. Powers of 3 strictly increase.",
+          "level": "Easy",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "Find the positive integer x if 3 raised to x is 729.",
+            "options": [
+              7,
+              8,
+              6,
+              5
+            ],
+            "key": 2,
+            "answer": 6,
+            "steps": [
+              "Exponentiation property",
+              "Recognize that 729 is a power of 3. Calculate 3^1=3, 3^2=9, 3^3=27, 3^4=81, 3^5=243, 3^6=729. Therefore, x must be 6.",
+              "3^6 = 729"
+            ],
+            "flags": [],
+            "level": "Easy",
+            "reader": {
+              "solution": "Sufficient, clear, unique. 3^6 = 729. x=6.",
+              "answer": 6,
+              "unique": true,
+              "route": "Direct",
+              "reason": "3^6 = 729"
+            }
+          },
+          "grades": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "id": 7,
+          "type": "Manhattan distance",
+          "brief": "Grid points (2, 3) and (11, 15). Only horizontal and vertical unit moves. Ask minimum number of moves.",
+          "answer": 21,
+          "note": "Nine horizontal and twelve vertical moves are necessary and sufficient. Their sum is 21.",
+          "level": "Easy",
+          "valid": false,
+          "issue": "The displayed key contradicts the separate solution. A repeated choice invalidates the question.",
+          "result": {
+            "stem": "What is the minimum number of horizontal and vertical unit moves required to travel from grid point (2, 3) to grid point (11, 15)?",
+            "options": [
+              19,
+              16,
+              23,
+              16
+            ],
+            "key": 1,
+            "answer": 16,
+            "steps": [
+              "Manhattan Distance Formula",
+              "Calculate the absolute difference in x-coordinates: |11 - 2| = 9. Calculate the absolute difference in y-coordinates: |15 - 3| = 12. Add these differences to find the total minimum moves: 9 + 12 = 21.",
+              "Distance = |11-2| + |15-3| = 9 + 12 = 21. Wait, re-calculation: |11-2|=9, |15-3|=12. 9+12=21. My previous thought said 16, let me re-verify the prompt numbers. Points are (2,3) and (11,15). Delta x = 9. Delta y = 12. Sum = 21. Why did I think 16? Maybe I misread 11-2 as 7? No, 11-2 is 9. 15-3 is 12. 9+12=21. Okay, the correct answer is 21."
+            ],
+            "flags": [
+              "Equivalent options",
+              "Solution disagreement"
+            ],
+            "level": "Easy",
+            "reader": {
+              "solution": "21",
+              "answer": 25,
+              "unique": true,
+              "route": "Direct",
+              "reason": "The minimum Manhattan distance between $(x_1, y_1)$ and $(x_2, y_2)$ is $|x_1 - x_2| + |y_1 - y_2|$. Here, $|2 - 11| + |3 - 15| = 9 + 12 = 21$."
+            }
+          },
+          "grades": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "id": 8,
+          "type": "Two sets",
+          "brief": "Of 87 pupils, 49 study Hindi and 45 study French. Exactly 11 study neither. Ask number studying both.",
+          "answer": 18,
+          "note": "The union has 76 pupils. The two counts total 94, so the overlap is 18.",
+          "level": "Medium",
+          "valid": false,
+          "issue": "Incomplete structured output. The attempt counts as a failure."
+        },
+        {
+          "id": 9,
+          "type": "Combined work",
+          "brief": "Two constant-rate pumps individually fill the same empty tank in 12 and 18 hours. Ask how many minutes they take together, no leak.",
+          "answer": 432,
+          "note": "Their rates sum to 5/36 tank per hour. One tank takes 36/5 hours, or 432 minutes.",
+          "level": "Medium",
+          "valid": false,
+          "issue": "Incomplete structured output. The attempt counts as a failure."
+        },
+        {
+          "id": 10,
+          "type": "Quadratic roots",
+          "brief": "Two real roots have sum 13 and product 30. Ask for the sum of their squares.",
+          "answer": 109,
+          "note": "The square of the sum counts the product twice. Subtract 60 from 169 to get 109.",
+          "level": "Medium",
+          "valid": false,
+          "issue": "Incomplete structured output. The attempt counts as a failure."
+        },
+        {
+          "id": 11,
+          "type": "Geometric series",
+          "brief": "A theatre has five rows. First row seats 4. Each successive row seats twice the previous row. Ask total seats.",
+          "answer": 124,
+          "note": "The five row sizes are 4, 8, 16, 32 and 64. Together they seat 124.",
+          "level": "Medium",
+          "valid": false,
+          "issue": "Incomplete structured output. The attempt counts as a failure."
+        },
+        {
+          "id": 12,
+          "type": "Divisor count",
+          "brief": "Ask how many positive divisors the number 360 has.",
+          "answer": 24,
+          "note": "360 = 2³ × 3² × 5. The three exponents have 4, 3 and 2 choices. Their product is 24.",
+          "level": "Medium",
+          "valid": false,
+          "issue": "The displayed key contradicts the separate solution. A repeated choice invalidates the question.",
+          "result": {
+            "stem": "How many positive divisors does the integer 360 have?",
+            "options": [
+              20,
+              12,
+              18,
+              18
+            ],
+            "key": 2,
+            "answer": 18,
+            "steps": [
+              "To find the number of positive divisors, perform prime factorization and multiply the incremented exponents.",
+              "1. Prime factorization: 360 = 2^3 * 3^2 * 5^1. 2. Apply formula: (3+1) * (2+1) * (1+1). 3. Calculate: 4 * 3 * 2 = 24.",
+              "360 = 2^3 * 3^2 * 5^1; (3+1)(2+1)(1+1) = 4*3*2 = 24? No, wait. 360/8=45, 45=9*5. Factors: 1,2,3,4,5,6,8,9,10,12,15,18,20,24,30,36,40,45,60,72,90,120,180,360. Count is 24. Re-evaluating prime factorization. 360 = 36*10 = (2^2*3^2)*(2*5) = 2^3 * 3^2 * 5^1. Divisors = (3+1)(2+1)(1+1) = 4*3*2 = 24. My initial thought of 18 was wrong. Correct answer is 24."
+            ],
+            "flags": [
+              "Equivalent options",
+              "Solution disagreement"
+            ],
+            "level": "Easy",
+            "reader": {
+              "solution": "Sufficient, clear, unique.",
+              "answer": 24,
+              "unique": true,
+              "route": "Direct",
+              "reason": "360 = 2^3 * 3^2 * 5^1. Number of divisors = (3+1)(2+1)(1+1) = 4*3*2 = 24."
+            }
+          },
+          "grades": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "id": 13,
+          "type": "Coordinate area",
+          "brief": "Triangle vertices (1,2), (9,2), (5,11). Ask area in square units.",
+          "answer": 36,
+          "note": "The horizontal base spans 8. The height is 11 − 2 = 9. Half their product is 36.",
+          "level": "Medium",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "Find the area of the triangle with vertices at (1,2), (9,2), and (5,11).",
+            "options": [
+              72,
+              45,
+              24,
+              36
+            ],
+            "key": 3,
+            "answer": 36,
+            "steps": [
+              "Area of triangle = 0.5 * base * height. Base is horizontal segment from (1,2) to (9,2). Height is vertical distance from y=2 to y=11.",
+              "1. Identify base: The segment between (1,2) and (9,2) is horizontal. Length = 9 - 1 = 8.\n2. Identify height: The perpendicular distance from the third vertex (5,11) to the line y=2 is 11 - 2 = 9.\n3. Calculate: Area = (1/2) * 8 * 9 = 36.",
+              "Base = 9-1 = 8. Height = 11-2 = 9. Area = 0.5 * 8 * 9 = 36."
+            ],
+            "flags": [],
+            "level": "Easy",
+            "reader": {
+              "solution": "Sufficient, clear, unique",
+              "answer": 36,
+              "unique": true,
+              "route": "Direct",
+              "reason": "The base is the horizontal segment from (1,2) to (9,2), length = 8. The height is the vertical distance from y=2 to y=11, length = 9. Area = 0.5 * 8 * 9 = 36."
+            }
+          },
+          "grades": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "id": 14,
+          "type": "Conditional counting",
+          "brief": "Two distinct fair six-sided dice show a sum of 8. Ask number of possible ordered pairs with that sum.",
+          "answer": 5,
+          "note": "The first die may show 2 through 6. Each determines a different valid second result, giving 5 ordered pairs.",
+          "level": "Medium",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "Two distinct fair six-sided dice are rolled and their sum is observed to be 8. How many possible ordered pairs of outcomes (die1, die2) result in this sum?",
+            "options": [
+              7,
+              4,
+              6,
+              5
+            ],
+            "key": 3,
+            "answer": 5,
+            "steps": [
+              "Enumeration of outcomes in a discrete probability space",
+              "Let the outcome of the first die be d1 and the second be d2. The constraints are d1 + d2 = 8, with d1, d2 in {1, 2, 3, 4, 5, 6}. Testing integer values for d1: if d1=2, d2=6; if d1=3, d2=5; if d1=4, d2=4; if d1=5, d2=3; if d1=6, d2=2. The case d1=1 gives d2=7 (invalid), and d1=7 is invalid. Thus, there are 5 valid pairs.",
+              "Possible ordered pairs (d1, d2) where d1 + d2 = 8 and 1 <= d1, d2 <= 6 are: (2,6), (3,5), (4,4), (5,3), (6,2). Counting these yields exactly 5 distinct pairs."
+            ],
+            "flags": [],
+            "level": "Easy",
+            "reader": {
+              "solution": "List all ordered pairs (d1, d2) where d1+d2=8 and 1<=d1,d2<=6. Pairs: (2,6), (3,5), (4,4), (5,3), (6,2). Total 5.",
+              "answer": 5,
+              "unique": true,
+              "route": "Direct",
+              "reason": "Sum=8 with distinct dice: (2,6), (3,5), (4,4), (5,3), (6,2). Exclude (4,4) because dice must be distinct. Remaining: 4 pairs. Wait, re-read: 'Two distinct fair six-sided dice' usually means two separate physical dice, not that the values must differ. Standard interpretation: two dice, values can be same. Ordered pairs summing to 8: (2,6), (3,5), (4,4), (5,3), (6,2). Count = 5."
+            }
+          },
+          "grades": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "id": 15,
+          "type": "Changed mean",
+          "brief": "Average of 9 scores is 32. A score of 20 is removed, two scores of 35 and 47 are added. Ask the new mean.",
+          "answer": 35,
+          "note": "The new total is 9 × 32 − 20 + 35 + 47 = 350 across ten scores. The mean is 35.",
+          "level": "Medium",
+          "valid": false,
+          "issue": "The displayed key contradicts the separate solution. A repeated choice invalidates the question.",
+          "result": {
+            "stem": "The average of nine scores is 32. If a score of 20 is removed and two additional scores of 35 and 47 are added, what is the new average of the scores?",
+            "options": [
+              33,
+              36,
+              30,
+              33
+            ],
+            "key": 0,
+            "answer": 33,
+            "steps": [
+              "Arithmetic Mean Adjustment",
+              "1. Calculate initial total sum: 9 * 32 = 288.\n2. Subtract the removed score: 288 - 20 = 268.\n3. Add the new scores: 268 + 35 + 47 = 350.\n4. Determine new count of scores: 9 - 1 + 2 = 10.\n5. Calculate new mean: 350 / 10 = 35.",
+              "Sum of 9 scores = 9 * 32 = 288. Remove 20: 288 - 20 = 268. Add 35 and 47: 268 + 35 + 47 = 350. New count = 9 - 1 + 2 = 10. New mean = 350 / 10 = 35."
+            ],
+            "flags": [
+              "Equivalent options",
+              "Solution disagreement"
+            ],
+            "level": "Easy",
+            "reader": {
+              "solution": "Sufficient, clear, unique",
+              "answer": 34,
+              "unique": true,
+              "route": "Direct",
+              "reason": "Sum = 9 * 32 = 288. New Sum = 288 - 20 + 35 + 47 = 350. New Average = 350 / 10 = 34."
+            }
+          },
+          "grades": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "id": 16,
+          "type": "Constrained arrangements",
+          "brief": "Arrange 5 distinct novels and 3 distinct dictionaries in a row on a shelf. No two dictionaries adjacent. Ask number of arrangements.",
+          "answer": 14400,
+          "note": "The novels have 120 orders. Six gaps remain. Assign three distinct dictionaries to different gaps in 6 × 5 × 4 ways. Multiply to obtain 14400.",
+          "level": "Hard",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "Five distinct novels and three distinct dictionaries are to be arranged in a row on a shelf such that no two dictionaries are adjacent. How many such arrangements are possible?",
+            "options": [
+              43200,
+              14400,
+              7200,
+              28800
+            ],
+            "key": 1,
+            "answer": 14400,
+            "steps": [
+              "Gap Method (Permutation with Separation)",
+              "Step 1: Arrange the 5 distinct novels. Number of ways = 5! = 120. Step 2: Create gaps around the novels. With 5 novels, there are 6 possible gaps (before the first, between any two, and after the last). Step 3: Select 3 gaps out of 6 to place the dictionaries so no two are together. Number of ways = C(6,3) = 20. Step 4: Arrange the 3 distinct dictionaries in the selected gaps. Number of ways = 3! = 6. Step 5: Multiply all steps: 120 * 20 * 6 = 14400.",
+              "Total positions = 8. Place 5 novels first: 5! = 120 ways. This creates 6 gaps (including ends) for the 3 dictionaries: _ N _ N _ N _ N _ N _. Choose 3 gaps from 6: C(6,3) = 20. Arrange 3 distinct dictionaries in chosen gaps: 3! = 6. Total = 120 * 20 * 6 = 14400."
+            ],
+            "flags": [],
+            "level": "Easy",
+            "reader": {
+              "solution": "Sufficient, clear, unique",
+              "answer": 14400,
+              "unique": true,
+              "route": "Direct",
+              "reason": "Place 5 novels in 5! = 120 ways. This creates 6 gaps (including ends). Choose 3 gaps for dictionaries in C(6,3) = 20 ways. Arrange 3 dictionaries in 3! = 6 ways. Total = 120 * 20 * 6 = 14400."
+            }
+          },
+          "grades": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "id": 17,
+          "type": "Bounded integer solutions",
+          "brief": "Count ordered triples of nonnegative integers with sum 14, each entry at most 6.",
+          "answer": 15,
+          "note": "Replace each entry x by 6 − x. The new entries total 4, so the upper bounds are automatic. Stars and bars gives 6 choose 2 = 15.",
+          "level": "Hard",
+          "valid": false,
+          "issue": "Incomplete structured output. The attempt counts as a failure."
+        },
+        {
+          "id": 18,
+          "type": "Integer optimisation",
+          "brief": "Positive integers x and y satisfy 3x + 2y = 40. Ask for the maximum possible product xy.",
+          "answer": 66,
+          "note": "x must be even. The concave product x(40 − 3x)/2 peaks at x = 20/3 over the reals. Test 6 and 8 for products 66 and 64. Maximum 66.",
+          "level": "Hard",
+          "valid": false,
+          "issue": "Incomplete structured output. The attempt counts as a failure."
+        },
+        {
+          "id": 19,
+          "type": "Simultaneous remainders",
+          "brief": "Least positive integer that leaves remainders 2, 3 and 4 when divided by 5, 7 and 9 respectively.",
+          "answer": 157,
+          "note": "Doubling and adding 1 gives a multiple of 5, 7 and 9. The least positive common multiple is 315. Halve 314 for 157.",
+          "level": "Hard",
+          "valid": false,
+          "issue": "Incomplete structured output. The attempt counts as a failure."
+        },
+        {
+          "id": 20,
+          "type": "Absolute value regions",
+          "brief": "Ask number of integers x satisfying |x − 2| + |x + 5| ≤ 13 and x divisible by 3.",
+          "answer": 4,
+          "note": "Inside [−5, 2] the sum is 7. The outside slopes are ±2 so it extends 3 units each way to [−8, 5]. Multiples of 3 are −6, −3, 0, 3, giving 4.",
+          "level": "Hard",
+          "valid": false,
+          "issue": "The displayed key contradicts the separate solution.",
+          "result": {
+            "stem": "Find the number of integers x such that |x − 2| + |x + 5| ≤ 13 and x is divisible by 3.",
+            "options": [
+              8,
+              12,
+              10,
+              6
+            ],
+            "key": 2,
+            "answer": 10,
+            "steps": [
+              "Absolute value inequalities define a bounded interval; intersect with an arithmetic progression.",
+              "1. Determine the interval by testing regions: x ≤ -5 yields x ≥ -8; -5 < x < 2 is always true; x ≥ 2 yields x ≤ 5. Interval is [-8, 5]. 2. List multiples of 3 in [-8, 5]: -6, -3, 0, 3. 3. Count the items: 4.",
+              "For |x-2| + |x+5| ≤ 13, the critical points are -5 and 2. For x ≤ -5, the expression is -2x - 3 ≤ 13 → -2x ≤ 16 → x ≥ -8. For -5 < x < 2, the expression is 7 ≤ 13 (always true). For x ≥ 2, the expression is 2x + 3 ≤ 13 → 2x ≤ 10 → x ≤ 5. The solution set is [-8, 5]. Integers divisible by 3 in this range are -6, -3, 0, 3. Count = 4."
+            ],
+            "flags": [],
+            "level": "Easy",
+            "reader": {
+              "solution": "1. Identify the geometric meaning: sum of distances from x to 2 and -5 is ≤ 13.\n2. Calculate the fixed distance between points: 2 - (-5) = 7.\n3. Determine the range: The points lie within 3 units of the endpoints (since (13-7)/2 = 3). Range is [-5-3, 2+3] = [-8, 5].\n4. List multiples of 3 in [-8, 5]: -6, -3, 0, 3.\n5. Count: 4.",
+              "answer": 10,
+              "unique": true,
+              "route": "Direct",
+              "reason": "The inequality |x-2| + |x+5| ≤ 13 defines an interval. The distance between -5 and 2 is 7. The remaining slack is 13-7=6, so the interval extends 3 units on each side: [-8, 5]. Integers divisible by 3 in [-8, 5] are -6, -3, 0, 3. Count = 4."
+            }
+          },
+          "grades": [
+            0,
+            2,
+            1
+          ]
+        },
+        {
+          "id": 21,
+          "type": "Three sets",
+          "brief": "Among 100 people, 53 play chess, 46 play tennis, 41 swim. Pairwise intersections including the triple are 22 for chess and tennis, 18 for chess and swimming and 17 for tennis and swimming. Exactly 8 participate in none. Ask how many participate in exactly one.",
+          "answer": 53,
+          "note": "The union is 92. Inclusion-exclusion gives a triple of 92 − 140 + 57 = 9. Exactly two totals 57 − 27 = 30. Exactly one is 92 − 30 − 9 = 53.",
+          "level": "Hard",
+          "valid": false,
+          "issue": "Incomplete structured output. The attempt counts as a failure."
+        },
+        {
+          "id": 22,
+          "type": "Overlapping paths",
+          "brief": "Shortest lattice paths from (0,0) to (5,4), moving right or up one unit. How many avoid both points (2,1) and (3,3)?",
+          "answer": 33,
+          "note": "126 total. Through the first point there are 3 × 20 = 60. Through the second, 20 × 3 = 60. Through both, 3 × 3 × 3 = 27. Subtract the two counts and add the overlap for 33.",
+          "level": "Hard",
+          "valid": false,
+          "issue": "Incomplete structured output. The attempt counts as a failure."
+        },
+        {
+          "id": 23,
+          "type": "Trailing zeros",
+          "brief": "Ask for the smallest positive integer n such that n factorial ends in exactly 24 zeros in base ten.",
+          "answer": 100,
+          "note": "A factor of five is limiting. At 100 there are 20 + 4 factors of five. At 99 there are only 19 + 3. Hence 100 is the minimum.",
+          "level": "Hard",
+          "valid": false,
+          "issue": "Incomplete structured output. The attempt counts as a failure."
+        }
+      ]
+    },
+    {
+      "name": "Same briefs · 4B",
+      "n": 24,
+      "produced": 24,
+      "usable": 8,
+      "agreement": 19,
+      "matrix": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          4,
+          4,
+          0
+        ],
+        [
+          0,
+          1,
+          7
+        ]
+      ],
+      "repeated": 14,
+      "prevented": 0,
+      "rows": [
+        {
+          "id": 0,
+          "type": "Interior angles",
+          "brief": "Give a convex polygon with 11 sides. Ask for the sum of its interior angles in degrees.",
+          "answer": 1620,
+          "note": "Triangulate from one vertex into 9 triangles. Each contributes 180 degrees, so the sum is 1620.",
+          "level": "Easy",
+          "valid": false,
+          "issue": "A repeated choice invalidates the question.",
+          "result": {
+            "stem": "A convex polygon has exactly 11 sides. What is the sum of its interior angles in degrees?",
+            "options": [
+              1800,
+              1980,
+              1620,
+              1620
+            ],
+            "key": 2,
+            "answer": 1620,
+            "flags": [
+              "Equivalent options"
+            ],
+            "level": "Easy",
+            "reason": "Sum = (n-2) × 180° = 9 × 180°.",
+            "steps": [
+              "Triangulate from one vertex into 9 triangles. Each contributes 180 degrees, so the sum is 1620."
+            ]
+          }
+        },
+        {
+          "id": 1,
+          "type": "Median",
+          "brief": "Seven scores are 23, 15, 19, 28, 17, 16 and 32. Ask for the median.",
+          "answer": 19,
+          "note": "Sort as 15, 16, 17, 19, 23, 28, 32. The fourth entry is 19.",
+          "level": "Easy",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "What is the median of the seven scores: 23, 15, 19, 28, 17, 16, and 32?",
+            "options": [
+              23,
+              19,
+              16,
+              15
+            ],
+            "key": 1,
+            "answer": 19,
+            "flags": [],
+            "level": "Easy",
+            "reason": "Sort the seven scores, then take the middle value.",
+            "steps": [
+              "Sort as 15, 16, 17, 19, 23, 28, 32. The fourth entry is 19."
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "type": "Linear substitution",
+          "brief": "A fixed fee of 85 rupees plus 12 rupees per page, for 15 pages. Ask total cost in rupees.",
+          "answer": 265,
+          "note": "The pages cost 12 × 15 = 180 rupees. Adding 85 gives 265.",
+          "level": "Easy",
+          "valid": false,
+          "issue": "A repeated choice invalidates the question.",
+          "result": {
+            "stem": "A printing service charges a fixed fee of 85 rupees plus 12 rupees for each page printed. What is the total cost to print 15 pages?",
+            "options": [
+              265,
+              319,
+              297,
+              265
+            ],
+            "key": 0,
+            "answer": 265,
+            "flags": [
+              "Equivalent options"
+            ],
+            "level": "Easy",
+            "reason": "Total = 85 + (12 × 15)",
+            "steps": [
+              "The pages cost 12 × 15 = 180 rupees. Adding 85 gives 265."
+            ]
+          }
+        },
+        {
+          "id": 3,
+          "type": "Square diagonal",
+          "brief": "Square plot has side 13 metres. Ask for the square of the diagonal length, in square metres.",
+          "answer": 338,
+          "note": "By Pythagoras the squared diagonal is 13² + 13² = 338.",
+          "level": "Easy",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "A square plot of land has a side length of 13 metres. Calculate the square of the length of its diagonal, expressed in square metres.",
+            "options": [
+              143,
+              250,
+              169,
+              338
+            ],
+            "key": 3,
+            "answer": 338,
+            "flags": [],
+            "level": "Easy",
+            "reason": "Square of diagonal equals twice the square of the side.",
+            "steps": [
+              "By Pythagoras the squared diagonal is 13² + 13² = 338."
+            ]
+          }
+        },
+        {
+          "id": 4,
+          "type": "Arithmetic progression",
+          "brief": "First term 5, common difference 4. Ask for the 18th term.",
+          "answer": 73,
+          "note": "There are 17 increments from the first term. Adding 68 to 5 gives 73.",
+          "level": "Easy",
+          "valid": false,
+          "issue": "A repeated choice invalidates the question.",
+          "result": {
+            "stem": "In an arithmetic progression, the first term is 5 and the common difference is 4. What is the value of the 18th term?",
+            "options": [
+              77,
+              73,
+              73,
+              5
+            ],
+            "key": 1,
+            "answer": 73,
+            "flags": [
+              "Equivalent options"
+            ],
+            "level": "Easy",
+            "reason": "Use a_n = a_1 + (n-1)d with a_1=5, d=4, n=18.",
+            "steps": [
+              "There are 17 increments from the first term. Adding 68 to 5 gives 73."
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "type": "Common divisor",
+          "brief": "84 red and 126 blue beads. Use them all for identical packs with the same number of each colour in every pack. Ask maximum packs.",
+          "answer": 42,
+          "note": "Each count must be divisible by the number of packs. Their gcd is 42, attained with 2 red and 3 blue.",
+          "level": "Easy",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "A craftsman has 84 red beads and 126 blue beads. She wants to create identical packs of beads such that every pack contains the same number of red beads and the same number of blue beads, and she uses all the beads available. What is the maximum number of packs she can make?",
+            "options": [
+              42,
+              14,
+              18,
+              21
+            ],
+            "key": 0,
+            "answer": 42,
+            "flags": [],
+            "level": "Easy",
+            "reason": "Find GCD(84, 126) = 42.",
+            "steps": [
+              "Each count must be divisible by the number of packs. Their gcd is 42, attained with 2 red and 3 blue."
+            ]
+          }
+        },
+        {
+          "id": 6,
+          "type": "Powers",
+          "brief": "Find the positive integer x if 3 raised to x is 729.",
+          "answer": 6,
+          "note": "Multiplying 3 by itself six times gives 729. Powers of 3 strictly increase.",
+          "level": "Easy",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "Find the positive integer x if 3 raised to the power of x equals 729.",
+            "options": [
+              6,
+              8,
+              5,
+              4
+            ],
+            "key": 0,
+            "answer": 6,
+            "flags": [],
+            "level": "Easy",
+            "reason": "Recognize 729 as 3^6.",
+            "steps": [
+              "Multiplying 3 by itself six times gives 729. Powers of 3 strictly increase."
+            ]
+          }
+        },
+        {
+          "id": 7,
+          "type": "Manhattan distance",
+          "brief": "Grid points (2, 3) and (11, 15). Only horizontal and vertical unit moves. Ask minimum number of moves.",
+          "answer": 21,
+          "note": "Nine horizontal and twelve vertical moves are necessary and sufficient. Their sum is 21.",
+          "level": "Easy",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "A particle starts at the grid point (2, 3) and must reach the grid point (11, 15). At each step, the particle can move only one unit horizontally or one unit vertically. What is the minimum number of moves required to reach the destination?",
+            "options": [
+              22,
+              21,
+              20,
+              23
+            ],
+            "key": 1,
+            "answer": 21,
+            "flags": [],
+            "level": "Easy",
+            "reason": "Sum the absolute differences in coordinates: |11-2| + |15-3| = 9 + 12 = 21.",
+            "steps": [
+              "Nine horizontal and twelve vertical moves are necessary and sufficient. Their sum is 21."
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "type": "Two sets",
+          "brief": "Of 87 pupils, 49 study Hindi and 45 study French. Exactly 11 study neither. Ask number studying both.",
+          "answer": 18,
+          "note": "The union has 76 pupils. The two counts total 94, so the overlap is 18.",
+          "level": "Medium",
+          "valid": false,
+          "issue": "A repeated choice invalidates the question.",
+          "result": {
+            "stem": "In a class of 87 pupils, 49 study Hindi and 45 study French. Exactly 11 pupils study neither subject. How many pupils study both Hindi and French?",
+            "options": [
+              18,
+              19,
+              18,
+              20
+            ],
+            "key": 0,
+            "answer": 18,
+            "flags": [
+              "Equivalent options"
+            ],
+            "level": "Easy",
+            "reason": "Subtract sum of subjects and neither from total.",
+            "steps": [
+              "The union has 76 pupils. The two counts total 94, so the overlap is 18."
+            ]
+          }
+        },
+        {
+          "id": 9,
+          "type": "Combined work",
+          "brief": "Two constant-rate pumps individually fill the same empty tank in 12 and 18 hours. Ask how many minutes they take together, no leak.",
+          "answer": 432,
+          "note": "Their rates sum to 5/36 tank per hour. One tank takes 36/5 hours, or 432 minutes.",
+          "level": "Medium",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "Two pumps operate at constant rates. Pump A fills a certain tank alone in 12 hours, and Pump B fills the same empty tank alone in 18 hours. If both pumps work simultaneously on the empty tank with no leaks, how many minutes will it take to fill the tank?",
+            "options": [
+              432,
+              144,
+              216,
+              324
+            ],
+            "key": 0,
+            "answer": 432,
+            "flags": [],
+            "level": "Easy",
+            "reason": "Sum rates, convert to minutes.",
+            "steps": [
+              "Their rates sum to 5/36 tank per hour. One tank takes 36/5 hours, or 432 minutes."
+            ]
+          }
+        },
+        {
+          "id": 10,
+          "type": "Quadratic roots",
+          "brief": "Two real roots have sum 13 and product 30. Ask for the sum of their squares.",
+          "answer": 109,
+          "note": "The square of the sum counts the product twice. Subtract 60 from 169 to get 109.",
+          "level": "Medium",
+          "valid": false,
+          "issue": "A repeated choice invalidates the question.",
+          "result": {
+            "stem": "Two distinct real numbers have a sum of 13 and a product of 30. What is the sum of their squares?",
+            "options": [
+              109,
+              115,
+              109,
+              121
+            ],
+            "key": 0,
+            "answer": 109,
+            "flags": [
+              "Equivalent options"
+            ],
+            "level": "Medium",
+            "reason": "Use (a+b)² = a² + b² + 2ab to find a² + b².",
+            "steps": [
+              "The square of the sum counts the product twice. Subtract 60 from 169 to get 109."
+            ]
+          }
+        },
+        {
+          "id": 11,
+          "type": "Geometric series",
+          "brief": "A theatre has five rows. First row seats 4. Each successive row seats twice the previous row. Ask total seats.",
+          "answer": 124,
+          "note": "The five row sizes are 4, 8, 16, 32 and 64. Together they seat 124.",
+          "level": "Medium",
+          "valid": false,
+          "issue": "A repeated choice invalidates the question.",
+          "result": {
+            "stem": "A small theatre has five rows of seats. The first row contains 4 seats. Each subsequent row contains twice as many seats as the row immediately preceding it. What is the total number of seats in the theatre?",
+            "options": [
+              124,
+              124,
+              128,
+              120
+            ],
+            "key": 0,
+            "answer": 124,
+            "flags": [
+              "Equivalent options"
+            ],
+            "level": "Medium",
+            "reason": "Sum geometric series: 4 + 8 + 16 + 32 + 64.",
+            "steps": [
+              "The five row sizes are 4, 8, 16, 32 and 64. Together they seat 124."
+            ]
+          }
+        },
+        {
+          "id": 12,
+          "type": "Divisor count",
+          "brief": "Ask how many positive divisors the number 360 has.",
+          "answer": 24,
+          "note": "360 = 2³ × 3² × 5. The three exponents have 4, 3 and 2 choices. Their product is 24.",
+          "level": "Medium",
+          "valid": false,
+          "issue": "A repeated choice invalidates the question.",
+          "result": {
+            "stem": "How many positive divisors does the number 360 have?",
+            "options": [
+              18,
+              24,
+              24,
+              32
+            ],
+            "key": 1,
+            "answer": 24,
+            "flags": [
+              "Equivalent options"
+            ],
+            "level": "Easy",
+            "reason": "Prime factorize 360 as 2^3 * 3^2 * 5^1, then multiply (3+1)(2+1)(1+1) = 24.",
+            "steps": [
+              "360 = 2³ × 3² × 5. The three exponents have 4, 3 and 2 choices. Their product is 24."
+            ]
+          }
+        },
+        {
+          "id": 13,
+          "type": "Coordinate area",
+          "brief": "Triangle vertices (1,2), (9,2), (5,11). Ask area in square units.",
+          "answer": 36,
+          "note": "The horizontal base spans 8. The height is 11 − 2 = 9. Half their product is 36.",
+          "level": "Medium",
+          "valid": false,
+          "issue": "A repeated choice invalidates the question.",
+          "result": {
+            "stem": "Triangle ABC has vertices at coordinates A(1, 2), B(9, 2), and C(5, 11). Find the area of triangle ABC in square units.",
+            "options": [
+              36,
+              36,
+              45,
+              25
+            ],
+            "key": 0,
+            "answer": 36,
+            "flags": [
+              "Equivalent options"
+            ],
+            "level": "Easy",
+            "reason": "Use base times height divided by two.",
+            "steps": [
+              "The horizontal base spans 8. The height is 11 − 2 = 9. Half their product is 36."
+            ]
+          }
+        },
+        {
+          "id": 14,
+          "type": "Conditional counting",
+          "brief": "Two distinct fair six-sided dice show a sum of 8. Ask number of possible ordered pairs with that sum.",
+          "answer": 5,
+          "note": "The first die may show 2 through 6. Each determines a different valid second result, giving 5 ordered pairs.",
+          "level": "Medium",
+          "valid": false,
+          "issue": "A repeated choice invalidates the question.",
+          "result": {
+            "stem": "Two distinct fair six-sided dice are rolled. If the sum of the numbers showing on the two dice is 8, how many possible ordered pairs of outcomes exist?",
+            "options": [
+              5,
+              9,
+              7,
+              5
+            ],
+            "key": 0,
+            "answer": 5,
+            "flags": [
+              "Equivalent options"
+            ],
+            "level": "Medium",
+            "reason": "List pairs summing to 8: (2,6), (3,5), (4,4), (5,3), (6,2). Count is 5.",
+            "steps": [
+              "The first die may show 2 through 6. Each determines a different valid second result, giving 5 ordered pairs."
+            ]
+          }
+        },
+        {
+          "id": 15,
+          "type": "Changed mean",
+          "brief": "Average of 9 scores is 32. A score of 20 is removed, two scores of 35 and 47 are added. Ask the new mean.",
+          "answer": 35,
+          "note": "The new total is 9 × 32 − 20 + 35 + 47 = 350 across ten scores. The mean is 35.",
+          "level": "Medium",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "The average of 9 test scores is 32. One score of 20 is removed from the set, and two new scores of 35 and 47 are added to the set. What is the new average of the scores?",
+            "options": [
+              34,
+              35,
+              36,
+              31
+            ],
+            "key": 1,
+            "answer": 35,
+            "flags": [],
+            "level": "Medium",
+            "reason": "New sum = (9×32 - 20 + 35 + 47) ÷ 10.",
+            "steps": [
+              "The new total is 9 × 32 − 20 + 35 + 47 = 350 across ten scores. The mean is 35."
+            ]
+          }
+        },
+        {
+          "id": 16,
+          "type": "Constrained arrangements",
+          "brief": "Arrange 5 distinct novels and 3 distinct dictionaries in a row on a shelf. No two dictionaries adjacent. Ask number of arrangements.",
+          "answer": 14400,
+          "note": "The novels have 120 orders. Six gaps remain. Assign three distinct dictionaries to different gaps in 6 × 5 × 4 ways. Multiply to obtain 14400.",
+          "level": "Hard",
+          "valid": false,
+          "issue": "A repeated choice invalidates the question.",
+          "result": {
+            "stem": "There are 5 distinct novels and 3 distinct dictionaries. In how many ways can these 8 books be arranged on a single shelf such that no two dictionaries are adjacent?",
+            "options": [
+              14400,
+              14400,
+              7200,
+              10800
+            ],
+            "key": 0,
+            "answer": 14400,
+            "flags": [
+              "Equivalent options"
+            ],
+            "level": "Medium",
+            "reason": "Arrange novels, then place dictionaries in gaps.",
+            "steps": [
+              "The novels have 120 orders. Six gaps remain. Assign three distinct dictionaries to different gaps in 6 × 5 × 4 ways. Multiply to obtain 14400."
+            ]
+          }
+        },
+        {
+          "id": 17,
+          "type": "Bounded integer solutions",
+          "brief": "Count ordered triples of nonnegative integers with sum 14, each entry at most 6.",
+          "answer": 15,
+          "note": "Replace each entry x by 6 − x. The new entries total 4, so the upper bounds are automatic. Stars and bars gives 6 choose 2 = 15.",
+          "level": "Hard",
+          "valid": false,
+          "issue": "A repeated choice invalidates the question.",
+          "result": {
+            "stem": "How many ordered triples of nonnegative integers “(a, b, c)” satisfy the conditions that a + b + c = 14 and each of a, b, and c is at most 6?",
+            "options": [
+              21,
+              42,
+              15,
+              15
+            ],
+            "key": 2,
+            "answer": 15,
+            "flags": [
+              "Equivalent options"
+            ],
+            "level": "Hard",
+            "reason": "Use inclusion-exclusion on total solutions minus those violating the upper bound of 6.",
+            "steps": [
+              "Replace each entry x by 6 − x. The new entries total 4, so the upper bounds are automatic. Stars and bars gives 6 choose 2 = 15."
+            ]
+          }
+        },
+        {
+          "id": 18,
+          "type": "Integer optimisation",
+          "brief": "Positive integers x and y satisfy 3x + 2y = 40. Ask for the maximum possible product xy.",
+          "answer": 66,
+          "note": "x must be even. The concave product x(40 − 3x)/2 peaks at x = 20/3 over the reals. Test 6 and 8 for products 66 and 64. Maximum 66.",
+          "level": "Hard",
+          "valid": false,
+          "issue": "A repeated choice invalidates the question.",
+          "result": {
+            "stem": "If positive integers $x$ and $y$ satisfy the equation $3x + 2y = 40$, what is the maximum possible value of the product $xy$?",
+            "options": [
+              80,
+              66,
+              75,
+              66
+            ],
+            "key": 1,
+            "answer": 66,
+            "flags": [
+              "Equivalent options"
+            ],
+            "level": "Hard",
+            "reason": "Split cases by parity of x to maximize product.",
+            "steps": [
+              "x must be even. The concave product x(40 − 3x)/2 peaks at x = 20/3 over the reals. Test 6 and 8 for products 66 and 64. Maximum 66."
+            ]
+          }
+        },
+        {
+          "id": 19,
+          "type": "Simultaneous remainders",
+          "brief": "Least positive integer that leaves remainders 2, 3 and 4 when divided by 5, 7 and 9 respectively.",
+          "answer": 157,
+          "note": "Doubling and adding 1 gives a multiple of 5, 7 and 9. The least positive common multiple is 315. Halve 314 for 157.",
+          "level": "Hard",
+          "valid": false,
+          "issue": "A repeated choice invalidates the question.",
+          "result": {
+            "stem": "What is the least positive integer that leaves a remainder of 2 when divided by 5, a remainder of 3 when divided by 7, and a remainder of 4 when divided by 9?",
+            "options": [
+              1687,
+              157,
+              1258,
+              157
+            ],
+            "key": 1,
+            "answer": 157,
+            "flags": [
+              "Equivalent options"
+            ],
+            "level": "Hard",
+            "reason": "Use Chinese Remainder Theorem with case splitting for LCM(5,7,9).",
+            "steps": [
+              "Doubling and adding 1 gives a multiple of 5, 7 and 9. The least positive common multiple is 315. Halve 314 for 157."
+            ]
+          }
+        },
+        {
+          "id": 20,
+          "type": "Absolute value regions",
+          "brief": "Ask number of integers x satisfying |x − 2| + |x + 5| ≤ 13 and x divisible by 3.",
+          "answer": 4,
+          "note": "Inside [−5, 2] the sum is 7. The outside slopes are ±2 so it extends 3 units each way to [−8, 5]. Multiples of 3 are −6, −3, 0, 3, giving 4.",
+          "level": "Hard",
+          "valid": false,
+          "issue": "The inequality lost its inclusive endpoint.",
+          "result": {
+            "stem": "How many integers $x$ satisfy the inequality $|x - 2| + |x + 5| \\\\< 13$, given that $x$ is divisible by 3?",
+            "options": [
+              4,
+              9,
+              3,
+              6
+            ],
+            "key": 0,
+            "answer": 4,
+            "flags": [],
+            "level": "Hard",
+            "reason": "Split into three cases based on critical points -2 and 2, then apply divisibility by 3.",
+            "steps": [
+              "Inside [−5, 2] the sum is 7. The outside slopes are ±2 so it extends 3 units each way to [−8, 5]. Multiples of 3 are −6, −3, 0, 3, giving 4."
+            ]
+          }
+        },
+        {
+          "id": 21,
+          "type": "Three sets",
+          "brief": "Among 100 people, 53 play chess, 46 play tennis, 41 swim. Pairwise intersections including the triple are 22 for chess and tennis, 18 for chess and swimming and 17 for tennis and swimming. Exactly 8 participate in none. Ask how many participate in exactly one.",
+          "answer": 53,
+          "note": "The union is 92. Inclusion-exclusion gives a triple of 92 − 140 + 57 = 9. Exactly two totals 57 − 27 = 30. Exactly one is 92 − 30 − 9 = 53.",
+          "level": "Hard",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "In a group of 100 people, 53 play chess, 46 play tennis, and 41 swim. The number of people who play both chess and tennis is 22, the number who play both chess and swimming is 18, and the number who play both tennis and swimming is 17. It is also known that exactly 8 people in the group participate in none of these activities. How many people participate in exactly one of these activities?",
+            "options": [
+              52,
+              53,
+              54,
+              51
+            ],
+            "key": 1,
+            "answer": 53,
+            "flags": [],
+            "level": "Hard",
+            "reason": "Sum single sets, subtract pairwise overlaps, add triple overlap, subtract total and none.",
+            "steps": [
+              "The union is 92. Inclusion-exclusion gives a triple of 92 − 140 + 57 = 9. Exactly two totals 57 − 27 = 30. Exactly one is 92 − 30 − 9 = 53."
+            ]
+          }
+        },
+        {
+          "id": 22,
+          "type": "Overlapping paths",
+          "brief": "Shortest lattice paths from (0,0) to (5,4), moving right or up one unit. How many avoid both points (2,1) and (3,3)?",
+          "answer": 33,
+          "note": "126 total. Through the first point there are 3 × 20 = 60. Through the second, 20 × 3 = 60. Through both, 3 × 3 × 3 = 27. Subtract the two counts and add the overlap for 33.",
+          "level": "Hard",
+          "valid": false,
+          "issue": "Avoid passing through both is ambiguous. The requirement is to visit neither.",
+          "result": {
+            "stem": "A particle starts at the origin $(0,0)$ on a two-dimensional grid and moves to the point $(5,4)$ by taking only rightward or upward steps of one unit. How many such shortest lattice paths avoid passing through both the point $(2,1)$ and the point $(3,3)$?",
+            "options": [
+              37,
+              33,
+              39,
+              35
+            ],
+            "key": 1,
+            "answer": 33,
+            "flags": [],
+            "level": "Hard",
+            "reason": "Total paths minus paths through (2,1) minus paths through (3,3) plus paths through both.",
+            "steps": [
+              "126 total. Through the first point there are 3 × 20 = 60. Through the second, 20 × 3 = 60. Through both, 3 × 3 × 3 = 27. Subtract the two counts and add the overlap for 33."
+            ]
+          }
+        },
+        {
+          "id": 23,
+          "type": "Trailing zeros",
+          "brief": "Ask for the smallest positive integer n such that n factorial ends in exactly 24 zeros in base ten.",
+          "answer": 100,
+          "note": "A factor of five is limiting. At 100 there are 20 + 4 factors of five. At 99 there are only 19 + 3. Hence 100 is the minimum.",
+          "level": "Hard",
+          "valid": false,
+          "issue": "A repeated choice invalidates the question.",
+          "result": {
+            "stem": "What is the smallest positive integer $n$ such that $n!$ ends in exactly 24 zeros when written in base ten?",
+            "options": [
+              100,
+              100,
+              101,
+              102
+            ],
+            "key": 0,
+            "answer": 100,
+            "flags": [
+              "Equivalent options"
+            ],
+            "level": "Hard",
+            "reason": "Count trailing zeros via floor(n/5)+floor(n/25)+... and solve for n=119.",
+            "steps": [
+              "A factor of five is limiting. At 100 there are 20 + 4 factors of five. At 99 there are only 19 + 3. Hence 100 is the minimum."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Fresh briefs · 4B",
+      "n": 12,
+      "produced": 12,
+      "usable": 6,
+      "agreement": 11,
+      "matrix": [
+        [
+          4,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ],
+      "repeated": 6,
+      "prevented": 0,
+      "rows": [
+        {
+          "id": 24,
+          "type": "Cube surface",
+          "brief": "A closed cube has edge length 7 cm. Ask total outside surface area in square cm.",
+          "answer": 294,
+          "note": "Each of the six faces is a 7 by 7 square with area 49 cm². The six areas sum to 294 cm².",
+          "level": "Easy",
+          "valid": false,
+          "issue": "A repeated choice invalidates the question.",
+          "result": {
+            "stem": "A closed cube has an edge length of 7 cm. What is the total outside surface area in square cm?",
+            "options": [
+              343,
+              294,
+              196,
+              294
+            ],
+            "key": 1,
+            "answer": 294,
+            "flags": [
+              "Equivalent options"
+            ],
+            "level": "Easy",
+            "reason": "Surface area = 6 * (edge length)^2",
+            "steps": [
+              "Each of the six faces is a 7 by 7 square with area 49 cm². The six areas sum to 294 cm²."
+            ]
+          }
+        },
+        {
+          "id": 25,
+          "type": "Clock angles",
+          "brief": "On an accurate analogue clock at exactly 4 o'clock ask for the smaller angle between hour and minute hands in degrees.",
+          "answer": 120,
+          "note": "The hands are four hour marks apart. Each mark spans 360/12 = 30 degrees. The smaller angle is 4 × 30 = 120 degrees.",
+          "level": "Easy",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "At exactly 4 o'clock on a standard analogue clock, what is the smaller angle in degrees between the hour hand and the minute hand?",
+            "options": [
+              130,
+              120,
+              140,
+              110
+            ],
+            "key": 1,
+            "answer": 120,
+            "flags": [],
+            "level": "Easy",
+            "reason": "At 4:00, the hour hand is at 4 and minute hand at 12. The angle is 4 hours × 30°/hour = 120°.",
+            "steps": [
+              "The hands are four hour marks apart. Each mark spans 360/12 = 30 degrees. The smaller angle is 4 × 30 = 120 degrees."
+            ]
+          }
+        },
+        {
+          "id": 26,
+          "type": "Function inversion",
+          "brief": "Define f(x) = 7x − 9. Given f(t) = 68, ask for t.",
+          "answer": 11,
+          "note": "Undo the subtraction by adding 9 to obtain 7t = 77. Divide by 7 to find t = 11. Indeed 7 × 11 − 9 = 68.",
+          "level": "Easy",
+          "valid": false,
+          "issue": "A repeated choice invalidates the question.",
+          "result": {
+            "stem": "The function f(x) is defined as f(x) = 7x - 9. If f(t) = 68, what is the value of t?",
+            "options": [
+              12,
+              13,
+              11,
+              11
+            ],
+            "key": 2,
+            "answer": 11,
+            "flags": [
+              "Equivalent options"
+            ],
+            "level": "Easy",
+            "reason": "Substitute f(t) into the formula and solve for t.",
+            "steps": [
+              "Undo the subtraction by adding 9 to obtain 7t = 77. Divide by 7 to find t = 11. Indeed 7 × 11 − 9 = 68."
+            ]
+          }
+        },
+        {
+          "id": 27,
+          "type": "Circle perimeter",
+          "brief": "A circular park has radius 14 metres. Use π = 22/7 and ask for the circumference in metres.",
+          "answer": 88,
+          "note": "The diameter is 28 metres. Multiply by 22/7 for a circumference of 88 metres.",
+          "level": "Easy",
+          "valid": false,
+          "issue": "A repeated choice invalidates the question.",
+          "result": {
+            "stem": "A circular park has a radius of 14 metres. Using the value of π = 22/7, calculate the circumference of the park in metres.",
+            "options": [
+              88,
+              88,
+              176,
+              44
+            ],
+            "key": 0,
+            "answer": 88,
+            "flags": [
+              "Equivalent options"
+            ],
+            "level": "Easy",
+            "reason": "Circumference = 2 * pi * radius",
+            "steps": [
+              "The diameter is 28 metres. Multiply by 22/7 for a circumference of 88 metres."
+            ]
+          }
+        },
+        {
+          "id": 28,
+          "type": "Last digit",
+          "brief": "Ask for the units digit of 7 raised to the power 2026.",
+          "answer": 9,
+          "note": "The units digits repeat as 7, 9, 3, 1. The exponent 2026 leaves remainder 2 on division by 4. Take the second digit, 9.",
+          "level": "Medium",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "What is the units digit of 7 raised to the power of 2026?",
+            "options": [
+              3,
+              9,
+              0,
+              1
+            ],
+            "key": 1,
+            "answer": 9,
+            "flags": [],
+            "level": "Medium",
+            "reason": "Find cycle of 7^n units digits (7,9,3,1) and divide 2026 by 4.",
+            "steps": [
+              "The units digits repeat as 7, 9, 3, 1. The exponent 2026 leaves remainder 2 on division by 4. Take the second digit, 9."
+            ]
+          }
+        },
+        {
+          "id": 29,
+          "type": "Similar figures",
+          "brief": "Two similar triangles have corresponding sides in the ratio 3 to 5. The smaller triangle has area 63 square units. Ask larger area in square units.",
+          "answer": 175,
+          "note": "Both base and height scale by 5/3. Multiply 63 by 25/9 to obtain 175 square units.",
+          "level": "Medium",
+          "valid": false,
+          "issue": "A repeated choice invalidates the question.",
+          "result": {
+            "stem": "Two similar triangles have corresponding sides in the ratio 3 to 5. The area of the smaller triangle is 63 square units. What is the area of the larger triangle in square units?",
+            "options": [
+              147,
+              175,
+              175,
+              126
+            ],
+            "key": 1,
+            "answer": 175,
+            "flags": [
+              "Equivalent options"
+            ],
+            "level": "Easy",
+            "reason": "Square the side ratio (3/5) and multiply by the smaller area.",
+            "steps": [
+              "Both base and height scale by 5/3. Multiply 63 by 25/9 to obtain 175 square units."
+            ]
+          }
+        },
+        {
+          "id": 30,
+          "type": "Recurrence",
+          "brief": "Sequence begins with terms 2 and 5. From the third term each term equals twice the previous term minus the term before that plus 1. Ask for the sixth term.",
+          "answer": 27,
+          "note": "The first difference starts at 3 and increases by 1 each time. Add 3, 4, 5, 6 and 7 to the starting 2, giving 27.",
+          "level": "Medium",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "A sequence begins with the first term equal to 2 and the second term equal to 5. For any term starting from the third, the value is calculated as twice the value of the previous term minus the value of the term before that, plus 1. What is the value of the sixth term in this sequence?",
+            "options": [
+              27,
+              29,
+              19,
+              23
+            ],
+            "key": 0,
+            "answer": 27,
+            "flags": [],
+            "level": "Medium",
+            "reason": "Compute terms 3–6 using the given recurrence relation.",
+            "steps": [
+              "The first difference starts at 3 and increases by 1 each time. Add 3, 4, 5, 6 and 7 to the starting 2, giving 27."
+            ]
+          }
+        },
+        {
+          "id": 31,
+          "type": "Base conversion",
+          "brief": "Integer 243 in base 5. Ask for its value in base 10.",
+          "answer": 73,
+          "note": "The place weights from left to right are 25, 5 and 1. The three contributions are 50, 20 and 3, totalling 73.",
+          "level": "Medium",
+          "valid": false,
+          "issue": "The direction of conversion can be read both ways. A repeated choice invalidates the question.",
+          "result": {
+            "stem": "What is the decimal (base 10) value of the integer 243 when it is expressed in base 5?",
+            "options": [
+              125,
+              73,
+              243,
+              73
+            ],
+            "key": 1,
+            "answer": 73,
+            "flags": [
+              "Equivalent options"
+            ],
+            "level": "Medium",
+            "reason": "Convert 243 to base 5 by repeated division by 5.",
+            "steps": [
+              "The place weights from left to right are 25, 5 and 1. The three contributions are 50, 20 and 3, totalling 73."
+            ]
+          }
+        },
+        {
+          "id": 32,
+          "type": "Piecewise billing",
+          "brief": "For a positive whole number of units, the first 30 cost 4 rupees each, the next 20 cost 7 each and every remaining unit costs 11. A fixed fee of 25 applies. Total bill 428 rupees. Ask units consumed.",
+          "answer": 63,
+          "note": "After the fee, 403 rupees remain. The first 50 units cost 120 + 140 = 260. The remaining 143 buys 13 units at 11. The total is 63.",
+          "level": "Hard",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "For a positive whole number of units, the first 30 cost 4 rupees each, the next 20 cost 7 rupees each, and every remaining unit costs 11 rupees. A fixed fee of 25 rupees applies. If the total bill is 428 rupees, how many units were consumed?",
+            "options": [
+              72,
+              55,
+              63,
+              48
+            ],
+            "key": 2,
+            "answer": 63,
+            "flags": [],
+            "level": "Hard",
+            "reason": "Test 30 units (428-25-120=283), then 20 units (283-140=143), then 13 units (143-143=0). Total 63.",
+            "steps": [
+              "After the fee, 403 rupees remain. The first 50 units cost 120 + 140 = 260. The remaining 143 buys 13 units at 11. The total is 63."
+            ]
+          }
+        },
+        {
+          "id": 33,
+          "type": "Cryptarithm",
+          "brief": "A two-digit number has nonzero digits. It exceeds its digit reversal by 36 and the product of its digits is 21. Ask original number.",
+          "answer": 73,
+          "note": "The difference of the numbers is nine times the difference of the digits. The digits differ by 4. Only 7 and 3 have product 21 among digits, and the larger is first. Verify 73 − 37 = 36.",
+          "level": "Hard",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "A two-digit positive integer has nonzero digits. This integer exceeds the number formed by reversing its digits by 36. Additionally, the product of its digits is 21. What is the original integer?",
+            "options": [
+              52,
+              73,
+              32,
+              42
+            ],
+            "key": 1,
+            "answer": 73,
+            "flags": [],
+            "level": "Hard",
+            "reason": "List digit pairs (1,21) and (3,7); test 37-73=-36 vs 73-37=36.",
+            "steps": [
+              "The difference of the numbers is nine times the difference of the digits. The digits differ by 4. Only 7 and 3 have product 21 among digits, and the larger is first. Verify 73 − 37 = 36."
+            ]
+          }
+        },
+        {
+          "id": 34,
+          "type": "Subsets with exclusions",
+          "brief": "Select a committee of four from ten distinct people. Two designated members cannot both be chosen. A third designated person must be chosen. Ask number of valid committees.",
+          "answer": 77,
+          "note": "With the required member fixed there are 9 choose 3 = 84 possibilities. Seven selections contain the forbidden pair. This leaves 77.",
+          "level": "Hard",
+          "valid": false,
+          "issue": "A repeated choice invalidates the question.",
+          "result": {
+            "stem": "A committee of four members is to be selected from a group of ten distinct individuals. Among these ten individuals, there are three specific designated members: Member A, Member B, and Member C. The selection must satisfy the following conditions: Member A and Member B cannot both be selected for the committee; however, Member C must definitely be included. How many distinct valid committees can be formed?",
+            "options": [
+              77,
+              99,
+              110,
+              77
+            ],
+            "key": 0,
+            "answer": 77,
+            "flags": [
+              "Equivalent options"
+            ],
+            "level": "Hard",
+            "reason": "Fix C, split into (A only) or (B only) cases, choose 3 from remaining 7 each.",
+            "steps": [
+              "With the required member fixed there are 9 choose 3 = 84 possibilities. Seven selections contain the forbidden pair. This leaves 77."
+            ]
+          }
+        },
+        {
+          "id": 35,
+          "type": "Rectangular grid",
+          "brief": "A grid of 4 rows and 5 columns of unit squares. Ask number of axis-aligned rectangles formed by grid lines that are not squares.",
+          "answer": 110,
+          "note": "Choose two of 5 horizontal lines and two of 6 vertical lines for 150 rectangles. There are 20 + 12 + 6 + 2 = 40 squares. Removing them leaves 110.",
+          "level": "Hard",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "Consider a rectangular grid composed of 4 rows and 5 columns of unit squares. How many rectangles can be formed using the grid lines such that the rectangles are not squares?",
+            "options": [
+              120,
+              110,
+              105,
+              115
+            ],
+            "key": 1,
+            "answer": 110,
+            "flags": [],
+            "level": "Hard",
+            "reason": "Total rectangles minus total squares.",
+            "steps": [
+              "Choose two of 5 horizontal lines and two of 6 vertical lines for 150 rectangles. There are 20 + 12 + 6 + 2 = 40 squares. Removing them leaves 110."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Choice guard · 4B",
+      "n": 12,
+      "produced": 12,
+      "usable": 10,
+      "agreement": 8,
+      "matrix": [
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ],
+      "repeated": 0,
+      "prevented": 5,
+      "rows": [
+        {
+          "id": 0,
+          "type": "Rhombus",
+          "brief": "Rhombus diagonals are 12 and 16 cm. Ask for its area in square cm.",
+          "answer": 96,
+          "note": "The diagonals split the rhombus into four right triangles, each with legs 6 and 8. Their areas add to 4 × 24 = 96 square cm.",
+          "alternates": [
+            192,
+            48,
+            80
+          ],
+          "level": "Easy",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "A rhombus has diagonals measuring 12 cm and 16 cm respectively. What is the area of the rhombus in square centimeters?",
+            "options": [
+              96,
+              64,
+              48,
+              128
+            ],
+            "key": 0,
+            "answer": 96,
+            "flags": [],
+            "level": "Easy",
+            "reason": "Area = (d1 × d2) / 2 = (12 × 16) / 2",
+            "proposed": [
+              64,
+              128,
+              48,
+              96
+            ],
+            "proposal_flags": [],
+            "steps": [
+              "The diagonals split the rhombus into four right triangles, each with legs 6 and 8. Their areas add to 4 × 24 = 96 square cm."
+            ]
+          }
+        },
+        {
+          "id": 1,
+          "type": "One logarithm",
+          "brief": "Ask for the base 2 logarithm of 128.",
+          "answer": 7,
+          "note": "The logarithm asks for the exponent. Since 2 multiplied by itself seven times gives 128, the exponent is 7.",
+          "alternates": [
+            6,
+            8,
+            64
+          ],
+          "level": "Easy",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "What is the value of \\( \\log_2 128 \\)?",
+            "options": [
+              8,
+              9,
+              7,
+              6
+            ],
+            "key": 2,
+            "answer": 7,
+            "flags": [],
+            "level": "Easy",
+            "reason": "Recognize 128 as 2^7, so the log base 2 is 7.",
+            "proposed": [
+              9,
+              7,
+              7,
+              8
+            ],
+            "proposal_flags": [
+              "Equivalent options"
+            ],
+            "steps": [
+              "The logarithm asks for the exponent. Since 2 multiplied by itself seven times gives 128, the exponent is 7."
+            ]
+          }
+        },
+        {
+          "id": 2,
+          "type": "Simple interest",
+          "brief": "Invest 5000 rupees at 7 percent annual simple interest for 3 years. Ask for interest earned in rupees.",
+          "answer": 1050,
+          "note": "Each year adds 5000 × 7/100 = 350 rupees. The principal stays fixed. Three equal interest payments give 1050 rupees.",
+          "alternates": [
+            350,
+            6050,
+            1500
+          ],
+          "level": "Easy",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "A sum of 5000 rupees is invested at an annual simple interest rate of 7 percent for a period of 3 years. What is the total interest earned in rupees?",
+            "options": [
+              2100,
+              700,
+              1050,
+              350
+            ],
+            "key": 2,
+            "answer": 1050,
+            "flags": [],
+            "level": "Easy",
+            "reason": "Multiply principal by rate and time: 5000 × 0.07 × 3.",
+            "proposed": [
+              1050,
+              700,
+              1050,
+              2100
+            ],
+            "proposal_flags": [
+              "Equivalent options"
+            ],
+            "steps": [
+              "Each year adds 5000 × 7/100 = 350 rupees. The principal stays fixed. Three equal interest payments give 1050 rupees."
+            ]
+          }
+        },
+        {
+          "id": 3,
+          "type": "Periodic schedules",
+          "brief": "A bell rings every 12 minutes and a second every 18 minutes. Both just rang. Ask minutes until they next ring together.",
+          "answer": 36,
+          "note": "The next coincidence is the least common multiple. The first bell rings at 12, 24, 36 and the second at 18, 36. The first match is 36.",
+          "alternates": [
+            6,
+            30,
+            72
+          ],
+          "level": "Easy",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "A bell rings every 12 minutes and a second ring every 18 minutes. If both bells just rang together, how many minutes will pass until they next ring together?",
+            "options": [
+              36,
+              6,
+              18,
+              14
+            ],
+            "key": 0,
+            "answer": 36,
+            "flags": [],
+            "level": "Medium",
+            "reason": "Find LCM of 12 and 18.",
+            "proposed": [
+              36,
+              14,
+              18,
+              36
+            ],
+            "proposal_flags": [
+              "Equivalent options"
+            ],
+            "steps": [
+              "The next coincidence is the least common multiple. The first bell rings at 12, 24, 36 and the second at 18, 36. The first match is 36."
+            ]
+          }
+        },
+        {
+          "id": 4,
+          "type": "Chord length",
+          "brief": "A circle of radius 13 cm has a chord whose perpendicular distance from the centre is 5 cm. Ask for chord length in cm.",
+          "answer": 24,
+          "note": "The perpendicular from the centre bisects the chord. The half chord is the square root of 169 − 25, or 12 cm. Double this for 24 cm.",
+          "alternates": [
+            12,
+            16,
+            26
+          ],
+          "level": "Medium",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "A circle has a radius of 13 cm. A chord of this circle is located such that its perpendicular distance from the center of the circle is 5 cm. What is the length of the chord in centimeters?",
+            "options": [
+              26,
+              12,
+              28,
+              24
+            ],
+            "key": 3,
+            "answer": 24,
+            "flags": [],
+            "level": "Easy",
+            "reason": "Use Pythagorean theorem on half-chord, radius, and distance.",
+            "proposed": [
+              28,
+              24,
+              24,
+              26
+            ],
+            "proposal_flags": [
+              "Equivalent options"
+            ],
+            "steps": [
+              "The perpendicular from the centre bisects the chord. The half chord is the square root of 169 − 25, or 12 cm. Double this for 24 cm."
+            ]
+          }
+        },
+        {
+          "id": 5,
+          "type": "Age comparison",
+          "brief": "A mother is currently four times as old as her daughter. In 12 years she will be twice as old as her daughter. Ask for the present age of the mother in years.",
+          "answer": 24,
+          "note": "For daughter age d, the mother is 4d. In twelve years 4d + 12 = 2(d + 12), giving d = 6. The mother is 24, and 36 is twice 18.",
+          "alternates": [
+            6,
+            12,
+            36
+          ],
+          "level": "Medium",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "A mother is currently four times as old as her daughter. In 12 years, she will be twice as old as her daughter. What is the present age of the mother in years?",
+            "options": [
+              26,
+              28,
+              6,
+              24
+            ],
+            "key": 3,
+            "answer": 24,
+            "flags": [],
+            "level": "Hard",
+            "reason": "Set up two equations with two variables and solve the system.",
+            "proposed": [
+              28,
+              24,
+              26,
+              24
+            ],
+            "proposal_flags": [
+              "Equivalent options"
+            ],
+            "steps": [
+              "For daughter age d, the mother is 4d. In twelve years 4d + 12 = 2(d + 12), giving d = 6. The mother is 24, and 36 is twice 18."
+            ]
+          }
+        },
+        {
+          "id": 6,
+          "type": "Reciprocal identity",
+          "brief": "Positive real x satisfies x + 1/x = 5. Ask for x cubed plus the reciprocal of x cubed.",
+          "answer": 110,
+          "note": "Cubing the sum gives 125. The two cross terms sum to 3(x + 1/x) = 15. Subtracting leaves 110.",
+          "alternates": [
+            125,
+            115,
+            100
+          ],
+          "level": "Medium",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "A positive real number $x$ satisfies the equation $x + \\frac{1}{x} = 5$. Determine the value of $x^3 + \\frac{1}{x^3}$.",
+            "options": [
+              110,
+              100,
+              105,
+              115
+            ],
+            "key": 0,
+            "answer": 110,
+            "flags": [],
+            "level": "Medium",
+            "reason": "Use identity $x^3 + 1/x^3 = (x+1/x)^3 - 3(x+1/x)$.",
+            "proposed": [
+              105,
+              100,
+              110,
+              115
+            ],
+            "proposal_flags": [],
+            "steps": [
+              "Cubing the sum gives 125. The two cross terms sum to 3(x + 1/x) = 15. Subtracting leaves 110."
+            ]
+          }
+        },
+        {
+          "id": 7,
+          "type": "Handshakes",
+          "brief": "Every pair of people in a room shakes hands exactly once. Exactly 78 handshakes occur. Ask number of people.",
+          "answer": 13,
+          "note": "With n people, each meets n − 1 others. Halve to avoid double counting. The equation n(n − 1) = 156 has positive solution 13.",
+          "alternates": [
+            12,
+            14,
+            26
+          ],
+          "level": "Medium",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "In a room, every pair of people shakes hands exactly once. If the total number of handshakes that occur is exactly 78, how many people are in the room?",
+            "options": [
+              15,
+              12,
+              14,
+              13
+            ],
+            "key": 3,
+            "answer": 13,
+            "flags": [],
+            "level": "Easy",
+            "reason": "Solve n(n-1)/2 = 78 for n.",
+            "proposed": [
+              14,
+              12,
+              15,
+              13
+            ],
+            "proposal_flags": [],
+            "steps": [
+              "With n people, each meets n − 1 others. Halve to avoid double counting. The equation n(n − 1) = 156 has positive solution 13."
+            ]
+          }
+        },
+        {
+          "id": 8,
+          "type": "Overtaking on a circle",
+          "brief": "Two runners start together from the same point and run in the same direction around a 400 metre track at constant speeds of 7 and 5 metres per second. Ask how many times after the start they are together at the starting point within the first 25 minutes, including the endpoint.",
+          "answer": 3,
+          "note": "For simultaneous returns, both 7t and 5t must be multiples of 400. Since 7 and 5 are coprime this requires t to be a multiple of 400 seconds. Up to 1500 seconds these are 400, 800 and 1200.",
+          "alternates": [
+            7,
+            4,
+            2
+          ],
+          "level": "Hard",
+          "valid": false,
+          "issue": "The draft appears to count the initial meeting. Only subsequent returns should count.",
+          "result": {
+            "stem": "Two runners start together from the same point and run in the same direction around a 400-metre track at constant speeds of 7 metres per second and 5 metres per second, respectively. How many times, including the starting point and any subsequent meetings at the starting point, do they meet at the starting point within the first 25 minutes?",
+            "options": [
+              4,
+              3,
+              6,
+              2
+            ],
+            "key": 1,
+            "answer": 3,
+            "flags": [],
+            "level": "Hard",
+            "reason": "Find LCM of laps per runner within 25 minutes.",
+            "proposed": [
+              6,
+              3,
+              4,
+              2
+            ],
+            "proposal_flags": [],
+            "steps": [
+              "For simultaneous returns, both 7t and 5t must be multiples of 400. Since 7 and 5 are coprime this requires t to be a multiple of 400 seconds. Up to 1500 seconds these are 400, 800 and 1200."
+            ]
+          }
+        },
+        {
+          "id": 9,
+          "type": "Domino tiling",
+          "brief": "Count tilings of a two by eight rectangular board using identical one by two dominoes. Rotations are allowed. Count different placements separately, with no gaps or overlap.",
+          "answer": 34,
+          "note": "The left edge is covered by one vertical tile or a pair of horizontal ones. The remaining widths are one and two less. Starting with one way at widths 0 and 1, the counts through width 8 are 2, 3, 5, 8, 13, 21, 34.",
+          "alternates": [
+            21,
+            55,
+            16
+          ],
+          "level": "Hard",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "How many distinct ways can a 2 by 8 rectangular board be completely tiled using identical 1 by 2 dominoes, where rotations are permitted? Each placement must be counted separately, with no gaps and no overlaps.",
+            "options": [
+              37,
+              35,
+              34,
+              36
+            ],
+            "key": 2,
+            "answer": 34,
+            "flags": [],
+            "level": "Hard",
+            "reason": "Use the known recurrence relation for 2xN domino tilings.",
+            "proposed": [
+              34,
+              35,
+              37,
+              36
+            ],
+            "proposal_flags": [],
+            "steps": [
+              "The left edge is covered by one vertical tile or a pair of horizontal ones. The remaining widths are one and two less. Starting with one way at widths 0 and 1, the counts through width 8 are 2, 3, 5, 8, 13, 21, 34."
+            ]
+          }
+        },
+        {
+          "id": 10,
+          "type": "Fixed points",
+          "brief": "Five different letters and five envelopes, each addressed to one distinct letter's recipient. Put one random letter in each envelope. Ask for number of assignments with exactly two letters correctly placed.",
+          "answer": 20,
+          "note": "Choose the two correct letters in 10 ways. The other three must form one of the two cycles with no fixed points. This gives 10 × 2 = 20 assignments.",
+          "alternates": [
+            10,
+            60,
+            30
+          ],
+          "level": "Hard",
+          "valid": false,
+          "issue": "The omission of one letter per envelope permits other assignments.",
+          "result": {
+            "stem": "Five distinct letters are addressed to five distinct recipients. If each letter is placed into one of the five envelopes, such that exactly two letters are in their correct envelopes, how many such arrangements are possible?",
+            "options": [
+              20,
+              24,
+              22,
+              18
+            ],
+            "key": 0,
+            "answer": 20,
+            "flags": [],
+            "level": "Hard",
+            "reason": "Total permutations minus derangements and cases with 0, 1, or 3+ matches.",
+            "proposed": [
+              18,
+              22,
+              20,
+              24
+            ],
+            "proposal_flags": [],
+            "steps": [
+              "Choose the two correct letters in 10 ways. The other three must form one of the two cycles with no fixed points. This gives 10 × 2 = 20 assignments."
+            ]
+          }
+        },
+        {
+          "id": 11,
+          "type": "Path with a border",
+          "brief": "An outer rectangle is 30 by 20 metres. A uniform path lies entirely inside all four edges. Its area is 264 square metres. Ask path width in metres.",
+          "answer": 3,
+          "note": "The inside rectangle has area 336. For width w, (30 − 2w)(20 − 2w) = 336, giving (w − 3)(w − 22) = 0. Only 3 is below 10. The inner sides 24 and 14 verify the area.",
+          "alternates": [
+            6,
+            4,
+            22
+          ],
+          "level": "Hard",
+          "valid": true,
+          "issue": "",
+          "result": {
+            "stem": "An outer rectangle is 30 metres by 20 metres. A uniform path of constant width lies entirely inside all four edges of this rectangle. The area of the path is 264 square metres. What is the width of the path in metres?",
+            "options": [
+              4,
+              6,
+              3,
+              2
+            ],
+            "key": 2,
+            "answer": 3,
+            "flags": [],
+            "level": "Hard",
+            "reason": "Area = Outer - Inner = 600 - (30-w)(20-w) = 264.",
+            "proposed": [
+              2,
+              3,
+              4,
+              6
+            ],
+            "proposal_flags": [],
+            "steps": [
+              "The inside rectangle has area 336. For width w, (30 − 2w)(20 − 2w) = 336, giving (w − 3)(w − 22) = 0. Only 3 is below 10. The inner sides 24 and 14 verify the area."
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "practice": 48,
+  "wording_edits": 13,
+  "choice_repairs": 20
+}

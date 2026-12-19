@@ -1,0 +1,33 @@
+{
+  "stem": "How many integers $x$ satisfy the inequality $|x - 2| + |x + 5| \\\\< 13$, given that $x$ is divisible by 3?",
+  "options": [
+    4,
+    9,
+    3,
+    6
+  ],
+  "key": 0,
+  "answer": 4,
+  "flags": [],
+  "level": "Hard",
+  "reason": "Split into three cases based on critical points -2 and 2, then apply divisibility by 3.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Ask number of integers x satisfying |x − 2| + |x + 5| ≤ 13 and x divisible by 3.\nVerified integer key for distractor design only: 4",
+      "prompt_hash": "f8b02953659b32e2292777f73a100fc2146f7494643f00757f78eea2f5159497",
+      "response": "{\n  \"first_error\": 3,\n  \"question\": \"How many integers $x$ satisfy the inequality $|x - 2| + |x + 5| \\\\\\\\< 13$, given that $x$ is divisible by 3?\",\n  \"second_error\": 6,\n  \"third_error\": 9\n}",
+      "seconds": 2.638,
+      "tokens": 200
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: How many integers $x$ satisfy the inequality $|x - 2| + |x + 5| \\\\< 13$, given that $x$ is divisible by 3?",
+      "prompt_hash": "d1e5e4a5529acc412974f17ccb20d72f4096c69b011db01a00a67af1d49a2403",
+      "response": "{\n  \"route\": \"Interacting\",\n  \"shortest_method\": \"Split into three cases based on critical points -2 and 2, then apply divisibility by 3.\"\n}",
+      "seconds": 1.679,
+      "tokens": 182
+    }
+  },
+  "steps": [
+    "Inside [−5, 2] the sum is 7. The outside slopes are ±2 so it extends 3 units each way to [−8, 5]. Multiples of 3 are −6, −3, 0, 3, giving 4."
+  ]
+}

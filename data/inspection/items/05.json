@@ -1,0 +1,110 @@
+{
+  "pipeline": 2,
+  "rule": 5,
+  "args": [
+    60,
+    9,
+    72,
+    29
+  ],
+  "variant": 1,
+  "topic": "Motion",
+  "level": "Hard",
+  "skill": "Schedule gap",
+  "unit": "min",
+  "stem": "A coach must reach Mysuru at a fixed time. For the same departure time and route, travelling at 60 km/h makes it 9 minutes late, while travelling at 72 km/h makes it 29 minutes early. There are no stops. How many minutes are available between departure and the scheduled arrival?",
+  "options": [
+    "190",
+    "219",
+    "228",
+    "237"
+  ],
+  "key": 1,
+  "hint": "The total time gap between the two travel scenarios equals the sum of the early arrival margin and the late arrival margin. Use this total gap to find the scheduled arrival time, then subtract the actual travel duration at one speed to find the departure time.",
+  "steps": [
+    "Going faster saves 9 + 29 = 38 minutes because the arrivals straddle the scheduled time. The saving per km is 60/60 − 60/72 = 1/6 min. Divide the time gap by the saving per km.",
+    "((9 + 29)/60) ÷ (1/60 − 1/72) = 228 km",
+    "The slow journey takes 228 minutes. Remove its 9 minutes of lateness. The answer is 219 min.",
+    "Check — The durations are 228 and 190 min. Their difference is 38 min as required.",
+    "Pitfall — Subtracting the early margin from the lateness."
+  ],
+  "option_notes": [
+    "Report the fast trip time",
+    "Correct result",
+    "Report the slow trip time",
+    "Add the lateness instead of subtracting"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-02",
+        "name": "Closing speed",
+        "method": "When vehicles approach each other, the gap closes at the sum of their speeds.",
+        "trap": "Subtracting rates as in an overtaking problem.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 193.39,
+    "query": "Schedule gap A coach must reach Mysuru at a fixed time. For the same departure time and route, travelling at 60 km/h makes it 9 minutes late, while travelling at 72 km/h makes it 29 minutes early. There are no stops. How many minutes are available between departure and the scheduled arrival?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Hard",
+    "fact": 1,
+    "support": "For the same departure time and route, travelling at 60 km/h makes it 9 minutes late, while travelling at 72 km/h makes it 29 minutes early."
+  },
+  "read_hash": "934d211fa0cbe7257dd258e4771d91f8882b27c3fb126654cfc256f639e69c5e",
+  "seed": 224096,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: Original Indian business or travel context\nIntended level and method: Hard · Schedule gap\nVerified reference: The difference between the two journey times equals the sum of the early and late margins. Distances match. Subtracting the early margin from the lateness. Related retrieved comparisons: Subtracting rates as in an overtaking problem. Confusing driving time with total elapsed time.\nCandidates: 0. A coach must reach Mysuru at a fixed time. For the same departure time and route, travelling at 60 km/h makes it 9 minutes late, while travelling at 72 km/h makes it 29 minutes early. There are no stops. How many minutes are available between departure and the scheduled arrival?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "0ae01799ee894f7bc06ee4d4d30053e0b421cf8c1a340a0a5a3996235aa53dcb",
+      "response": "{\n  \"candidate\": 0,\n  \"context\": \"coach\",\n  \"hint\": \"The total time gap between the two travel scenarios equals the sum of the early arrival margin and the late arrival margin. Use this total gap to find the scheduled arrival time, then subtract the actual travel duration at one speed to find the departure time.\",\n  \"name\": \"Mysuru\"\n}",
+      "seconds": 20.928,
+      "tokens": 352
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. A coach must reach Mysuru at a fixed time. 1. For the same departure time and route, travelling at 60 km/h makes it 9 minutes late, while travelling at 72 km/h makes it 29 minutes early. 2. There are no stops.\nQuestion: How many minutes are available between departure and the scheduled arrival?",
+      "prompt_hash": "684296e4ee7c0b76b0e00f790f0b90bed152f64cd68bddb1fc76e98c3c51c697",
+      "response": "{\n  \"fact\": 1,\n  \"level\": \"Hard\",\n  \"sufficient\": true\n}",
+      "seconds": 2.762,
+      "tokens": 215
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [],
+    "substitution": [
+      false,
+      true,
+      false,
+      false
+    ],
+    "witnesses": [
+      "219"
+    ],
+    "nearest": null
+  },
+  "edition": 1,
+  "target_level": "Hard",
+  "level_reason": "Reconcile both arrival offsets with a common schedule."
+}

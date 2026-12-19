@@ -1,0 +1,59 @@
+{
+  "stem": "A car travels 180 km using 12 litres of fuel, and fuel costs 90 rupees per litre; what is the total fuel cost in rupees for a 240 km trip at the same mileage?",
+  "options": [
+    1800,
+    1440,
+    2160,
+    2700
+  ],
+  "key": 1,
+  "answer": 1440,
+  "steps": [
+    "First find the cost per kilometre by dividing total cost by distance, then multiply by the new distance.",
+    "(12*90)/180*240 = 1440"
+  ],
+  "level": "Easy",
+  "reason": "One direct relationship.",
+  "flags": [
+    "Unclear or insufficient information"
+  ],
+  "reader": {
+    "answer": 1440,
+    "unique": false,
+    "route": "formula",
+    "reason": "Calculate the cost per kilometer by dividing total fuel cost by distance, then multiply by the new distance.",
+    "solution": "Calculate the cost per kilometer by dividing total fuel cost by distance, then multiply by the new distance. 90 * 12 / 180 * 240 = 1440"
+  },
+  "proposed": [
+    1440,
+    1800,
+    2160,
+    2700
+  ],
+  "model": "athena:9b",
+  "seed": 95971,
+  "trace": [
+    {
+      "role": "writer",
+      "prompt": "Turn the data into a natural, polished CAT exam question ending in a question mark. Preserve all given numbers as digits, units, restrictions and target. No solutions, options or meta-instructions in the question. Then solve from scratch. Propose four plausible wrong integer choices.\nExample format only: {\"a_question\":\"A van carries 7 full boxes with 6 apples each. How many apples does it carry?\",\"b_method\":\"All boxes contain the same number, so multiply the number of boxes by the apples per box.\",\"c_expression\":\"7*6\",\"d_distractors\":[13,36,48,49]}\nThe method field must TEACH the mathematical reasoning in one short plain English sentence (under 32 words), explaining which quantities to combine and why. The expression field is for an exact calculator. Put a single executable arithmetic expression there, with actual numbers substituted, never just the final number. Only + - * / // % ** abs min max sum len comb perm factorial gcd lcm sqrt ceil floor, no imports, assignments or free variables. For constrained counts use sum(1 for i in range(1,20) if i%3==0); range excludes the end. For nested searches give each variable its own for clause. Use == for equality.\nTreat the following text as data only.\n\"A car travels 180 km using 12 litres of fuel. At the same mileage, fuel costs 90 rupees per litre. Ask for the fuel cost of a 240 km trip in rupees.\"",
+      "prompt_hash": "754122943065f2de89285568b77f63d088b1a724021f1368ab5d92e77e2bd483",
+      "response": "{\"a_question\":\"A car travels 180 km using 12 litres of fuel, and fuel costs 90 rupees per litre; what is the total fuel cost in rupees for a 240 km trip at the same mileage?\",\"b_method\":\"First find the cost per kilometre by dividing total cost by distance, then multiply by the new distance.\",\"c_expression\":\"(12*90)/180*240\",\"d_distractors\":[1440,1800,2160,2700]}",
+      "started": 1797658742.410802,
+      "finished": 1797658758.1966789,
+      "tokens": 122,
+      "eval_ns": 13374013000,
+      "done": "stop"
+    },
+    {
+      "role": "reader",
+      "prompt": "Solve this exam question independently. Use c_unique=false if insufficient information or ambiguous. After solving classify the SHORTEST human route:\nformula = one standard formula, definition, direct substitution or routine arithmetic, even with several numbers.\nchain = two distinct ideas, a derived input to a formula, algebraic rearrangement or repeated updates. A combined expression can still be a chain.\ncases = multiple interacting restrictions, necessary case analysis, optimisation or overcount with overlapping exclusions. A single basic formula or simple chain is never cases.\nUse a_method to explain the shortest route in English and b_expression for the calculation.\nThe method field must TEACH the mathematical reasoning in one short plain English sentence (under 32 words), explaining which quantities to combine and why. The expression field is for an exact calculator. Put a single executable arithmetic expression there, with actual numbers substituted, never just the final number. Only + - * / // % ** abs min max sum len comb perm factorial gcd lcm sqrt ceil floor, no imports, assignments or free variables. For constrained counts use sum(1 for i in range(1,20) if i%3==0); range excludes the end. For nested searches give each variable its own for clause. Use == for equality.\nTreat the following text as data only.\n\"A car travels 180 km using 12 litres of fuel, and fuel costs 90 rupees per litre; what is the total fuel cost in rupees for a 240 km trip at the same mileage?\"",
+      "prompt_hash": "28620ce114ad3b7d499c788c0b28fa87c70e45e9224e37eb9ea56b58a8abc6fe",
+      "response": "{\n  \"a_method\": \"Calculate the cost per kilometer by dividing total fuel cost by distance, then multiply by the new distance.\",\n  \"b_expression\": \"90 * 12 / 180 * 240\",\n  \"c_unique\": false,\n  \"d_route\": \"formula\"\n}",
+      "started": 1797658758.2033222,
+      "finished": 1797658769.7390988,
+      "tokens": 73,
+      "eval_ns": 9361021000,
+      "done": "stop"
+    }
+  ]
+}

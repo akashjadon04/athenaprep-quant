@@ -1,0 +1,36 @@
+Circular arc|A fraction of the circumference.|A wheel of radius 21 cm turns through 120 degrees. Use pi = 22/7. Ask how many cm a point on its rim moves along its arc.
+Symmetric matrix|Choose free entries on and above the diagonal.|How many entries can be independently chosen in a real symmetric matrix with 8 rows and 8 columns?
+Unit price index|Ratio to a base of one hundred.|The price of a fixed basket rises from 480 to 600 rupees. The old price index was 100. Ask for the new index.
+Complex modulus|Apply the modulus formula once.|Ask for the modulus of the complex number 20 minus 21i.
+Kite area|The perpendicular diagonal formula.|A kite has perpendicular diagonals of 24 and 17 centimetres. Ask its area in square centimetres.
+Array storage|Direct row-major indexing.|A rectangular array has 7 columns. Elements are numbered consecutively starting with 1, left to right row by row. Ask for the number in row 6, column 4, counting rows and columns from 1.
+Log value|Read a logarithm as an exponent.|Ask for the logarithm of 6561 to base 3.
+Simple annuity|Multiply a fixed deposit by its count.|A commuter puts 65 rupees aside every working day for 23 working days with no interest. Ask how many rupees are set aside in all.
+Circle tangent|Use the equality of tangent lengths.|Two tangents from an external point touch a circle at P and Q. The tangent segment to P is 37 cm. Ask for the length of the tangent segment to Q in cm.
+Power of a product|Use index laws directly.|Ask for the exponent of 2 when 8 raised to the power 5 is written as a power of 2.
+Mutual introductions|One directed greeting per ordered pair.|Each of 19 delegates sends one private greeting to every other delegate. Ask how many greetings are sent.
+Harmonic progression|Take the reciprocal of the indicated arithmetic term.|The reciprocals of a sequence start at 4 and increase by 7 each term. Ask for the reciprocal of the 15th term of the original sequence.
+Capacity after breakage|Recover the intact stock and allocate by capacity.|A delivery of 22 trays of 18 eggs loses 12 eggs to damage. The rest go into full boxes of 16 eggs. Ask for the number of full boxes.
+Nested averages|Infer totals before isolating the common element.|The mean of 7 numbers is 30. The first 4 have mean 26 and the last 4 have mean 35. Ask for the fourth number.
+Cylinder melting|Equate volumes before extracting a dimension.|A solid metal cylinder of radius 6 cm and height 10 cm is melted into a cylinder of radius 3 cm without loss. Ask for the new height in cm.
+Pairwise work|Add pair rates and correct double counting.|A and B finish a task in 12 days, B and C in 15 days and C and A in 20 days. All have constant additive rates. Ask how many days all three need together.
+Algebraic reciprocal|Use the square identity then remove cross terms.|If x plus its reciprocal equals 8, ask for the sum of the square of x and the square of its reciprocal.
+Withholding tax|Reverse a net payment and separate the withheld portion.|A contractor receives 12600 rupees after 10 percent is withheld from the gross invoice. Ask how many rupees were withheld.
+Train and platform|Derive speed from a pole then subtract train length.|A train 180 metres long passes a pole in 9 seconds and crosses an entire platform in 25 seconds at the same speed. Ask the platform length in metres.
+Reflected point|Find the foot on the mirror and extend by equal distance.|A point (4,7) is reflected in the vertical line x = 13. Ask for the x coordinate of its image.
+Break-even units|Combine two per-unit charges then solve the break-even condition.|A printer has a fixed charge of 4800 rupees, material cost of 12 rupees and labour cost of 8 rupees per unit. Each unit sells for 36 rupees. Ask how many units sold give zero profit.
+Reverse fraction|Set up a changed numerator and denominator and solve.|The numerator of a positive fraction is 5 smaller than its denominator. Adding 2 to both gives a fraction equal to 3/4. Ask for the original denominator.
+Combined variance|Compute the mean before squaring deviations.|Ask for the population variance of the four values 2, 4, 8, 10.
+Profit after wastage|Charge the full cost across the surviving items.|A trader buys 80 fruit for 600 rupees. Of these 8 spoil. She sells every remaining fruit for 10 rupees each. Ask the profit percentage on total cost.
+Colour inventory|Count bounded allocations with a fixed total.|How many ordered triples of nonnegative integers sum to 16 if the first is at most 7, the second at most 6 and the third at most 9?
+Repeated prime factors|Combine distinct prime square tests and a union.|Ask how many integers from 1 through 120 are divisible by at least one of 4, 9 or 25.
+Two-stage selection|Split into committee compositions with upper and lower limits.|From 5 poets and 6 painters, all distinct, form a committee of 5 people. Ask how many committees have at least 2 poets and at least 2 painters.
+Budgeted attendance|Reconcile ticket revenue, inventory and party size.|Adult tickets cost 11 rupees and child tickets 6 rupees. Ask how many pairs of positive adult and child ticket counts give exactly 198 rupees with at most 30 tickets in all.
+Power endings|Combine a periodic residue with exclusions.|Ask how many positive integers n up to 180 are odd, not multiples of 3 and make 7 raised to n end in 3.
+Digit runs|Intersect strict digit order with a fixed digit sum.|Ask how many 3-digit numbers have strictly increasing digits from left to right and digit sum 15.
+Maximum box volume|Optimise over integral cuts subject to dimensions.|Squares of positive integer side length are cut from all four corners of a 22 cm by 16 cm sheet. Fold up to make an open box. Ask for its maximum possible volume in cubic cm.
+Coprime denominator|Count reduced numerators with a residue restriction.|How many positive integers below 90 are relatively prime to 90 and have remainder 2 on division by 7?
+Linked score rules|Combine score, attempts and a minimum on omissions.|An exam has 30 questions. A correct answer earns 4 marks, a wrong answer loses 1 and a blank scores zero. Ask how many triples of counts of correct, wrong and blank answers yield 60 marks with at least 3 blanks.
+Inclusive multiples|Count exact membership, excluding intersections.|Ask how many integers from 1 through 250 are divisible by exactly one of 6, 10 and 15.
+Monotone factor triples|Enforce divisibility, order and an upper bound.|Ask how many triples of positive integers a less than b less than c have product 360 and c at most 30.
+Shortest taxi route|Find a minimum across options after applying all costs.|A firm needs at least 47 seats. A small vehicle seats 4 and costs 15 rupees, a large one seats 7 and costs 24 rupees. At most 5 large vehicles are available. Ask the least possible total cost in rupees.

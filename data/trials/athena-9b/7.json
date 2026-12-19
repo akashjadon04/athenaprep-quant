@@ -1,0 +1,90 @@
+{
+  "rule": 15,
+  "args": [
+    25,
+    12
+  ],
+  "topic": "Percentages",
+  "level": "Medium",
+  "skill": "Revenue change",
+  "unit": "%",
+  "stem": "Mr. Rao's Delhi shop raises unit price by 25 while units sold fall by 12. By what percentage does revenue rise over its original value?",
+  "options": [
+    "3",
+    "37",
+    "13",
+    "10"
+  ],
+  "key": 3,
+  "hint": "Multiply growth factors and subtract one.",
+  "steps": [
+    "Revenue equals price times volume. Multiply their growth factors and subtract one to recover the relative change.",
+    "(125 × 88/100) − 100 = 10 %",
+    "Pitfall — Simply subtracting rates ignores their interaction."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-16",
+        "name": "Revenue change",
+        "method": "Revenue equals price times volume. Multiply their growth factors and subtract one to recover the relative change.",
+        "trap": "Simply subtracting rates ignores their interaction.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-13",
+        "name": "Marked price",
+        "method": "A discount subtracts a fraction of the marked price. Multiply by the retained percentage.",
+        "trap": "Giving the discount amount instead of the amount paid.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-14",
+        "name": "Reverse markup",
+        "method": "Express the sale as a multiple of cost. Invert the profit multiplier.",
+        "trap": "Subtracting the profit percentage from the selling price uses the wrong base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 41.67
+  },
+  "reading": {
+    "method": 15,
+    "support": "By what percentage does revenue rise over its original value?",
+    "sufficient": true,
+    "givens": [
+      25,
+      12
+    ],
+    "relation": "other"
+  },
+  "read_hash": "41b90b92b011804c0dcf291fd06d674798a792cf16b8a2fc9383b86ca13ece07",
+  "seed": 907,
+  "model": "athena:9b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: The unit price rises by 25% while units sold fall by 12%. By what percentage does revenue rise over its original value?\nOptional reference notes: Revenue equals price times volume. Multiply their growth factors and subtract one to recover the relative change. A discount subtracts a fraction of the marked price. Multiply by the retained percentage. Express the sale as a multiple of cost. Invert the profit multiplier.\nEditorial focus: ",
+      "prompt_hash": "f3c0f8d6654ee6f27db2f2821345d900470894237f9f2115ded4851e6dcd822e",
+      "response": "{\n  \"hint\": \"Multiply growth factors and subtract one.\",\n  \"question\": \"Mr. Rao's Delhi shop raises unit price by 25 while units sold fall by 12. By what percentage does revenue rise over its original value?\"\n}",
+      "seconds": 4.934,
+      "tokens": 277
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: Mr. Rao's Delhi shop raises unit price by 25 while units sold fall by 12. By what percentage does revenue rise over its original value?",
+      "prompt_hash": "6261cc9289d6c898e343b9d552fbedf46430b4911b2698592224c5f9c5d1cd49",
+      "response": "{\n  \"method\": 15,\n  \"sufficient\": true,\n  \"support\": \"By what percentage does revenue rise over its original value?\"\n}",
+      "seconds": 3.168,
+      "tokens": 238
+    },
+    "digest": "63389498bd45a2809bb107f4ad93917158522efd9054dd4d6822a627d6931b0e"
+  },
+  "checks": {
+    "flags": [],
+    "witnesses": [
+      "10"
+    ],
+    "nearest": null
+  }
+}

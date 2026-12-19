@@ -1,0 +1,274 @@
+{
+  "port": 18768,
+  "model": "athena:9b",
+  "kind": "preview",
+  "started": 1797664402.904205,
+  "poll_errors": [],
+  "rows": [
+    {
+      "brief": "Two angles of a triangle are 52 and 61 degrees. Ask for the third angle in degrees.",
+      "start": 0.0,
+      "finished": 42.315,
+      "transport_ok": true,
+      "result": {
+        "stem": "In a triangle, two angles measure 52 degrees and 61 degrees. What is the measure of the third angle in degrees?",
+        "options": [
+          67,
+          131,
+          77,
+          113
+        ],
+        "key": 0,
+        "answer": 67,
+        "steps": [
+          "The sum of angles in any triangle is always 180 degrees, so subtract the two known angles from 180.",
+          "180 - 52 = 128",
+          "180 - 52 - 61 = 67"
+        ],
+        "level": "Easy",
+        "reason": "A direct formula, definition or substitution is sufficient.",
+        "flags": [],
+        "reader": {
+          "answer": 67,
+          "unique": true,
+          "route": "formula",
+          "reason": "The sum of angles in a triangle is 180 degrees, so subtract the two known angles from 180 to find the third.",
+          "solution": "The sum of angles in a triangle is 180 degrees, so subtract the two known angles from 180 to find the third. 180 - 52 - 61 = 67"
+        },
+        "proposed": [
+          77,
+          113,
+          131,
+          180
+        ],
+        "model": "athena:9b",
+        "seed": 967548282,
+        "inference": {
+          "queue_seconds": 18.318,
+          "calls": [
+            {
+              "role": "writer",
+              "started": 1797664421.416612,
+              "finished": 1797664433.4262927,
+              "tokens": 99,
+              "eval_ns": 9526040000,
+              "done": "stop",
+              "prompt_hash": "7034552590064b52fc1d321ff4d86be3137bc76cd4cfed06ea6ffcecf4cef156"
+            },
+            {
+              "role": "reader",
+              "started": 1797664433.544689,
+              "finished": 1797664445.0732937,
+              "tokens": 78,
+              "eval_ns": 6441852000,
+              "done": "stop",
+              "prompt_hash": "4baff03b2007db9ba05b0f8ee0253b7ef9cc0e63629b8abc9477f20a04359d99"
+            }
+          ]
+        },
+        "review_required": true
+      },
+      "valid": true
+    },
+    {
+      "brief": "A package weighs 4500 grams including 250 grams of wrapping. Ask for the net weight of the contents in grams.",
+      "start": 0.0,
+      "finished": 21.581,
+      "transport_ok": true,
+      "result": {
+        "stem": "A package weighs 4500 grams including 250 grams of wrapping. What is the net weight of the contents in grams?",
+        "options": [
+          4250,
+          450,
+          2500,
+          4750
+        ],
+        "key": 0,
+        "answer": 4250,
+        "steps": [
+          "Subtract the weight of the wrapping from the total weight to find the contents.",
+          "4500-250 = 4250"
+        ],
+        "level": "Easy",
+        "reason": "The quantities can be used in one direct operation.",
+        "flags": [],
+        "reader": {
+          "answer": 4250,
+          "unique": true,
+          "route": "formula",
+          "reason": "Subtract the wrapping weight from the total weight to find the net weight.",
+          "solution": "Subtract the wrapping weight from the total weight to find the net weight. 4500 - 250 = 4250"
+        },
+        "proposed": [
+          4250,
+          4750,
+          2500,
+          450
+        ],
+        "model": "athena:9b",
+        "seed": 704478408,
+        "inference": {
+          "queue_seconds": 0.0,
+          "calls": [
+            {
+              "role": "writer",
+              "started": 1797664403.013052,
+              "finished": 1797664415.0242133,
+              "tokens": 90,
+              "eval_ns": 8461144000,
+              "done": "stop",
+              "prompt_hash": "e64c887ae60fdccf2397a15eb98f54032137c8bf5031d11d2be8f80fdbc8ed20"
+            },
+            {
+              "role": "reader",
+              "started": 1797664415.0274608,
+              "finished": 1797664424.348356,
+              "tokens": 61,
+              "eval_ns": 6637428000,
+              "done": "stop",
+              "prompt_hash": "8c555ac3865134296c9734cbb4e542c47293098ac323fca1ce8303bc1083c04c"
+            }
+          ]
+        },
+        "review_required": true
+      },
+      "valid": true
+    },
+    {
+      "brief": "A school buys 32 identical chairs for 14400 rupees in total. Ask for the cost of one chair in rupees.",
+      "start": 0.0,
+      "finished": 41.897,
+      "transport_ok": true,
+      "result": {
+        "stem": "A school buys 32 identical chairs for 14400 rupees in total. What is the cost of one chair in rupees?",
+        "options": [
+          450,
+          1200,
+          720,
+          480
+        ],
+        "key": 0,
+        "answer": 450,
+        "steps": [
+          "Divide the total cost by the number of chairs to find the unit price.",
+          "14400/32 = 450"
+        ],
+        "level": "Easy",
+        "reason": "The quantities can be used in one direct operation.",
+        "flags": [],
+        "reader": {
+          "answer": 450,
+          "unique": true,
+          "route": "formula",
+          "reason": "Divide the total cost by the number of chairs to find the unit price.",
+          "solution": "Divide the total cost by the number of chairs to find the unit price. 14400 / 32 = 450"
+        },
+        "proposed": [
+          450,
+          1200,
+          480,
+          720
+        ],
+        "model": "athena:9b",
+        "seed": 744117837,
+        "inference": {
+          "queue_seconds": 21.4,
+          "calls": [
+            {
+              "role": "writer",
+              "started": 1797664424.4930522,
+              "finished": 1797664433.6817815,
+              "tokens": 90,
+              "eval_ns": 7354082000,
+              "done": "stop",
+              "prompt_hash": "c6edb3baa5769c3885916edde3552f10f08b6f45c40db50cc56cd93ca6534263"
+            },
+            {
+              "role": "reader",
+              "started": 1797664433.7185478,
+              "finished": 1797664444.4089744,
+              "tokens": 62,
+              "eval_ns": 5424233000,
+              "done": "stop",
+              "prompt_hash": "0b84127edd732ecf5cd5252593fb2984e68a158f7c5def3def4cf352ae328de0"
+            }
+          ]
+        },
+        "review_required": true
+      },
+      "valid": true
+    },
+    {
+      "brief": "A regular hexagon has side length 19 metres. Ask for the perimeter in metres.",
+      "start": 0.001,
+      "finished": 18.561,
+      "transport_ok": true,
+      "result": {
+        "stem": "A regular hexagon has side length 19 metres. What is its perimeter in metres?",
+        "options": [
+          38,
+          25,
+          13,
+          114
+        ],
+        "key": 3,
+        "answer": 114,
+        "steps": [
+          "Multiply the number of sides in a hexagon by the length of one side.",
+          "6*19 = 114"
+        ],
+        "level": "Easy",
+        "reason": "The quantities can be used in one direct operation.",
+        "flags": [],
+        "reader": {
+          "answer": 114,
+          "unique": true,
+          "route": "formula",
+          "reason": "Multiply the side length by 6 because a hexagon has six equal sides.",
+          "solution": "Multiply the side length by 6 because a hexagon has six equal sides. 19 * 6 = 114"
+        },
+        "proposed": [
+          13,
+          25,
+          38,
+          114
+        ],
+        "model": "athena:9b",
+        "seed": 204971763,
+        "inference": {
+          "queue_seconds": 0.0,
+          "calls": [
+            {
+              "role": "writer",
+              "started": 1797664403.0121214,
+              "finished": 1797664412.4478645,
+              "tokens": 70,
+              "eval_ns": 5739000000,
+              "done": "stop",
+              "prompt_hash": "7055a6ecfad8163c8cbf1f9a0745373c08245343a5c81bf5d1a5fdcd2fcc4af5"
+            },
+            {
+              "role": "reader",
+              "started": 1797664412.5137203,
+              "finished": 1797664421.2923362,
+              "tokens": 58,
+              "eval_ns": 7073481000,
+              "done": "stop",
+              "prompt_hash": "c3c3b0c54f76070782cac874613bfbfb403eafd12de5ce120e67943bcf6059bc"
+            }
+          ]
+        },
+        "review_required": true
+      },
+      "valid": true
+    }
+  ],
+  "overlap": 2,
+  "generated_tokens": 608,
+  "calls": 8,
+  "complete": 4,
+  "verified": 4,
+  "seconds": 42.807,
+  "p50": 31.74,
+  "p95": 42.31
+}

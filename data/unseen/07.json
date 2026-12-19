@@ -1,0 +1,107 @@
+{
+  "pipeline": 2,
+  "rule": 6,
+  "args": [
+    40,
+    16,
+    20
+  ],
+  "variant": 0,
+  "topic": "Mixtures",
+  "level": "Easy",
+  "skill": "Dissolved mass",
+  "unit": "kg",
+  "stem": "At Tulip Foods, a 40 kg batch of jam contains 16% sugar by mass. A further 20 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?",
+  "options": [
+    "9.6",
+    "6.4",
+    "60",
+    "26.4"
+  ],
+  "key": 3,
+  "hint": "First, calculate the total sugar already present by taking 16% of the initial 40 kg. Then, simply add the 20 kg of pure sugar to this amount to find the final total. Alternatively, recognize that the original sugar content is a fraction of the total mass, and the new sugar is an additional whole quantity.",
+  "steps": [
+    "Initially there are 6.4 kg of sugar. The addition contributes exactly 20 kg more.",
+    "40 × 16/100 + 20 = 26.4 kg",
+    "Pitfall — Applying the original percentage to the enlarged mass."
+  ],
+  "option_notes": [
+    "Keep the initial concentration",
+    "Ignore added sugar",
+    "Report the mass of the entire mixture",
+    "Correct result"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-07",
+        "name": "Dissolved mass",
+        "method": "Multiply the original mass by the sugar fraction. Add only the new pure sugar.",
+        "trap": "Applying the original percentage to the enlarged mass.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-10",
+        "name": "Blending strengths",
+        "method": "Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution.",
+        "trap": "Reversing the weights gives the quantity of the weaker solution.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-09",
+        "name": "Dilution",
+        "method": "Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.",
+        "trap": "Reporting the final mass instead of the water added.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 239.68,
+    "query": "Dissolved mass At Tulip Foods, a 40 kg batch of jam contains 16% sugar by mass. A further 20 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Easy",
+    "fact": 1,
+    "support": "A further 20 kg of pure sugar is mixed in without loss."
+  },
+  "read_hash": "d4718132aacaea391d62f1720c2b1aceacab473139fd6631a0a926aa45bc7e1b",
+  "seed": 1906084517,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Easy · Dissolved mass\nVerified reference: Multiply the original mass by the sugar fraction. Add only the new pure sugar. Applying the original percentage to the enlarged mass. Related retrieved comparisons: Reversing the weights gives the quantity of the weaker solution. Reporting the final mass instead of the water added.\nCandidates: 0. At Tulip Foods, a 40 kg batch of jam contains 16% sugar by mass. A further 20 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?\n1. At Maple Foods, a 60 kg batch of syrup contains 14% sugar by mass. A further 6 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?\n2. At Alpine Foods, a 130 kg batch of fruit concentrate contains 14% sugar by mass. A further 8 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "59edafa468d389a3e531fea9c101dcc88b47dc8e9ff4dea4ab18829069435ee5",
+      "response": "{\n  \"candidate\": 0,\n  \"context\": \"jam\",\n  \"hint\": \"First, calculate the total sugar already present by taking 16% of the initial 40 kg. Then, simply add the 20 kg of pure sugar to this amount to find the final total. Alternatively, recognize that the original sugar content is a fraction of the total mass, and the new sugar is an additional whole quantity.\",\n  \"name\": \"Tulip\"\n}",
+      "seconds": 4.193,
+      "tokens": 447
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. At Tulip Foods, a 40 kg batch of jam contains 16% sugar by mass. 1. A further 20 kg of pure sugar is mixed in without loss.\nQuestion: How many kg of sugar are in the final batch?",
+      "prompt_hash": "60d8e47f71f69c9b5ec3bf18c90c9d565a351137335f5aad3f4c964144feefd8",
+      "response": "{\n  \"fact\": 1,\n  \"level\": \"Easy\",\n  \"sufficient\": true\n}",
+      "seconds": 1.429,
+      "tokens": 194
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [],
+    "substitution": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "witnesses": [
+      "26.4"
+    ],
+    "nearest": {
+      "stem": "At Cedar Foods, a 180 kg batch of fruit concentrate contains 10% sugar by mass. A further 24 kg of pure sugar is mixed in without loss. How many kg of the final batch are ingredients other than sugar?",
+      "score": 0.7815
+    }
+  }
+}

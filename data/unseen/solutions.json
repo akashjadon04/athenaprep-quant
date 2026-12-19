@@ -1,0 +1,218 @@
+[
+  {
+    "record": 0,
+    "value": "1200",
+    "level": "Hard",
+    "note": "The retailer needs 4560 after fees. That requires a payment of 4800 and a marked price of 6000. The discount is 1200."
+  },
+  {
+    "record": 1,
+    "value": "6840",
+    "level": "Medium",
+    "note": "After 800 off, an additional 360 comes off the remaining 7200."
+  },
+  {
+    "record": 2,
+    "value": "140",
+    "level": "Easy",
+    "note": "Each of eleven parts weighs 20 kg, seven parts weigh 140 kg."
+  },
+  {
+    "record": 3,
+    "value": "1200",
+    "level": "Medium",
+    "note": "Costs are 3000 and 4200. Their difference is 1200."
+  },
+  {
+    "record": 4,
+    "value": "70",
+    "level": "Medium",
+    "note": "The stronger batch provides 12/30 of the total mass, or 70 kg."
+  },
+  {
+    "record": 5,
+    "value": "147",
+    "level": "Medium",
+    "note": "Each draw leaves seven eighths. After 168 L, the second draw leaves 147 L."
+  },
+  {
+    "record": 6,
+    "value": "67.5",
+    "level": "Medium",
+    "note": "Choose 270 km each way. The trip takes three plus five hours. Divide 540 by eight."
+  },
+  {
+    "record": 7,
+    "value": "26.4",
+    "level": "Easy",
+    "note": "Start with 6.4 kg, then add 20 kg."
+  },
+  {
+    "record": 8,
+    "value": "696",
+    "level": "Easy",
+    "note": "A cost of 2900 multiplied by 1.24 gives 3596. The excess is 696."
+  },
+  {
+    "record": 9,
+    "value": "12",
+    "level": "Medium",
+    "note": "The extra saving is 5% of 15% of 1600."
+  },
+  {
+    "record": 10,
+    "value": "95",
+    "level": "Easy",
+    "note": "80 driving minutes plus 15 waiting minutes."
+  },
+  {
+    "record": 11,
+    "value": "20",
+    "level": "Easy",
+    "note": "Four excess parts, each weighing 5 kg."
+  },
+  {
+    "record": 12,
+    "value": "83.6",
+    "level": "Medium",
+    "note": "Close 35.2 km at 32 km/h. In 1.1 hours the car travels 83.6 km."
+  },
+  {
+    "record": 13,
+    "value": "48",
+    "level": "Easy",
+    "note": "The non-sugar mass remains four fifths of the original 60 kg."
+  },
+  {
+    "record": 14,
+    "value": "65",
+    "level": "Medium",
+    "note": "Removing a fifth leaves four fifths of the initial fraction. Divide 52% by 0.8."
+  },
+  {
+    "record": 15,
+    "value": "81",
+    "level": "Hard",
+    "note": "Moving speed averages 57.6. The halt is one sixteenth of total time, so the legs take 405 minutes in a 2 to 3 ratio."
+  },
+  {
+    "record": 16,
+    "value": "257",
+    "level": "Hard",
+    "note": "The faster time is 54/12 times the 52 minute gap, or 234 minutes. Add the 23 minutes early."
+  },
+  {
+    "record": 17,
+    "value": "6250",
+    "level": "Hard",
+    "note": "Net receipts must be 4781.25, equal to 0.9 times 0.85 times the list price."
+  },
+  {
+    "record": 18,
+    "value": "60",
+    "level": "Easy",
+    "note": "Combined speed of 132 km/h covers 132 km in one hour."
+  },
+  {
+    "record": 19,
+    "value": "378",
+    "level": "Hard",
+    "note": "Moving speed averages 60 km/h. The halt is a fifteenth of the total, so multiply 6.75 hours by 56."
+  },
+  {
+    "record": 20,
+    "value": "14.54",
+    "level": "Medium",
+    "note": "138 times 0.83 is 114.54 for original revenue 100."
+  },
+  {
+    "record": 21,
+    "value": "5.28",
+    "level": "Medium",
+    "note": "The interaction subtracts 11% of the 48 point increase."
+  },
+  {
+    "record": 22,
+    "value": "130",
+    "level": "Medium",
+    "note": "340 km at 136 km/h takes 2.5 hours. Multiply by 52."
+  },
+  {
+    "record": 23,
+    "value": "2100",
+    "level": "Easy",
+    "note": "2436 is 116% of 2100."
+  },
+  {
+    "record": 24,
+    "value": "32",
+    "level": "Medium",
+    "note": "The car gains 20 km per hour and the van has a third of 32 km in hand."
+  },
+  {
+    "record": 25,
+    "value": "450",
+    "level": "Medium",
+    "note": "Costs 2700 and 4500 exceed 6750 by 450."
+  },
+  {
+    "record": 26,
+    "value": "52",
+    "level": "Hard",
+    "note": "Each kilometre saves exactly one minute at 90 compared with 36. The schedule gap totals 52 minutes."
+  },
+  {
+    "record": 27,
+    "value": "12.6",
+    "level": "Hard",
+    "note": "Retaining 90% gives a starting fraction of 0.7. The initial draw is 18 times 0.7."
+  },
+  {
+    "record": 28,
+    "value": "54",
+    "level": "Medium",
+    "note": "The second sample is nine tenths juice. Multiply 60 by 0.9."
+  },
+  {
+    "record": 29,
+    "value": "30",
+    "level": "Easy",
+    "note": "A one hour drive becomes half an hour. The wait cancels."
+  },
+  {
+    "record": 30,
+    "value": "8.2",
+    "level": "Hard",
+    "note": "Weaker share is 7/35, or 41 kg. A fifth of that mass is sugar."
+  },
+  {
+    "record": 31,
+    "value": "37.5",
+    "level": "Medium",
+    "note": "Original mass is 15/24 of final mass, leaving 9/24 newly added."
+  },
+  {
+    "record": 32,
+    "value": "600",
+    "level": "Easy",
+    "note": "8% of 7500 is 600."
+  },
+  {
+    "record": 33,
+    "value": "70",
+    "level": "Medium",
+    "note": "Return time share is 84 divided by the sum of speeds."
+  },
+  {
+    "record": 34,
+    "value": "2736",
+    "level": "Easy",
+    "note": "Pay 76% of 3600."
+  },
+  {
+    "record": 35,
+    "value": "12",
+    "level": "Medium",
+    "note": "Dilution increases mass by half of 24."
+  }
+]

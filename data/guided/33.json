@@ -1,0 +1,33 @@
+{
+  "stem": "A two-digit positive integer has nonzero digits. This integer exceeds the number formed by reversing its digits by 36. Additionally, the product of its digits is 21. What is the original integer?",
+  "options": [
+    52,
+    73,
+    32,
+    42
+  ],
+  "key": 1,
+  "answer": 73,
+  "flags": [],
+  "level": "Hard",
+  "reason": "List digit pairs (1,21) and (3,7); test 37-73=-36 vs 73-37=36.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: A two-digit number has nonzero digits. It exceeds its digit reversal by 36 and the product of its digits is 21. Ask original number.\nVerified integer key for distractor design only: 73",
+      "prompt_hash": "efa650e12a5a12ec5d1394a0a2e8384ae652f868947408eb1788af056f737330",
+      "response": "{\n  \"first_error\": 42,\n  \"question\": \"A two-digit positive integer has nonzero digits. This integer exceeds the number formed by reversing its digits by 36. Additionally, the product of its digits is 21. What is the original integer?\",\n  \"second_error\": 32,\n  \"third_error\": 52\n}",
+      "seconds": 2.72,
+      "tokens": 205
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: A two-digit positive integer has nonzero digits. This integer exceeds the number formed by reversing its digits by 36. Additionally, the product of its digits is 21. What is the original integer?",
+      "prompt_hash": "4df907b269a29133f51c8d4c32ad142674e78e77286349a511dbf7723948f252",
+      "response": "{\n  \"route\": \"Interacting\",\n  \"shortest_method\": \"List digit pairs (1,21) and (3,7); test 37-73=-36 vs 73-37=36.\"\n}",
+      "seconds": 2.035,
+      "tokens": 198
+    }
+  },
+  "steps": [
+    "The difference of the numbers is nine times the difference of the digits. The digits differ by 4. Only 7 and 3 have product 21 among digits, and the larger is first. Verify 73 − 37 = 36."
+  ]
+}

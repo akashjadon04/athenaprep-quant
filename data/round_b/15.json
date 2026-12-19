@@ -1,0 +1,109 @@
+{
+  "pipeline": 2,
+  "rule": 5,
+  "args": [
+    54,
+    30,
+    66,
+    15
+  ],
+  "variant": 0,
+  "topic": "Motion",
+  "level": "Hard",
+  "skill": "Schedule gap",
+  "unit": "km",
+  "stem": "A train must reach Udaipur at a fixed time. For the same departure time and route, travelling at 54 km/h makes it 30 minutes late, while travelling at 66 km/h makes it 15 minutes early. There are no stops. Find the length of the route in km.",
+  "options": [
+    "16.5",
+    "27",
+    "74.25",
+    "222.75"
+  ],
+  "key": 3,
+  "hint": "The difference between the two journey times equals the sum of the early and late margins. Distances match. Subtracting the early margin from the lateness. Related retrieved comparisons: Subtracting rates as in an overtaking problem. Confusing driving time with total elapsed time.",
+  "steps": [
+    "The faster trip saves 45 minutes. One km saves 20/99 minutes. Divide the time saved by the saving per km.",
+    "((30 + 15)/60) ÷ (1/54 − 1/66) = 222.75 km",
+    "Pitfall — Subtracting the early margin from the lateness."
+  ],
+  "option_notes": [
+    "Use only the early margin",
+    "Use only the late margin",
+    "Subtract the early and late margins",
+    "Correct result"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-02",
+        "name": "Closing speed",
+        "method": "When vehicles approach each other, the gap closes at the sum of their speeds.",
+        "trap": "Subtracting rates as in an overtaking problem.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 288.31,
+    "query": "Schedule gap A coach must reach Ranchi at a fixed time. For the same departure time and route, travelling at 36 km/h makes it 19 minutes late, while travelling at 90 km/h makes it 29 minutes early. There are no stops. Find the length of the route in km.",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "support": "54 km/h makes it 30 minutes late, while travelling at 66 km/h makes it 15 minutes early",
+    "level": "Easy"
+  },
+  "read_hash": "8ae387326d8148c00116d3c09be4aef2d2c4db9cba8c1caf41b2b00ca2e2acd6",
+  "seed": 1603982805,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Hard · Schedule gap\nVerified reference: The difference between the two journey times equals the sum of the early and late margins. Distances match. Subtracting the early margin from the lateness. Related retrieved comparisons: Subtracting rates as in an overtaking problem. Confusing driving time with total elapsed time.\nCandidates: 0. A coach must reach Ranchi at a fixed time. For the same departure time and route, travelling at 36 km/h makes it 19 minutes late, while travelling at 90 km/h makes it 29 minutes early. There are no stops. Find the length of the route in km.\n1. A train must reach Udaipur at a fixed time. For the same departure time and route, travelling at 54 km/h makes it 30 minutes late, while travelling at 66 km/h makes it 15 minutes early. There are no stops. Find the length of the route in km.\n2. A delivery van must reach Kolkata at a fixed time. For the same departure time and route, travelling at 42 km/h makes it 13 minutes late, while travelling at 48 km/h makes it 30 minutes early. There are no stops. Find the length of the route in km.\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "8893b3e0c11905c41a858ca11513cd854df74ac1304a2e133de99d794adc40cc",
+      "response": "{\n  \"candidate\": 1,\n  \"context\": \"train\",\n  \"hint\": \"The difference between the two journey times equals the sum of the early and late margins. Distances match. Subtracting the early margin from the lateness. Related retrieved comparisons: Subtracting rates as in an overtaking problem. Confusing driving time with total elapsed time.\",\n  \"name\": \"Udaipur\"\n}",
+      "seconds": 3.714,
+      "tokens": 484
+    },
+    "reader": {
+      "prompt": "You are reviewing a CAT Quant question without seeing any solution or key. Determine if one answer follows. Quote a short exact fragment carrying a necessary condition. Grade by the shortest reasoning route: Easy for direct application, Medium for linked inputs, Hard for reverse or interacting constraints. Return no answer key. Question: A train must reach Udaipur at a fixed time. For the same departure time and route, travelling at 54 km/h makes it 30 minutes late, while travelling at 66 km/h makes it 15 minutes early. There are no stops. Find the length of the route in km.",
+      "prompt_hash": "8f344cb20313e6ce91019fd88792adef888e3fdd7f94848a63e7ab52e66ba96d",
+      "response": "{\n  \"level\": \"Easy\",\n  \"sufficient\": true,\n  \"support\": \"54 km/h makes it 30 minutes late, while travelling at 66 km/h makes it 15 minutes early\"\n}",
+      "seconds": 2.091,
+      "tokens": 192
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement"
+    ],
+    "substitution": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "witnesses": [
+      "222.75"
+    ],
+    "nearest": {
+      "stem": "At 54 km/h, the driver arrives 19 minutes late. At 72 km/h, he arrives 10 minutes early. How many kilometres is the route?",
+      "score": 0.78811
+    }
+  }
+}

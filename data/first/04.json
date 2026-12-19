@@ -1,0 +1,94 @@
+{
+  "rule": 4,
+  "args": [
+    60,
+    40,
+    20,
+    45
+  ],
+  "topic": "Motion",
+  "level": "Hard",
+  "skill": "Hidden distance",
+  "unit": "km",
+  "stem": "A vehicle travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 20-minute stop, its average speed is 45 km/h. What is the total distance in km?",
+  "options": [
+    "240",
+    "15",
+    "120",
+    "150"
+  ],
+  "key": 0,
+  "hint": "Equal distances weight speed by time.",
+  "steps": [
+    "Equal lengths require the harmonic mean while moving. Elapsed time includes the pause. Solve the resulting linear equation for the distance.",
+    "(20/60) ÷ (1/45 − 1/120 − 1/80) = 240 km",
+    "Pitfall — Equal driving times give a different moving speed."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-05",
+        "name": "Hidden distance",
+        "method": "Equal lengths require the harmonic mean while moving. Elapsed time includes the pause. Solve the resulting linear equation for the distance.",
+        "trap": "Equal driving times give a different moving speed.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-03",
+        "name": "Return journey",
+        "method": "Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times.",
+        "trap": "Taking the arithmetic mean assumes equal driving times.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 35.57
+  },
+  "reading": {
+    "method": 0,
+    "support": "A vehicle travels two legs of equal distance at 60 and 40 km/h respectively.",
+    "sufficient": true,
+    "givens": [
+      60,
+      40,
+      20,
+      45
+    ],
+    "relation": "other"
+  },
+  "read_hash": "7c868cc5a814fa0bf6afb0d46641193fba84606294a632212321d02219b68bd5",
+  "seed": 215,
+  "model": "athena:4b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. Preserve the phrase 'equal distance'.\nBlueprint: A vehicle travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 20-minute stop, its average speed is 45 km/h. What is the total distance in km?\nOptional reference notes: Equal lengths require the harmonic mean while moving. Elapsed time includes the pause. Solve the resulting linear equation for the distance. Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times. Divide distance by speed to obtain hours. Convert to minutes before adding the stop.\nEditorial focus: ",
+      "prompt_hash": "4fe75d6563804f9c9557682a596da87d62be4ebf79083c6b0d5f3913ae60f2e8",
+      "response": "{\n\"hint\": \"Equal distances weight speed by time.\",\n\"question\": \"A vehicle travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 20-minute stop, its average speed is 45 km/h. What is the total distance in km?\"\n    }",
+      "seconds": 4.733,
+      "tokens": 311
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: A vehicle travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 20-minute stop, its average speed is 45 km/h. What is the total distance in km?",
+      "prompt_hash": "3c8158e871bd88c01f07ce5e7ec27c1162563a9a9fb2c6c88d819f65f2ddcf7c",
+      "response": "{\n  \"method\": 0,\n  \"sufficient\": true,\n  \"support\": \"A vehicle travels two legs of equal distance at 60 and 40 km/h respectively.\"\n}",
+      "seconds": 4.701,
+      "tokens": 260
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "witnesses": [
+      "240"
+    ],
+    "nearest": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "ms": 82.17,
+  "trips": [
+    {
+      "distance": "378",
+      "first": "189",
+      "second": "189",
+      "minutes": "405",
+      "delay": 27,
+      "speed": 56,
+      "a": 75,
+      "b": 50,
+      "label": "Equal distances"
+    },
+    {
+      "distance": "3150/13",
+      "first": "1890/13",
+      "second": "1260/13",
+      "minutes": "3375/13",
+      "delay": 27,
+      "speed": 56,
+      "a": 75,
+      "b": 50,
+      "label": "Equal driving times"
+    }
+  ],
+  "witnesses": [
+    "378",
+    "3150/13"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "stem": "Two similar triangles have corresponding sides in the ratio 3 to 5. The area of the smaller triangle is 63 square units. What is the area of the larger triangle in square units?",
+  "options": [
+    147,
+    175,
+    175,
+    126
+  ],
+  "key": 1,
+  "answer": 175,
+  "flags": [
+    "Equivalent options"
+  ],
+  "level": "Easy",
+  "reason": "Square the side ratio (3/5) and multiply by the smaller area.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Two similar triangles have corresponding sides in the ratio 3 to 5. The smaller triangle has area 63 square units. Ask larger area in square units.\nVerified integer key for distractor design only: 175",
+      "prompt_hash": "a48315974a6f4a52337d0db94e8eeb7dce5330c552d69fee44fdfcd3aaaecc70",
+      "response": "{\n  \"first_error\": 175,\n  \"question\": \"Two similar triangles have corresponding sides in the ratio 3 to 5. The area of the smaller triangle is 63 square units. What is the area of the larger triangle in square units?\",\n  \"second_error\": 147,\n  \"third_error\": 126\n}",
+      "seconds": 2.722,
+      "tokens": 208
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: Two similar triangles have corresponding sides in the ratio 3 to 5. The area of the smaller triangle is 63 square units. What is the area of the larger triangle in square units?",
+      "prompt_hash": "44724964c87f5768267f73942608c5ca5ae9bc2745d8537571def5f71a2ea942",
+      "response": "{\n  \"route\": \"Direct\",\n  \"shortest_method\": \"Square the side ratio (3/5) and multiply by the smaller area.\"\n}",
+      "seconds": 2.13,
+      "tokens": 195
+    }
+  },
+  "steps": [
+    "Both base and height scale by 5/3. Multiply 63 by 25/9 to obtain 175 square units."
+  ]
+}

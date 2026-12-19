@@ -1,0 +1,5 @@
+{
+  "brief":"A rectangular field measures 34 metres by 17 metres. Ask for the total length of fencing in metres around the boundary.",
+  "model":"athena:4b",
+  "reference":{"key":102,"solution":"Each pair of adjacent sides measures 34 + 17 = 51 metres. The two pairs total 102 metres.","distractors":[51,68,578]}
+}

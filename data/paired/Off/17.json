@@ -1,0 +1,70 @@
+{
+  "rule": 17,
+  "args": [
+    3420,
+    20,
+    5,
+    20
+  ],
+  "topic": "Percentages",
+  "level": "Hard",
+  "skill": "Target margin",
+  "unit": "Rs",
+  "stem": "A shopkeeper named Rajesh pays Rs 3420 for a camera. After a discount of 20% on the marked price and a commission of 5% on the discounted price, the shopkeeper must earn 20% on cost. What marked price in rupees achieves this?",
+  "options": [
+    "5472",
+    "4104",
+    "5400",
+    "5130"
+  ],
+  "key": 2,
+  "hint": "Calculate the final selling price needed first.",
+  "steps": [
+    "Work backwards from the target net receipt through both commission and discount factors.",
+    "3420 × 120 × 100/(80 × 95) = 5400 Rs",
+    "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+  ],
+  "evidence": null,
+  "reading": {
+    "method": 12,
+    "support": "marked price",
+    "sufficient": true,
+    "givens": [
+      3420,
+      20,
+      5,
+      20
+    ],
+    "relation": "other"
+  },
+  "read_hash": "d8b8a32a06e1b4c7398bbe1c12d20e3ee0fa92c6bf791ceb0ec0c4c200d74878",
+  "seed": 457,
+  "model": "athena:4b",
+  "mode": "Off",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: A retailer pays Rs 3420 for an item. After a discount of 20% on the marked price and a commission of 5% on the discounted price, the retailer must earn 20% on cost. What marked price in rupees achieves this?\nOptional reference notes: \nEditorial focus: ",
+      "prompt_hash": "7dc992c8703db5ba0174389a88c50401706296f80aa01d9994c01595c6c1c29c",
+      "response": "{\n    \"hint\": \"Calculate the final selling price needed first.\",\n    \"question\": \"A shopkeeper named Rajesh pays Rs 3420 for a camera. After a discount of 20% on the marked price and a commission of 5% on the discounted price, the shopkeeper must earn 20% on cost. What marked price in rupees achieves this?\"\n    }",
+      "seconds": 4.278,
+      "tokens": 285
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: A shopkeeper named Rajesh pays Rs 3420 for a camera. After a discount of 20% on the marked price and a commission of 5% on the discounted price, the shopkeeper must earn 20% on cost. What marked price in rupees achieves this?",
+      "prompt_hash": "83948838fcb0b93a0a9369021515b562e5f706406325b5a6ceccb3895c92b3b6",
+      "response": "{\n  \"method\": 12,\n  \"sufficient\": true,\n  \"support\": \"marked price\"\n}",
+      "seconds": 1.872,
+      "tokens": 259
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [
+      "Constraint drift"
+    ],
+    "witnesses": [
+      "5400"
+    ],
+    "nearest": null
+  }
+}

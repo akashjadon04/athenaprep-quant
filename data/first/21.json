@@ -1,0 +1,91 @@
+{
+  "rule": 3,
+  "args": [
+    45,
+    19,
+    72
+  ],
+  "topic": "Motion",
+  "level": "Medium",
+  "skill": "Delayed pursuit",
+  "unit": "min",
+  "stem": "Mr. Sharma drives a van at 45 km/h. After two hours, his friend leaves from the same spot at 72 km/h to catch him. How many minutes after his friend starts does he overtake Mr. Sharma?",
+  "options": [
+    "11.875",
+    "95/3",
+    "152/3",
+    "23.75"
+  ],
+  "key": 1,
+  "hint": "Compute the head start gap and divide by the speed difference.",
+  "steps": [
+    "Compute the van's head start. Divide it by the difference in speeds to find the pursuit time.",
+    "45 × 19/(72 − 45) = 95/3 min",
+    "Pitfall — Including the initial delay in the requested time."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-04",
+        "name": "Delayed pursuit",
+        "method": "Compute the van's head start. Divide it by the difference in speeds to find the pursuit time.",
+        "trap": "Including the initial delay in the requested time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-02",
+        "name": "Closing speed",
+        "method": "When vehicles approach each other, the gap closes at the sum of their speeds.",
+        "trap": "Subtracting rates as in an overtaking problem.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 20.16
+  },
+  "reading": {
+    "method": 3,
+    "support": "his friend leaves from the same spot at 72 km/h to catch him",
+    "sufficient": true,
+    "givens": [
+      45,
+      72
+    ],
+    "relation": "other"
+  },
+  "read_hash": "b0739cb70e885f444913ec4f21c61ba7f0f0f8769638a924c328efbb5f295ee1",
+  "seed": 232,
+  "model": "athena:4b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: A van sets out at 45 km/h. After 19 minutes a car leaves the same point on the same road at 72 km/h in pursuit. How many minutes after the car starts does it catch the van?\nOptional reference notes: Compute the van's head start. Divide it by the difference in speeds to find the pursuit time. When vehicles approach each other, the gap closes at the sum of their speeds. Divide distance by speed to obtain hours. Convert to minutes before adding the stop.\nEditorial focus: ",
+      "prompt_hash": "42e776751853280f11658ff03a5a81d5f2a3059b5056c21aacb3a3493ae09b27",
+      "response": "{\n  \"hint\": \"Compute the head start gap and divide by the speed difference.\",\n  \"question\": \"Mr. Sharma drives a van at 45 km/h. After two hours, his friend leaves from the same spot at 72 km/h to catch him. How many minutes after his friend starts does he overtake Mr. Sharma?\"\n}",
+      "seconds": 2.997,
+      "tokens": 300
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: Mr. Sharma drives a van at 45 km/h. After two hours, his friend leaves from the same spot at 72 km/h to catch him. How many minutes after his friend starts does he overtake Mr. Sharma?",
+      "prompt_hash": "09fc8d95d03865c38ad12b12ec9993963e9259ba2fb97507f12560f69ed6d3be",
+      "response": "{\n  \"method\": 3,\n  \"sufficient\": true,\n  \"support\": \"his friend leaves from the same spot at 72 km/h to catch him\"\n}",
+      "seconds": 2.021,
+      "tokens": 259
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [
+      "Constraint drift"
+    ],
+    "witnesses": [],
+    "nearest": null
+  }
+}

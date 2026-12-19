@@ -1,0 +1,27 @@
+{
+  "stem": "A rectangular field measures 34 m by 17 m. What is the total length of fence in metres needed for one complete boundary?",
+  "options": [
+    104,
+    112,
+    124,
+    88
+  ],
+  "key": 1,
+  "answer": 112,
+  "steps": [
+    "The total length of fence required for a rectangular field is the perimeter, calculated as 2 times the sum of length and width.",
+    "1. Identify dimensions: Length (L) = 34 m, Width (W) = 17 m.\n2. Apply perimeter formula: P = 2 * (L + W).\n3. Calculate sum: 34 + 17 = 51.\n4. Multiply by 2: 2 * 51 = 102.\n5. Cross-check: (34 + 17) + (34 + 17) = 51 + 51 = 102.",
+    "Perimeter = 2 * (Length + Width) = 2 * (34 + 17) = 2 * 51 = 102. Wait, 34+17=51, 2*51=102. The previous thought said 112, let me re-calculate. 34 + 17 = 51. 51 * 2 = 102. Okay, correct answer is 102."
+  ],
+  "flags": [
+    "Solution disagreement"
+  ],
+  "level": "Easy",
+  "reader": {
+    "solution": "Sufficient, clear and unique.",
+    "answer": 102,
+    "unique": true,
+    "route": "Direct",
+    "reason": "Perimeter = 2 * (length + width) = 2 * (34 + 17) = 2 * 51 = 102."
+  }
+}

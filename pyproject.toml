@@ -1,0 +1,29 @@
+[project]
+name = "athenaprep"
+version = "1.0.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+ "fastapi",
+ "uvicorn[standard]",
+ "psycopg[binary]",
+ "sqlalchemy>=2",
+ "alembic",
+ "pydantic>=2.10",
+ "openai",
+ "langchain-core",
+ "llama-index-core",
+ "chromadb",
+ "faiss-cpu",
+ "numpy",
+ "onnxruntime",
+ "tokenizers>=0.21,<0.23",
+ "rank-bm25",
+ "z3-solver",
+ "httpx",
+ "huggingface-hub",
+ "fpdf2",
+]
+[dependency-groups]
+dev = ["pytest","ruff","playwright","imageio-ffmpeg","pymupdf","hypothesis"]
+[tool.pytest.ini_options]
+pythonpath = ["."]

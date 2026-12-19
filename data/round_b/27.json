@@ -1,0 +1,109 @@
+{
+  "pipeline": 2,
+  "rule": 8,
+  "args": [
+    222,
+    20,
+    12
+  ],
+  "variant": 1,
+  "topic": "Mixtures",
+  "level": "Medium",
+  "skill": "Dilution",
+  "unit": "%",
+  "stem": "At Orchid Labs a 222 kg batch of salt solution is 20% salt by mass. Pure water is added until the concentration falls to 12% salt by mass. Nothing is removed. What percentage of the final mass is the newly added water?",
+  "options": [
+    "8",
+    "41",
+    "60",
+    "40"
+  ],
+  "key": 3,
+  "hint": "Identify the fixed mass of the solute. Use this mass and the final concentration to determine the total final mass. The difference between the final mass and the initial mass represents the added water.",
+  "steps": [
+    "The salt mass stays at 44.4 kg. At 12% salt the final mass must be 370 kg. Subtract 222 kg.",
+    "222 × 20/12 − 222 = 148 kg",
+    "The added water is 148 of the final 370 kg. Divide and multiply by 100. The answer is 40 %.",
+    "Pitfall — Reporting the final mass instead of the water added."
+  ],
+  "option_notes": [
+    "Subtract concentrations",
+    "Arithmetic slip in the final operation",
+    "Report the original share",
+    "Correct result"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-09",
+        "name": "Dilution",
+        "method": "Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.",
+        "trap": "Reporting the final mass instead of the water added.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-12",
+        "name": "Reverse concentration",
+        "method": "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+        "trap": "Multiplying by the retention factor a second time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-07",
+        "name": "Dissolved mass",
+        "method": "Multiply the original mass by the sugar fraction. Add only the new pure sugar.",
+        "trap": "Applying the original percentage to the enlarged mass.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 210.05,
+    "query": "Dilution At Kesar Labs a 90 kg batch of brine is 15% salt by mass. Pure water is added until the concentration falls to 12% salt by mass. Nothing is removed. What percentage of the final mass is the newly added water?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "support": "222 kg batch of salt solution is 20% salt by mass",
+    "level": "Easy"
+  },
+  "read_hash": "93bc93008c68cb5500e6a5e86c38e5d642ec98d0587775eb266bafd3409cbaf5",
+  "seed": 666816379,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Medium · Dilution\nVerified reference: Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass. Reporting the final mass instead of the water added. Related retrieved comparisons: Multiplying by the retention factor a second time. Applying the original percentage to the enlarged mass.\nCandidates: 0. At Kesar Labs a 90 kg batch of brine is 15% salt by mass. Pure water is added until the concentration falls to 12% salt by mass. Nothing is removed. What percentage of the final mass is the newly added water?\n1. At Cedar Labs a 204 kg batch of saline solution is 15% salt by mass. Pure water is added until the concentration falls to 12% salt by mass. Nothing is removed. What percentage of the final mass is the newly added water?\n2. At Orchid Labs a 222 kg batch of salt solution is 20% salt by mass. Pure water is added until the concentration falls to 12% salt by mass. Nothing is removed. What percentage of the final mass is the newly added water?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "edec05ae5f58a63f29a07f0a64a08ba55a6251e61527dc3d090aa42d94e3a272",
+      "response": "{\n  \"candidate\": 2,\n  \"context\": \"salt solution\",\n  \"hint\": \"Identify the fixed mass of the solute. Use this mass and the final concentration to determine the total final mass. The difference between the final mass and the initial mass represents the added water.\",\"name\": \"Orchid\"\n}",
+      "seconds": 4.039,
+      "tokens": 443
+    },
+    "reader": {
+      "prompt": "You are reviewing a CAT Quant question without seeing any solution or key. Determine if one answer follows. Quote a short exact fragment carrying a necessary condition. Grade by the shortest reasoning route: Easy for direct application, Medium for linked inputs, Hard for reverse or interacting constraints. Return no answer key. Question: At Orchid Labs a 222 kg batch of salt solution is 20% salt by mass. Pure water is added until the concentration falls to 12% salt by mass. Nothing is removed. What percentage of the final mass is the newly added water?",
+      "prompt_hash": "9f448576517c19c8f5a0b8fbc4c1a69cede219d98ae91b397482ba490f938348",
+      "response": "{\n  \"level\": \"Easy\",\n  \"sufficient\": true,\n  \"support\": \"222 kg batch of salt solution is 20% salt by mass\"\n}",
+      "seconds": 2.652,
+      "tokens": 172
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement"
+    ],
+    "substitution": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "witnesses": [
+      "40"
+    ],
+    "nearest": {
+      "stem": "At Palm Labs a 150 kg batch of salt solution is 24% salt by mass. Pure water is added until the concentration falls to 16% salt by mass. Nothing is removed. How many kg of water are added?",
+      "score": 0.84756
+    }
+  }
+}

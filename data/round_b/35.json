@@ -1,0 +1,109 @@
+{
+  "pipeline": 2,
+  "rule": 15,
+  "args": [
+    27,
+    8
+  ],
+  "variant": 1,
+  "topic": "Percentages",
+  "level": "Medium",
+  "skill": "Revenue change",
+  "unit": "percentage points",
+  "stem": "At Palm Stores the unit price of a scarf rises by 27% while the number of units sold falls by 8%. By how many percentage points does the actual revenue growth fall short of the simple difference between the price rise and the volume fall?",
+  "options": [
+    "8",
+    "16.84",
+    "2.16",
+    "19"
+  ],
+  "key": 2,
+  "hint": "Revenue is the product of price and volume. To find the actual growth, multiply the growth factors of price and volume, then subtract one. The simple difference only works if the changes are negligible; for significant shifts, the interaction between price increase and volume decrease reduces the total gain compared to their arithmetic sum.",
+  "steps": [
+    "Use an initial revenue index of 100. The price factor is 1.27 and the volume factor is 0.92. Their product gives a new index of 116.84.",
+    "(127 × 92/100) − 100 = 16.84 %",
+    "The simple difference is 19 percentage points. Subtract the actual growth rate. The answer is 2.16 percentage points.",
+    "Pitfall — Simply subtracting rates ignores their interaction."
+  ],
+  "option_notes": [
+    "Use the volume decline",
+    "Report actual growth",
+    "Correct result",
+    "Give only the simple difference"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-16",
+        "name": "Revenue change",
+        "method": "Revenue equals price times volume. Multiply their growth factors and subtract one to recover the relative change.",
+        "trap": "Simply subtracting rates ignores their interaction.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-12",
+        "name": "Reverse concentration",
+        "method": "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+        "trap": "Multiplying by the retention factor a second time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-14",
+        "name": "Reverse markup",
+        "method": "Express the sale as a multiple of cost. Invert the profit multiplier.",
+        "trap": "Subtracting the profit percentage from the selling price uses the wrong base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 182.58,
+    "query": "Revenue change At Banyan Stores the unit price of a notebook rises by 36% while the number of units sold falls by 9%. By how many percentage points does the actual revenue growth fall short of the simple difference between the price rise and the volume fall?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "support": "The actual revenue growth is calculated as (1 + 0.27)(1 - 0.08) - 1 = 1.1524 - 1 = 15.24%. The simple difference between price rise and volume fall is 27 - 8 = 19%. The shortfall is 19 - 15.24 = 3.76 percentage points. The condition 'unit price rises by 27%' and 'units sold falls by 8%' directly determines the result.",
+    "level": "Easy"
+  },
+  "read_hash": "5ff529cde7eb66ed92481fd0af456780c8bc71032e22c0ae876c66608c4745b1",
+  "seed": 1170193310,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Medium · Revenue change\nVerified reference: Revenue equals price times volume. Multiply their growth factors and subtract one to recover the relative change. Simply subtracting rates ignores their interaction. Related retrieved comparisons: Multiplying by the retention factor a second time. Subtracting the profit percentage from the selling price uses the wrong base.\nCandidates: 0. At Banyan Stores the unit price of a notebook rises by 36% while the number of units sold falls by 9%. By how many percentage points does the actual revenue growth fall short of the simple difference between the price rise and the volume fall?\n1. At Pearl Stores the unit price of a pen rises by 29% while the number of units sold falls by 18%. By how many percentage points does the actual revenue growth fall short of the simple difference between the price rise and the volume fall?\n2. At Palm Stores the unit price of a scarf rises by 27% while the number of units sold falls by 8%. By how many percentage points does the actual revenue growth fall short of the simple difference between the price rise and the volume fall?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "f14ea72bfb072d6024064f4e7b2c46e032f942ea297023189553a8bd09a5bec1",
+      "response": "{\n  \"candidate\": 2,\n  \"context\": \"scarf\",\n  \"hint\": \"Revenue is the product of price and volume. To find the actual growth, multiply the growth factors of price and volume, then subtract one. The simple difference only works if the changes are negligible; for significant shifts, the interaction between price increase and volume decrease reduces the total gain compared to their arithmetic sum.\",\"name\": \"Palm\"}",
+      "seconds": 4.07,
+      "tokens": 449
+    },
+    "reader": {
+      "prompt": "You are reviewing a CAT Quant question without seeing any solution or key. Determine if one answer follows. Quote a short exact fragment carrying a necessary condition. Grade by the shortest reasoning route: Easy for direct application, Medium for linked inputs, Hard for reverse or interacting constraints. Return no answer key. Question: At Palm Stores the unit price of a scarf rises by 27% while the number of units sold falls by 8%. By how many percentage points does the actual revenue growth fall short of the simple difference between the price rise and the volume fall?",
+      "prompt_hash": "b872c7904a3c936841b03c43174a6a2a34d9a7693482342add9f6ca713cfb9d2",
+      "response": "{\n  \"level\": \"Easy\",\n  \"sufficient\": true,\n  \"support\": \"The actual revenue growth is calculated as (1 + 0.27)(1 - 0.08) - 1 = 1.1524 - 1 = 15.24%. The simple difference between price rise and volume fall is 27 - 8 = 19%. The shortfall is 19 - 15.24 = 3.76 percentage points. The condition 'unit price rises by 27%' and 'units sold falls by 8%' directly determines the result.\"\n}",
+      "seconds": 4.884,
+      "tokens": 264
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement",
+      "Reader quote unmatched"
+    ],
+    "substitution": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "witnesses": [
+      "2.16"
+    ],
+    "nearest": {
+      "stem": "In a Mumbai electronics shop, the unit price of a gadget rises by 37% while units sold fall by 18%. By what percentage does total revenue rise over its original value?",
+      "score": 0.76739
+    }
+  }
+}

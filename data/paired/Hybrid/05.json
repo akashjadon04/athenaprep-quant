@@ -1,0 +1,96 @@
+{
+  "rule": 5,
+  "args": [
+    60,
+    15,
+    75,
+    9
+  ],
+  "topic": "Motion",
+  "level": "Hard",
+  "skill": "Schedule gap",
+  "unit": "km",
+  "stem": "Rohan drives from Delhi to Jaipur at 60 km/h and arrives 15 minutes late. If he drives at 75 km/h, he arrives 9 minutes early. What is the distance in km?",
+  "options": [
+    "15",
+    "11.25",
+    "30",
+    "120"
+  ],
+  "key": 3,
+  "hint": "The time gap equals the sum of the early and late margins.",
+  "steps": [
+    "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+    "((15 + 9)/60) ÷ (1/60 − 1/75) = 120 km",
+    "Pitfall — Subtracting the early margin from the lateness."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-02",
+        "name": "Closing speed",
+        "method": "When vehicles approach each other, the gap closes at the sum of their speeds.",
+        "trap": "Subtracting rates as in an overtaking problem.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 40.61
+  },
+  "reading": {
+    "method": 0,
+    "support": "Rohan drives from Delhi to Jaipur at 60 km/h and arrives 15 minutes late. If he drives at 75 km/h, he arrives 9 minutes early. What is the distance in km?",
+    "sufficient": true,
+    "givens": [
+      60,
+      15,
+      75,
+      9
+    ],
+    "relation": "other"
+  },
+  "read_hash": "86695b4b5f94c74e8c36cd5b52b2c3a72d468780e9b745e4b25274f46f71f525",
+  "seed": 445,
+  "model": "athena:4b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: At 60 km/h a driver would arrive 15 minutes late. At 75 km/h the driver would arrive 9 minutes early for the same appointment, leaving at the same time. How long is the route in km?\nOptional reference notes: The difference between the two journey times equals the sum of the early and late margins. Distances match. Divide distance by speed to obtain hours. Convert to minutes before adding the stop. When vehicles approach each other, the gap closes at the sum of their speeds.\nEditorial focus: ",
+      "prompt_hash": "e847127f9db273c6aa746313ed263295123dca34b21428a006d4a5ce38f75629",
+      "response": "{\n  \"hint\": \"The time gap equals the sum of the early and late margins.\",\n  \"question\": \"Rohan drives from Delhi to Jaipur at 60 km/h and arrives 15 minutes late. If he drives at 75 km/h, he arrives 9 minutes early. What is the distance in km?\"\n}",
+      "seconds": 2.757,
+      "tokens": 300
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: Rohan drives from Delhi to Jaipur at 60 km/h and arrives 15 minutes late. If he drives at 75 km/h, he arrives 9 minutes early. What is the distance in km?",
+      "prompt_hash": "ec4f85c05b4eaf285d9ca3b1ded4c02584ca7f6d1d4716ad03c3f421153f36e9",
+      "response": "{\n  \"method\": 0,\n  \"sufficient\": true,\n  \"support\": \"Rohan drives from Delhi to Jaipur at 60 km/h and arrives 15 minutes late. If he drives at 75 km/h, he arrives 9 minutes early. What is the distance in km?\"\n}",
+      "seconds": 2.745,
+      "tokens": 285
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [
+      "Constraint drift"
+    ],
+    "witnesses": [
+      "120"
+    ],
+    "nearest": null
+  }
+}

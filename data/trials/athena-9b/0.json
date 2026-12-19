@@ -1,0 +1,96 @@
+{
+  "rule": 4,
+  "args": [
+    60,
+    40,
+    15,
+    45
+  ],
+  "topic": "Motion",
+  "level": "Hard",
+  "skill": "Hidden distance",
+  "unit": "km",
+  "stem": "Mr. Verma drives from Pune to Nashik and back, covering two legs of equal distance. He travels the first leg at 60 km/h and the second at 40 km/h. Including a single 15-minute stop, his average speed is 45 km/h. What is the total distance in km?",
+  "options": [
+    "90",
+    "112.5",
+    "180",
+    "11.25"
+  ],
+  "key": 2,
+  "hint": "Average speed over equal legs uses harmonic mean.",
+  "steps": [
+    "Equal lengths require the harmonic mean while moving. Elapsed time includes the pause. Solve the resulting linear equation for the distance.",
+    "(15/60) ÷ (1/45 − 1/120 − 1/80) = 180 km",
+    "Pitfall — Equal driving times give a different moving speed."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-05",
+        "name": "Hidden distance",
+        "method": "Equal lengths require the harmonic mean while moving. Elapsed time includes the pause. Solve the resulting linear equation for the distance.",
+        "trap": "Equal driving times give a different moving speed.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-03",
+        "name": "Return journey",
+        "method": "Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times.",
+        "trap": "Taking the arithmetic mean assumes equal driving times.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 51.95
+  },
+  "reading": {
+    "method": 2,
+    "support": "Mr. Verma drives from Pune to Nashik and back",
+    "sufficient": true,
+    "givens": [
+      60,
+      40,
+      15,
+      45
+    ],
+    "relation": "other"
+  },
+  "read_hash": "6f5159d7fd18ae328877085c7edc34ba27791e3b2d961c5762ae15230cb3c738",
+  "seed": 900,
+  "model": "athena:9b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. Preserve the phrase 'equal distance'.\nBlueprint: A vehicle travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 15-minute stop, its average speed is 45 km/h. What is the total distance in km?\nOptional reference notes: Equal lengths require the harmonic mean while moving. Elapsed time includes the pause. Solve the resulting linear equation for the distance. Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times. Divide distance by speed to obtain hours. Convert to minutes before adding the stop.\nEditorial focus: ",
+      "prompt_hash": "0b23f07ae3ae66a3f7bf63e8bd27b6fdc88a9c0f9183e31eeac6ec30cdfaff80",
+      "response": "{\n  \"hint\": \"Average speed over equal legs uses harmonic mean.\",\n  \"question\": \"Mr. Verma drives from Pune to Nashik and back, covering two legs of equal distance. He travels the first leg at 60 km/h and the second at 40 km/h. Including a single 15-minute stop, his average speed is 45 km/h. What is the total distance in km?\"\n}",
+      "seconds": 14.745,
+      "tokens": 350
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: Mr. Verma drives from Pune to Nashik and back, covering two legs of equal distance. He travels the first leg at 60 km/h and the second at 40 km/h. Including a single 15-minute stop, his average speed is 45 km/h. What is the total distance in km?",
+      "prompt_hash": "56799d1fa329ee1a0e4e88d6e003d1cb2830f8cd3ffef780cdb0d0e21f2aaa9d",
+      "response": "{\n  \"method\": 2,\n  \"sufficient\": true,\n  \"support\": \"Mr. Verma drives from Pune to Nashik and back\"\n}",
+      "seconds": 3.188,
+      "tokens": 274
+    },
+    "digest": "63389498bd45a2809bb107f4ad93917158522efd9054dd4d6822a627d6931b0e"
+  },
+  "checks": {
+    "flags": [
+      "Constraint drift"
+    ],
+    "witnesses": [
+      "180"
+    ],
+    "nearest": null
+  }
+}

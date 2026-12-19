@@ -1,0 +1,108 @@
+{
+  "pipeline": 2,
+  "rule": 4,
+  "args": [
+    75,
+    50,
+    27,
+    56
+  ],
+  "variant": 0,
+  "topic": "Motion",
+  "level": "Hard",
+  "skill": "Hidden distance",
+  "unit": "km",
+  "stem": "A taxi based in Lucknow travels two legs of equal distance at 75 and 50 km/h respectively. Including a single 27-minute halt, the overall average speed is 56 km/h. Find the total distance in km.",
+  "options": [
+    "25.2",
+    "378",
+    "379",
+    "189"
+  ],
+  "key": 1,
+  "hint": "The total time consists of the sum of travel durations and the halt; equating the total time calculated via the average speed to the sum of individual travel times yields a linear equation for the unknown distance.",
+  "steps": [
+    "Let D be the total km. Moving time is D/150 + D/100 hours. Total time D/56 includes 27/60 hours at rest. Subtract moving time and solve for D.",
+    "(27/60) ÷ (1/56 − 1/150 − 1/100) = 378 km",
+    "Pitfall — Equal driving times give a different moving speed."
+  ],
+  "option_notes": [
+    "Multiply the average speed by the stop time",
+    "Correct result",
+    "Arithmetic slip in the final operation",
+    "Report one leg only"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-05",
+        "name": "Hidden distance",
+        "method": "Equal lengths require the harmonic mean while moving. Elapsed time includes the pause. Solve the resulting linear equation for the distance.",
+        "trap": "Equal driving times give a different moving speed.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-03",
+        "name": "Return journey",
+        "method": "Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times.",
+        "trap": "Taking the arithmetic mean assumes equal driving times.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 158.68,
+    "query": "Hidden distance A tour bus based in Pune travels two legs of equal distance at 80 and 48 km/h respectively. Including a single 19-minute halt, the overall average speed is 54 km/h. Find the total distance in km.",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Hard",
+    "fact": 1,
+    "support": "Including a single 27-minute halt, the overall average speed is 56 km/h."
+  },
+  "read_hash": "e32b5878b25ec878537962b014f2714a921deb804ef8082f6ac5c59f9ad7d46d",
+  "seed": 1055700008,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Hard · Hidden distance\nVerified reference: Equal lengths require the harmonic mean while moving. Elapsed time includes the pause. Solve the resulting linear equation for the distance. Equal driving times give a different moving speed. Related retrieved comparisons: Taking the arithmetic mean assumes equal driving times. Subtracting the early margin from the lateness.\nCandidates: 0. A tour bus based in Pune travels two legs of equal distance at 80 and 48 km/h respectively. Including a single 19-minute halt, the overall average speed is 54 km/h. Find the total distance in km.\n1. A shuttle based in Delhi travels two legs of equal distance at 96 and 64 km/h respectively. Including a single 22-minute halt, the overall average speed is 72 km/h. Find the total distance in km.\n2. A taxi based in Lucknow travels two legs of equal distance at 75 and 50 km/h respectively. Including a single 27-minute halt, the overall average speed is 56 km/h. Find the total distance in km.\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "30a5c5aaa9586d2450cd885a389cfa7c9ffa8f9921a148c7bc8fa559ac9c0713",
+      "response": "{\n  \"candidate\": 2,\n  \"context\": \"taxi\",\n  \"hint\": \"The total time consists of the sum of travel durations and the halt; equating the total time calculated via the average speed to the sum of individual travel times yields a linear equation for the unknown distance.\",\"name\": \"Lucknow\"\n}",
+      "seconds": 3.069,
+      "tokens": 429
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. A taxi based in Lucknow travels two legs of equal distance at 75 and 50 km/h respectively. 1. Including a single 27-minute halt, the overall average speed is 56 km/h.\nQuestion: Find the total distance in km.",
+      "prompt_hash": "6807b990bfcfff8946f8623e5f107afefbf299b8970a4fe26b8dd30e0e80dc3a",
+      "response": "{\n  \"fact\": 1,\n  \"level\": \"Hard\",\n  \"sufficient\": true\n}",
+      "seconds": 1.53,
+      "tokens": 197
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [],
+    "substitution": [
+      false,
+      true,
+      false,
+      false
+    ],
+    "witnesses": [
+      "378"
+    ],
+    "nearest": {
+      "stem": "A taxi based in Bhopal travels two legs of equal distance at 72 and 48 km/h respectively. Including a single 35-minute halt, the overall average speed is 54 km/h. Find the total distance in km.",
+      "score": 0.87237
+    }
+  }
+}

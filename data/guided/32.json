@@ -1,0 +1,33 @@
+{
+  "stem": "For a positive whole number of units, the first 30 cost 4 rupees each, the next 20 cost 7 rupees each, and every remaining unit costs 11 rupees. A fixed fee of 25 rupees applies. If the total bill is 428 rupees, how many units were consumed?",
+  "options": [
+    72,
+    55,
+    63,
+    48
+  ],
+  "key": 2,
+  "answer": 63,
+  "flags": [],
+  "level": "Hard",
+  "reason": "Test 30 units (428-25-120=283), then 20 units (283-140=143), then 13 units (143-143=0). Total 63.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: For a positive whole number of units, the first 30 cost 4 rupees each, the next 20 cost 7 each and every remaining unit costs 11. A fixed fee of 25 applies. Total bill 428 rupees. Ask units consumed.\nVerified integer key for distractor design only: 63",
+      "prompt_hash": "7564b59282ea756e883f99263173d9f7b116fdaa5e683d8a7916dc316013fb22",
+      "response": "{\n  \"first_error\": 55,\n  \"question\": \"For a positive whole number of units, the first 30 cost 4 rupees each, the next 20 cost 7 rupees each, and every remaining unit costs 11 rupees. A fixed fee of 25 rupees applies. If the total bill is 428 rupees, how many units were consumed?\",\n  \"second_error\": 48,\n  \"third_error\": 72\n}",
+      "seconds": 3.503,
+      "tokens": 263
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: For a positive whole number of units, the first 30 cost 4 rupees each, the next 20 cost 7 rupees each, and every remaining unit costs 11 rupees. A fixed fee of 25 rupees applies. If the total bill is 428 rupees, how many units were consumed?",
+      "prompt_hash": "0bc8b710712ffef333e5e9bdc2fb76094d50c58557369961d3e5361c4e2a0e90",
+      "response": "{\n  \"route\": \"Interacting\",\n  \"shortest_method\": \"Test 30 units (428-25-120=283), then 20 units (283-140=143), then 13 units (143-143=0). Total 63.\"\n}",
+      "seconds": 2.724,
+      "tokens": 252
+    }
+  },
+  "steps": [
+    "After the fee, 403 rupees remain. The first 50 units cost 120 + 140 = 260. The remaining 143 buys 13 units at 11. The total is 63."
+  ]
+}

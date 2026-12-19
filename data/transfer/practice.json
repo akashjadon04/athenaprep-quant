@@ -1,0 +1,1058 @@
+[
+  {
+    "record": 36,
+    "stem": "A convex polygon has exactly 11 sides. What is the sum of its interior angles in degrees?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Easy",
+    "skill": "Interior angles",
+    "variant": 0,
+    "key": 1,
+    "options": [
+      "1800",
+      "1620",
+      "1980",
+      "1440"
+    ],
+    "steps": [
+      "Triangulate from one vertex into 9 triangles. Each contributes 180 degrees, so the sum is 1620."
+    ],
+    "source": "guided/00.json",
+    "wording_edited": false,
+    "choices_repaired": true
+  },
+  {
+    "record": 37,
+    "stem": "What is the median of the seven scores: 23, 15, 19, 28, 17, 16, and 32?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Easy",
+    "skill": "Median",
+    "variant": 0,
+    "key": 0,
+    "options": [
+      "19",
+      "23",
+      "15",
+      "16"
+    ],
+    "steps": [
+      "Sort as 15, 16, 17, 19, 23, 28, 32. The fourth entry is 19."
+    ],
+    "source": "guided/01.json",
+    "wording_edited": false,
+    "choices_repaired": false
+  },
+  {
+    "record": 38,
+    "stem": "A printing service charges a fixed fee of 85 rupees plus 12 rupees for each page printed. What is the total cost to print 15 pages?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Easy",
+    "skill": "Linear substitution",
+    "variant": 0,
+    "key": 1,
+    "options": [
+      "319",
+      "265",
+      "297",
+      "180"
+    ],
+    "steps": [
+      "The pages cost 12 × 15 = 180 rupees. Adding 85 gives 265."
+    ],
+    "source": "guided/02.json",
+    "wording_edited": false,
+    "choices_repaired": true
+  },
+  {
+    "record": 39,
+    "stem": "A square plot of land has a side length of 13 metres. Calculate the square of the length of its diagonal, expressed in square metres.",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Easy",
+    "skill": "Square diagonal",
+    "variant": 0,
+    "key": 3,
+    "options": [
+      "250",
+      "143",
+      "169",
+      "338"
+    ],
+    "steps": [
+      "By Pythagoras the squared diagonal is 13² + 13² = 338."
+    ],
+    "source": "guided/03.json",
+    "wording_edited": false,
+    "choices_repaired": false
+  },
+  {
+    "record": 40,
+    "stem": "In an arithmetic progression, the first term is 5 and the common difference is 4. What is the value of the 18th term?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Easy",
+    "skill": "Arithmetic progression",
+    "variant": 0,
+    "key": 0,
+    "options": [
+      "73",
+      "5",
+      "69",
+      "77"
+    ],
+    "steps": [
+      "There are 17 increments from the first term. Adding 68 to 5 gives 73."
+    ],
+    "source": "guided/04.json",
+    "wording_edited": false,
+    "choices_repaired": true
+  },
+  {
+    "record": 41,
+    "stem": "A craftsperson uses all 84 red beads and 126 blue beads to make identical packs, each with the same number of beads of each colour as every other pack. What is the largest possible number of packs?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Easy",
+    "skill": "Common divisor",
+    "variant": 0,
+    "key": 3,
+    "options": [
+      "21",
+      "14",
+      "18",
+      "42"
+    ],
+    "steps": [
+      "Each count must be divisible by the number of packs. Their gcd is 42, attained with 2 red and 3 blue."
+    ],
+    "source": "guided/05.json",
+    "wording_edited": true,
+    "choices_repaired": false
+  },
+  {
+    "record": 42,
+    "stem": "Find the positive integer x if 3 raised to the power of x equals 729.",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Easy",
+    "skill": "Powers",
+    "variant": 0,
+    "key": 3,
+    "options": [
+      "5",
+      "8",
+      "4",
+      "6"
+    ],
+    "steps": [
+      "Multiplying 3 by itself six times gives 729. Powers of 3 strictly increase."
+    ],
+    "source": "guided/06.json",
+    "wording_edited": false,
+    "choices_repaired": false
+  },
+  {
+    "record": 43,
+    "stem": "A particle starts at the grid point (2, 3) and must reach the grid point (11, 15). At each step, the particle can move only one unit horizontally or one unit vertically. What is the minimum number of moves required to reach the destination?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Easy",
+    "skill": "Manhattan distance",
+    "variant": 0,
+    "key": 3,
+    "options": [
+      "23",
+      "22",
+      "20",
+      "21"
+    ],
+    "steps": [
+      "Nine horizontal and twelve vertical moves are necessary and sufficient. Their sum is 21."
+    ],
+    "source": "guided/07.json",
+    "wording_edited": false,
+    "choices_repaired": false
+  },
+  {
+    "record": 44,
+    "stem": "In a class of 87 pupils, 49 study Hindi and 45 study French. Exactly 11 pupils study neither subject. How many pupils study both Hindi and French?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Medium",
+    "skill": "Two sets",
+    "variant": 0,
+    "key": 2,
+    "options": [
+      "20",
+      "19",
+      "18",
+      "7"
+    ],
+    "steps": [
+      "The union has 76 pupils. The two counts total 94, so the overlap is 18."
+    ],
+    "source": "guided/08.json",
+    "wording_edited": false,
+    "choices_repaired": true
+  },
+  {
+    "record": 45,
+    "stem": "Two pumps operate at constant rates. Pump A fills a certain tank alone in 12 hours, and Pump B fills the same empty tank alone in 18 hours. If both pumps work simultaneously on the empty tank with no leaks, how many minutes will it take to fill the tank?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Medium",
+    "skill": "Combined work",
+    "variant": 0,
+    "key": 2,
+    "options": [
+      "324",
+      "216",
+      "432",
+      "144"
+    ],
+    "steps": [
+      "Their rates sum to 5/36 tank per hour. One tank takes 36/5 hours, or 432 minutes."
+    ],
+    "source": "guided/09.json",
+    "wording_edited": false,
+    "choices_repaired": false
+  },
+  {
+    "record": 46,
+    "stem": "Two distinct real numbers have a sum of 13 and a product of 30. What is the sum of their squares?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Medium",
+    "skill": "Quadratic roots",
+    "variant": 0,
+    "key": 2,
+    "options": [
+      "121",
+      "115",
+      "109",
+      "169"
+    ],
+    "steps": [
+      "The square of the sum counts the product twice. Subtract 60 from 169 to get 109."
+    ],
+    "source": "guided/10.json",
+    "wording_edited": false,
+    "choices_repaired": true
+  },
+  {
+    "record": 47,
+    "stem": "A small theatre has five rows of seats. The first row contains 4 seats. Each subsequent row contains twice as many seats as the row immediately preceding it. What is the total number of seats in the theatre?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Medium",
+    "skill": "Geometric series",
+    "variant": 0,
+    "key": 1,
+    "options": [
+      "128",
+      "124",
+      "120",
+      "64"
+    ],
+    "steps": [
+      "The five row sizes are 4, 8, 16, 32 and 64. Together they seat 124."
+    ],
+    "source": "guided/11.json",
+    "wording_edited": false,
+    "choices_repaired": true
+  },
+  {
+    "record": 48,
+    "stem": "How many positive divisors does the number 360 have?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Medium",
+    "skill": "Divisor count",
+    "variant": 0,
+    "key": 2,
+    "options": [
+      "32",
+      "12",
+      "24",
+      "18"
+    ],
+    "steps": [
+      "360 = 2³ × 3² × 5. The three exponents have 4, 3 and 2 choices. Their product is 24."
+    ],
+    "source": "guided/12.json",
+    "wording_edited": false,
+    "choices_repaired": true
+  },
+  {
+    "record": 49,
+    "stem": "Triangle ABC has vertices at coordinates A(1, 2), B(9, 2), and C(5, 11). Find the area of triangle ABC in square units.",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Medium",
+    "skill": "Coordinate area",
+    "variant": 0,
+    "key": 0,
+    "options": [
+      "36",
+      "25",
+      "72",
+      "45"
+    ],
+    "steps": [
+      "The horizontal base spans 8. The height is 11 − 2 = 9. Half their product is 36."
+    ],
+    "source": "guided/13.json",
+    "wording_edited": false,
+    "choices_repaired": true
+  },
+  {
+    "record": 50,
+    "stem": "Two distinct fair six-sided dice are rolled. If the sum of the numbers showing on the two dice is 8, how many possible ordered pairs of outcomes exist?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Medium",
+    "skill": "Conditional counting",
+    "variant": 0,
+    "key": 1,
+    "options": [
+      "9",
+      "5",
+      "7",
+      "4"
+    ],
+    "steps": [
+      "The first die may show 2 through 6. Each determines a different valid second result, giving 5 ordered pairs."
+    ],
+    "source": "guided/14.json",
+    "wording_edited": false,
+    "choices_repaired": true
+  },
+  {
+    "record": 51,
+    "stem": "The average of 9 test scores is 32. One score of 20 is removed from the set, and two new scores of 35 and 47 are added to the set. What is the new average of the scores?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Medium",
+    "skill": "Changed mean",
+    "variant": 0,
+    "key": 3,
+    "options": [
+      "36",
+      "34",
+      "31",
+      "35"
+    ],
+    "steps": [
+      "The new total is 9 × 32 − 20 + 35 + 47 = 350 across ten scores. The mean is 35."
+    ],
+    "source": "guided/15.json",
+    "wording_edited": false,
+    "choices_repaired": false
+  },
+  {
+    "record": 52,
+    "stem": "There are 5 distinct novels and 3 distinct dictionaries. In how many ways can these 8 books be arranged on a single shelf such that no two dictionaries are adjacent?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Hard",
+    "skill": "Constrained arrangements",
+    "variant": 0,
+    "key": 1,
+    "options": [
+      "2880",
+      "14400",
+      "7200",
+      "10800"
+    ],
+    "steps": [
+      "The novels have 120 orders. Six gaps remain. Assign three distinct dictionaries to different gaps in 6 × 5 × 4 ways. Multiply to obtain 14400."
+    ],
+    "source": "guided/16.json",
+    "wording_edited": false,
+    "choices_repaired": true
+  },
+  {
+    "record": 53,
+    "stem": "How many ordered triples of nonnegative integers (a, b, c) satisfy a + b + c = 14 if no entry exceeds 6?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Hard",
+    "skill": "Bounded integer solutions",
+    "variant": 0,
+    "key": 1,
+    "options": [
+      "21",
+      "15",
+      "42",
+      "120"
+    ],
+    "steps": [
+      "Replace each entry x by 6 − x. The new entries total 4, so the upper bounds are automatic. Stars and bars gives 6 choose 2 = 15."
+    ],
+    "source": "guided/17.json",
+    "wording_edited": true,
+    "choices_repaired": true
+  },
+  {
+    "record": 54,
+    "stem": "If positive integers x and y satisfy the equation 3x + 2y = 40, what is the maximum possible value of the product xy?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Hard",
+    "skill": "Integer optimisation",
+    "variant": 0,
+    "key": 1,
+    "options": [
+      "80",
+      "66",
+      "75",
+      "64"
+    ],
+    "steps": [
+      "x must be even. The concave product x(40 − 3x)/2 peaks at x = 20/3 over the reals. Test 6 and 8 for products 66 and 64. Maximum 66."
+    ],
+    "source": "guided/18.json",
+    "wording_edited": true,
+    "choices_repaired": true
+  },
+  {
+    "record": 55,
+    "stem": "What is the least positive integer that leaves a remainder of 2 when divided by 5, a remainder of 3 when divided by 7, and a remainder of 4 when divided by 9?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Hard",
+    "skill": "Simultaneous remainders",
+    "variant": 0,
+    "key": 2,
+    "options": [
+      "1687",
+      "1258",
+      "157",
+      "152"
+    ],
+    "steps": [
+      "Doubling and adding 1 gives a multiple of 5, 7 and 9. The least positive common multiple is 315. Halve 314 for 157."
+    ],
+    "source": "guided/19.json",
+    "wording_edited": false,
+    "choices_repaired": true
+  },
+  {
+    "record": 56,
+    "stem": "How many integers x satisfy |x − 2| + |x + 5| ≤ 13 and are divisible by 3?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Hard",
+    "skill": "Absolute value regions",
+    "variant": 0,
+    "key": 0,
+    "options": [
+      "4",
+      "3",
+      "6",
+      "9"
+    ],
+    "steps": [
+      "Inside [−5, 2] the sum is 7. The outside slopes are ±2 so it extends 3 units each way to [−8, 5]. Multiples of 3 are −6, −3, 0, 3, giving 4."
+    ],
+    "source": "guided/20.json",
+    "wording_edited": true,
+    "choices_repaired": false
+  },
+  {
+    "record": 57,
+    "stem": "Among 100 people, 53 play chess, 46 play tennis and 41 swim. The pairwise counts, including those who do all three, are 22 for chess and tennis, 18 for chess and swimming, and 17 for tennis and swimming. Eight do none. How many do exactly one?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Hard",
+    "skill": "Three sets",
+    "variant": 0,
+    "key": 0,
+    "options": [
+      "53",
+      "52",
+      "51",
+      "54"
+    ],
+    "steps": [
+      "The union is 92. Inclusion-exclusion gives a triple of 92 − 140 + 57 = 9. Exactly two totals 57 − 27 = 30. Exactly one is 92 − 30 − 9 = 53."
+    ],
+    "source": "guided/21.json",
+    "wording_edited": true,
+    "choices_repaired": false
+  },
+  {
+    "record": 58,
+    "stem": "A shortest path from (0,0) to (5,4) moves one unit right or up at each step. How many such paths visit neither (2,1) nor (3,3)?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Hard",
+    "skill": "Overlapping paths",
+    "variant": 0,
+    "key": 1,
+    "options": [
+      "39",
+      "33",
+      "37",
+      "35"
+    ],
+    "steps": [
+      "126 total. Through the first point there are 3 × 20 = 60. Through the second, 20 × 3 = 60. Through both, 3 × 3 × 3 = 27. Subtract the two counts and add the overlap for 33."
+    ],
+    "source": "guided/22.json",
+    "wording_edited": true,
+    "choices_repaired": false
+  },
+  {
+    "record": 59,
+    "stem": "What is the smallest positive integer n such that n! ends in exactly 24 zeros when written in base ten?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Hard",
+    "skill": "Trailing zeros",
+    "variant": 0,
+    "key": 2,
+    "options": [
+      "101",
+      "102",
+      "100",
+      "99"
+    ],
+    "steps": [
+      "A factor of five is limiting. At 100 there are 20 + 4 factors of five. At 99 there are only 19 + 3. Hence 100 is the minimum."
+    ],
+    "source": "guided/23.json",
+    "wording_edited": true,
+    "choices_repaired": true
+  },
+  {
+    "record": 60,
+    "stem": "A closed cube has an edge length of 7 cm. What is the total outside surface area in square cm?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Easy",
+    "skill": "Cube surface",
+    "variant": 0,
+    "key": 2,
+    "options": [
+      "49",
+      "196",
+      "294",
+      "343"
+    ],
+    "steps": [
+      "Each of the six faces is a 7 by 7 square with area 49 cm². The six areas sum to 294 cm²."
+    ],
+    "source": "guided/24.json",
+    "wording_edited": false,
+    "choices_repaired": true
+  },
+  {
+    "record": 61,
+    "stem": "At exactly 4 o'clock on a standard analogue clock, what is the smaller angle in degrees between the hour hand and the minute hand?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Easy",
+    "skill": "Clock angles",
+    "variant": 0,
+    "key": 2,
+    "options": [
+      "140",
+      "130",
+      "120",
+      "110"
+    ],
+    "steps": [
+      "The hands are four hour marks apart. Each mark spans 360/12 = 30 degrees. The smaller angle is 4 × 30 = 120 degrees."
+    ],
+    "source": "guided/25.json",
+    "wording_edited": false,
+    "choices_repaired": false
+  },
+  {
+    "record": 62,
+    "stem": "The function f(x) is defined as f(x) = 7x - 9. If f(t) = 68, what is the value of t?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Easy",
+    "skill": "Function inversion",
+    "variant": 0,
+    "key": 3,
+    "options": [
+      "8",
+      "12",
+      "13",
+      "11"
+    ],
+    "steps": [
+      "Undo the subtraction by adding 9 to obtain 7t = 77. Divide by 7 to find t = 11. Indeed 7 × 11 − 9 = 68."
+    ],
+    "source": "guided/26.json",
+    "wording_edited": false,
+    "choices_repaired": true
+  },
+  {
+    "record": 63,
+    "stem": "A circular park has a radius of 14 metres. Using the value of π = 22/7, calculate the circumference of the park in metres.",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Easy",
+    "skill": "Circle perimeter",
+    "variant": 0,
+    "key": 1,
+    "options": [
+      "616",
+      "88",
+      "44",
+      "176"
+    ],
+    "steps": [
+      "The diameter is 28 metres. Multiply by 22/7 for a circumference of 88 metres."
+    ],
+    "source": "guided/27.json",
+    "wording_edited": false,
+    "choices_repaired": true
+  },
+  {
+    "record": 64,
+    "stem": "What is the units digit of 7 raised to the power of 2026?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Medium",
+    "skill": "Last digit",
+    "variant": 0,
+    "key": 3,
+    "options": [
+      "3",
+      "1",
+      "0",
+      "9"
+    ],
+    "steps": [
+      "The units digits repeat as 7, 9, 3, 1. The exponent 2026 leaves remainder 2 on division by 4. Take the second digit, 9."
+    ],
+    "source": "guided/28.json",
+    "wording_edited": false,
+    "choices_repaired": false
+  },
+  {
+    "record": 65,
+    "stem": "Two similar triangles have corresponding sides in the ratio 3 to 5. The area of the smaller triangle is 63 square units. What is the area of the larger triangle in square units?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Medium",
+    "skill": "Similar figures",
+    "variant": 0,
+    "key": 1,
+    "options": [
+      "147",
+      "175",
+      "126",
+      "105"
+    ],
+    "steps": [
+      "Both base and height scale by 5/3. Multiply 63 by 25/9 to obtain 175 square units."
+    ],
+    "source": "guided/29.json",
+    "wording_edited": false,
+    "choices_repaired": true
+  },
+  {
+    "record": 66,
+    "stem": "A sequence begins with the first term equal to 2 and the second term equal to 5. For any term starting from the third, the value is calculated as twice the value of the previous term minus the value of the term before that, plus 1. What is the value of the sixth term in this sequence?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Medium",
+    "skill": "Recurrence",
+    "variant": 0,
+    "key": 3,
+    "options": [
+      "23",
+      "29",
+      "19",
+      "27"
+    ],
+    "steps": [
+      "The first difference starts at 3 and increases by 1 each time. Add 3, 4, 5, 6 and 7 to the starting 2, giving 27."
+    ],
+    "source": "guided/30.json",
+    "wording_edited": false,
+    "choices_repaired": false
+  },
+  {
+    "record": 67,
+    "stem": "The integer written as 243 in base 5 is equal to what number in base 10?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Medium",
+    "skill": "Base conversion",
+    "variant": 0,
+    "key": 3,
+    "options": [
+      "243",
+      "125",
+      "53",
+      "73"
+    ],
+    "steps": [
+      "The place weights from left to right are 25, 5 and 1. The three contributions are 50, 20 and 3, totalling 73."
+    ],
+    "source": "guided/31.json",
+    "wording_edited": true,
+    "choices_repaired": true
+  },
+  {
+    "record": 68,
+    "stem": "For a positive whole number of units, the first 30 cost 4 rupees each, the next 20 cost 7 rupees each, and every remaining unit costs 11 rupees. A fixed fee of 25 rupees applies. If the total bill is 428 rupees, how many units were consumed?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Hard",
+    "skill": "Piecewise billing",
+    "variant": 0,
+    "key": 0,
+    "options": [
+      "63",
+      "48",
+      "55",
+      "72"
+    ],
+    "steps": [
+      "After the fee, 403 rupees remain. The first 50 units cost 120 + 140 = 260. The remaining 143 buys 13 units at 11. The total is 63."
+    ],
+    "source": "guided/32.json",
+    "wording_edited": false,
+    "choices_repaired": false
+  },
+  {
+    "record": 69,
+    "stem": "A two-digit positive integer has nonzero digits. This integer exceeds the number formed by reversing its digits by 36. Additionally, the product of its digits is 21. What is the original integer?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Hard",
+    "skill": "Cryptarithm",
+    "variant": 0,
+    "key": 2,
+    "options": [
+      "32",
+      "42",
+      "73",
+      "52"
+    ],
+    "steps": [
+      "The difference of the numbers is nine times the difference of the digits. The digits differ by 4. Only 7 and 3 have product 21 among digits, and the larger is first. Verify 73 − 37 = 36."
+    ],
+    "source": "guided/33.json",
+    "wording_edited": false,
+    "choices_repaired": false
+  },
+  {
+    "record": 70,
+    "stem": "A committee of four members is to be selected from a group of ten distinct individuals. Among these ten individuals, there are three specific designated members: Member A, Member B, and Member C. The selection must satisfy the following conditions: Member A and Member B cannot both be selected for the committee; however, Member C must definitely be included. How many distinct valid committees can be formed?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Hard",
+    "skill": "Subsets with exclusions",
+    "variant": 0,
+    "key": 3,
+    "options": [
+      "84",
+      "99",
+      "110",
+      "77"
+    ],
+    "steps": [
+      "With the required member fixed there are 9 choose 3 = 84 possibilities. Seven selections contain the forbidden pair. This leaves 77."
+    ],
+    "source": "guided/34.json",
+    "wording_edited": false,
+    "choices_repaired": true
+  },
+  {
+    "record": 71,
+    "stem": "Consider a rectangular grid composed of 4 rows and 5 columns of unit squares. How many rectangles can be formed using the grid lines such that the rectangles are not squares?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Hard",
+    "skill": "Rectangular grid",
+    "variant": 0,
+    "key": 1,
+    "options": [
+      "120",
+      "110",
+      "115",
+      "105"
+    ],
+    "steps": [
+      "Choose two of 5 horizontal lines and two of 6 vertical lines for 150 rectangles. There are 20 + 12 + 6 + 2 = 40 squares. Removing them leaves 110."
+    ],
+    "source": "guided/35.json",
+    "wording_edited": false,
+    "choices_repaired": false
+  },
+  {
+    "record": 72,
+    "stem": "A rhombus has diagonals measuring 12 cm and 16 cm respectively. What is the area of the rhombus in square centimeters?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Easy",
+    "skill": "Rhombus",
+    "variant": 0,
+    "key": 0,
+    "options": [
+      "96",
+      "64",
+      "48",
+      "128"
+    ],
+    "steps": [
+      "The diagonals split the rhombus into four right triangles, each with legs 6 and 8. Their areas add to 4 × 24 = 96 square cm."
+    ],
+    "source": "final/00.json",
+    "wording_edited": false,
+    "choices_repaired": false
+  },
+  {
+    "record": 73,
+    "stem": "What is the base-2 logarithm of 128?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Easy",
+    "skill": "One logarithm",
+    "variant": 0,
+    "key": 2,
+    "options": [
+      "8",
+      "9",
+      "7",
+      "6"
+    ],
+    "steps": [
+      "The logarithm asks for the exponent. Since 2 multiplied by itself seven times gives 128, the exponent is 7."
+    ],
+    "source": "final/01.json",
+    "wording_edited": true,
+    "choices_repaired": false
+  },
+  {
+    "record": 74,
+    "stem": "A sum of 5000 rupees is invested at an annual simple interest rate of 7 percent for a period of 3 years. What is the total interest earned in rupees?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Easy",
+    "skill": "Simple interest",
+    "variant": 0,
+    "key": 2,
+    "options": [
+      "2100",
+      "700",
+      "1050",
+      "350"
+    ],
+    "steps": [
+      "Each year adds 5000 × 7/100 = 350 rupees. The principal stays fixed. Three equal interest payments give 1050 rupees."
+    ],
+    "source": "final/02.json",
+    "wording_edited": false,
+    "choices_repaired": false
+  },
+  {
+    "record": 75,
+    "stem": "One bell rings every 12 minutes and another every 18 minutes. Both just rang together. How many minutes will pass until they next ring together?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Easy",
+    "skill": "Periodic schedules",
+    "variant": 0,
+    "key": 0,
+    "options": [
+      "36",
+      "6",
+      "18",
+      "14"
+    ],
+    "steps": [
+      "The next coincidence is the least common multiple. The first bell rings at 12, 24, 36 and the second at 18, 36. The first match is 36."
+    ],
+    "source": "final/03.json",
+    "wording_edited": true,
+    "choices_repaired": false
+  },
+  {
+    "record": 76,
+    "stem": "A circle has a radius of 13 cm. A chord of this circle is located such that its perpendicular distance from the center of the circle is 5 cm. What is the length of the chord in centimeters?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Medium",
+    "skill": "Chord length",
+    "variant": 0,
+    "key": 3,
+    "options": [
+      "26",
+      "12",
+      "28",
+      "24"
+    ],
+    "steps": [
+      "The perpendicular from the centre bisects the chord. The half chord is the square root of 169 − 25, or 12 cm. Double this for 24 cm."
+    ],
+    "source": "final/04.json",
+    "wording_edited": false,
+    "choices_repaired": false
+  },
+  {
+    "record": 77,
+    "stem": "A mother is currently four times as old as her daughter. In 12 years, she will be twice as old as her daughter. What is the present age of the mother in years?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Medium",
+    "skill": "Age comparison",
+    "variant": 0,
+    "key": 3,
+    "options": [
+      "26",
+      "28",
+      "6",
+      "24"
+    ],
+    "steps": [
+      "For daughter age d, the mother is 4d. In twelve years 4d + 12 = 2(d + 12), giving d = 6. The mother is 24, and 36 is twice 18."
+    ],
+    "source": "final/05.json",
+    "wording_edited": false,
+    "choices_repaired": false
+  },
+  {
+    "record": 78,
+    "stem": "A positive real x satisfies x + 1/x = 5. Find x³ + 1/x³.",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Medium",
+    "skill": "Reciprocal identity",
+    "variant": 0,
+    "key": 0,
+    "options": [
+      "110",
+      "100",
+      "105",
+      "115"
+    ],
+    "steps": [
+      "Cubing the sum gives 125. The two cross terms sum to 3(x + 1/x) = 15. Subtracting leaves 110."
+    ],
+    "source": "final/06.json",
+    "wording_edited": true,
+    "choices_repaired": false
+  },
+  {
+    "record": 79,
+    "stem": "In a room, every pair of people shakes hands exactly once. If the total number of handshakes that occur is exactly 78, how many people are in the room?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Medium",
+    "skill": "Handshakes",
+    "variant": 0,
+    "key": 3,
+    "options": [
+      "15",
+      "12",
+      "14",
+      "13"
+    ],
+    "steps": [
+      "With n people, each meets n − 1 others. Halve to avoid double counting. The equation n(n − 1) = 156 has positive solution 13."
+    ],
+    "source": "final/07.json",
+    "wording_edited": false,
+    "choices_repaired": false
+  },
+  {
+    "record": 80,
+    "stem": "Two runners start together from the same point on a 400-metre circular track. Their speeds are 7 and 5 metres per second in the same direction. How many times after they start, up to and including the end of minute 25, are both at the starting point?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Hard",
+    "skill": "Overtaking on a circle",
+    "variant": 0,
+    "key": 1,
+    "options": [
+      "4",
+      "3",
+      "6",
+      "2"
+    ],
+    "steps": [
+      "For simultaneous returns, both 7t and 5t must be multiples of 400. Since 7 and 5 are coprime this requires t to be a multiple of 400 seconds. Up to 1500 seconds these are 400, 800 and 1200."
+    ],
+    "source": "final/08.json",
+    "wording_edited": true,
+    "choices_repaired": false
+  },
+  {
+    "record": 81,
+    "stem": "How many distinct ways can a 2 by 8 rectangular board be completely tiled using identical 1 by 2 dominoes, where rotations are permitted? Each placement must be counted separately, with no gaps and no overlaps.",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Hard",
+    "skill": "Domino tiling",
+    "variant": 0,
+    "key": 2,
+    "options": [
+      "37",
+      "35",
+      "34",
+      "36"
+    ],
+    "steps": [
+      "The left edge is covered by one vertical tile or a pair of horizontal ones. The remaining widths are one and two less. Starting with one way at widths 0 and 1, the counts through width 8 are 2, 3, 5, 8, 13, 21, 34."
+    ],
+    "source": "final/09.json",
+    "wording_edited": false,
+    "choices_repaired": false
+  },
+  {
+    "record": 82,
+    "stem": "Five letters have five distinct recipients and five correspondingly addressed envelopes. Place exactly one letter in each envelope. How many assignments put exactly two letters in the right envelopes?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Hard",
+    "skill": "Fixed points",
+    "variant": 0,
+    "key": 0,
+    "options": [
+      "20",
+      "24",
+      "22",
+      "18"
+    ],
+    "steps": [
+      "Choose the two correct letters in 10 ways. The other three must form one of the two cycles with no fixed points. This gives 10 × 2 = 20 assignments."
+    ],
+    "source": "final/10.json",
+    "wording_edited": true,
+    "choices_repaired": false
+  },
+  {
+    "record": 83,
+    "stem": "An outer rectangle is 30 metres by 20 metres. A uniform path of constant width lies entirely inside all four edges of this rectangle. The area of the path is 264 square metres. What is the width of the path in metres?",
+    "topic": "New methods",
+    "unit": "",
+    "level": "Hard",
+    "skill": "Path with a border",
+    "variant": 0,
+    "key": 2,
+    "options": [
+      "4",
+      "6",
+      "3",
+      "2"
+    ],
+    "steps": [
+      "The inside rectangle has area 336. For width w, (30 − 2w)(20 − 2w) = 336, giving (w − 3)(w − 22) = 0. Only 3 is below 10. The inner sides 24 and 14 verify the area."
+    ],
+    "source": "final/11.json",
+    "wording_edited": false,
+    "choices_repaired": false
+  }
+]

@@ -1,0 +1,110 @@
+{
+  "pipeline": 2,
+  "rule": 11,
+  "args": [
+    180,
+    18,
+    63
+  ],
+  "variant": 1,
+  "topic": "Mixtures",
+  "level": "Hard",
+  "skill": "Reverse concentration",
+  "unit": "L",
+  "stem": "At Palm Labs a tank contains 180 litres of a uniform mixture of concentrate and water. A 18-litre sample is removed and replaced with an equal volume of pure water. The result contains 63% concentrate by volume. Assume additive volumes. How many litres of concentrate were lost in the withdrawn sample?",
+  "options": [
+    "11.34",
+    "13.6",
+    "18",
+    "12.6"
+  ],
+  "key": 3,
+  "hint": "The final concentration represents the portion of the original amount that remains after dilution. Determine what fraction of the original volume survived the exchange, then divide the remaining percentage by that fraction to find the initial concentration. Finally, subtract the final amount of concentrate from the initial amount to find the lost volume.",
+  "steps": [
+    "The sample removes 0.1 of the original concentrate. The final volume is unchanged, so 63% equals 0.9 of the initial concentration.",
+    "63 × 180/(180 − 18) = 70 %",
+    "The withdrawn 18 L had the initial concentration of 70%. The answer is 12.6 L.",
+    "Pitfall — Multiplying by the retention factor a second time."
+  ],
+  "option_notes": [
+    "Use final concentration",
+    "Arithmetic slip in the final operation",
+    "Treat the sample as pure syrup",
+    "Correct result"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-12",
+        "name": "Reverse concentration",
+        "method": "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+        "trap": "Multiplying by the retention factor a second time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-09",
+        "name": "Dilution",
+        "method": "Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.",
+        "trap": "Reporting the final mass instead of the water added.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-14",
+        "name": "Reverse markup",
+        "method": "Express the sale as a multiple of cost. Invert the profit multiplier.",
+        "trap": "Subtracting the profit percentage from the selling price uses the wrong base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 175.26,
+    "query": "Reverse concentration At Aspen Labs a tank contains 60 litres of a uniform mixture of syrup and water. A 6-litre sample is removed and replaced with an equal volume of pure water. The result contains 72% syrup by volume. Assume additive volumes. How many litres of syrup were lost in the withdrawn sample?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Medium",
+    "fact": 2,
+    "support": "The result contains 63% concentrate by volume."
+  },
+  "read_hash": "adcb6c09d825554c0b7794c3b7f6ef8c41cf54a7c5ad5bd42e33b7f86711a323",
+  "seed": 1060156479,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Hard · Reverse concentration\nVerified reference: The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction. Multiplying by the retention factor a second time. Related retrieved comparisons: Reporting the final mass instead of the water added. Subtracting the profit percentage from the selling price uses the wrong base.\nCandidates: 0. At Aspen Labs a tank contains 60 litres of a uniform mixture of syrup and water. A 6-litre sample is removed and replaced with an equal volume of pure water. The result contains 72% syrup by volume. Assume additive volumes. How many litres of syrup were lost in the withdrawn sample?\n1. At Palm Labs a tank contains 180 litres of a uniform mixture of concentrate and water. A 18-litre sample is removed and replaced with an equal volume of pure water. The result contains 63% concentrate by volume. Assume additive volumes. How many litres of concentrate were lost in the withdrawn sample?\n2. At Kesar Labs a tank contains 51 litres of a uniform mixture of juice and water. A 17-litre sample is removed and replaced with an equal volume of pure water. The result contains 24% juice by volume. Assume additive volumes. How many litres of juice were lost in the withdrawn sample?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "4cfa60a0197d7a242405a7816aaa1fd2e603f272cdb6c369805e54f9bde7097c",
+      "response": "{\n  \"candidate\": 1,\n  \"context\": \"concentrate\",\n  \"hint\": \"The final concentration represents the portion of the original amount that remains after dilution. Determine what fraction of the original volume survived the exchange, then divide the remaining percentage by that fraction to find the initial concentration. Finally, subtract the final amount of concentrate from the initial amount to find the lost volume.\",\"name\": \"Palm\"}",
+      "seconds": 3.594,
+      "tokens": 491
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. At Palm Labs a tank contains 180 litres of a uniform mixture of concentrate and water. 1. A 18-litre sample is removed and replaced with an equal volume of pure water. 2. The result contains 63% concentrate by volume. 3. Assume additive volumes.\nQuestion: How many litres of concentrate were lost in the withdrawn sample?",
+      "prompt_hash": "ed99a1fc4cb99c8bc7f3365b45057a68af1e9a6d09f0c0b555dd25dcfa53a8c9",
+      "response": "{\n  \"fact\": 2,\n  \"level\": \"Medium\",\n  \"sufficient\": true\n}",
+      "seconds": 1.448,
+      "tokens": 218
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement"
+    ],
+    "substitution": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "witnesses": [
+      "12.6"
+    ],
+    "nearest": {
+      "stem": "At Topaz Labs a tank contains 60 litres of a uniform mixture of concentrate and water. A 20-litre sample is removed and replaced with an equal volume of pure water. The result contains 38% concentrate by volume. Assume additive volumes. How many litres of concentrate were lost in the withdrawn sample?",
+      "score": 0.88605
+    }
+  }
+}

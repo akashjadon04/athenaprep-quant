@@ -1,0 +1,19 @@
+{
+  "port": 18765,
+  "bank": 73,
+  "extended": true,
+  "profiles": [
+    {
+      "concurrency": 24,
+      "requests": 16748,
+      "errors": 5738,
+      "seconds": 60.008,
+      "rps": 279.1,
+      "p50": 74.9,
+      "p95": 195.0,
+      "p99": 372.7,
+      "max": 1410.6
+    }
+  ],
+  "clock": "milliseconds, end to end, including JSON verification"
+}

@@ -1,0 +1,390 @@
+{
+  "first": [
+    {
+      "file": "00",
+      "skill": "Journey duration",
+      "flags": [],
+      "stem": "Rohan drives 864 kilometers at 64 kilometers per hour and then stops for 16 minutes in Chennai. How many minutes elapse from his departure to the end of the stop?"
+    },
+    {
+      "file": "01",
+      "skill": "Closing speed",
+      "flags": [],
+      "stem": "Rohan and Meera start from opposite ends of a 720 km stretch and drive towards each other at 48 and 60 km per hour. After how many minutes do they meet?"
+    },
+    {
+      "file": "02",
+      "skill": "Return journey",
+      "flags": [
+        "Constraint drift"
+      ],
+      "stem": "Rajesh drives from Mumbai to Pune at 52 km/h and returns at 26 km/h. What is his average speed for the round trip?"
+    },
+    {
+      "file": "03",
+      "skill": "Delayed pursuit",
+      "flags": [
+        "Constraint drift"
+      ],
+      "stem": "A van leaves Rameshpur at 45 km/h. After two hours a car departs from the same spot at 72 km/h to catch it. How many minutes after the car starts does it overtake the van?"
+    },
+    {
+      "file": "04",
+      "skill": "Hidden distance",
+      "flags": [],
+      "stem": "A vehicle travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 20-minute stop, its average speed is 45 km/h. What is the total distance in km?"
+    },
+    {
+      "file": "05",
+      "skill": "Schedule gap",
+      "flags": [
+        "Constraint drift"
+      ],
+      "stem": "A driver traveling at 48 km/h reaches the appointment 20 minutes late. If he travels at 72 km/h instead, he arrives 7 minutes early. How many kilometers is the route?"
+    },
+    {
+      "file": "06",
+      "skill": "Dissolved mass",
+      "flags": [],
+      "stem": "A 150 kg blend contains 24% sugar by mass. If 9 kg of pure sugar is added without loss, how many kg of sugar are present?"
+    },
+    {
+      "file": "07",
+      "skill": "Ratio split",
+      "flags": [
+        "Constraint drift"
+      ],
+      "stem": "A spice blend in a Delhi market weighs 160 kg and contains tea and spices in a mass ratio of 11 to 5. How many kilograms of tea are in the blend?"
+    },
+    {
+      "file": "08",
+      "skill": "Dilution",
+      "flags": [],
+      "stem": "Mr. Sharma has 420 kg of a solution that is 30% salt by mass. How many kg of pure water must he add to make the solution 18% salt without removing any mixture?"
+    },
+    {
+      "file": "09",
+      "skill": "Blending strengths",
+      "flags": [],
+      "stem": "A shopkeeper mixes two solutions containing 15% and 45% sugar by mass to create 720 kg of a 35% sugar mixture. How many kg of the stronger solution are needed?"
+    },
+    {
+      "file": "10",
+      "skill": "Repeated replacement",
+      "flags": [],
+      "stem": "A shopkeeper has 400 litres of pure mango syrup in a container. Each time, 10 litres of the well-mixed contents are removed and replaced by water. After two such cycles, how many litres of the original mango syrup remain? Assume additive volumes."
+    },
+    {
+      "file": "11",
+      "skill": "Reverse concentration",
+      "flags": [
+        "Constraint drift"
+      ],
+      "stem": "A shopkeeper mixes 60 litres of uniform sugar syrup. He removes 15 litres and replaces it with water. The mixture is now 39% sugar by volume. What was the original sugar percentage? Assume volumes are additive."
+    },
+    {
+      "file": "12",
+      "skill": "Marked price",
+      "flags": [],
+      "stem": "A laptop at a shop in Mumbai marked at Rs 5250 sells after a 24% discount. What is the selling price in rupees?"
+    },
+    {
+      "file": "13",
+      "skill": "Reverse markup",
+      "flags": [
+        "Constraint drift"
+      ],
+      "stem": "Rajesh sold a bicycle in Delhi for Rs 2520 at a profit of 20% on cost. What was the cost price of the bicycle in rupees?"
+    },
+    {
+      "file": "14",
+      "skill": "Successive discounts",
+      "flags": [],
+      "stem": "Mr. Sharma bought a bicycle at Rs 6400 from a shop in Bangalore. The shopkeeper offered successive discounts of 15% and 10% on the reduced price. How much did Mr. Sharma pay in rupees?"
+    },
+    {
+      "file": "15",
+      "skill": "Revenue change",
+      "flags": [],
+      "stem": "If the price of a unit of spices in a Delhi grocery shop rises by 26% while units sold fall by 17%, by what percentage does the total revenue rise over its original value?"
+    },
+    {
+      "file": "16",
+      "skill": "Break-even sale",
+      "flags": [
+        "Constraint drift"
+      ],
+      "stem": "Arjun sold two sarees to Ramesh in Mumbai for Rs 10800 each. The first gained 20 percent profit while the second suffered 25 percent loss. What is the total loss in rupees?"
+    },
+    {
+      "file": "17",
+      "skill": "Target margin",
+      "flags": [
+        "Constraint drift"
+      ],
+      "stem": "Arjun buys a laptop for Rs 5700. To earn a 20% profit, he must sell it after giving a 20% discount and paying a 5% commission on the discounted price. What marked price in rupees should he set?"
+    },
+    {
+      "file": "18",
+      "skill": "Journey duration",
+      "flags": [],
+      "stem": "Rahul drives 168 km at 48 km/h from Jaipur before stopping for 12 minutes at a rest stop. How many minutes pass from his departure until the stop ends?"
+    },
+    {
+      "file": "19",
+      "skill": "Closing speed",
+      "flags": [],
+      "stem": "Arjun and Meera depart simultaneously from opposite ends of a 567 km highway, driving towards each other at 54 and 72 km/h. After how many minutes do they meet?"
+    },
+    {
+      "file": "20",
+      "skill": "Return journey",
+      "flags": [
+        "Constraint drift"
+      ],
+      "stem": "A vehicle leaves Delhi for Chandigarh at 60 km/h and returns at 40 km/h without stopping. What is its average speed over the round trip?"
+    },
+    {
+      "file": "21",
+      "skill": "Delayed pursuit",
+      "flags": [
+        "Constraint drift"
+      ],
+      "stem": "Mr. Sharma drives a van at 45 km/h. After two hours, his friend leaves from the same spot at 72 km/h to catch him. How many minutes after his friend starts does he overtake Mr. Sharma?"
+    },
+    {
+      "file": "22",
+      "skill": "Hidden distance",
+      "flags": [
+        "Constraint drift"
+      ],
+      "stem": "Mr. Sharma drives two legs of equal distance from Mumbai to Pune at 72 km/h and back at 48 km/h. Including a single 28-minute stop at the halfway point, his average speed is 54 km/h. What is the total distance in km?"
+    },
+    {
+      "file": "23",
+      "skill": "Schedule gap",
+      "flags": [
+        "Constraint drift"
+      ],
+      "stem": "At 54 km/h, the driver arrives 19 minutes late. At 72 km/h, he arrives 10 minutes early. How many kilometres is the route?"
+    },
+    {
+      "file": "24",
+      "skill": "Dissolved mass",
+      "flags": [],
+      "stem": "A 450 kg mixture of sugar and salt contains 24% sugar by mass. If 9 kg of pure sugar is added without loss, how many kilograms of sugar are present?"
+    },
+    {
+      "file": "25",
+      "skill": "Ratio split",
+      "flags": [
+        "Constraint drift"
+      ],
+      "stem": "A spice blend in a Mumbai shop weighs 320 kg and consists only of tea and spices in a mass ratio of 11 to 5. How many kilograms of tea does the blend contain?"
+    },
+    {
+      "file": "26",
+      "skill": "Dilution",
+      "flags": [],
+      "stem": "A 192 kg solution is 15% salt by mass. How many kg of pure water must be added to make it 12% salt without removing any solution?"
+    },
+    {
+      "file": "27",
+      "skill": "Blending strengths",
+      "flags": [
+        "Constraint drift"
+      ],
+      "stem": "Raj mixes two syrups, one with 12% sugar and another with 32% sugar, to produce exactly two hundred kilograms of mixture at twenty percent sugar. How many kilograms of the stronger syrup must he use?"
+    },
+    {
+      "file": "28",
+      "skill": "Repeated replacement",
+      "flags": [],
+      "stem": "A shopkeeper has 160 litres of pure mango juice. Each time, 20 litres of the well-mixed contents are removed and replaced by water. After two such cycles, how many litres of the original mango juice remain? Assume additive volumes."
+    },
+    {
+      "file": "29",
+      "skill": "Reverse concentration",
+      "flags": [
+        "Constraint drift"
+      ],
+      "stem": "Rajesh has 60 litres of a uniform concentrate in his shop. He removes 15 litres and replaces it with water. The mixture is now 36% concentrate by volume. What was the original percentage?"
+    },
+    {
+      "file": "30",
+      "skill": "Marked price",
+      "flags": [],
+      "stem": "A vintage clock in Jaipur's old market was marked at Rs 3750 and sold after a 16% discount. What is the selling price in rupees?"
+    },
+    {
+      "file": "31",
+      "skill": "Reverse markup",
+      "flags": [
+        "Constraint drift"
+      ],
+      "stem": "Mr. Arjun sold a bicycle at Rs 1472, earning a profit of 15% on its cost price. What was the cost of the bicycle in rupees?"
+    },
+    {
+      "file": "32",
+      "skill": "Successive discounts",
+      "flags": [],
+      "stem": "A merchant in Mumbai sells a vintage watch for Rs 19200 after applying successive discounts of 25% and 8%. What amount does the customer pay in rupees?"
+    },
+    {
+      "file": "33",
+      "skill": "Revenue change",
+      "flags": [],
+      "stem": "Mr. Arjun's bookstore in Kolkata raised the price of a book by 37%, causing sales to drop by 18%. By what percentage did his total revenue rise compared to the original amount?"
+    },
+    {
+      "file": "34",
+      "skill": "Break-even sale",
+      "flags": [
+        "Constraint drift"
+      ],
+      "stem": "Arun sells two distinct goods for Rs 4500 each. The first item yields a 25% profit, while the second suffers a 25% loss. What is the combined loss in rupees?"
+    },
+    {
+      "file": "35",
+      "skill": "Target margin",
+      "flags": [
+        "Constraint drift"
+      ],
+      "stem": "A shopkeeper buys a watch for Rs 3600. To earn a 25% profit, he must sell it after a 20% discount and a 10% commission on the discounted price. What marked price achieves this?"
+    }
+  ],
+  "retrieval": [
+    {
+      "method": "BM25",
+      "hits": 13,
+      "misses": [
+        "Cars moving towards one another from opposite ends",
+        "Out and back over the same path without breaks at unequal speeds",
+        "How long after the late starter departs will the faster rider catch up?",
+        "How many kilograms of the higher concentration should be blended?",
+        "One coupon after another on the reduced amount"
+      ],
+      "mrr": 0.593,
+      "abstain": 2,
+      "ms": 8.0
+    },
+    {
+      "method": "Dense",
+      "hits": 17,
+      "misses": [
+        "Infer kilometres from the overall average with a break and equal legs"
+      ],
+      "mrr": 0.787,
+      "abstain": 2,
+      "ms": 7.4
+    },
+    {
+      "method": "Hybrid",
+      "hits": 13,
+      "misses": [
+        "Cars moving towards one another from opposite ends",
+        "Out and back over the same path without breaks at unequal speeds",
+        "Infer kilometres from the overall average with a break and equal legs",
+        "How many kilograms of the higher concentration should be blended?",
+        "One coupon after another on the reduced amount"
+      ],
+      "mrr": 0.62,
+      "abstain": 2,
+      "ms": 7.3
+    },
+    {
+      "method": "Rerank",
+      "hits": 18,
+      "misses": [],
+      "mrr": 0.88,
+      "abstain": 2,
+      "ms": 79.3
+    }
+  ],
+  "challenge": [
+    {
+      "kind": "Clean controls",
+      "n": 18,
+      "caught": 0,
+      "reason": 18
+    },
+    {
+      "kind": "Wrong key",
+      "n": 9,
+      "caught": 9,
+      "reason": 9
+    },
+    {
+      "kind": "Equivalent options",
+      "n": 9,
+      "caught": 9,
+      "reason": 9
+    },
+    {
+      "kind": "Faulty reasoning",
+      "n": 9,
+      "caught": 9,
+      "reason": 9
+    },
+    {
+      "kind": "Changed fact",
+      "n": 9,
+      "caught": 9,
+      "reason": 9
+    },
+    {
+      "kind": "Omitted fact",
+      "n": 9,
+      "caught": 9,
+      "reason": 9
+    },
+    {
+      "kind": "Paraphrase",
+      "n": 9,
+      "caught": 9,
+      "reason": 9
+    }
+  ],
+  "pairs": {
+    "wins": 1,
+    "losses": 1,
+    "ties": 16
+  },
+  "trials": [
+    {
+      "name": "athena:4b",
+      "n": 9,
+      "passed": 5,
+      "seconds": 9.86
+    },
+    {
+      "name": "athena:9b",
+      "n": 9,
+      "passed": 7,
+      "seconds": 9.86
+    }
+  ],
+  "rubric": {
+    "matrix": [
+      [
+        11,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        4,
+        6
+      ]
+    ],
+    "f1": 0.806,
+    "accuracy": 69.4,
+    "explanation": 4.19,
+    "source": "Assistant audit of first drafts · unblinded · excludes unrated items from difficulty"
+  }
+}

@@ -1,0 +1,404 @@
+{
+  "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+  "cutoff": -7.25,
+  "cost": 3,
+  "training": [
+    {
+      "query": "Time on the road plus a lunch break",
+      "expected": 0,
+      "ids": [
+        0,
+        9,
+        11
+      ],
+      "similarity": 0.6294,
+      "relevance": -10.7949
+    },
+    {
+      "query": "Closing velocity on a straight highway",
+      "expected": 1,
+      "ids": [
+        1,
+        4,
+        0
+      ],
+      "similarity": 0.7608,
+      "relevance": 1.332
+    },
+    {
+      "query": "Two solutions with different sugar fractions",
+      "expected": 9,
+      "ids": [
+        6,
+        9,
+        14
+      ],
+      "similarity": 0.6971,
+      "relevance": -1.6922
+    },
+    {
+      "query": "profit as percentage of cost price",
+      "expected": 13,
+      "ids": [
+        13,
+        12,
+        16
+      ],
+      "similarity": 0.8125,
+      "relevance": 2.0544
+    },
+    {
+      "query": "A discounted marked price and a second discount",
+      "expected": 14,
+      "ids": [
+        12,
+        14,
+        17
+      ],
+      "similarity": 0.8003,
+      "relevance": 5.0198
+    },
+    {
+      "query": "juice removed twice then replaced",
+      "expected": 10,
+      "ids": [
+        10,
+        11,
+        8
+      ],
+      "similarity": 0.7864,
+      "relevance": 6.7568
+    },
+    {
+      "query": "A van leaves before another faster vehicle",
+      "expected": 3,
+      "ids": [
+        3,
+        1,
+        0
+      ],
+      "similarity": 0.7083,
+      "relevance": -5.3127
+    },
+    {
+      "query": "Equal lengths including a pause",
+      "expected": 4,
+      "ids": [
+        4,
+        2,
+        5
+      ],
+      "similarity": 0.7324,
+      "relevance": 7.3211
+    },
+    {
+      "query": "Which integer is prime?",
+      "expected": null,
+      "ids": [
+        11,
+        2,
+        8
+      ],
+      "similarity": 0.5644,
+      "relevance": -11.2094
+    },
+    {
+      "query": "Area inside a circle",
+      "expected": null,
+      "ids": [
+        11,
+        7,
+        8
+      ],
+      "similarity": 0.5421,
+      "relevance": -11.2766
+    },
+    {
+      "query": "Calculate simple interest",
+      "expected": null,
+      "ids": [
+        11,
+        15,
+        12
+      ],
+      "similarity": 0.6622,
+      "relevance": -9.5849
+    },
+    {
+      "query": "Permutations of letters",
+      "expected": null,
+      "ids": [
+        5,
+        2,
+        4
+      ],
+      "similarity": 0.5301,
+      "relevance": -11.258
+    },
+    {
+      "query": "Convert a trip in hours to minutes and include rest",
+      "expected": 0,
+      "ids": [
+        0,
+        2,
+        5
+      ],
+      "similarity": 0.7696,
+      "relevance": 2.1095
+    },
+    {
+      "query": "Cars moving towards one another from opposite ends",
+      "expected": 1,
+      "ids": [
+        1,
+        4,
+        2
+      ],
+      "similarity": 0.742,
+      "relevance": -3.6299
+    },
+    {
+      "query": "Out and back over the same path without breaks at unequal speeds",
+      "expected": 2,
+      "ids": [
+        1,
+        2,
+        4
+      ],
+      "similarity": 0.7303,
+      "relevance": -6.6964
+    },
+    {
+      "query": "How long after the late starter departs will the faster rider catch up?",
+      "expected": 3,
+      "ids": [
+        3,
+        0,
+        5
+      ],
+      "similarity": 0.6799,
+      "relevance": -7.2391
+    },
+    {
+      "query": "Infer kilometres from the overall average with a break and equal legs",
+      "expected": 4,
+      "ids": [
+        16,
+        2,
+        4
+      ],
+      "similarity": 0.7217,
+      "relevance": -10.0643
+    },
+    {
+      "query": "Same appointment but arriving early or late depending on speed",
+      "expected": 5,
+      "ids": [
+        5,
+        3,
+        1
+      ],
+      "similarity": 0.6392,
+      "relevance": -5.5944
+    },
+    {
+      "query": "How much sweetener remains after adding pure sugar to a blend?",
+      "expected": 6,
+      "ids": [
+        6,
+        9,
+        10
+      ],
+      "similarity": 0.7199,
+      "relevance": -5.3
+    },
+    {
+      "query": "Tea as a share of total parts in a blend",
+      "expected": 7,
+      "ids": [
+        7,
+        9,
+        11
+      ],
+      "similarity": 0.7833,
+      "relevance": -1.3915
+    },
+    {
+      "query": "Bring down the salt fraction with fresh water",
+      "expected": 8,
+      "ids": [
+        8,
+        11,
+        10
+      ],
+      "similarity": 0.7581,
+      "relevance": -3.1851
+    },
+    {
+      "query": "How many kilograms of the higher concentration should be blended?",
+      "expected": 9,
+      "ids": [
+        9,
+        11,
+        8
+      ],
+      "similarity": 0.7182,
+      "relevance": -4.2298
+    },
+    {
+      "query": "After two identical withdrawals and refills find the original juice left",
+      "expected": 10,
+      "ids": [
+        10,
+        8,
+        6
+      ],
+      "similarity": 0.8387,
+      "relevance": 2.2695
+    },
+    {
+      "query": "Find original syrup strength from the diluted concentration after one withdrawal",
+      "expected": 11,
+      "ids": [
+        8,
+        11,
+        10
+      ],
+      "similarity": 0.7411,
+      "relevance": -6.4867
+    },
+    {
+      "query": "A single markdown on a price tag, what will I pay?",
+      "expected": 12,
+      "ids": [
+        12,
+        13,
+        16
+      ],
+      "similarity": 0.7339,
+      "relevance": -4.2159
+    },
+    {
+      "query": "Recover purchase cost from a known selling value and profit rate",
+      "expected": 13,
+      "ids": [
+        16,
+        13,
+        15
+      ],
+      "similarity": 0.8039,
+      "relevance": 3.1353
+    },
+    {
+      "query": "One coupon after another on the reduced amount",
+      "expected": 14,
+      "ids": [
+        14,
+        12,
+        17
+      ],
+      "similarity": 0.7547,
+      "relevance": -9.7197
+    },
+    {
+      "query": "Compute turnover growth after demand drops and prices increase",
+      "expected": 15,
+      "ids": [
+        15,
+        11,
+        12
+      ],
+      "similarity": 0.7727,
+      "relevance": -6.236
+    },
+    {
+      "query": "Two equal receipts with one gain and one loss. Find loss overall",
+      "expected": 16,
+      "ids": [
+        16,
+        15,
+        17
+      ],
+      "similarity": 0.7799,
+      "relevance": -3.8536
+    },
+    {
+      "query": "Set a list price to earn a required profit after the agent takes commission and the buyer gets a discount",
+      "expected": 17,
+      "ids": [
+        17,
+        12,
+        14
+      ],
+      "similarity": 0.6962,
+      "relevance": -6.203
+    },
+    {
+      "query": "Probability of drawing two red cards",
+      "expected": null,
+      "ids": [
+        11,
+        5,
+        10
+      ],
+      "similarity": 0.6446,
+      "relevance": -11.2452
+    },
+    {
+      "query": "Factor a cubic polynomial",
+      "expected": null,
+      "ids": [
+        11,
+        7,
+        6
+      ],
+      "similarity": 0.6108,
+      "relevance": -9.5509
+    },
+    {
+      "query": "Surface area of a cone",
+      "expected": null,
+      "ids": [
+        11,
+        6,
+        14
+      ],
+      "similarity": 0.5525,
+      "relevance": -11.256
+    },
+    {
+      "query": "Find the median age in a group",
+      "expected": null,
+      "ids": [
+        11,
+        8,
+        7
+      ],
+      "similarity": 0.5748,
+      "relevance": -11.2086
+    },
+    {
+      "query": "Number of possible circular seatings",
+      "expected": null,
+      "ids": [
+        11,
+        7,
+        15
+      ],
+      "similarity": 0.5506,
+      "relevance": -11.191
+    },
+    {
+      "query": "Count divisors of a positive integer",
+      "expected": null,
+      "ids": [
+        11,
+        2,
+        14
+      ],
+      "similarity": 0.594,
+      "relevance": -11.2456
+    }
+  ],
+  "probes": "fcb722d47ff2c71975a9c0f3d014d9ba52d7cc2d7e6a7da377c06808f966adfb"
+}

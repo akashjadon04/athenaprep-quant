@@ -1,0 +1,35 @@
+{
+  "stem": "If positive integers $x$ and $y$ satisfy the equation $3x + 2y = 40$, what is the maximum possible value of the product $xy$?",
+  "options": [
+    80,
+    66,
+    75,
+    66
+  ],
+  "key": 1,
+  "answer": 66,
+  "flags": [
+    "Equivalent options"
+  ],
+  "level": "Hard",
+  "reason": "Split cases by parity of x to maximize product.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Positive integers x and y satisfy 3x + 2y = 40. Ask for the maximum possible product xy.\nVerified integer key for distractor design only: 66",
+      "prompt_hash": "7e732d79084eefe3999dad41a556a8ab7395e77a30e4bc2801b4d78c6c0bb005",
+      "response": "{\n  \"first_error\": 66,\n  \"question\": \"If positive integers $x$ and $y$ satisfy the equation $3x + 2y = 40$, what is the maximum possible value of the product $xy$?\",\n  \"second_error\": 75,\n  \"third_error\": 80\n}",
+      "seconds": 2.545,
+      "tokens": 193
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: If positive integers $x$ and $y$ satisfy the equation $3x + 2y = 40$, what is the maximum possible value of the product $xy$?",
+      "prompt_hash": "8acc15042eecb51efe1297cd2966ee2e9ab8f8c8fcb97292d17e0dd44b0c186e",
+      "response": "{\n  \"route\": \"Interacting\",\n  \"shortest_method\": \"Split cases by parity of x to maximize product.\"\n}",
+      "seconds": 1.451,
+      "tokens": 168
+    }
+  },
+  "steps": [
+    "x must be even. The concave product x(40 − 3x)/2 peaks at x = 20/3 over the reals. Test 6 and 8 for products 66 and 64. Maximum 66."
+  ]
+}

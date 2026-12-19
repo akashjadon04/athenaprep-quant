@@ -1,0 +1,229 @@
+{
+  "rows": [
+    {
+      "id": 0,
+      "year": 2024,
+      "skill": "Successive owners",
+      "trap": "Profit bases differ",
+      "calculation": "4860 × 36 / 81",
+      "expected": 2160,
+      "brief": "A trader sold goods for Rs 4860 at a loss of 19 percent. The next trader resold them for the price that would have given the first trader a 17 percent gain. Find the second trader's gain in rupees.",
+      "nearest": "Reverse markup",
+      "similarity": 0.7034,
+      "retrieved": true,
+      "answer": 2160,
+      "correct": true,
+      "flags": [
+        "Different answers. The writer found 2160 and the separate reading gave -2160."
+      ],
+      "steps": [
+        "Calculate the original cost price from the first sale's loss, then find the hypothetical selling price for a 17% gain, and finally subtract the first sale price from this new price.",
+        "1 - 0.19 = 81/100",
+        "4860 / (1 - 0.19) = 6000",
+        "1 + 0.17 = 117/100",
+        "4860 / (1 - 0.19)  ×  (1 + 0.17) = 7020",
+        "4860 / (1 - 0.19)  ×  (1 + 0.17) - 4860 = 2160",
+        "Add the removed quantity back. 2160 + 4860 = 7020."
+      ],
+      "stem": "A trader sold goods for Rs 4860 at a loss of 19 percent. The next trader resold them for the price that would have given the first trader a 17 percent gain. Find the second trader's gain in rupees?"
+    },
+    {
+      "id": 1,
+      "year": 2024,
+      "skill": "Overlapping groups",
+      "trap": "Do not count the middle twice",
+      "calculation": "(2 × 200000 + 1000000 + 3 × 800000) / 40",
+      "expected": 95000,
+      "brief": "Forty staff are in order. The first 30 averaged 40000 rupees in bonuses, the last 30 averaged 60000 and the outer groups of 10 on each end together averaged 50000. Next year the first group of 10 doubles its mean, the final group of 10 triples its mean and the middle twenty keep theirs. Ask for the new overall mean in rupees.",
+      "nearest": "Successive discounts",
+      "similarity": 0.593,
+      "retrieved": true,
+      "answer": 70000,
+      "correct": false,
+      "flags": [
+        "Different answers. Writer 70000, separate reader 135000, recheck 135000. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "steps": [
+        "Calculate the new total bonus by summing the updated totals for the first 10, last 10, and middle 20, then divide by 40.",
+        "40000  ×  10 = 400000",
+        "40000  ×  10  ×  2 = 800000",
+        "60000  ×  10 = 600000",
+        "60000  ×  10  ×  3 = 1800000",
+        "(40000  ×  10  ×  2 + 60000  ×  10  ×  3 + (40000  ×  30 - 40000  ×  10 - 60000  ×  10)  ×  1) / 40 = 70000",
+        "Check by multiplying back. 70000 × 40 = 2800000."
+      ],
+      "stem": "Forty staff members received bonuses where the first 30 averaged 40000 rupees, the last 30 averaged 60000 rupees, and the outer groups of 10 on each end together averaged 50000 rupees. Next year, the first group of 10 doubles its mean, the final group of 10 triples its mean, and the middle twenty keep theirs. What is the new overall mean in rupees?"
+    },
+    {
+      "id": 2,
+      "year": 2024,
+      "skill": "Right triangle",
+      "trap": "Use the inradius, not the circumradius",
+      "calculation": "(6 + 8 − 10) / 2",
+      "expected": 2,
+      "brief": "Find the inradius of the triangle with vertices (1,2), (7,2), (1,10).",
+      "nearest": "Schedule gap",
+      "similarity": 0.5414,
+      "retrieved": false,
+      "answer": null,
+      "correct": false,
+      "flags": [
+        "ValueError"
+      ],
+      "steps": [],
+      "stem": null
+    },
+    {
+      "id": 3,
+      "year": 2024,
+      "skill": "Compound growth",
+      "trap": "Convert the annual rate to a half-year rate",
+      "calculation": "22000 × 1.02² / 1.10",
+      "expected": 20808,
+      "brief": "One deposit of 22000 rupees grows for 6 years at 4 percent nominal per year credited half-yearly. A second deposit spends 5 years there and its entire balance then earns 10 percent simple interest over the last year. They finish equal. Ask for the second starting deposit in rupees.",
+      "nearest": "Reverse concentration",
+      "similarity": 0.6258,
+      "retrieved": true,
+      "answer": null,
+      "correct": false,
+      "flags": [
+        "ValueError"
+      ],
+      "steps": [],
+      "stem": null
+    },
+    {
+      "id": 4,
+      "year": 2024,
+      "skill": "Two travel schedules",
+      "trap": "The final third takes two thirds of the scheduled time",
+      "calculation": "210 / (80 / 60 − 1) minutes, arrival 19:30",
+      "expected": 630,
+      "brief": "Using a common departure at 9 am, a trip at 60 km per hour finishes 210 minutes late. Driving two thirds of the distance in a third of the planned duration, then the balance at 40 km per hour finishes exactly on time. Find the scheduled duration in minutes.",
+      "nearest": "Journey duration",
+      "similarity": 0.7805,
+      "retrieved": true,
+      "answer": null,
+      "correct": false,
+      "flags": [
+        "ValueError"
+      ],
+      "steps": [],
+      "stem": null
+    },
+    {
+      "id": 5,
+      "year": 2024,
+      "skill": "Changing concentration",
+      "trap": "Restore initial water before taking the ratio",
+      "calculation": "100 × 3 / 5, ratio 3 to 5",
+      "expected": 60,
+      "brief": "Two litres of water added to a mixture of water and acid make it 50 percent acid. A further 15 litres of pure acid make it 80 percent acid. Ask for the original volume of water as a percentage of the original acid volume.",
+      "nearest": "Dilution",
+      "similarity": 0.7012,
+      "retrieved": true,
+      "answer": 100,
+      "correct": false,
+      "flags": [
+        "Different answers. The writer found 100 and the separate reading gave 110."
+      ],
+      "steps": [
+        "Let the original acid volume be x; solve the system of equations for x and the original water volume, then divide water by acid and multiply by 100.",
+        "15  ×  80 = 1200",
+        "2  ×  50 = 100",
+        "15  ×  80 - 2  ×  50 = 1100",
+        "15 - 2 = 13",
+        "(15  ×  80 - 2  ×  50) / (15 - 2)  ×  (15 - 2) / (15  ×  80 - 2  ×  50)  ×  100 = 100",
+        "Check by dividing back. 100 ÷ (100) = 1."
+      ],
+      "stem": "Two litres of water added to a mixture of water and acid make it 50 percent acid. A further 15 litres of pure acid make it 80 percent acid. What is the original volume of water as a percentage of the original acid volume?"
+    },
+    {
+      "id": 6,
+      "year": 2023,
+      "skill": "Subgroup pay",
+      "trap": "Scale both payroll fractions by group size",
+      "calculation": "100 × (1/6 ÷ 0.2) / (5/6 ÷ 0.8), ratio 4 to 5",
+      "expected": 80,
+      "brief": "One department comprises 20 percent of staff and receives one sixth of payroll. Ask for its mean pay as a percentage of the mean for staff outside it.",
+      "nearest": "Reverse concentration",
+      "similarity": 0.5698,
+      "retrieved": false,
+      "answer": null,
+      "correct": false,
+      "flags": [
+        "ValueError"
+      ],
+      "steps": [],
+      "stem": null
+    },
+    {
+      "id": 7,
+      "year": 2023,
+      "skill": "Buyback margin",
+      "trap": "Use the second purchase as the base",
+      "calculation": "10000 × 300 / 960 basis points",
+      "expected": 3125,
+      "brief": "A merchant buys at 1000 rupees, sells for 20 percent gain, then buys the item back from that buyer at a 20 percent loss for the buyer. Across both sales the merchant makes 500 rupees in total. Find the rate of profit on the final sale in basis points (100 per percentage point).",
+      "nearest": "Break-even sale",
+      "similarity": 0.7328,
+      "retrieved": true,
+      "answer": null,
+      "correct": false,
+      "flags": [
+        "ValueError"
+      ],
+      "steps": [],
+      "stem": null
+    },
+    {
+      "id": 8,
+      "year": 2023,
+      "skill": "Simultaneous meeting",
+      "trap": "Include the distance to catch the leader",
+      "calculation": "10 × (40 + 54 × 90 / 225), tenths of km/h",
+      "expected": 616,
+      "brief": "Two riders approach at 40 and 50 km per hour, with 225 metres between them. A third starts 54 metres behind the first, following the same direction. All maintain constant speeds. Ask for ten times the speed in km per hour the third needs for a simultaneous meeting.",
+      "nearest": "Closing speed",
+      "similarity": 0.6735,
+      "retrieved": true,
+      "answer": 1116,
+      "correct": false,
+      "flags": [
+        "Different answers. The writer found 1116 and the separate reading gave 1300."
+      ],
+      "steps": [
+        "Convert the initial gap to kilometers, calculate the required relative speed to close that gap in the same time the two approaching riders meet, then multiply by ten.",
+        "225 + 54 = 279",
+        "10  ×  (225 + 54) = 2790",
+        "10  ×  (225 + 54) / 1000 = 279/100",
+        "225 / 1000 = 9/40",
+        "10  ×  (225 + 54) / 1000 / (225 / 1000 / (40 + 50)) = 1116",
+        "Check by multiplying back. 1116 × 1/400 = 279/100."
+      ],
+      "stem": "Two riders approach each other at 40 and 50 km per hour with 225 metres between them. A third rider starts 54 metres behind the first rider, following the same direction as the first. If all maintain constant speeds, what is ten times the speed in km per hour the third rider needs to meet both riders simultaneously?"
+    },
+    {
+      "id": 9,
+      "year": 2023,
+      "skill": "Threshold dilution",
+      "trap": "Check the first strict crossing",
+      "calculation": "0.9⁶ > 0.5 > 0.9⁷",
+      "expected": 7,
+      "brief": "From a full 40 litre tank of pure milk draw 4 litres then top up with water. Mix thoroughly and repeat. Find the first operation number at which water exceeds milk.",
+      "nearest": "Repeated replacement",
+      "similarity": 0.6523,
+      "retrieved": true,
+      "answer": null,
+      "correct": false,
+      "flags": [
+        "ValueError"
+      ],
+      "steps": [],
+      "stem": null
+    }
+  ],
+  "correct": 1,
+  "retrieved": 8,
+  "inputs": "2dfa160d0855bff9fcb38c912c46785d964118896d2325b5c852396d8992dd69"
+}

@@ -1,0 +1,108 @@
+{
+  "pipeline": 2,
+  "rule": 6,
+  "args": [
+    180,
+    22,
+    5
+  ],
+  "variant": 0,
+  "topic": "Mixtures",
+  "level": "Easy",
+  "skill": "Dissolved mass",
+  "unit": "kg",
+  "stem": "At Mango Foods, a 180 kg batch of syrup contains 22% sugar by mass. A further 5 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?",
+  "options": [
+    "44.6",
+    "40.7",
+    "39.6",
+    "185"
+  ],
+  "key": 0,
+  "hint": "First, calculate the total mass after adding the pure ingredient. Then, determine the amount of sugar already present in the original mixture. Finally, add the new pure sugar to that initial amount to find the total sugar content.",
+  "steps": [
+    "Initially there are 39.6 kg of sugar. The addition contributes exactly 5 kg more.",
+    "180 × 22/100 + 5 = 44.6 kg",
+    "Check — The 44.6 kg of sugar plus 140.4 kg of other ingredients give 185 kg.",
+    "Pitfall — Applying the original percentage to the enlarged mass."
+  ],
+  "option_notes": [
+    "Correct result",
+    "Keep the initial concentration",
+    "Ignore added sugar",
+    "Report the mass of the entire mixture"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-07",
+        "name": "Dissolved mass",
+        "method": "Multiply the original mass by the sugar fraction. Add only the new pure sugar.",
+        "trap": "Applying the original percentage to the enlarged mass.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-10",
+        "name": "Blending strengths",
+        "method": "Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution.",
+        "trap": "Reversing the weights gives the quantity of the weaker solution.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-09",
+        "name": "Dilution",
+        "method": "Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.",
+        "trap": "Reporting the final mass instead of the water added.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 155.54,
+    "query": "Dissolved mass At Aspen Foods, a 180 kg batch of jam contains 22% sugar by mass. A further 5 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Easy",
+    "fact": 1,
+    "support": "A further 5 kg of pure sugar is mixed in without loss."
+  },
+  "read_hash": "e6d1405ebafd6f4549b0195aa40f7fe770206d05b1457a6f69ef3ed5283e8c06",
+  "seed": 247853,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: Original Indian business or travel context\nIntended level and method: Easy · Dissolved mass\nVerified reference: Multiply the original mass by the sugar fraction. Add only the new pure sugar. Applying the original percentage to the enlarged mass. Related retrieved comparisons: Reversing the weights gives the quantity of the weaker solution. Reporting the final mass instead of the water added.\nCandidates: 0. At Aspen Foods, a 180 kg batch of jam contains 22% sugar by mass. A further 5 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "bf9aea5028b8a509390c4e7088e10a02f668f9199b59bb6d08b853c533a9fe74",
+      "response": "{\n  \"candidate\": 0,\n  \"context\": \"syrup\",\n  \"hint\": \"First, calculate the total mass after adding the pure ingredient. Then, determine the amount of sugar already present in the original mixture. Finally, add the new pure sugar to that initial amount to find the total sugar content.\",\n  \"name\": \"Mango\"\n}",
+      "seconds": 5.482,
+      "tokens": 328
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. At Mango Foods, a 180 kg batch of syrup contains 22% sugar by mass. 1. A further 5 kg of pure sugar is mixed in without loss.\nQuestion: How many kg of sugar are in the final batch?",
+      "prompt_hash": "befb7d99abe5bf57aa34c4ab62cce6ef5a0ac14f6bbd1c8a50e1d38290bbca85",
+      "response": "{\n  \"fact\": 1,\n  \"level\": \"Easy\",\n  \"sufficient\": true\n}",
+      "seconds": 2.576,
+      "tokens": 193
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [],
+    "substitution": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "witnesses": [
+      "44.6"
+    ],
+    "nearest": null
+  },
+  "edition": 1,
+  "target_level": "Easy",
+  "level_reason": "Add the known sugar mass to the original sugar."
+}

@@ -1,0 +1,35 @@
+{
+  "stem": "In a class of 87 pupils, 49 study Hindi and 45 study French. Exactly 11 pupils study neither subject. How many pupils study both Hindi and French?",
+  "options": [
+    18,
+    19,
+    18,
+    20
+  ],
+  "key": 0,
+  "answer": 18,
+  "flags": [
+    "Equivalent options"
+  ],
+  "level": "Easy",
+  "reason": "Subtract sum of subjects and neither from total.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Of 87 pupils, 49 study Hindi and 45 study French. Exactly 11 study neither. Ask number studying both.\nVerified integer key for distractor design only: 18",
+      "prompt_hash": "02afd84664d1e0cbc4ec32e09e044a1d7c7ad5b0486cee0dc281cc677d7b6777",
+      "response": "{\n  \"first_error\": 18,\n  \"question\": \"In a class of 87 pupils, 49 study Hindi and 45 study French. Exactly 11 pupils study neither subject. How many pupils study both Hindi and French?\",\n  \"second_error\": 19,\n  \"third_error\": 20\n}",
+      "seconds": 2.599,
+      "tokens": 200
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: In a class of 87 pupils, 49 study Hindi and 45 study French. Exactly 11 pupils study neither subject. How many pupils study both Hindi and French?",
+      "prompt_hash": "daaa15bf82b019615edba82a7113b49aa12316fc02d71c4f282b6665f121c0a6",
+      "response": "{\n  \"route\": \"Direct\",\n  \"shortest_method\": \"Subtract sum of subjects and neither from total.\"\n}",
+      "seconds": 1.999,
+      "tokens": 188
+    }
+  },
+  "steps": [
+    "The union has 76 pupils. The two counts total 94, so the overlap is 18."
+  ]
+}

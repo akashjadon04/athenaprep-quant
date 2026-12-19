@@ -1,0 +1,92 @@
+{
+  "rule": 7,
+  "args": [
+    11,
+    5,
+    320
+  ],
+  "topic": "Mixtures",
+  "level": "Easy",
+  "skill": "Ratio split",
+  "unit": "kg",
+  "stem": "A spice blend in a Mumbai shop weighs 320 kg and consists only of tea and spices in a mass ratio of 11 to 5. How many kilograms of tea does the blend contain?",
+  "options": [
+    "100",
+    "220",
+    "704",
+    "20"
+  ],
+  "key": 1,
+  "hint": "Divide total mass by ratio sum then multiply by tea part.",
+  "steps": [
+    "Divide the total mass by the sum of ratio parts. Multiply by the parts of tea.",
+    "320 × 11/(11 + 5) = 220 kg",
+    "Pitfall — Using the ratio of tea to spices as a fraction of the whole."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-08",
+        "name": "Ratio split",
+        "method": "Divide the total mass by the sum of ratio parts. Multiply by the parts of tea.",
+        "trap": "Using the ratio of tea to spices as a fraction of the whole.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-07",
+        "name": "Dissolved mass",
+        "method": "Multiply the original mass by the sugar fraction. Add only the new pure sugar.",
+        "trap": "Applying the original percentage to the enlarged mass.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-10",
+        "name": "Blending strengths",
+        "method": "Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution.",
+        "trap": "Reversing the weights gives the quantity of the weaker solution.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 19.26
+  },
+  "reading": {
+    "method": 7,
+    "support": "mass ratio of 11 to 5",
+    "sufficient": true,
+    "givens": [
+      320,
+      11,
+      5
+    ],
+    "relation": "other"
+  },
+  "read_hash": "ff3193954f5befeccb92ee1dce8c5577d1004bd66106cf7426f10cd902b46467",
+  "seed": 236,
+  "model": "athena:4b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: A blend contains only tea and spices in the mass ratio 11 to 5. The blend weighs 320 kg. How many kilograms of tea does it contain?\nOptional reference notes: Divide the total mass by the sum of ratio parts. Multiply by the parts of tea. Multiply the original mass by the sugar fraction. Add only the new pure sugar. Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution.\nEditorial focus: ",
+      "prompt_hash": "6a84d99ef9fbf3aaf32b01254d4d72a8265f411dc16b8541bce35887af739e46",
+      "response": "{\n    \"hint\": \"Divide total mass by ratio sum then multiply by tea part.\",\n    \"question\": \"A spice blend in a Mumbai shop weighs 320 kg and consists only of tea and spices in a mass ratio of 11 to 5. How many kilograms of tea does the blend contain?\"\n    }",
+      "seconds": 3.3,
+      "tokens": 302
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: A spice blend in a Mumbai shop weighs 320 kg and consists only of tea and spices in a mass ratio of 11 to 5. How many kilograms of tea does the blend contain?",
+      "prompt_hash": "37a23bc4e05e8f191ce71f2a554674e2afc7192b34ae29f7a0b54e94dedd9c55",
+      "response": "{\n  \"method\": 7,\n  \"sufficient\": true,\n  \"support\": \"mass ratio of 11 to 5\"\n}",
+      "seconds": 1.716,
+      "tokens": 245
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [
+      "Constraint drift"
+    ],
+    "witnesses": [],
+    "nearest": null
+  }
+}

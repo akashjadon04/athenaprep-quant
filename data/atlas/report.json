@@ -1,0 +1,2261 @@
+{
+  "stats": {
+    "original": {
+      "produced": 38,
+      "correct": 36,
+      "clear": 29,
+      "usable": 26,
+      "calls": 116,
+      "wrong_clear": 0,
+      "explanation": 5,
+      "wording": 0,
+      "matches": 29,
+      "macro_f1": 0.673
+    },
+    "revised": {
+      "produced": 41,
+      "correct": 37,
+      "clear": 30,
+      "usable": 25,
+      "calls": 137,
+      "wrong_clear": 0,
+      "explanation": 9,
+      "wording": 0,
+      "matches": 33,
+      "macro_f1": 0.745
+    }
+  },
+  "rows": [
+    {
+      "id": 0,
+      "skill": "Polygon diagonals",
+      "level": "Easy",
+      "why": "Exclude sides from vertex pairs.",
+      "brief": "Ask for the total number of diagonals of a convex polygon with 17 vertices.",
+      "expected": "119",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 119,
+        "read": 119,
+        "calls": 2,
+        "steps": [
+          "Each vertex connects to 17-3 other vertices via diagonals, so multiply the vertex count by 14 and divide by 2 to avoid double-counting.",
+          "17 - 3 = 14",
+          "17 * (17 - 3) = 238",
+          "17*(17-3)//2 = 119"
+        ],
+        "stem": "A convex polygon has 17 vertices. How many distinct diagonals does it contain?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 119,
+        "read": 119,
+        "calls": 2,
+        "steps": [
+          "Each vertex connects to 17-3 other vertices via diagonals, so multiply the vertex count by 14 and divide by 2 to avoid double-counting.",
+          "Here div means divide and round down to the nearest integer.",
+          "17 - 3 = 14",
+          "17  ×  (17 - 3) = 238",
+          "17  ×  (17 - 3)  div  2 = 119"
+        ],
+        "stem": "A convex polygon has 17 vertices. How many distinct diagonals does it contain?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 1,
+      "skill": "Sum of squares",
+      "level": "Easy",
+      "why": "Apply the standard finite sum formula.",
+      "brief": "Ask for the sum of the squares of the first 15 positive integers.",
+      "expected": "1240",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Medium",
+        "answer": 1240,
+        "read": 1240,
+        "calls": 2,
+        "steps": [
+          "Square each integer from 1 to 15 and add all the results together.",
+          "sum(i**2 for i in range(1,16)) = 1240"
+        ],
+        "stem": "What is the sum of the squares of the first 15 positive integers?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Medium",
+        "answer": 1240,
+        "read": 1240,
+        "calls": 2,
+        "steps": [
+          "Square each integer from 1 to 15 and add all the results together.",
+          "Adding the contributions gives 1 + 4 + 9 + 16 + 25 + 36 + 49 + 64 + 81 + 100 + 121 + 144 + 169 + 196 + 225 = 1240.",
+          "The calculation gives 1240."
+        ],
+        "stem": "What is the sum of the squares of the first 15 positive integers?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 2,
+      "skill": "Vector midpoint",
+      "level": "Easy",
+      "why": "Average the specified coordinates.",
+      "brief": "A segment joins (-8, 13) and (16, 27). Ask for the y-coordinate of its midpoint.",
+      "expected": "20",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 20,
+        "read": 20,
+        "calls": 2,
+        "steps": [
+          "The midpoint's y-coordinate is the average of the two endpoint y-values.",
+          "13 + 27 = 40",
+          "(13+27)/2 = 20"
+        ],
+        "stem": "A segment connects the points (-8, 13) and (16, 27). What is the y-coordinate of its midpoint?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 20,
+        "read": 20,
+        "calls": 2,
+        "steps": [
+          "The midpoint's y-coordinate is the average of the two endpoint y-values.",
+          "13 + 27 = 40",
+          "(13 + 27) / 2 = 20",
+          "Check by multiplying back. 20 × 2 = 40."
+        ],
+        "stem": "A segment connects the points (-8, 13) and (16, 27). What is the y-coordinate of its midpoint?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 3,
+      "skill": "Combination with repetition",
+      "level": "Easy",
+      "why": "Use the multiset selection formula.",
+      "brief": "A cafe has unlimited servings of 5 flavours. Ask how many choices of 3 scoops are possible if flavours may repeat and order is irrelevant.",
+      "expected": "35",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 35,
+        "read": 35,
+        "calls": 2,
+        "steps": [
+          "Since repetition is allowed and order does not matter, this is a combination with replacement problem where we choose 3 items from 5 options.",
+          "5 + 3 = 8",
+          "5 + 3 - 1 = 7",
+          "comb(5+3-1, 3) = 35"
+        ],
+        "stem": "A cafe offers unlimited servings of 5 distinct flavours. How many different combinations of 3 scoops can be chosen if flavours may repeat and the order of scoops is irrelevant?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 35,
+        "read": 35,
+        "calls": 2,
+        "steps": [
+          "Since repetition is allowed and order does not matter, this is a combination with replacement problem where we choose 3 items from 5 options.",
+          "5 + 3 = 8",
+          "5 + 3 - 1 = 7",
+          "comb(5 + 3 - 1, 3) = 35"
+        ],
+        "stem": "A cafe offers unlimited servings of 5 distinct flavours. How many different combinations of 3 scoops can be chosen if flavours may repeat and the order of scoops is irrelevant?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 4,
+      "skill": "Inverse variation",
+      "level": "Easy",
+      "why": "Use a fixed product.",
+      "brief": "At fixed temperature a gas obeys Boyle's law. Its volume is 28 litres at 9 units of pressure. Ask for the volume in litres at 12 units of pressure.",
+      "expected": "21",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 21,
+        "read": 21,
+        "calls": 2,
+        "steps": [
+          "Since pressure and volume are inversely proportional, multiply the initial volume by the ratio of the initial pressure to the new pressure.",
+          "9 / 12 = 3/4",
+          "28*(9/12) = 21"
+        ],
+        "stem": "At a fixed temperature, a gas obeys Boyle's law with a volume of 28 litres at 9 units of pressure. What is the volume in litres at 12 units of pressure?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 21,
+        "read": 21,
+        "calls": 2,
+        "steps": [
+          "Since pressure and volume are inversely proportional, multiply the initial volume by the ratio of the initial pressure to the new pressure.",
+          "9 / 12 = 3/4",
+          "28  ×  (9 / 12) = 21",
+          "Check by dividing back. 21 ÷ (3/4) = 28."
+        ],
+        "stem": "At a fixed temperature, a gas obeys Boyle's law with a volume of 28 litres at 9 units of pressure. What is the volume in litres at 12 units of pressure?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 5,
+      "skill": "Floor of a radical",
+      "level": "Easy",
+      "why": "Bracket by consecutive squares.",
+      "brief": "Ask for the largest integer no greater than the square root of 728.",
+      "expected": "26",
+      "original": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "inexact root"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 2,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      },
+      "revised": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "No checkable writer calculation"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 4,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      }
+    },
+    {
+      "id": 6,
+      "skill": "Decile lookup",
+      "level": "Easy",
+      "why": "Locate a ranked observation.",
+      "brief": "The ordered data are 4, 7, 11, 13, 21, 28, 32, 35, 42, 57. Ask for the 70th percentile under the nearest-rank convention.",
+      "expected": "32",
+      "original": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "unsupported arithmetic"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 2,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      },
+      "revised": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "No checkable writer calculation"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 4,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      }
+    },
+    {
+      "id": 7,
+      "skill": "Zero polynomial coefficient",
+      "level": "Easy",
+      "why": "Use the binomial theorem.",
+      "brief": "Ask for the coefficient of x cubed in the expansion of (1+x) raised to the power 9.",
+      "expected": "84",
+      "original": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "invalid arithmetic"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 2,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 84,
+        "read": 84,
+        "calls": 5,
+        "steps": [
+          "The coefficient corresponds to the number of ways to choose 3 items from 9, calculated using the combination formula.",
+          "Here div means divide and round down to the nearest integer.",
+          "8  ×  7 = 56",
+          "9  ×  (8  ×  7) = 504",
+          "3  ×  2 = 6",
+          "3  ×  2  ×  1 = 6",
+          "9  ×  (8  ×  7)  div  (3  ×  2  ×  1) = 84"
+        ],
+        "stem": "What is the coefficient of x cubed in the expansion of (1+x) raised to the power 9?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 8,
+      "skill": "Target of a map",
+      "level": "Easy",
+      "why": "Directly apply the stated operator.",
+      "brief": "An operation on positive integers is defined by a @ b = a*b + a - b. Ask for 12 @ 7.",
+      "expected": "89",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 89,
+        "read": 89,
+        "calls": 2,
+        "steps": [
+          "Substitute the given numbers into the formula by multiplying the first number by the second, then adding the first number and subtracting the second.",
+          "12 * 7 = 84",
+          "12 * 7 + 12 = 96",
+          "12*7 + 12 - 7 = 89"
+        ],
+        "stem": "An operation on positive integers is defined by a @ b = a*b + a - b. What is the value of 12 @ 7?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Medium",
+        "answer": 89,
+        "read": 89,
+        "calls": 2,
+        "steps": [
+          "Substitute the given numbers into the formula by multiplying the first number by the second, then adding the first number and subtracting the second.",
+          "12  ×  7 = 84",
+          "12  ×  7 + 12 = 96",
+          "12  ×  7 + 12 - 7 = 89",
+          "Add the removed quantity back. 89 + 7 = 96."
+        ],
+        "stem": "An operation on positive integers is defined by a @ b = a*b + a - b. What is the value of 12 @ 7?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 9,
+      "skill": "Complementary probability",
+      "level": "Easy",
+      "why": "Subtract a single probability from certainty.",
+      "brief": "A fair spinner has 25 equally likely sectors with 6 blue sectors. Ask for the probability in percent of not landing on blue.",
+      "expected": "76",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 76,
+        "read": 76,
+        "calls": 3,
+        "steps": [
+          "Subtract the number of blue sectors from the total to find non-blue sectors, then divide by the total and multiply by 100.",
+          "25 - 6 = 19",
+          "(25 - 6) / 25 = 19/25",
+          "(25-6)/25*100 = 76"
+        ],
+        "stem": "A fair spinner has 25 equally likely sectors, 6 of which are blue. What is the probability, expressed as a percentage, of the spinner not landing on blue?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Medium",
+        "answer": 76,
+        "read": 76,
+        "calls": 3,
+        "steps": [
+          "Subtract the number of blue sectors from the total to find non-blue sectors, then divide by the total and multiply by 100.",
+          "25 - 6 = 19",
+          "(25 - 6) / 25 = 19/25",
+          "(25 - 6) / 25  ×  100 = 76",
+          "Check by dividing back. 76 ÷ (100) = 19/25."
+        ],
+        "stem": "A fair spinner has 25 equally likely sectors, 6 of which are blue. What is the probability, expressed as a percentage, of the spinner not landing on blue?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 10,
+      "skill": "Arithmetic remainder",
+      "level": "Easy",
+      "why": "Compute a remainder directly.",
+      "brief": "Ask for the least nonnegative remainder when 5367 is divided by 43.",
+      "expected": "35",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 35,
+        "read": 35,
+        "calls": 2,
+        "steps": [
+          "Divide the dividend by the divisor and take the remainder of the integer division.",
+          "5367 % 43 = 35"
+        ],
+        "stem": "What is the least nonnegative remainder when 5367 is divided by 43?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 35,
+        "read": 35,
+        "calls": 2,
+        "steps": [
+          "Divide the dividend by the divisor and take the remainder of the integer division.",
+          "5367 % 43 = 35"
+        ],
+        "stem": "What is the least nonnegative remainder when 5367 is divided by 43?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 11,
+      "skill": "Clock rollover",
+      "level": "Easy",
+      "why": "Use one day as the period.",
+      "brief": "It is 19:00 on a 24-hour clock. Ask for the hour on this clock exactly 54 whole hours later, as an integer from 0 to 23.",
+      "expected": "1",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 1,
+        "read": 1,
+        "calls": 2,
+        "steps": [
+          "Add the elapsed hours to the current hour and divide the sum by 24 to find the remainder representing the new hour.",
+          "19 + 54 = 73",
+          "(19 + 54) % 24 = 1"
+        ],
+        "stem": "It is 19:00 on a 24-hour clock. What is the hour exactly 54 whole hours later, expressed as an integer from 0 to 23?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 1,
+        "read": 1,
+        "calls": 2,
+        "steps": [
+          "Add the elapsed hours to the current hour and divide the sum by 24 to find the remainder representing the new hour.",
+          "19 + 54 = 73",
+          "(19 + 54) % 24 = 1"
+        ],
+        "stem": "It is 19:00 on a 24-hour clock. What is the hour exactly 54 whole hours later, expressed as an integer from 0 to 23?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 12,
+      "skill": "Regular prism vertices",
+      "level": "Easy",
+      "why": "Count the two bases.",
+      "brief": "Ask for the number of vertices of a right prism whose base is an 11-sided polygon.",
+      "expected": "22",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 22,
+        "read": 22,
+        "calls": 2,
+        "steps": [
+          "A prism has twice as many vertices as the number of sides in its base polygon.",
+          "2*11 = 22"
+        ],
+        "stem": "A right prism has an 11-sided polygon as its base. How many vertices does this prism have?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 22,
+        "read": 22,
+        "calls": 2,
+        "steps": [
+          "A prism has twice as many vertices as the number of sides in its base polygon.",
+          "2  ×  11 = 22",
+          "Check by dividing back. 22 ÷ (11) = 2."
+        ],
+        "stem": "A right prism has an 11-sided polygon as its base. How many vertices does this prism have?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 13,
+      "skill": "Factorial cancellation",
+      "level": "Easy",
+      "why": "Cancel common factors.",
+      "brief": "Ask for the exact value of 13 factorial divided by 10 factorial.",
+      "expected": "1716",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": false,
+        "flags": [],
+        "level": "Easy",
+        "answer": 1716,
+        "read": 1716,
+        "calls": 2,
+        "steps": [
+          "Divide the product of the three largest integers in 13 factorial by 10 factorial to cancel the common terms.",
+          "13 * 12 = 156",
+          "13*12*11 = 1716"
+        ],
+        "stem": "What is the exact value of 13 factorial divided by 10 factorial?",
+        "issues": {
+          "explanation": "The prose divides the last three factors by 10! a second time. Cancel the common factorial first."
+        }
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": false,
+        "flags": [],
+        "level": "Easy",
+        "answer": 1716,
+        "read": 1716,
+        "calls": 2,
+        "steps": [
+          "Divide the product of the three largest integers in 13 factorial by 10 factorial to cancel the common terms.",
+          "13  ×  12 = 156",
+          "13  ×  12  ×  11 = 1716",
+          "Check by dividing back. 1716 ÷ (11) = 156."
+        ],
+        "stem": "What is the exact value of 13 factorial divided by 10 factorial?",
+        "issues": {
+          "explanation": "The prose divides the last three factors by 10! a second time. Cancel the common factorial first."
+        }
+      }
+    },
+    {
+      "id": 14,
+      "skill": "Sampling interval",
+      "level": "Easy",
+      "why": "Count the gaps between measurements.",
+      "brief": "A sensor records 41 readings exactly 9 seconds apart. Ask for the elapsed time in seconds between the first and last readings.",
+      "expected": "360",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 360,
+        "read": 360,
+        "calls": 2,
+        "steps": [
+          "The time gap exists between consecutive readings, so multiply the number of intervals by the seconds per interval.",
+          "41 - 1 = 40",
+          "9*(41-1) = 360"
+        ],
+        "stem": "A sensor records 41 readings exactly 9 seconds apart. What is the elapsed time in seconds between the first and last reading?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 360,
+        "read": 360,
+        "calls": 2,
+        "steps": [
+          "The time gap exists between consecutive readings, so multiply the number of intervals by the seconds per interval.",
+          "41 - 1 = 40",
+          "9  ×  (41 - 1) = 360",
+          "Check by dividing back. 360 ÷ (40) = 9."
+        ],
+        "stem": "A sensor records 41 readings exactly 9 seconds apart. What is the elapsed time in seconds between the first and last reading?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 15,
+      "skill": "Odd-number sum",
+      "level": "Easy",
+      "why": "Use the square identity.",
+      "brief": "Ask for the sum of the first 27 positive odd integers.",
+      "expected": "729",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 729,
+        "read": 729,
+        "calls": 2,
+        "steps": [
+          "The sum of the first n odd integers equals n squared, so square the count of 27.",
+          "27**2 = 729"
+        ],
+        "stem": "What is the sum of the first 27 positive odd integers?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 729,
+        "read": 729,
+        "calls": 2,
+        "steps": [
+          "The sum of the first n odd integers equals n squared, so square the count of 27.",
+          "27 ^ 2 = 729"
+        ],
+        "stem": "What is the sum of the first 27 positive odd integers?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 16,
+      "skill": "Cash allocation",
+      "level": "Medium",
+      "why": "Subtract the fixed guarantee and split the remaining profit.",
+      "brief": "A partnership earns 84000 rupees. Riya alone first receives 12000 rupees. The balance is split between Riya and Jay in the ratio 5 to 3 respectively. Ask for Riya's total in rupees.",
+      "expected": "57000",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 57000, separate reader 117000, recheck 57000. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Medium",
+        "answer": 57000,
+        "read": 117000,
+        "calls": 3,
+        "steps": [
+          "Subtract the initial fixed amount from the total to find the balance, then multiply that balance by Riya's ratio share divided by the sum of the ratio parts.",
+          "84000 - 12000 = 72000",
+          "(84000 - 12000) * 5 = 360000",
+          "5 + 3 = 8",
+          "(84000 - 12000) * 5 / (5 + 3) = 45000",
+          "12000 + (84000 - 12000) * 5 / (5 + 3) = 57000"
+        ],
+        "stem": "A partnership earns 84000 rupees. Riya alone first receives 12000 rupees. The balance is split between Riya and Jay in the ratio 5 to 3 respectively. What is Riya's total earnings in rupees?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 57000, separate reader 117000, recheck 57000. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Medium",
+        "answer": 57000,
+        "read": 117000,
+        "calls": 3,
+        "steps": [
+          "Subtract the initial fixed amount from the total to find the balance, then multiply that balance by Riya's ratio share divided by the sum of the ratio parts.",
+          "84000 - 12000 = 72000",
+          "(84000 - 12000)  ×  5 = 360000",
+          "5 + 3 = 8",
+          "(84000 - 12000)  ×  5 / (5 + 3) = 45000",
+          "12000 + (84000 - 12000)  ×  5 / (5 + 3) = 57000",
+          "Check the sum. 57000 − (45000) = 12000."
+        ],
+        "stem": "A partnership earns 84000 rupees. Riya alone first receives 12000 rupees. The balance is split between Riya and Jay in the ratio 5 to 3 respectively. What is Riya's total earnings in rupees?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 17,
+      "skill": "Circular walking strip",
+      "level": "Medium",
+      "why": "Infer the outer radius before subtracting two areas.",
+      "brief": "A circular pond has radius 14 metres and a path of uniform width 7 metres around it. Use pi = 22/7. Ask for the area of the path in square metres.",
+      "expected": "770",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 770, separate reader -770, recheck 770. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Easy",
+        "answer": 770,
+        "read": -770,
+        "calls": 3,
+        "steps": [
+          "Subtract the area of the inner circle from the area of the larger circle formed by adding the path width to the radius.",
+          "22 / 7 = 22/7",
+          "14 + 7 = 21",
+          "(14 + 7) ** 2 = 441",
+          "22 / 7 * (14 + 7) ** 2 = 1386",
+          "(22/7)*(14+7)**2 - (22/7)*14**2 = 770"
+        ],
+        "stem": "A circular pond has radius 14 metres and a path of uniform width 7 metres around it. Using pi = 22/7, what is the area of the path in square metres?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 770, separate reader -770, recheck 770. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Easy",
+        "answer": 770,
+        "read": -770,
+        "calls": 3,
+        "steps": [
+          "Subtract the area of the inner circle from the area of the larger circle formed by adding the path width to the radius.",
+          "22 / 7 = 22/7",
+          "14 + 7 = 21",
+          "(14 + 7) ^ 2 = 441",
+          "22 / 7  ×  (14 + 7) ^ 2 = 1386",
+          "22 / 7  ×  (14 + 7) ^ 2 - 22 / 7  ×  14 ^ 2 = 770",
+          "Add the removed quantity back. 770 + 616 = 1386."
+        ],
+        "stem": "A circular pond has radius 14 metres and a path of uniform width 7 metres around it. Using pi = 22/7, what is the area of the path in square metres?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 18,
+      "skill": "Common root recovery",
+      "level": "Medium",
+      "why": "Determine the root and substitute into a second relationship.",
+      "brief": "The lines y = 4x + 3 and y = 2x + 21 intersect. Ask for the y-coordinate of the intersection.",
+      "expected": "39",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 39, separate reader 9, recheck 3. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Medium",
+        "answer": 39,
+        "read": 9,
+        "calls": 3,
+        "steps": [
+          "Set the two expressions for y equal to each other to solve for x, then substitute that x value into either equation to find y.",
+          "21 - 3 = 18",
+          "4 * (21 - 3) = 72",
+          "4 - 2 = 2",
+          "4 * (21 - 3) / (4 - 2) = 36",
+          "4*(21-3)/(4-2)+3 = 39"
+        ],
+        "stem": "The lines y = 4x + 3 and y = 2x + 21 intersect at a single point. What is the y-coordinate of this intersection point?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 39, separate reader 9, recheck 3. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Medium",
+        "answer": 39,
+        "read": 9,
+        "calls": 3,
+        "steps": [
+          "Set the two expressions for y equal to each other to solve for x, then substitute that x value into either equation to find y.",
+          "21 - 3 = 18",
+          "4  ×  (21 - 3) = 72",
+          "4 - 2 = 2",
+          "4  ×  (21 - 3) / (4 - 2) = 36",
+          "4  ×  (21 - 3) / (4 - 2) + 3 = 39",
+          "Check the sum. 39 − (3) = 36."
+        ],
+        "stem": "The lines y = 4x + 3 and y = 2x + 21 intersect at a single point. What is the y-coordinate of this intersection point?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 19,
+      "skill": "Consecutive pages",
+      "level": "Medium",
+      "why": "Split single and double digit groups.",
+      "brief": "A booklet numbers its pages consecutively from 1 to 86 inclusive. Ask how many digits are printed in all page numbers together.",
+      "expected": "163",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 163, separate reader 203, recheck 203. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Easy",
+        "answer": 163,
+        "read": 203,
+        "calls": 3,
+        "steps": [
+          "Count digits in single-digit pages 1-9, then two-digit pages 10-86 by multiplying the count of such pages by 2.",
+          "86 - 10 = 76",
+          "86 - 10 + 1 = 77",
+          "(86 - 10 + 1) * 2 = 154",
+          "9 + (86 - 10 + 1) * 2 = 163"
+        ],
+        "stem": "A booklet numbers its pages consecutively from 1 to 86 inclusive. How many digits are printed in all page numbers together?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 163, separate reader 203, recheck 203. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Medium",
+        "answer": 163,
+        "read": 203,
+        "calls": 3,
+        "steps": [
+          "Count digits in single-digit pages 1-9, then two-digit pages 10-86 by multiplying the count of such pages by 2.",
+          "86 - 10 = 76",
+          "86 - 10 + 1 = 77",
+          "(86 - 10 + 1)  ×  2 = 154",
+          "9 + (86 - 10 + 1)  ×  2 = 163",
+          "Check the sum. 163 − (154) = 9."
+        ],
+        "stem": "A booklet numbers its pages consecutively from 1 to 86 inclusive. How many digits are printed in all page numbers together?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 20,
+      "skill": "Profit share by time",
+      "level": "Medium",
+      "why": "Find investment weights before apportionment.",
+      "brief": "A invests 5000 rupees for 12 months and B invests 8000 rupees for 5 months. They share 15000 rupees profit in proportion to money times months. Ask for B's share in rupees.",
+      "expected": "6000",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 6000,
+        "read": 6000,
+        "calls": 2,
+        "steps": [
+          "Calculate each partner's weighted investment by multiplying capital by time, then find B's fraction of the total weighted investment to apply to the profit.",
+          "8000 * 5 = 40000",
+          "15000 * (8000 * 5) = 600000000",
+          "5000 * 12 = 60000",
+          "5000 * 12 + 8000 * 5 = 100000",
+          "15000 * (8000 * 5) / (5000 * 12 + 8000 * 5) = 6000"
+        ],
+        "stem": "A invests 5000 rupees for 12 months and B invests 8000 rupees for 5 months; if they share a 15000 rupee profit in proportion to money times months, what is B's share in rupees?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Medium",
+        "answer": 6000,
+        "read": 6000,
+        "calls": 2,
+        "steps": [
+          "Calculate each partner's weighted investment by multiplying capital by time, then find B's fraction of the total weighted investment to apply to the profit.",
+          "8000  ×  5 = 40000",
+          "15000  ×  (8000  ×  5) = 600000000",
+          "5000  ×  12 = 60000",
+          "5000  ×  12 + 8000  ×  5 = 100000",
+          "15000  ×  (8000  ×  5) / (5000  ×  12 + 8000  ×  5) = 6000",
+          "Check by multiplying back. 6000 × 100000 = 600000000."
+        ],
+        "stem": "A invests 5000 rupees for 12 months and B invests 8000 rupees for 5 months; if they share a 15000 rupee profit in proportion to money times months, what is B's share in rupees?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 21,
+      "skill": "Inverted exam mean",
+      "level": "Medium",
+      "why": "Use a replacement difference to recover group size.",
+      "brief": "Replacing a score of 42 with 90 raises a group's arithmetic mean by 3. Ask for the number of scores in the group.",
+      "expected": "16",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 16,
+        "read": 16,
+        "calls": 2,
+        "steps": [
+          "The difference between the old and new scores equals the mean increase multiplied by the count of scores.",
+          "90 - 42 = 48",
+          "(90-42)/3 = 16"
+        ],
+        "stem": "Replacing a score of 42 with 90 raises a group's arithmetic mean by 3. How many scores are in the group?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 16,
+        "read": 16,
+        "calls": 2,
+        "steps": [
+          "The difference between the old and new scores equals the mean increase multiplied by the count of scores.",
+          "90 - 42 = 48",
+          "(90 - 42) / 3 = 16",
+          "Check by multiplying back. 16 × 3 = 48."
+        ],
+        "stem": "Replacing a score of 42 with 90 raises a group's arithmetic mean by 3. How many scores are in the group?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 22,
+      "skill": "Diagonal of a cuboid",
+      "level": "Medium",
+      "why": "Find the missing dimension from volume and apply spatial Pythagoras.",
+      "brief": "A cuboid has volume 240 cubic cm with sides 3 cm and 4 cm and a third unknown side. Ask for the length of its space diagonal in cm squared, meaning the square of that length.",
+      "expected": "425",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": false,
+        "flags": [],
+        "level": "Medium",
+        "answer": 425,
+        "read": 425,
+        "calls": 2,
+        "steps": [
+          "First find the missing side by dividing the volume by the product of the known sides, then square the sum of the squares of all three sides.",
+          "3 ** 2 = 9",
+          "4 ** 2 = 16",
+          "3 ** 2 + 4 ** 2 = 25",
+          "3 * 4 = 12",
+          "(3**2 + 4**2 + (240 // (3 * 4))**2) = 425"
+        ],
+        "stem": "A cuboid has a volume of 240 cubic cm, with two known sides measuring 3 cm and 4 cm. If the third side is unknown, what is the square of the length of its space diagonal in cm squared?",
+        "issues": {
+          "explanation": "The method squares the sum of squares again. That sum already equals the squared diagonal."
+        }
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": false,
+        "flags": [],
+        "level": "Medium",
+        "answer": 425,
+        "read": 425,
+        "calls": 2,
+        "steps": [
+          "First find the missing side by dividing the volume by the product of the known sides, then square the sum of the squares of all three sides.",
+          "Here div means divide and round down to the nearest integer.",
+          "3 ^ 2 = 9",
+          "4 ^ 2 = 16",
+          "3 ^ 2 + 4 ^ 2 = 25",
+          "3  ×  4 = 12",
+          "3 ^ 2 + 4 ^ 2 + (240  div  (3  ×  4)) ^ 2 = 425",
+          "Check the sum. 425 − (400) = 25."
+        ],
+        "stem": "A cuboid has a volume of 240 cubic cm, with two known sides measuring 3 cm and 4 cm. If the third side is unknown, what is the square of the length of its space diagonal in cm squared?",
+        "issues": {
+          "explanation": "The method squares the sum of squares again. That sum already equals the squared diagonal."
+        }
+      }
+    },
+    {
+      "id": 23,
+      "skill": "Two successive remainders",
+      "level": "Medium",
+      "why": "Resolve a nested division.",
+      "brief": "When a positive integer is divided by 7 its quotient is 19 and remainder is 4. Ask for the remainder when the original integer is divided by 11.",
+      "expected": "5",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Medium",
+        "answer": 5,
+        "read": 5,
+        "calls": 2,
+        "steps": [
+          "First find the integer by multiplying the quotient by the divisor and adding the remainder, then divide that result by 11 to find the new remainder.",
+          "19 * 7 = 133",
+          "19 * 7 + 4 = 137",
+          "(19*7+4)%11 = 5"
+        ],
+        "stem": "When a positive integer is divided by 7 its quotient is 19 and remainder is 4. What is the remainder when this integer is divided by 11?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Medium",
+        "answer": 5,
+        "read": 5,
+        "calls": 2,
+        "steps": [
+          "First find the integer by multiplying the quotient by the divisor and adding the remainder, then divide that result by 11 to find the new remainder.",
+          "19  ×  7 = 133",
+          "19  ×  7 + 4 = 137",
+          "(19  ×  7 + 4) % 11 = 5"
+        ],
+        "stem": "When a positive integer is divided by 7 its quotient is 19 and remainder is 4. What is the remainder when this integer is divided by 11?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 24,
+      "skill": "Rate with a threshold",
+      "level": "Medium",
+      "why": "Compute excess usage after the included allowance.",
+      "brief": "A plan charges 450 rupees for up to 120 minutes and 3 rupees per additional minute. A user pays 645 rupees. Ask for total minutes used.",
+      "expected": "185",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 185, separate reader 65, recheck 65. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Medium",
+        "answer": 185,
+        "read": 65,
+        "calls": 3,
+        "steps": [
+          "Subtract the base fee from the total paid to find the cost of extra minutes, then divide by the per-minute rate and add the base minutes.",
+          "645 - 450 = 195",
+          "(645 - 450) // 3 = 65",
+          "120 + (645 - 450) // 3 = 185"
+        ],
+        "stem": "A plan charges 450 rupees for up to 120 minutes and 3 rupees per additional minute. A user pays 645 rupees. How many total minutes did they use?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 185, separate reader 65, recheck 65. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Medium",
+        "answer": 185,
+        "read": 65,
+        "calls": 3,
+        "steps": [
+          "Subtract the base fee from the total paid to find the cost of extra minutes, then divide by the per-minute rate and add the base minutes.",
+          "Here div means divide and round down to the nearest integer.",
+          "645 - 450 = 195",
+          "(645 - 450)  div  3 = 65",
+          "120 + (645 - 450)  div  3 = 185",
+          "Check the sum. 185 − (65) = 120."
+        ],
+        "stem": "A plan charges 450 rupees for up to 120 minutes and 3 rupees per additional minute. A user pays 645 rupees. How many total minutes did they use?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 25,
+      "skill": "Coating an open box",
+      "level": "Medium",
+      "why": "Distinguish the base from the walls and combine their areas.",
+      "brief": "An open rectangular box has base 12 cm by 8 cm and vertical sides 5 cm high. Ask for the external area in square cm to paint the base and all side walls, ignoring thickness.",
+      "expected": "296",
+      "original": {
+        "produced": true,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 236, separate reader 296, recheck 296. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Easy",
+        "answer": 236,
+        "read": 296,
+        "calls": 3,
+        "steps": [
+          "Calculate the area of the rectangular base and add the areas of the four vertical walls by multiplying each wall's length by the common height.",
+          "12 * 8 = 96",
+          "12 * 5 = 60",
+          "12 * 8 + 12 * 5 = 156",
+          "8 * 5 = 40",
+          "12*8 + (12*5) + (8*5) + (8*5) = 236"
+        ],
+        "stem": "An open rectangular box has a base of 12 cm by 8 cm and vertical sides that are 5 cm high. What is the external surface area in square centimeters required to paint the base and all four side walls, ignoring the thickness of the material?",
+        "issues": {
+          "explanation": "The calculation includes just one of the two longer walls."
+        }
+      },
+      "revised": {
+        "produced": true,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 236, separate reader 296, recheck 296. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Easy",
+        "answer": 236,
+        "read": 296,
+        "calls": 3,
+        "steps": [
+          "Calculate the area of the rectangular base and add the areas of the four vertical walls by multiplying each wall's length by the common height.",
+          "12  ×  8 = 96",
+          "12  ×  5 = 60",
+          "12  ×  8 + 12  ×  5 = 156",
+          "8  ×  5 = 40",
+          "12  ×  8 + 12  ×  5 + 8  ×  5 + 8  ×  5 = 236",
+          "Check the sum. 236 − (40) = 196."
+        ],
+        "stem": "An open rectangular box has a base of 12 cm by 8 cm and vertical sides that are 5 cm high. What is the external surface area in square centimeters required to paint the base and all four side walls, ignoring the thickness of the material?",
+        "issues": {
+          "explanation": "The calculation includes just one of the two longer walls."
+        }
+      }
+    },
+    {
+      "id": 26,
+      "skill": "Scale change of area",
+      "level": "Medium",
+      "why": "Apply two independent scale factors to area.",
+      "brief": "A rectangular sign is stretched to 3 times its old width and 2 times its old height. Its new area is 720 square cm. Ask for its original area in square cm.",
+      "expected": "120",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 120,
+        "read": 120,
+        "calls": 2,
+        "steps": [
+          "The new area equals the original area multiplied by the product of the width and height scaling factors.",
+          "3 * 2 = 6",
+          "720/(3*2) = 120"
+        ],
+        "stem": "A rectangular sign is stretched to 3 times its old width and 2 times its old height. Its new area is 720 square cm. What was its original area in square cm?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Medium",
+        "answer": 120,
+        "read": 120,
+        "calls": 2,
+        "steps": [
+          "The new area equals the original area multiplied by the product of the width and height scaling factors.",
+          "3  ×  2 = 6",
+          "720 / (3  ×  2) = 120",
+          "Check by multiplying back. 120 × 6 = 720."
+        ],
+        "stem": "A rectangular sign is stretched to 3 times its old width and 2 times its old height. Its new area is 720 square cm. What was its original area in square cm?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 27,
+      "skill": "Discount in quantity",
+      "level": "Medium",
+      "why": "Normalise purchases and compare the effective unit cost.",
+      "brief": "A shop gives 2 extra identical pens free with every 8 pens purchased for 15 rupees each. Ask for the effective cost in rupees per pen when exactly 8 pens are paid for.",
+      "expected": "12",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Medium",
+        "answer": 12,
+        "read": 12,
+        "calls": 2,
+        "steps": [
+          "Divide the total cost of the 8 purchased pens by the total number of pens received including the free ones.",
+          "8 * 15 = 120",
+          "8 + 2 = 10",
+          "(8*15)/(8+2) = 12"
+        ],
+        "stem": "A shop gives 2 extra identical pens free with every 8 pens purchased for 15 rupees each. What is the effective cost in rupees per pen when exactly 8 pens are paid for?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Medium",
+        "answer": 12,
+        "read": 12,
+        "calls": 2,
+        "steps": [
+          "Divide the total cost of the 8 purchased pens by the total number of pens received including the free ones.",
+          "8  ×  15 = 120",
+          "8 + 2 = 10",
+          "8  ×  15 / (8 + 2) = 12",
+          "Check by multiplying back. 12 × 10 = 120."
+        ],
+        "stem": "A shop gives 2 extra identical pens free with every 8 pens purchased for 15 rupees each. What is the effective cost in rupees per pen when exactly 8 pens are paid for?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 28,
+      "skill": "Repeated roots",
+      "level": "Medium",
+      "why": "Use the zero discriminant and select a sign.",
+      "brief": "The equation x squared minus k times x plus 49 equals 0 has equal real roots. If k is positive, ask for k.",
+      "expected": "14",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 14,
+        "read": 14,
+        "calls": 3,
+        "steps": [
+          "Equal roots mean the discriminant is zero, so set b² - 4ac to zero and solve for k.",
+          "4 * 49 = 196",
+          "sqrt(4*49) = 14"
+        ],
+        "stem": "The equation x² - kx + 49 = 0 has equal real roots. If k is positive, what is the value of k?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 14,
+        "read": 14,
+        "calls": 3,
+        "steps": [
+          "Equal roots mean the discriminant is zero, so set b² - 4ac to zero and solve for k.",
+          "4  ×  49 = 196",
+          "sqrt(4  ×  49) = 14"
+        ],
+        "stem": "The equation x² - kx + 49 = 0 has equal real roots. If k is positive, what is the value of k?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 29,
+      "skill": "Shifted digit reversal",
+      "level": "Medium",
+      "why": "Relate digits through sum and reversal.",
+      "brief": "A two-digit number has digit sum 11. Reversing its digits decreases the number by 27. Ask for the original number.",
+      "expected": "74",
+      "original": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "unsupported arithmetic"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 5,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. The writer found 83 and the separate reading gave 7."
+        ],
+        "level": "Medium",
+        "answer": 83,
+        "read": 7,
+        "calls": 5,
+        "steps": [
+          "Let the tens digit be x and the units digit be y; the number is 10x+y and the reversed number is 10y+x, so subtracting the reversed from the original gives 9(x-y)=27.",
+          "Here div means divide and round down to the nearest integer.",
+          "27  div  9 = 3",
+          "11 - 27  div  9 = 8",
+          "10  ×  (11 - 27  div  9) = 80",
+          "10  ×  (11 - 27  div  9) + 27  div  9 = 83",
+          "Check the sum. 83 − (3) = 80."
+        ],
+        "stem": "A two-digit number has a digit sum of 11. Reversing its digits decreases the number by 27. What is the original number?",
+        "issues": {
+          "explanation": "9(x − y) = 27 is true, but solving both equations gives 7 and 4, not 8 and 3."
+        }
+      }
+    },
+    {
+      "id": 30,
+      "skill": "Weighted group removal",
+      "level": "Medium",
+      "why": "Reconstruct the original total and remove a subgroup.",
+      "brief": "The mean age of 25 people is 32 years. Five people of average age 40 years leave. Ask for the new mean age in whole years.",
+      "expected": "30",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Medium",
+        "answer": 30,
+        "read": 30,
+        "calls": 2,
+        "steps": [
+          "Calculate the total initial age, subtract the total age of those who left, then divide by the remaining number of people.",
+          "25 * 32 = 800",
+          "5 * 40 = 200",
+          "25 * 32 - 5 * 40 = 600",
+          "25 - 5 = 20",
+          "(25*32 - 5*40) // (25 - 5) = 30"
+        ],
+        "stem": "The mean age of 25 people is 32 years. If five people with an average age of 40 years leave, what is the new mean age in whole years?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Medium",
+        "answer": 30,
+        "read": 30,
+        "calls": 2,
+        "steps": [
+          "Calculate the total initial age, subtract the total age of those who left, then divide by the remaining number of people.",
+          "Here div means divide and round down to the nearest integer.",
+          "25  ×  32 = 800",
+          "5  ×  40 = 200",
+          "25  ×  32 - 5  ×  40 = 600",
+          "25 - 5 = 20",
+          "(25  ×  32 - 5  ×  40)  div  (25 - 5) = 30"
+        ],
+        "stem": "The mean age of 25 people is 32 years. If five people with an average age of 40 years leave, what is the new mean age in whole years?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 31,
+      "skill": "Complement of a square",
+      "level": "Medium",
+      "why": "Use a difference of squares and undo a linear relation.",
+      "brief": "The difference between the squares of two consecutive positive integers is 87. Ask for the smaller integer.",
+      "expected": "43",
+      "original": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "unsupported arithmetic"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 2,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      },
+      "revised": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "No checkable reader calculation"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 6,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      }
+    },
+    {
+      "id": 32,
+      "skill": "Disjoint divisors",
+      "level": "Hard",
+      "why": "Constrain divisors by both a residue and magnitude.",
+      "brief": "Ask how many positive divisors of 2520 are less than 100 and leave remainder 2 on division by 5.",
+      "expected": "5",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Hard",
+        "answer": 5,
+        "read": 5,
+        "calls": 2,
+        "steps": [
+          "Identify divisors of 2520 under 100, filter those with remainder 2 modulo 5, and count the valid results.",
+          "len([d for d in range(1,100) if 2520%d==0 and d%5==2]) = 5"
+        ],
+        "stem": "How many positive divisors of 2520 are less than 100 and leave a remainder of 2 when divided by 5?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": false,
+        "flags": [],
+        "level": "Hard",
+        "answer": 5,
+        "read": 5,
+        "calls": 2,
+        "steps": [
+          "Identify divisors of 2520 under 100, filter those with remainder 2 modulo 5, and count the valid results.",
+          "The calculation gives 5."
+        ],
+        "stem": "How many positive divisors of 2520 are less than 100 and leave a remainder of 2 when divided by 5?",
+        "issues": {
+          "explanation": "The shown total is unsupported. The solution hides both the matching divisors and the actual enumeration."
+        }
+      }
+    },
+    {
+      "id": 33,
+      "skill": "Rectangular grid of squares",
+      "level": "Hard",
+      "why": "Sum contributions over possible side lengths.",
+      "brief": "A rectangular grid has 6 rows and 9 columns of unit cells. Ask for the total number of axis-aligned squares of all sizes whose vertices are grid points.",
+      "expected": "154",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Hard",
+        "answer": 154,
+        "read": 154,
+        "calls": 2,
+        "steps": [
+          "Sum the count of squares for each possible side length from 1 up to the smaller grid dimension.",
+          "sum((6-i+1)*(9-i+1) for i in range(1,7)) = 154"
+        ],
+        "stem": "A rectangular grid has 6 rows and 9 columns of unit cells. How many axis-aligned squares of all sizes have vertices on grid points?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Hard",
+        "answer": 154,
+        "read": 154,
+        "calls": 2,
+        "steps": [
+          "Sum the count of squares for each possible side length from 1 up to the smaller grid dimension.",
+          "Adding the contributions gives 54 + 40 + 28 + 18 + 10 + 4 = 154.",
+          "The calculation gives 154."
+        ],
+        "stem": "A rectangular grid has 6 rows and 9 columns of unit cells. How many axis-aligned squares of all sizes have vertices on grid points?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 34,
+      "skill": "Bounded sums of coins",
+      "level": "Hard",
+      "why": "Count representations with asymmetric supply limits.",
+      "brief": "Ask how many ways to pay exactly 86 rupees using at most 9 coins of 2 rupees, at most 8 coins of 5 rupees and at most 7 coins of 10 rupees. Coins of the same value are indistinguishable.",
+      "expected": "9",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Hard",
+        "answer": 9,
+        "read": 9,
+        "calls": 2,
+        "steps": [
+          "Iterate through valid counts of each coin type within their limits, check if the total equals 86, and count the valid combinations.",
+          "One matching case has a = 3, b = 2, c = 7.",
+          "Count one for each match. The search gives 9 in total.",
+          "sum(1 for a in range(10) for b in range(9) for c in range(8) if 2*a + 5*b + 10*c == 86) = 9"
+        ],
+        "stem": "How many ways can you pay exactly 86 rupees using at most 9 coins of 2 rupees, at most 8 coins of 5 rupees, and at most 7 coins of 10 rupees, where coins of the same value are indistinguishable?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Hard",
+        "answer": 9,
+        "read": 9,
+        "calls": 2,
+        "steps": [
+          "Iterate through valid counts of each coin type within their limits, check if the total equals 86, and count the valid combinations.",
+          "Group the matches by a = 3, 8, in that order.",
+          "Adding the group counts gives 4 + 5 = 9.",
+          "The number of matching cases is 9."
+        ],
+        "stem": "How many ways can you pay exactly 86 rupees using at most 9 coins of 2 rupees, at most 8 coins of 5 rupees, and at most 7 coins of 10 rupees, where coins of the same value are indistinguishable?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 35,
+      "skill": "Integer rectangle under a fence",
+      "level": "Hard",
+      "why": "Reconcile area, side order and perimeter bounds.",
+      "brief": "Ask how many rectangles with positive integer side lengths have area at least 60 square metres and perimeter at most 36 metres. Count rotations as identical.",
+      "expected": "12",
+      "original": {
+        "produced": true,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 7, separate reader 5, recheck 4. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Hard",
+        "answer": 7,
+        "read": 5,
+        "calls": 4,
+        "steps": [
+          "Find all integer pairs where the product is at least 60 and the sum is at most 18, then count unique pairs.",
+          "Matching values of w include 8, 9, 10, 11.",
+          "Count one for each match. The search gives 7 in total.",
+          "sum(1 for w in range(1, 19) if w*w >= 60 and 2*(w + 60//w) <= 36) = 7"
+        ],
+        "stem": "How many rectangles with positive integer side lengths have an area of at least 60 square metres and a perimeter of at most 36 metres, counting rotations as identical?",
+        "issues": {
+          "explanation": "A width does not determine a unique height under these inequalities."
+        }
+      },
+      "revised": {
+        "produced": true,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 7, separate reader 5, recheck 4. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Hard",
+        "answer": 7,
+        "read": 5,
+        "calls": 4,
+        "steps": [
+          "Find all integer pairs where the product is at least 60 and the sum is at most 18, then count unique pairs.",
+          "All matches for w are 8, 9, 10, 11, 12, 13, 14.",
+          "The number of matching cases is 7."
+        ],
+        "stem": "How many rectangles with positive integer side lengths have an area of at least 60 square metres and a perimeter of at most 36 metres, counting rotations as identical?",
+        "issues": {
+          "explanation": "A width does not determine a unique height under these inequalities."
+        }
+      }
+    },
+    {
+      "id": 36,
+      "skill": "Nearest allowed square",
+      "level": "Hard",
+      "why": "Maximise a square under digit and size restrictions.",
+      "brief": "Ask for the greatest perfect square below 1500 whose units digit is 9 and whose hundreds digit is even.",
+      "expected": "1089",
+      "original": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "unsupported arithmetic"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 2,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      },
+      "revised": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "No checkable writer calculation"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 4,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      }
+    },
+    {
+      "id": 37,
+      "skill": "Lattice on a line",
+      "level": "Hard",
+      "why": "Combine an equation with strict order and upper limits.",
+      "brief": "Ask how many positive integer pairs (x,y) satisfy 3x + 5y = 210, x is greater than y, and both x and y are at most 45.",
+      "expected": "4",
+      "original": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "invalid arithmetic"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 4,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      },
+      "revised": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "No checkable reader calculation"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 6,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      }
+    },
+    {
+      "id": 38,
+      "skill": "Divisibility of a difference",
+      "level": "Hard",
+      "why": "Remove ordering symmetry and enforce residue classes.",
+      "brief": "From the integers 1 through 25, ask for the number of unordered pairs of distinct integers whose positive difference is divisible by 4 but not by 6.",
+      "expected": "52",
+      "original": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "expected a sequence"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 2,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. The writer found 46 and the separate reading gave 52."
+        ],
+        "level": "Hard",
+        "answer": 46,
+        "read": 52,
+        "calls": 4,
+        "steps": [
+          "Group numbers by their remainder modulo 4, then count pairs within each group and subtract those where the difference is also divisible by 6.",
+          "The calculation gives 46."
+        ],
+        "stem": "From the integers 1 through 25, how many unordered pairs of distinct integers have a positive difference divisible by 4 but not by 6?",
+        "issues": {
+          "explanation": "The proposed count drops feasible gaps. Gap sizes 4, 8, 16 and 20 contribute 21 + 17 + 9 + 5."
+        }
+      }
+    },
+    {
+      "id": 39,
+      "skill": "Adjacent digit restrictions",
+      "level": "Hard",
+      "why": "Combine positional restrictions with a residue.",
+      "brief": "Ask how many three-digit positive integers have no two adjacent digits equal and are divisible by 17.",
+      "expected": "44",
+      "original": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "unsupported arithmetic"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 2,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      },
+      "revised": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "No checkable writer calculation"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 4,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      }
+    },
+    {
+      "id": 40,
+      "skill": "Packing and leftovers",
+      "level": "Hard",
+      "why": "Intersect feasible capacities with a remainder range.",
+      "brief": "A bakery has 217 rolls. Each full carton holds an integer number of rolls from 8 to 25 inclusive. Ask how many possible carton capacities leave between 2 and 5 rolls inclusive after filling as many cartons as possible.",
+      "expected": "0",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Hard",
+        "answer": 0,
+        "read": 0,
+        "calls": 2,
+        "steps": [
+          "Find the number of integers between 8 and 25 where the remainder of 217 divided by the integer is between 2 and 5.",
+          "Count one for each match. The search gives 0 in total.",
+          "sum(1 for i in range(8, 26) if 2 <= 217 % i <= 5) = 0"
+        ],
+        "stem": "A bakery has 217 rolls. Each full carton holds an integer number of rolls from 8 to 25 inclusive. How many possible carton capacities leave between 2 and 5 rolls inclusive after filling as many cartons as possible?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Hard",
+        "answer": 0,
+        "read": 0,
+        "calls": 2,
+        "steps": [
+          "Find the number of integers between 8 and 25 where the remainder of 217 divided by the integer is between 2 and 5.",
+          "No candidate met every condition.",
+          "The number of matching cases is 0."
+        ],
+        "stem": "A bakery has 217 rolls. Each full carton holds an integer number of rolls from 8 to 25 inclusive. How many possible carton capacities leave between 2 and 5 rolls inclusive after filling as many cartons as possible?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 41,
+      "skill": "Integer log window",
+      "level": "Hard",
+      "why": "Intersect a power window with two exclusions.",
+      "brief": "Ask how many positive integers n satisfy 1000 < n cubed < 100000 and are divisible by neither 3 nor 5.",
+      "expected": "20",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 20, separate reader 6, recheck 6. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Hard",
+        "answer": 20,
+        "read": 6,
+        "calls": 4,
+        "steps": [
+          "Count the integers in the cube root range, then subtract those divisible by 3 or 5 using the inclusion-exclusion principle.",
+          "Matching values of n include 11, 13, 14, 16.",
+          "Count one for each match. The search gives 20 in total.",
+          "sum(1 for n in range(11, 47) if n%3!=0 and n%5!=0) = 20"
+        ],
+        "stem": "How many positive integers n satisfy 1000 < n^3 < 100000 and are divisible by neither 3 nor 5?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 20, separate reader 6, recheck 6. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Hard",
+        "answer": 20,
+        "read": 6,
+        "calls": 4,
+        "steps": [
+          "Count the integers in the cube root range, then subtract those divisible by 3 or 5 using the inclusion-exclusion principle.",
+          "First matches for n are 11, 13, 14, 16, 17, 19, 22, 23.",
+          "The number of matching cases is 20."
+        ],
+        "stem": "How many positive integers n satisfy 1000 < n^3 < 100000 and are divisible by neither 3 nor 5?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 42,
+      "skill": "Cyclic positions",
+      "level": "Hard",
+      "why": "Count pairs under a circular distance restriction.",
+      "brief": "There are 14 equally spaced seats on a circular table. Ask how many unordered pairs of distinct seats have a shortest distance of at least 4 seat intervals along the circle.",
+      "expected": "49",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Hard",
+        "answer": 49,
+        "read": 49,
+        "calls": 2,
+        "steps": [
+          "Count pairs by fixing one seat and counting valid partners, then divide by 2 to avoid double-counting.",
+          "14 * 7 = 98",
+          "(14*7)//2 = 49"
+        ],
+        "stem": "There are 14 equally spaced seats on a circular table. How many unordered pairs of distinct seats have a shortest distance of at least 4 seat intervals along the circle?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Hard",
+        "answer": 49,
+        "read": 49,
+        "calls": 2,
+        "steps": [
+          "Count pairs by fixing one seat and counting valid partners, then divide by 2 to avoid double-counting.",
+          "Here div means divide and round down to the nearest integer.",
+          "14  ×  7 = 98",
+          "14  ×  7  div  2 = 49"
+        ],
+        "stem": "There are 14 equally spaced seats on a circular table. How many unordered pairs of distinct seats have a shortest distance of at least 4 seat intervals along the circle?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 43,
+      "skill": "Feasible product maximum",
+      "level": "Hard",
+      "why": "Search feasible factor pairs subject to joint restrictions.",
+      "brief": "Ask for the maximum product of positive integers x and y if 2x + 3y is at most 55 and x must be strictly smaller than y.",
+      "expected": "110",
+      "original": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Write a direct question ending with a question mark"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 2,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      },
+      "revised": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "No checkable writer calculation"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 4,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      }
+    },
+    {
+      "id": 44,
+      "skill": "Remainder coincidence",
+      "level": "Hard",
+      "why": "Compare remainders across two moduli with a third condition.",
+      "brief": "Ask how many integers from 1 through 250 have equal remainders on division by 7 and 11 and are divisible by 3.",
+      "expected": "9",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": false,
+        "flags": [],
+        "level": "Hard",
+        "answer": 9,
+        "read": 9,
+        "calls": 2,
+        "steps": [
+          "Equal remainders imply the number is a multiple of the LCM of 7 and 11, so count multiples of 77 that are also multiples of 3 within the range.",
+          "Matching values of i include 3, 6, 78, 81.",
+          "Count one for each match. The search gives 9 in total.",
+          "sum(1 for i in range(1,251) if i%7==i%11 and i%3==0) = 9"
+        ],
+        "stem": "How many integers between 1 and 250 have equal remainders when divided by 7 and 11, and are also divisible by 3?",
+        "issues": {
+          "explanation": "Equal remainders can be nonzero. For example 3 works without being a multiple of 77."
+        }
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": false,
+        "flags": [],
+        "level": "Hard",
+        "answer": 9,
+        "read": 9,
+        "calls": 2,
+        "steps": [
+          "Equal remainders imply the number is a multiple of the LCM of 7 and 11, so count multiples of 77 that are also multiples of 3 within the range.",
+          "First matches for i are 3, 6, 78, 81, 156, 159, 231, 234.",
+          "The number of matching cases is 9."
+        ],
+        "stem": "How many integers between 1 and 250 have equal remainders when divided by 7 and 11, and are also divisible by 3?",
+        "issues": {
+          "explanation": "Equal remainders can be nonzero. For example 3 works without being a multiple of 77."
+        }
+      }
+    },
+    {
+      "id": 45,
+      "skill": "Bounded floor sums",
+      "level": "Hard",
+      "why": "Evaluate each branch where the integer quotient changes.",
+      "brief": "Ask for the sum of the integer parts of 80 divided by n as n ranges over the integers from 3 to 19 inclusive.",
+      "expected": "158",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 158,
+        "read": 158,
+        "calls": 2,
+        "steps": [
+          "Calculate the floor of 80 divided by each integer from 3 to 19, then add all these results together.",
+          "sum(80//n for n in range(3,20)) = 158"
+        ],
+        "stem": "What is the sum of the integer parts of 80 divided by n, where n ranges over the integers from 3 to 19 inclusive?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": false,
+        "flags": [],
+        "level": "Easy",
+        "answer": 158,
+        "read": 158,
+        "calls": 2,
+        "steps": [
+          "Calculate the floor of 80 divided by each integer from 3 to 19, then add all these results together.",
+          "The calculation gives 158."
+        ],
+        "stem": "What is the sum of the integer parts of 80 divided by n, where n ranges over the integers from 3 to 19 inclusive?",
+        "issues": {
+          "explanation": "The displayed steps give only the instruction to add and a total. No terms or calculation are visible."
+        }
+      }
+    },
+    {
+      "id": 46,
+      "skill": "Ordered fractions",
+      "level": "Hard",
+      "why": "Enforce reducedness and strict interval endpoints.",
+      "brief": "Ask for the count of fractions a/b strictly between 1/3 and 1/2 with positive integers a and b, b at most 18, and a and b having no common factor except 1.",
+      "expected": "16",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 16, separate reader 9, recheck 9. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Hard",
+        "answer": 16,
+        "read": 9,
+        "calls": 5,
+        "steps": [
+          "Iterate through all valid denominators from 1 to 18, count numerators that satisfy the strict inequality bounds, and filter only those pairs with no common factor.",
+          "One matching case has b = 5, a = 2.",
+          "Count one for each match. The search gives 16 in total.",
+          "sum(1 for b in range(1, 19) for a in range(1, b) if 1/3 < a/b < 1/2 and abs(a*b - 1) > 0 and abs(a*b - 2) > 0 and gcd(a, b) == 1) = 16"
+        ],
+        "stem": "How many fractions a/b strictly between 1/3 and 1/2 exist where a and b are positive integers, b ≤ 18, and gcd(a, b) = 1?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 16, separate reader 9, recheck 9. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Hard",
+        "answer": 16,
+        "read": 9,
+        "calls": 5,
+        "steps": [
+          "Iterate through all valid denominators from 1 to 18, count numerators that satisfy the strict inequality bounds, and filter only those pairs with no common factor.",
+          "The number of matching cases is 16."
+        ],
+        "stem": "How many fractions a/b strictly between 1/3 and 1/2 exist where a and b are positive integers, b ≤ 18, and gcd(a, b) = 1?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 47,
+      "skill": "Average constrained selection",
+      "level": "Hard",
+      "why": "Couple total, inclusion and spread constraints.",
+      "brief": "Ask how many sets of 3 distinct integers selected from 1 through 15 have mean 8 and a difference of at most 7 between the largest and smallest entries.",
+      "expected": "7",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Hard",
+        "answer": 7,
+        "read": 7,
+        "calls": 2,
+        "steps": [
+          "Find the sum of the three integers from the mean, then count valid combinations within the range that satisfy the difference constraint.",
+          "One matching case has a = 4, b = 9, c = 11.",
+          "Count one for each match. The search gives 7 in total.",
+          "sum(1 for a in range(1,16) for b in range(a+1,16) for c in range(b+1,16) if (a+b+c)==24 and (c-a)<=7) = 7"
+        ],
+        "stem": "How many sets of 3 distinct integers selected from 1 through 15 have a mean of 8 and a difference of at most 7 between the largest and smallest entries?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Hard",
+        "answer": 7,
+        "read": 7,
+        "calls": 2,
+        "steps": [
+          "Find the sum of the three integers from the mean, then count valid combinations within the range that satisfy the difference constraint.",
+          "Group the matches by a = 4, 5, 6, 7, in that order.",
+          "Adding the group counts gives 1 + 3 + 2 + 1 = 7.",
+          "The number of matching cases is 7."
+        ],
+        "stem": "How many sets of 3 distinct integers selected from 1 through 15 have a mean of 8 and a difference of at most 7 between the largest and smallest entries?",
+        "issues": {}
+      }
+    }
+  ]
+}

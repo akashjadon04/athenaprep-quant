@@ -1,0 +1,90 @@
+{
+  "rule": 10,
+  "args": [
+    320,
+    20
+  ],
+  "topic": "Mixtures",
+  "level": "Hard",
+  "skill": "Repeated replacement",
+  "unit": "L",
+  "stem": "Arjun's shop holds 320 litres of pure mango syrup. Each time, 20 litres of the well-mixed contents are removed and replaced with water. After two such cycles, how many litres of the original syrup remain? Assume additive volumes.",
+  "options": [
+    "38.75",
+    "281.25",
+    "300",
+    "280"
+  ],
+  "key": 1,
+  "hint": "Apply the retention factor twice.",
+  "steps": [
+    "Each cycle retains the same fraction of the juice then present. Apply the retention factor twice.",
+    "320 × (1 − 20/320)² = 281.25 L",
+    "Pitfall — Treating the second withdrawal as pure juice."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-11",
+        "name": "Repeated replacement",
+        "method": "Each cycle retains the same fraction of the juice then present. Apply the retention factor twice.",
+        "trap": "Treating the second withdrawal as pure juice.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-09",
+        "name": "Dilution",
+        "method": "Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.",
+        "trap": "Reporting the final mass instead of the water added.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-07",
+        "name": "Dissolved mass",
+        "method": "Multiply the original mass by the sugar fraction. Add only the new pure sugar.",
+        "trap": "Applying the original percentage to the enlarged mass.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 43.15
+  },
+  "reading": {
+    "method": 10,
+    "support": "Each time, 20 litres of the well-mixed contents are removed and replaced with water.",
+    "sufficient": true,
+    "givens": [
+      320,
+      20
+    ],
+    "relation": "other"
+  },
+  "read_hash": "e8e11abb5613a01b8d8462cf0d97360821fcdf964e1c2f4792b026c8407a904d",
+  "seed": 450,
+  "model": "athena:4b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: A tank contains 320 litres of pure juice. Each time, 20 litres of the well-mixed contents are removed and replaced by water. After two such cycles, how many litres of the original juice remain? Assume additive volumes.\nOptional reference notes: Each cycle retains the same fraction of the juice then present. Apply the retention factor twice. Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass. Multiply the original mass by the sugar fraction. Add only the new pure sugar.\nEditorial focus: ",
+      "prompt_hash": "7502b1a03e49cc167e70d4308407a6c2ed669071cae60ab5ae9b6cd4904bdab9",
+      "response": "{\n\"hint\": \"Apply the retention factor twice.\",\"question\": \"Arjun's shop holds 320 litres of pure mango syrup. Each time, 20 litres of the well-mixed contents are removed and replaced with water. After two such cycles, how many litres of the original syrup remain? Assume additive volumes.\"}",
+      "seconds": 3.466,
+      "tokens": 321
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: Arjun's shop holds 320 litres of pure mango syrup. Each time, 20 litres of the well-mixed contents are removed and replaced with water. After two such cycles, how many litres of the original syrup remain? Assume additive volumes.",
+      "prompt_hash": "9fc0d401481866c765c7bf71acfedb40bc4588e616b72d20d7d2904ce903778f",
+      "response": "{\n  \"method\": 10,\n  \"sufficient\": true,\n  \"support\": \"Each time, 20 litres of the well-mixed contents are removed and replaced with water.\"\n}",
+      "seconds": 2.233,
+      "tokens": 267
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "witnesses": [
+      "281.25"
+    ],
+    "nearest": null
+  }
+}

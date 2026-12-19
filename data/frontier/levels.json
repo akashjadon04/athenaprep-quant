@@ -1,0 +1,14 @@
+[
+ ["Parallelogram altitude","Easy","Apply the area formula with perpendicular height given."],
+ ["Harmonic mean","Easy","Direct use of a named two-value mean."],
+ ["Storage units","Easy","Use the fixed block size once."],
+ ["Distance to a vertical line","Easy","Direct absolute difference along the perpendicular."],
+ ["Damaged inventory","Medium","Determine inventory before applying a fixed loss."],
+ ["Tank volume in litres","Medium","Compute the volume, then convert to litres."],
+ ["Joined tile boundary","Medium","Infer the side, construct the rectangle and find the perimeter."],
+ ["Production yield","Medium","Find the output and apply a fractional rejection rate."],
+ ["GCD in a subinterval","Hard","Enforce a specific common divisor while excluding extra factors and restricting the interval."],
+ ["Budget and bunch sizes","Hard","Optimise quantities subject to an exact total, a cost bound and divisibility."],
+ ["Scalene triangles","Hard","Partition a perimeter while respecting strict order and the triangle inequality."],
+ ["Odd sum with a gap","Hard","Combine a parity condition with a gap and remove order duplicates."]
+]

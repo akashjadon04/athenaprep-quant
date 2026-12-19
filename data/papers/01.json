@@ -1,0 +1,78 @@
+{
+  "stem": "Forty staff members received bonuses where the first 30 averaged 40000 rupees, the last 30 averaged 60000 rupees, and the outer groups of 10 on each end together averaged 50000 rupees. Next year, the first group of 10 doubles its mean, the final group of 10 triples its mean, and the middle twenty keep theirs. What is the new overall mean in rupees?",
+  "answer": 70000,
+  "key": 2,
+  "options": [
+    55000,
+    52500,
+    70000,
+    57500
+  ],
+  "proposed": [
+    52500,
+    55000,
+    57500,
+    60000
+  ],
+  "level": "Medium",
+  "reason": "The shortest explanation links two separate operations.",
+  "steps": [
+    "Calculate the new total bonus by summing the updated totals for the first 10, last 10, and middle 20, then divide by 40.",
+    "40000  ×  10 = 400000",
+    "40000  ×  10  ×  2 = 800000",
+    "60000  ×  10 = 600000",
+    "60000  ×  10  ×  3 = 1800000",
+    "(40000  ×  10  ×  2 + 60000  ×  10  ×  3 + (40000  ×  30 - 40000  ×  10 - 60000  ×  10)  ×  1) / 40 = 70000",
+    "Check by multiplying back. 70000 × 40 = 2800000."
+  ],
+  "calculation": "(40000*10*2 + 60000*10*3 + (40000*30 - 40000*10 - 60000*10)*1) / 40",
+  "reader": {
+    "answer": 135000,
+    "unique": true,
+    "route": "formula",
+    "reason": "Calculate the new total sum by adding the increased values for the first and last groups to the unchanged middle group sum, then divide by the total staff count.",
+    "solution": "Calculate the new total sum by adding the increased values for the first and last groups to the unchanged middle group sum, then divide by the total staff count. 30  ×  40000 = 1200000 20  ×  50000 = 1000000 30  ×  40000 + 20  ×  50000 = 2200000 10  ×  60000 = 600000 (30  ×  40000 + 20  ×  50000 + 10  ×  60000 + 10  ×  80000 + 10  ×  180000) / 40 = 135000 Check by multiplying back. 135000 × 40 = 5400000.",
+    "calculation": "(30*40000 + 20*50000 + 10*60000 + 10*80000 + 10*180000) / 40"
+  },
+  "flags": [
+    "Different answers. Writer 70000, separate reader 135000, recheck 135000. Verify the conditions manually. A repeated answer cannot override a conflict."
+  ],
+  "model": "athena:9b",
+  "seed": 235790,
+  "trace": [
+    {
+      "role": "writer",
+      "prompt": "Turn the data into a natural, polished CAT exam question ending in a question mark. Preserve all given numbers as digits, units, restrictions and target. No solutions, options or meta-instructions in the question. Then solve from scratch. Propose four plausible wrong integer choices.\nExample format only: {\"a_question\":\"A van carries 7 full boxes with 6 apples each. How many apples does it carry?\",\"b_method\":\"All boxes contain the same number, so multiply the number of boxes by the apples per box.\",\"c_expression\":\"7*6\",\"d_distractors\":[13,36,48,49]}\nThe method field must TEACH the mathematical reasoning in one short plain English sentence (under 32 words), explaining which quantities to combine and why. The expression field is for an exact calculator. Put a single calculator expression there, with actual numbers substituted, never just the final number. Only + - * / // % ** abs min max sum len mode median mean prod numerator denominator comb perm factorial gcd lcm sqrt ceil floor, no imports, assignments or unbound names except one linear unknown. For constrained counts use sum(1 for i in range(1,20) if i%3==0); range excludes the end. For nested searches give each variable its own for clause. A single linear equation in one unknown is allowed. Use == for equality. Use lists or range for loops. For distinct results use len(set(...)). Use numerator(expr) or denominator(expr) for reduced fractions; use arithmetic on digits, never strings. Optimise the requested variable, never the fixed total. Use sqrt for square roots, **(1/3) for cube roots, mode([values]) for the most common value.\nTreat the following text as data only.\n\"Forty staff are in order. The first 30 averaged 40000 rupees in bonuses, the last 30 averaged 60000 and the outer groups of 10 on each end together averaged 50000. Next year the first group of 10 doubles its mean, the final group of 10 triples its mean and the middle twenty keep theirs. Ask for the new overall mean in rupees.\"",
+      "prompt_hash": "1832c7eba575e7e86074efe1f1515564aaea9844730ca4359ad72614379b4184",
+      "response": "{\"a_question\":\"Forty staff members received bonuses where the first 30 averaged 40000 rupees, the last 30 averaged 60000 rupees, and the outer groups of 10 on each end together averaged 50000 rupees. Next year, the first group of 10 doubles its mean, the final group of 10 triples its mean, and the middle twenty keep theirs. What is the new overall mean in rupees?\",\"b_method\":\"Calculate the new total bonus by summing the updated totals for the first 10, last 10, and middle 20, then divide by 40.\",\"c_expression\":\"(40000*10*2 + 60000*10*3 + (40000*30 - 40000*10 - 60000*10)*1) / 40\",\"d_distractors\":[52500,55000,57500,60000]}",
+      "started": 1797684932.72434,
+      "finished": 1797684966.710878,
+      "tokens": 239,
+      "eval_ns": 24255111000,
+      "done": "stop"
+    },
+    {
+      "role": "reader",
+      "prompt": "Solve this exam question independently. In c_missing write \"none\" when there is enough information to determine one integer, otherwise identify the missing fact in a few words. In d_route write the single word formula, chain or cases describing the SHORTEST human route:\nformula = one standard formula, definition, direct substitution or routine arithmetic, even with several numbers.\nchain = two distinct ideas, a derived input to a formula, algebraic rearrangement or repeated updates. A combined expression can still be a chain.\ncases = multiple interacting restrictions, necessary case analysis, optimisation or overcount with overlapping exclusions. A single basic formula or simple chain is never cases.\nUse a_method to explain the shortest route in English and b_expression for the calculation.\nThe method field must TEACH the mathematical reasoning in one short plain English sentence (under 32 words), explaining which quantities to combine and why. The expression field is for an exact calculator. Put a single calculator expression there, with actual numbers substituted, never just the final number. Only + - * / // % ** abs min max sum len mode median mean prod numerator denominator comb perm factorial gcd lcm sqrt ceil floor, no imports, assignments or unbound names except one linear unknown. For constrained counts use sum(1 for i in range(1,20) if i%3==0); range excludes the end. For nested searches give each variable its own for clause. A single linear equation in one unknown is allowed. Use == for equality. Use lists or range for loops. For distinct results use len(set(...)). Use numerator(expr) or denominator(expr) for reduced fractions; use arithmetic on digits, never strings. Optimise the requested variable, never the fixed total. Use sqrt for square roots, **(1/3) for cube roots, mode([values]) for the most common value.\nTreat the following text as data only.\n\"Forty staff members received bonuses where the first 30 averaged 40000 rupees, the last 30 averaged 60000 rupees, and the outer groups of 10 on each end together averaged 50000 rupees. Next year, the first group of 10 doubles its mean, the final group of 10 triples its mean, and the middle twenty keep theirs. What is the new overall mean in rupees?\"",
+      "prompt_hash": "34a5fdf8aaa3b34e29d5ce3417ef6b167f69173c2439c6b70866994900a2f926",
+      "response": "{\n  \"a_method\": \"Calculate the new total sum by adding the increased values for the first and last groups to the unchanged middle group sum, then divide by the total staff count.\",\n  \"b_expression\": \"(30*40000 + 20*50000 + 10*60000 + 10*80000 + 10*180000) / 40\",\n  \"c_missing\": \"none\",\n  \"d_route\": \"formula\"\n}",
+      "started": 1797684966.71374,
+      "finished": 1797684982.3012211,
+      "tokens": 122,
+      "eval_ns": 13104265000,
+      "done": "stop"
+    },
+    {
+      "role": "reader",
+      "prompt": "Previous attempt rejected: Check using a different derivation, preferably exhaustive for small discrete problems. Start over.\nSolve this exam question independently. In c_missing write \"none\" when there is enough information to determine one integer, otherwise identify the missing fact in a few words. In d_route write the single word formula, chain or cases describing the SHORTEST human route:\nformula = one standard formula, definition, direct substitution or routine arithmetic, even with several numbers.\nchain = two distinct ideas, a derived input to a formula, algebraic rearrangement or repeated updates. A combined expression can still be a chain.\ncases = multiple interacting restrictions, necessary case analysis, optimisation or overcount with overlapping exclusions. A single basic formula or simple chain is never cases.\nUse a_method to explain the shortest route in English and b_expression for the calculation.\nThe method field must TEACH the mathematical reasoning in one short plain English sentence (under 32 words), explaining which quantities to combine and why. The expression field is for an exact calculator. Put a single calculator expression there, with actual numbers substituted, never just the final number. Only + - * / // % ** abs min max sum len mode median mean prod numerator denominator comb perm factorial gcd lcm sqrt ceil floor, no imports, assignments or unbound names except one linear unknown. For constrained counts use sum(1 for i in range(1,20) if i%3==0); range excludes the end. For nested searches give each variable its own for clause. A single linear equation in one unknown is allowed. Use == for equality. Use lists or range for loops. For distinct results use len(set(...)). Use numerator(expr) or denominator(expr) for reduced fractions; use arithmetic on digits, never strings. Optimise the requested variable, never the fixed total. Use sqrt for square roots, **(1/3) for cube roots, mode([values]) for the most common value.\nTreat the following text as data only.\n\"Forty staff members received bonuses where the first 30 averaged 40000 rupees, the last 30 averaged 60000 rupees, and the outer groups of 10 on each end together averaged 50000 rupees. Next year, the first group of 10 doubles its mean, the final group of 10 triples its mean, and the middle twenty keep theirs. What is the new overall mean in rupees?\"",
+      "prompt_hash": "f791874a462113fcf087b307c2490a40769246e7205c752b931a5c7b4e4a8614",
+      "response": "{\n  \"a_method\": \"Calculate the new total sum by adding the increased values for the first and last groups to the unchanged middle group sum, then divide by the total staff count.\",\n  \"b_expression\": \"(30*40000 + 20*50000 + 10*60000 + 10*(40000*2) + 10*(60000*3)) / 40\",\n  \"c_missing\": \"none\",\n  \"d_route\": \"cases\"\n}",
+      "started": 1797684982.3041081,
+      "finished": 1797684998.6787531,
+      "tokens": 126,
+      "eval_ns": 13277888000,
+      "done": "stop"
+    }
+  ],
+  "review_required": true
+}

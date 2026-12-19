@@ -1,0 +1,122 @@
+[
+  [
+    "Exterior turn",
+    "Easy",
+    "Divide a full turn by the side count."
+  ],
+  [
+    "Tree invariant",
+    "Easy",
+    "Apply the edge count of a tree."
+  ],
+  [
+    "Temperature conversion",
+    "Easy",
+    "Direct conversion formula."
+  ],
+  [
+    "Minor arc",
+    "Easy",
+    "Apply the arc length formula with given radius."
+  ],
+  [
+    "Reflection",
+    "Easy",
+    "Use symmetry about the given coordinate."
+  ],
+  [
+    "Knockout invariant",
+    "Easy",
+    "One elimination per game."
+  ],
+  [
+    "Dot product",
+    "Easy",
+    "Apply the component product formula."
+  ],
+  [
+    "Polynomial remainder",
+    "Easy",
+    "Direct substitution via the remainder theorem."
+  ],
+  [
+    "Equal allocation after reserve",
+    "Medium",
+    "Subtract the reserve then distribute the rest."
+  ],
+  [
+    "Rolling without slipping",
+    "Medium",
+    "Convert units then compare distance to circumference."
+  ],
+  [
+    "Population ratio from difference",
+    "Medium",
+    "Find the ratio unit from a difference and reconstruct the total."
+  ],
+  [
+    "Cube edge sum from volume",
+    "Medium",
+    "Recover the edge from volume then count edges."
+  ],
+  [
+    "Unpainted height",
+    "Medium",
+    "Recover the height before subtracting the painted section."
+  ],
+  [
+    "Area coverage",
+    "Medium",
+    "Compute area and apply the coverage rate."
+  ],
+  [
+    "Platform clearance",
+    "Medium",
+    "Combine the lengths before calculating elapsed time."
+  ],
+  [
+    "Reduced fraction after removal",
+    "Medium",
+    "Update the denominator and simplify the fraction."
+  ],
+  [
+    "Digit-sum divisors",
+    "Hard",
+    "Each candidate determines its own divisor, which changes across digit pairs."
+  ],
+  [
+    "Lattice under a product bound",
+    "Hard",
+    "An upper bound on product competes with a lower bound on sum."
+  ],
+  [
+    "Monotone digit sum",
+    "Hard",
+    "Enforce strict ordering together with the sum."
+  ],
+  [
+    "Colour coverage",
+    "Hard",
+    "Sum the mutually exclusive choices for the repeated colour."
+  ],
+  [
+    "Exchange with returns",
+    "Hard",
+    "Track net resource consumption and check the final threshold."
+  ],
+  [
+    "Interior circle lattice",
+    "Hard",
+    "Count positive lattice points inside a strict boundary."
+  ],
+  [
+    "Mandatory seat and gaps",
+    "Hard",
+    "A central seat splits the feasible positions and excludes adjacent pairs."
+  ],
+  [
+    "Standings reconstruction",
+    "Hard",
+    "Combine point and match totals with an ordering restriction."
+  ]
+]

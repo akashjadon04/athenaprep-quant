@@ -1,0 +1,106 @@
+{
+  "pipeline": 2,
+  "rule": 10,
+  "args": [
+    192,
+    24
+  ],
+  "variant": 0,
+  "topic": "Mixtures",
+  "level": "Hard",
+  "skill": "Repeated replacement",
+  "unit": "L",
+  "stem": "At River Foods a tank holds 192 litres of pure apple juice. In each of two cycles, 24 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. Assume additive volumes. How many litres of the original juice remain after both cycles?",
+  "options": [
+    "144",
+    "168",
+    "147",
+    "45"
+  ],
+  "key": 2,
+  "hint": "In each cycle, the amount of original juice left is a fixed fraction of what was there before. To find the final amount, multiply that fraction by itself twice (once for the first cycle, once for the second), then apply the result to the starting volume.",
+  "steps": [
+    "Each withdrawal leaves a fraction 0.875 of the juice then present. The first leaves 168 L. Apply the same factor once more.",
+    "192 × (1 − 24/192)² = 147 L",
+    "Pitfall — Treating the second withdrawal as pure juice."
+  ],
+  "option_notes": [
+    "Assume both withdrawals are pure juice",
+    "Stop after one withdrawal",
+    "Correct result",
+    "Report water rather than juice"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-11",
+        "name": "Repeated replacement",
+        "method": "Each cycle retains the same fraction of the juice then present. Apply the retention factor twice.",
+        "trap": "Treating the second withdrawal as pure juice.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-12",
+        "name": "Reverse concentration",
+        "method": "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+        "trap": "Multiplying by the retention factor a second time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-18",
+        "name": "Target margin",
+        "method": "Work backwards from the target net receipt through both commission and discount factors.",
+        "trap": "Adding commission to discount incorrectly treats them as sharing the same base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 161.46,
+    "query": "Repeated replacement At Coral Foods a tank holds 108 litres of pure mango juice. In each of two cycles, 18 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. Assume additive volumes. How many litres of the original juice remain after both cycles?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Hard",
+    "fact": 1,
+    "support": "In each of two cycles, 24 litres of the thoroughly mixed contents are removed and replaced with the same volume of water."
+  },
+  "read_hash": "141ea29ee0d0fa62d45d4677fbc99dd4495dd528d01397b4339887ec33847d4d",
+  "seed": 1401857825,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Hard · Repeated replacement\nVerified reference: Each cycle retains the same fraction of the juice then present. Apply the retention factor twice. Treating the second withdrawal as pure juice. Related retrieved comparisons: Multiplying by the retention factor a second time. Adding commission to discount incorrectly treats them as sharing the same base.\nCandidates: 0. At Coral Foods a tank holds 108 litres of pure mango juice. In each of two cycles, 18 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. Assume additive volumes. How many litres of the original juice remain after both cycles?\n1. At Willow Foods a tank holds 400 litres of pure apple juice. In each of two cycles, 40 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. Assume additive volumes. How many litres of the original juice remain after both cycles?\n2. At River Foods a tank holds 192 litres of pure grape juice. In each of two cycles, 24 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. Assume additive volumes. How many litres of the original juice remain after both cycles?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "b00f4df95b11c7f04d039493aea0d7929c82ab41fd31bb285e7385df248a648a",
+      "response": "{\n  \"candidate\": 2,\n  \"context\": \"apple juice\",\n  \"hint\": \"In each cycle, the amount of original juice left is a fixed fraction of what was there before. To find the final amount, multiply that fraction by itself twice (once for the first cycle, once for the second), then apply the result to the starting volume.\",\"name\": \"River\"\n}",
+      "seconds": 3.828,
+      "tokens": 464
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. At River Foods a tank holds 192 litres of pure apple juice. 1. In each of two cycles, 24 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. 2. Assume additive volumes.\nQuestion: How many litres of the original juice remain after both cycles?",
+      "prompt_hash": "4eb7ab067972da8b952a8fb314d40fc3c9084aa8397d572183e51769ebe6b371",
+      "response": "{\n  \"fact\": 1,\n  \"level\": \"Hard\",\n  \"sufficient\": true\n}",
+      "seconds": 1.548,
+      "tokens": 207
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [],
+    "substitution": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "witnesses": [
+      "147"
+    ],
+    "nearest": {
+      "stem": "At Willow Foods a tank holds 256 litres of pure apple juice. In each of two cycles, 32 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. Assume additive volumes. How many litres of the original juice remain after both cycles?",
+      "score": 0.94277
+    }
+  }
+}

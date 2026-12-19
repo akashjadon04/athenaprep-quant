@@ -1,0 +1,92 @@
+{
+  "rule": 0,
+  "args": [
+    126,
+    54,
+    18
+  ],
+  "topic": "Motion",
+  "level": "Easy",
+  "skill": "Journey duration",
+  "unit": "min",
+  "stem": "Ravi drives 126 km at 54 km/h and stops for 18 minutes. How many minutes elapse from departure to the end of the stop?",
+  "options": [
+    "140",
+    "122",
+    "144",
+    "158"
+  ],
+  "key": 3,
+  "hint": "Convert travel time to minutes, then add the pause.",
+  "steps": [
+    "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+    "60 × 126/54 + 18 = 158 min",
+    "Pitfall — Confusing driving time with total elapsed time."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-05",
+        "name": "Hidden distance",
+        "method": "Equal lengths require the harmonic mean while moving. Elapsed time includes the pause. Solve the resulting linear equation for the distance.",
+        "trap": "Equal driving times give a different moving speed.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 19.28
+  },
+  "reading": {
+    "method": 0,
+    "support": "How many minutes elapse from departure to the end of the stop?",
+    "sufficient": true,
+    "givens": [
+      126,
+      54,
+      18
+    ],
+    "relation": "other"
+  },
+  "read_hash": "770802e73fde0d1e0fb5ae58c8faad2da0c1de60fcb7a992066fb16b3e1a538a",
+  "seed": 901,
+  "model": "athena:9b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: A vehicle covers 126 km at 54 km/h and then stops for 18 minutes. How many minutes elapse from departure to the end of the stop?\nOptional reference notes: Divide distance by speed to obtain hours. Convert to minutes before adding the stop. The difference between the two journey times equals the sum of the early and late margins. Distances match. Equal lengths require the harmonic mean while moving. Elapsed time includes the pause. Solve the resulting linear equation for the distance.\nEditorial focus: ",
+      "prompt_hash": "d0884eace3358c6a0c1f87a7356bff5e4c8947faaaefced3d6bda9c54c612069",
+      "response": "{\n  \"hint\": \"Convert travel time to minutes, then add the pause.\",\n  \"question\": \"Ravi drives 126 km at 54 km/h and stops for 18 minutes. How many minutes elapse from departure to the end of the stop?\"\n}",
+      "seconds": 5.311,
+      "tokens": 303
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: Ravi drives 126 km at 54 km/h and stops for 18 minutes. How many minutes elapse from departure to the end of the stop?",
+      "prompt_hash": "ddf807e58306851a4e72ba3d0d99620d07d5e5cc98506a3524eeb16d651c8f0f",
+      "response": "{\n  \"method\": 0,\n  \"sufficient\": true,\n  \"support\": \"How many minutes elapse from departure to the end of the stop?\"\n}",
+      "seconds": 3.122,
+      "tokens": 243
+    },
+    "digest": "63389498bd45a2809bb107f4ad93917158522efd9054dd4d6822a627d6931b0e"
+  },
+  "checks": {
+    "flags": [],
+    "witnesses": [
+      "158"
+    ],
+    "nearest": null
+  }
+}

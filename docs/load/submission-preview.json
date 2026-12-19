@@ -1,0 +1,286 @@
+{
+  "port": 18868,
+  "model": "athena:9b",
+  "kind": "preview",
+  "started": 1797686108.645115,
+  "poll_errors": [],
+  "rows": [
+    {
+      "brief": "Two angles of a triangle are 52 and 61 degrees. Ask for the third angle in degrees.",
+      "start": 0.001,
+      "finished": 42.207,
+      "transport_ok": true,
+      "result": {
+        "stem": "In a triangle, two angles measure 52 degrees and 61 degrees. What is the measure of the third angle in degrees?",
+        "answer": 67,
+        "key": 2,
+        "options": [
+          77,
+          113,
+          67,
+          131
+        ],
+        "proposed": [
+          77,
+          113,
+          131,
+          180
+        ],
+        "level": "Easy",
+        "reason": "A direct formula, definition or substitution is sufficient.",
+        "steps": [
+          "The sum of interior angles in any triangle is always 180 degrees, so subtract the known angles from 180.",
+          "180 - 52 = 128",
+          "180 - 52 - 61 = 67",
+          "Add the removed quantity back. 67 + 61 = 128."
+        ],
+        "calculation": "180 - 52 - 61",
+        "reader": {
+          "answer": 67,
+          "unique": true,
+          "route": "formula",
+          "reason": "The sum of angles in a triangle is 180 degrees, so subtract the two known angles from 180 to find the third.",
+          "solution": "The sum of angles in a triangle is 180 degrees, so subtract the two known angles from 180 to find the third. 180 - 52 = 128 180 - 52 - 61 = 67 Add the removed quantity back. 67 + 61 = 128.",
+          "calculation": "180 - 52 - 61"
+        },
+        "flags": [],
+        "model": "athena:9b",
+        "seed": 677218144,
+        "review_required": true,
+        "inference": {
+          "queue_seconds": 0.0,
+          "calls": [
+            {
+              "role": "writer",
+              "started": 1797686112.9740896,
+              "finished": 1797686132.8576796,
+              "tokens": 99,
+              "eval_ns": 10403003000,
+              "done": "stop",
+              "prompt_hash": "7034552590064b52fc1d321ff4d86be3137bc76cd4cfed06ea6ffcecf4cef156"
+            },
+            {
+              "role": "reader",
+              "started": 1797686135.567317,
+              "finished": 1797686150.1346388,
+              "tokens": 78,
+              "eval_ns": 6953727000,
+              "done": "stop",
+              "prompt_hash": "4baff03b2007db9ba05b0f8ee0253b7ef9cc0e63629b8abc9477f20a04359d99"
+            }
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "brief": "A package weighs 4500 grams including 250 grams of wrapping. Ask for the net weight of the contents in grams.",
+      "start": 0.004,
+      "finished": 68.858,
+      "transport_ok": true,
+      "result": {
+        "stem": "A package weighs 4500 grams including 250 grams of wrapping. What is the net weight of the contents in grams?",
+        "answer": 4250,
+        "key": 3,
+        "options": [
+          4500,
+          250,
+          4750,
+          4250
+        ],
+        "proposed": [
+          4250,
+          4750,
+          4500,
+          250
+        ],
+        "level": "Easy",
+        "reason": "The quantities can be used in one direct operation.",
+        "steps": [
+          "Subtract the weight of the wrapping from the total weight to find the contents.",
+          "4500 - 250 = 4250",
+          "Add the removed quantity back. 4250 + 250 = 4500."
+        ],
+        "calculation": "4500-250",
+        "reader": {
+          "answer": 4250,
+          "unique": true,
+          "route": "formula",
+          "reason": "Subtract the wrapping weight from the total weight to find the net weight.",
+          "solution": "Subtract the wrapping weight from the total weight to find the net weight. 4500 - 250 = 4250 Add the removed quantity back. 4250 + 250 = 4500.",
+          "calculation": "4500 - 250"
+        },
+        "flags": [],
+        "model": "athena:9b",
+        "seed": 873822258,
+        "review_required": true,
+        "inference": {
+          "queue_seconds": 38.875,
+          "calls": [
+            {
+              "role": "writer",
+              "started": 1797686151.0536165,
+              "finished": 1797686163.8662672,
+              "tokens": 90,
+              "eval_ns": 7993706000,
+              "done": "stop",
+              "prompt_hash": "e64c887ae60fdccf2397a15eb98f54032137c8bf5031d11d2be8f80fdbc8ed20"
+            },
+            {
+              "role": "reader",
+              "started": 1797686163.9253945,
+              "finished": 1797686176.3664353,
+              "tokens": 61,
+              "eval_ns": 5544969000,
+              "done": "stop",
+              "prompt_hash": "8c555ac3865134296c9734cbb4e542c47293098ac323fca1ce8303bc1083c04c"
+            }
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "brief": "A school buys 32 identical chairs for 14400 rupees in total. Ask for the cost of one chair in rupees.",
+      "start": 0.004,
+      "finished": 42.092,
+      "transport_ok": true,
+      "result": {
+        "stem": "A school buys 32 identical chairs for 14400 rupees in total. What is the cost of one chair in rupees?",
+        "answer": 450,
+        "key": 3,
+        "options": [
+          1440,
+          1200,
+          720,
+          450
+        ],
+        "proposed": [
+          450,
+          720,
+          1200,
+          1440
+        ],
+        "level": "Easy",
+        "reason": "The quantities can be used in one direct operation.",
+        "steps": [
+          "Divide the total cost by the number of chairs to find the unit price.",
+          "14400 / 32 = 450",
+          "Check by multiplying back. 450 \u00d7 32 = 14400."
+        ],
+        "calculation": "14400/32",
+        "reader": {
+          "answer": 450,
+          "unique": true,
+          "route": "formula",
+          "reason": "Divide the total cost by the number of chairs to find the unit price.",
+          "solution": "Divide the total cost by the number of chairs to find the unit price. 14400 / 32 = 450 Check by multiplying back. 450 \u00d7 32 = 14400.",
+          "calculation": "14400 / 32"
+        },
+        "flags": [],
+        "model": "athena:9b",
+        "seed": 466217573,
+        "review_required": true,
+        "inference": {
+          "queue_seconds": 0.001,
+          "calls": [
+            {
+              "role": "writer",
+              "started": 1797686112.9596043,
+              "finished": 1797686132.8262334,
+              "tokens": 91,
+              "eval_ns": 9698119000,
+              "done": "stop",
+              "prompt_hash": "c6edb3baa5769c3885916edde3552f10f08b6f45c40db50cc56cd93ca6534263"
+            },
+            {
+              "role": "reader",
+              "started": 1797686135.5280302,
+              "finished": 1797686149.8047762,
+              "tokens": 62,
+              "eval_ns": 5845010000,
+              "done": "stop",
+              "prompt_hash": "0b84127edd732ecf5cd5252593fb2984e68a158f7c5def3def4cf352ae328de0"
+            }
+          ]
+        }
+      },
+      "valid": true
+    },
+    {
+      "brief": "A regular hexagon has side length 19 metres. Ask for the perimeter in metres.",
+      "start": 0.005,
+      "finished": 68.888,
+      "transport_ok": true,
+      "result": {
+        "stem": "A regular hexagon has side length 19 metres. What is its perimeter in metres?",
+        "answer": 114,
+        "key": 3,
+        "options": [
+          57,
+          25,
+          38,
+          114
+        ],
+        "proposed": [
+          25,
+          38,
+          57,
+          114
+        ],
+        "level": "Easy",
+        "reason": "The quantities can be used in one direct operation.",
+        "steps": [
+          "A regular hexagon has six equal sides, so multiply the side length by 6 to find the total perimeter.",
+          "19  \u00d7  6 = 114",
+          "Check by dividing back. 114 \u00f7 (6) = 19."
+        ],
+        "calculation": "19*6",
+        "reader": {
+          "answer": 114,
+          "unique": true,
+          "route": "formula",
+          "reason": "Multiply the side length by 6 because a hexagon has six equal sides.",
+          "solution": "Multiply the side length by 6 because a hexagon has six equal sides. 19  \u00d7  6 = 114 Check by dividing back. 114 \u00f7 (6) = 19.",
+          "calculation": "19 * 6"
+        },
+        "flags": [],
+        "model": "athena:9b",
+        "seed": 345336392,
+        "review_required": true,
+        "inference": {
+          "queue_seconds": 38.742,
+          "calls": [
+            {
+              "role": "writer",
+              "started": 1797686151.0796447,
+              "finished": 1797686163.1251888,
+              "tokens": 77,
+              "eval_ns": 7390451000,
+              "done": "stop",
+              "prompt_hash": "7055a6ecfad8163c8cbf1f9a0745373c08245343a5c81bf5d1a5fdcd2fcc4af5"
+            },
+            {
+              "role": "reader",
+              "started": 1797686163.5075955,
+              "finished": 1797686176.356316,
+              "tokens": 58,
+              "eval_ns": 5164862000,
+              "done": "stop",
+              "prompt_hash": "c3c3b0c54f76070782cac874613bfbfb403eafd12de5ce120e67943bcf6059bc"
+            }
+          ]
+        }
+      },
+      "valid": true
+    }
+  ],
+  "overlap": 2,
+  "generated_tokens": 616,
+  "calls": 8,
+  "complete": 4,
+  "verified": 4,
+  "seconds": 71.684,
+  "p50": 55.53,
+  "p95": 68.88
+}

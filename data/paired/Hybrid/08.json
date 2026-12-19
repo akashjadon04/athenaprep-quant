@@ -1,0 +1,92 @@
+{
+  "rule": 8,
+  "args": [
+    168,
+    30,
+    18
+  ],
+  "topic": "Mixtures",
+  "level": "Medium",
+  "skill": "Dilution",
+  "unit": "kg",
+  "stem": "A 168 kg brine solution is 30% salt by mass. How many kg of pure water must be added to make it 18% salt without removing any solution?",
+  "options": [
+    "20.16",
+    "112",
+    "280",
+    "100.8"
+  ],
+  "key": 1,
+  "hint": "Salt mass remains constant while total weight increases.",
+  "steps": [
+    "Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.",
+    "168 × 30/18 − 168 = 112 kg",
+    "Pitfall — Reporting the final mass instead of the water added."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-09",
+        "name": "Dilution",
+        "method": "Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.",
+        "trap": "Reporting the final mass instead of the water added.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-10",
+        "name": "Blending strengths",
+        "method": "Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution.",
+        "trap": "Reversing the weights gives the quantity of the weaker solution.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-07",
+        "name": "Dissolved mass",
+        "method": "Multiply the original mass by the sugar fraction. Add only the new pure sugar.",
+        "trap": "Applying the original percentage to the enlarged mass.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 36.62
+  },
+  "reading": {
+    "method": 8,
+    "support": "A 168 kg brine solution is 30% salt by mass. How many kg of pure water must be added to make it 18% salt without removing any solution?",
+    "sufficient": true,
+    "givens": [
+      168,
+      30,
+      18
+    ],
+    "relation": "other"
+  },
+  "read_hash": "b0544b396e935910f942b24e8e95e09aa1e59461b2dd12c1a7be60509493c8af",
+  "seed": 448,
+  "model": "athena:4b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: A 168 kg solution is 30% salt by mass. How many kg of pure water must be added to make it 18% salt without removing any solution?\nOptional reference notes: Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass. Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution. Multiply the original mass by the sugar fraction. Add only the new pure sugar.\nEditorial focus: ",
+      "prompt_hash": "48c965ea3c9446b376a3439594fdfb1ba776a00ea32b50e058424fbfef4de453",
+      "response": "{\n  \"hint\": \"Salt mass remains constant while total weight increases.\",\n  \"question\": \"A 168 kg brine solution is 30% salt by mass. How many kg of pure water must be added to make it 18% salt without removing any solution?\"\n}",
+      "seconds": 3.288,
+      "tokens": 304
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: A 168 kg brine solution is 30% salt by mass. How many kg of pure water must be added to make it 18% salt without removing any solution?",
+      "prompt_hash": "f7dcb702ef42b77710c07f0acce95e3fe772ca4d5a691afd6a321a5cc8c74434",
+      "response": "{\n  \"method\": 8,\n  \"sufficient\": true,\n  \"support\": \"A 168 kg brine solution is 30% salt by mass. How many kg of pure water must be added to make it 18% salt without removing any solution?\"\n}",
+      "seconds": 2.649,
+      "tokens": 273
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "witnesses": [
+      "112"
+    ],
+    "nearest": null
+  }
+}

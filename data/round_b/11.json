@@ -1,0 +1,110 @@
+{
+  "pipeline": 2,
+  "rule": 3,
+  "args": [
+    36,
+    20,
+    52
+  ],
+  "variant": 1,
+  "topic": "Motion",
+  "level": "Medium",
+  "skill": "Delayed pursuit",
+  "unit": "km",
+  "stem": "A coach leaves Ranchi at 36 km/h. Exactly 20 minutes later, a car leaves the same point in the same direction at 52 km/h. Both maintain their speeds on the same road. How far from the starting point, in km, does the car catch up?",
+  "options": [
+    "27",
+    "39",
+    "12",
+    "40"
+  ],
+  "key": 1,
+  "hint": "First, calculate the distance the coach travels alone during its 20-minute head start. Then, determine the relative speed at which the car closes this gap. Finally, divide the head-start distance by this relative speed to find the time required for the catch-up.",
+  "steps": [
+    "The lead is 12 km when the car leaves. It closes that gap at 16 km/h.",
+    "36 × 20/(52 − 36) = 45 min",
+    "Multiply the car's 52 km/h by 0.75 hours. The answer is 39 km.",
+    "Pitfall — Including the initial delay in the requested time."
+  ],
+  "option_notes": [
+    "Ignore the head start",
+    "Correct result",
+    "Report only the lead",
+    "Arithmetic slip in the final operation"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-04",
+        "name": "Delayed pursuit",
+        "method": "Compute the van's head start. Divide it by the difference in speeds to find the pursuit time.",
+        "trap": "Including the initial delay in the requested time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-02",
+        "name": "Closing speed",
+        "method": "When vehicles approach each other, the gap closes at the sum of their speeds.",
+        "trap": "Subtracting rates as in an overtaking problem.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 744.0,
+    "query": "Delayed pursuit A truck leaves Mysuru at 44 km/h. Exactly 14 minutes later, a car leaves the same point in the same direction at 72 km/h. Both maintain their speeds on the same road. How far from the starting point, in km, does the car catch up?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "support": "The car catches up when the distance covered by the car equals the distance covered by the coach plus the head start distance. The head start distance is calculated as 36 km/h * (20/60) h = 12 km. The relative speed is 52 - 36 = 16 km/h. The time to catch up is 12 km / 16 km/h = 0.75 h. The distance from the start is 52 km/h * 0.75 h = 39 km.",
+    "level": "Easy"
+  },
+  "read_hash": "993f70983051c300048855ae7b0279b7d880654ea33e1235204e219feba5bfd7",
+  "seed": 1100695324,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Medium · Delayed pursuit\nVerified reference: Compute the van's head start. Divide it by the difference in speeds to find the pursuit time. Including the initial delay in the requested time. Related retrieved comparisons: Subtracting rates as in an overtaking problem. Subtracting the early margin from the lateness.\nCandidates: 0. A truck leaves Mysuru at 44 km/h. Exactly 14 minutes later, a car leaves the same point in the same direction at 72 km/h. Both maintain their speeds on the same road. How far from the starting point, in km, does the car catch up?\n1. A coach leaves Ranchi at 36 km/h. Exactly 20 minutes later, a car leaves the same point in the same direction at 52 km/h. Both maintain their speeds on the same road. How far from the starting point, in km, does the car catch up?\n2. A van leaves Bengaluru at 32 km/h. Exactly 18 minutes later, a car leaves the same point in the same direction at 56 km/h. Both maintain their speeds on the same road. How far from the starting point, in km, does the car catch up?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "ec43c9ee92d92c282300f64887e7cfe00033a158d81dc5700fd1c4cf1f896ddf",
+      "response": "{\n  \"candidate\": 1,\n  \"context\": \"coach\",\n  \"hint\": \"First, calculate the distance the coach travels alone during its 20-minute head start. Then, determine the relative speed at which the car closes this gap. Finally, divide the head-start distance by this relative speed to find the time required for the catch-up.\",\"name\": \"Ranchi\"\n}",
+      "seconds": 3.892,
+      "tokens": 470
+    },
+    "reader": {
+      "prompt": "You are reviewing a CAT Quant question without seeing any solution or key. Determine if one answer follows. Quote a short exact fragment carrying a necessary condition. Grade by the shortest reasoning route: Easy for direct application, Medium for linked inputs, Hard for reverse or interacting constraints. Return no answer key. Question: A coach leaves Ranchi at 36 km/h. Exactly 20 minutes later, a car leaves the same point in the same direction at 52 km/h. Both maintain their speeds on the same road. How far from the starting point, in km, does the car catch up?",
+      "prompt_hash": "79df997e9fbb1ebdace594ce85c6d2b8712ebf4bc5e62afcb8774fdb7be6df8f",
+      "response": "{\n  \"level\": \"Easy\",\n  \"sufficient\": true,\n  \"support\": \"The car catches up when the distance covered by the car equals the distance covered by the coach plus the head start distance. The head start distance is calculated as 36 km/h * (20/60) h = 12 km. The relative speed is 52 - 36 = 16 km/h. The time to catch up is 12 km / 16 km/h = 0.75 h. The distance from the start is 52 km/h * 0.75 h = 39 km.\"\n}",
+      "seconds": 5.526,
+      "tokens": 278
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement",
+      "Reader quote unmatched"
+    ],
+    "substitution": [
+      false,
+      true,
+      false,
+      false
+    ],
+    "witnesses": [
+      "39"
+    ],
+    "nearest": {
+      "stem": "A van leaves Rameshpur at 45 km/h. After two hours a car departs from the same spot at 72 km/h to catch it. How many minutes after the car starts does it overtake the van?",
+      "score": 0.78568
+    }
+  }
+}

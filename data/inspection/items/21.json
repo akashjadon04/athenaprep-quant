@@ -1,0 +1,110 @@
+{
+  "pipeline": 2,
+  "rule": 17,
+  "args": [
+    7200,
+    20,
+    10,
+    25
+  ],
+  "variant": 1,
+  "topic": "Percentages",
+  "level": "Hard",
+  "skill": "Target margin",
+  "unit": "Rs",
+  "stem": "At Willow Stores a desk costs the retailer Rs 7200. A buyer gets 20% off the marked price. The retailer pays a commission of 10% of what the buyer pays. After commission the required profit is 25% of cost. How many rupees must be taken off the marked price as the buyer's discount to achieve this profit?",
+  "options": [
+    "2500",
+    "10000",
+    "1440",
+    "12500"
+  ],
+  "key": 0,
+  "hint": "Calculate the final selling price required to meet the profit goal, then work backward through the commission deduction to find the buyer's net payment, and finally determine the difference between that net payment and the marked price.",
+  "steps": [
+    "The net receipt must be 7200 × 125/100 = 9000 rupees. The buyer pays 80% of the list price. The retailer keeps 90% of that payment, or 72% of the list price. Divide the required receipt by this fraction.",
+    "7200 × 125 × 100/(80 × 90) = 12500 Rs",
+    "Take 20% of the marked price of 12500 rupees to get the discount amount. The answer is 2500 Rs.",
+    "Check — The buyer pays 10000 rupees. After commission the retailer receives 9000 rupees, exactly 1800 more than cost.",
+    "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+  ],
+  "option_notes": [
+    "Correct result",
+    "Report the buyer payment",
+    "Use cost as discount base",
+    "Report the marked price"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-18",
+        "name": "Target margin",
+        "method": "Work backwards from the target net receipt through both commission and discount factors.",
+        "trap": "Adding commission to discount incorrectly treats them as sharing the same base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-13",
+        "name": "Marked price",
+        "method": "A discount subtracts a fraction of the marked price. Multiply by the retained percentage.",
+        "trap": "Giving the discount amount instead of the amount paid.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 176.24,
+    "query": "Target margin At Willow Stores a desk costs the retailer Rs 7200. A buyer gets 20% off the marked price. The retailer pays a commission of 10% of what the buyer pays. After commission the required profit is 25% of cost. How many rupees must be taken off the marked price as the buyer's discount to achieve this profit?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Hard",
+    "fact": 3,
+    "support": "After commission the required profit is 25% of cost."
+  },
+  "read_hash": "24ad7f1b4fc31e9bf468c16c4e80069776dac1f3ab6c232501a25df9d30dcedd",
+  "seed": 350800,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: Original Indian business or travel context\nIntended level and method: Hard · Target margin\nVerified reference: Work backwards from the target net receipt through both commission and discount factors. Adding commission to discount incorrectly treats them as sharing the same base. Related retrieved comparisons: Giving the discount amount instead of the amount paid. Subtracting the early margin from the lateness.\nCandidates: 0. At Willow Stores a desk costs the retailer Rs 7200. A buyer gets 20% off the marked price. The retailer pays a commission of 10% of what the buyer pays. After commission the required profit is 25% of cost. How many rupees must be taken off the marked price as the buyer's discount to achieve this profit?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "b95149a259517f9a64f3ba45d01f26128676062cf70f087631fc550a254219bd",
+      "response": "{\n  \"candidate\": 0,\n  \"context\": \"desk\",\n  \"hint\": \"Calculate the final selling price required to meet the profit goal, then work backward through the commission deduction to find the buyer's net payment, and finally determine the difference between that net payment and the marked price.\",\"name\": \"Willow\"\n}",
+      "seconds": 5.609,
+      "tokens": 349
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. At Willow Stores a desk costs the retailer Rs 7200. 1. A buyer gets 20% off the marked price. 2. The retailer pays a commission of 10% of what the buyer pays. 3. After commission the required profit is 25% of cost.\nQuestion: How many rupees must be taken off the marked price as the buyer's discount to achieve this profit?",
+      "prompt_hash": "7a5803663a18f6a66830627b5826db6806776739e824e491d50d721e7129fab4",
+      "response": "{\n  \"fact\": 3,\n  \"level\": \"Hard\",\n  \"sufficient\": true\n}",
+      "seconds": 2.236,
+      "tokens": 229
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [],
+    "substitution": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "witnesses": [
+      "2500"
+    ],
+    "nearest": null
+  },
+  "edition": 1,
+  "target_level": "Hard",
+  "level_reason": "Find the list price from a required net profit before finding the discount."
+}

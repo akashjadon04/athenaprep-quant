@@ -1,0 +1,90 @@
+{
+  "rule": 12,
+  "args": [
+    1250,
+    16
+  ],
+  "topic": "Percentages",
+  "level": "Easy",
+  "skill": "Marked price",
+  "unit": "Rs",
+  "stem": "Mr. Rao sold a saree at his Delhi shop, marked Rs 1250, after a 16% discount. What is the selling price in rupees?",
+  "options": [
+    "1050",
+    "1450",
+    "1250",
+    "200"
+  ],
+  "key": 0,
+  "hint": "Apply the retained percentage to the marked price.",
+  "steps": [
+    "A discount subtracts a fraction of the marked price. Multiply by the retained percentage.",
+    "1250 × 84/100 = 1050 Rs",
+    "Pitfall — Giving the discount amount instead of the amount paid."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-13",
+        "name": "Marked price",
+        "method": "A discount subtracts a fraction of the marked price. Multiply by the retained percentage.",
+        "trap": "Giving the discount amount instead of the amount paid.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-14",
+        "name": "Reverse markup",
+        "method": "Express the sale as a multiple of cost. Invert the profit multiplier.",
+        "trap": "Subtracting the profit percentage from the selling price uses the wrong base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-15",
+        "name": "Successive discounts",
+        "method": "Apply both retained fractions in order because the second discount uses a smaller base.",
+        "trap": "Adding both discount percentages overstates the saving.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 32.14
+  },
+  "reading": {
+    "method": 12,
+    "support": "marked Rs 1250",
+    "sufficient": true,
+    "givens": [
+      1250,
+      16
+    ],
+    "relation": "other"
+  },
+  "read_hash": "01c0477b71fa456b6cb7c45864125eb8c9e7264bb28ce70a2e8f119d05834b2c",
+  "seed": 906,
+  "model": "athena:9b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: An item marked at Rs 1250 sells after a 16% discount. What is the selling price in rupees?\nOptional reference notes: A discount subtracts a fraction of the marked price. Multiply by the retained percentage. Express the sale as a multiple of cost. Invert the profit multiplier. Apply both retained fractions in order because the second discount uses a smaller base.\nEditorial focus: ",
+      "prompt_hash": "c8214bc08d6471b57a7c7751b542086969baf25b5afe09f16c44c90e59f837b9",
+      "response": "{\n        \"hint\": \"Apply the retained percentage to the marked price.\",\n        \"question\": \"Mr. Rao sold a saree at his Delhi shop, marked Rs 1250, after a 16% discount. What is the selling price in rupees?\"\n    }",
+      "seconds": 5.731,
+      "tokens": 279
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: Mr. Rao sold a saree at his Delhi shop, marked Rs 1250, after a 16% discount. What is the selling price in rupees?",
+      "prompt_hash": "1805f6706517b45ecbb53899f101a481b144e24710cd2207fef58c1de7723c9a",
+      "response": "{\n  \"method\": 12,\n  \"sufficient\": true,\n  \"support\": \"marked Rs 1250\"\n}",
+      "seconds": 2.93,
+      "tokens": 239
+    },
+    "digest": "63389498bd45a2809bb107f4ad93917158522efd9054dd4d6822a627d6931b0e"
+  },
+  "checks": {
+    "flags": [],
+    "witnesses": [
+      "1050"
+    ],
+    "nearest": null
+  }
+}

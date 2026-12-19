@@ -1,0 +1,111 @@
+{
+  "pipeline": 2,
+  "rule": 11,
+  "args": [
+    45,
+    15,
+    28
+  ],
+  "variant": 1,
+  "topic": "Mixtures",
+  "level": "Hard",
+  "skill": "Reverse concentration",
+  "unit": "L",
+  "stem": "At Maple Labs a tank contains 45 litres of a uniform mixture of syrup and water. A 15-litre sample is removed and replaced with an equal volume of pure water. The result contains 28% syrup by volume. Assume additive volumes. How many litres of syrup were lost in the withdrawn sample?",
+  "options": [
+    "7.3",
+    "15",
+    "4.2",
+    "6.3"
+  ],
+  "key": 3,
+  "hint": "Notice that the final syrup percentage represents the portion of the original syrup that remains after the first dilution. Instead of calculating the absolute amount lost directly, determine what fraction of the initial syrup is still present, then use that fraction to find the total initial syrup before subtracting the loss.",
+  "steps": [
+    "The sample removes 1/3 of the original syrup. The final volume is unchanged, so 28% equals 2/3 of the initial concentration.",
+    "28 × 45/(45 − 15) = 42 %",
+    "The withdrawn 15 L had the initial concentration of 42%. The answer is 6.3 L.",
+    "Check — After losing 6.3 L, 12.6 L of the original ingredient remains, or 28% of the tank.",
+    "Pitfall — Multiplying by the retention factor a second time."
+  ],
+  "option_notes": [
+    "Arithmetic slip in the final operation",
+    "Treat the sample as pure syrup",
+    "Use final concentration",
+    "Correct result"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-12",
+        "name": "Reverse concentration",
+        "method": "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+        "trap": "Multiplying by the retention factor a second time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-09",
+        "name": "Dilution",
+        "method": "Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.",
+        "trap": "Reporting the final mass instead of the water added.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-14",
+        "name": "Reverse markup",
+        "method": "Express the sale as a multiple of cost. Invert the profit multiplier.",
+        "trap": "Subtracting the profit percentage from the selling price uses the wrong base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 163.96,
+    "query": "Reverse concentration At Maple Labs a tank contains 45 litres of a uniform mixture of syrup and water. A 15-litre sample is removed and replaced with an equal volume of pure water. The result contains 28% syrup by volume. Assume additive volumes. How many litres of syrup were lost in the withdrawn sample?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Medium",
+    "fact": 2,
+    "support": "The result contains 28% syrup by volume."
+  },
+  "read_hash": "dda17e5f04d2b3bbe2ff4a2ea5837a7c8db7be8d73fc7c96c3f9418353780e52",
+  "seed": 287448,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: Original Indian business or travel context\nIntended level and method: Hard · Reverse concentration\nVerified reference: The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction. Multiplying by the retention factor a second time. Related retrieved comparisons: Reporting the final mass instead of the water added. Subtracting the profit percentage from the selling price uses the wrong base.\nCandidates: 0. At Maple Labs a tank contains 45 litres of a uniform mixture of syrup and water. A 15-litre sample is removed and replaced with an equal volume of pure water. The result contains 28% syrup by volume. Assume additive volumes. How many litres of syrup were lost in the withdrawn sample?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "48bf71a05a7a3ec5c7ef106415ad946b11da2509f5039d99e0a76f35eb0a660c",
+      "response": "{\n  \"candidate\": 0,\n  \"context\": \"syrup\",\n  \"hint\": \"Notice that the final syrup percentage represents the portion of the original syrup that remains after the first dilution. Instead of calculating the absolute amount lost directly, determine what fraction of the initial syrup is still present, then use that fraction to find the total initial syrup before subtracting the loss.\",\n  \"name\": \"Maple\"\n}",
+      "seconds": 5.877,
+      "tokens": 363
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. At Maple Labs a tank contains 45 litres of a uniform mixture of syrup and water. 1. A 15-litre sample is removed and replaced with an equal volume of pure water. 2. The result contains 28% syrup by volume. 3. Assume additive volumes.\nQuestion: How many litres of syrup were lost in the withdrawn sample?",
+      "prompt_hash": "fe5c5a74f21342f204cc34ad2619516c9614a13d27d8c8b59ed1d3ee9166354d",
+      "response": "{\n  \"fact\": 2,\n  \"level\": \"Medium\",\n  \"sufficient\": true\n}",
+      "seconds": 2.7,
+      "tokens": 217
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement"
+    ],
+    "substitution": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "witnesses": [
+      "6.3"
+    ],
+    "nearest": null
+  },
+  "edition": 1,
+  "target_level": "Hard",
+  "level_reason": "Recover a hidden concentration before measuring what left the tank."
+}

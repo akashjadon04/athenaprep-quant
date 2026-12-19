@@ -1,0 +1,4 @@
+{
+  "error": "ValidationError",
+  "message": "1 validation error for AuthorPlan\n  Invalid JSON: EOF while parsing a string at line 3 column 962 [type=json_invalid, input_value='{\\n  \"answer\": 15,\\n  \"c.... \\\\nWe know y = Sum of', input_type=str]\n"
+}

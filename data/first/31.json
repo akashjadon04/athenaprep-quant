@@ -1,0 +1,92 @@
+{
+  "rule": 13,
+  "args": [
+    1472,
+    15
+  ],
+  "topic": "Percentages",
+  "level": "Easy",
+  "skill": "Reverse markup",
+  "unit": "Rs",
+  "stem": "Mr. Arjun sold a bicycle at Rs 1472, earning a profit of 15% on its cost price. What was the cost of the bicycle in rupees?",
+  "options": [
+    "1280",
+    "1472",
+    "1251.2",
+    "1692.8"
+  ],
+  "key": 0,
+  "hint": "Profit percentage applied to cost price.",
+  "steps": [
+    "Express the sale as a multiple of cost. Invert the profit multiplier.",
+    "1472 × 100/115 = 1280 Rs",
+    "Pitfall — Subtracting the profit percentage from the selling price uses the wrong base."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-14",
+        "name": "Reverse markup",
+        "method": "Express the sale as a multiple of cost. Invert the profit multiplier.",
+        "trap": "Subtracting the profit percentage from the selling price uses the wrong base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-12",
+        "name": "Reverse concentration",
+        "method": "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+        "trap": "Multiplying by the retention factor a second time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-13",
+        "name": "Marked price",
+        "method": "A discount subtracts a fraction of the marked price. Multiply by the retained percentage.",
+        "trap": "Giving the discount amount instead of the amount paid.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 16.32
+  },
+  "reading": {
+    "method": 17,
+    "support": "earning a profit of 15% on its cost price",
+    "sufficient": true,
+    "givens": [
+      1472,
+      15
+    ],
+    "relation": "other"
+  },
+  "read_hash": "4086f51302cb48bf074a1e6991c3b30e70f0043e2411919e365435bfab60e05d",
+  "seed": 242,
+  "model": "athena:4b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: An item sells for Rs 1472 at a profit of 15% on cost. What was its cost in rupees?\nOptional reference notes: Express the sale as a multiple of cost. Invert the profit multiplier. The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction. A discount subtracts a fraction of the marked price. Multiply by the retained percentage.\nEditorial focus: ",
+      "prompt_hash": "cbc4981067800c32e2b4a5faa487ede511a49700b377bb9bcde285e83b337ece",
+      "response": "{\n  \"hint\": \"Profit percentage applied to cost price.\",\n  \"question\": \"Mr. Arjun sold a bicycle at Rs 1472, earning a profit of 15% on its cost price. What was the cost of the bicycle in rupees?\"\n}",
+      "seconds": 2.425,
+      "tokens": 265
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: Mr. Arjun sold a bicycle at Rs 1472, earning a profit of 15% on its cost price. What was the cost of the bicycle in rupees?",
+      "prompt_hash": "d2ef772f1f7242ad3bfac399ff72043099f8fe04752ef5dafb90070c273a1823",
+      "response": "{\n  \"method\": 17,\n  \"sufficient\": true,\n  \"support\": \"earning a profit of 15% on its cost price\"\n}",
+      "seconds": 1.805,
+      "tokens": 246
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [
+      "Constraint drift"
+    ],
+    "witnesses": [
+      "1280"
+    ],
+    "nearest": null
+  }
+}

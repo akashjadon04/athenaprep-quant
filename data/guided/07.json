@@ -1,0 +1,33 @@
+{
+  "stem": "A particle starts at the grid point (2, 3) and must reach the grid point (11, 15). At each step, the particle can move only one unit horizontally or one unit vertically. What is the minimum number of moves required to reach the destination?",
+  "options": [
+    22,
+    21,
+    20,
+    23
+  ],
+  "key": 1,
+  "answer": 21,
+  "flags": [],
+  "level": "Easy",
+  "reason": "Sum the absolute differences in coordinates: |11-2| + |15-3| = 9 + 12 = 21.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Grid points (2, 3) and (11, 15). Only horizontal and vertical unit moves. Ask minimum number of moves.\nVerified integer key for distractor design only: 21",
+      "prompt_hash": "410892ed58cb767969379da95f69a0840fda94168c1504e77187ce49b3f20426",
+      "response": "{\n  \"first_error\": 20,\n  \"question\": \"A particle starts at the grid point (2, 3) and must reach the grid point (11, 15). At each step, the particle can move only one unit horizontally or one unit vertically. What is the minimum number of moves required to reach the destination?\",\n  \"second_error\": 22,\n  \"third_error\": 23\n}",
+      "seconds": 3.036,
+      "tokens": 218
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: A particle starts at the grid point (2, 3) and must reach the grid point (11, 15). At each step, the particle can move only one unit horizontally or one unit vertically. What is the minimum number of moves required to reach the destination?",
+      "prompt_hash": "3c4712624844dded48bdb319b06224f7a6d135e93fca37fe3b5577f8bde193d3",
+      "response": "{\n  \"route\": \"Direct\",\n  \"shortest_method\": \"Sum the absolute differences in coordinates: |11-2| + |15-3| = 9 + 12 = 21.\"\n}",
+      "seconds": 1.967,
+      "tokens": 208
+    }
+  },
+  "steps": [
+    "Nine horizontal and twelve vertical moves are necessary and sufficient. Their sum is 21."
+  ]
+}

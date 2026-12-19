@@ -1,0 +1,64 @@
+{
+  "rule": 12,
+  "args": [
+    5250,
+    24
+  ],
+  "topic": "Percentages",
+  "level": "Easy",
+  "skill": "Marked price",
+  "unit": "Rs",
+  "stem": "A vintage clock in Mumbai's old city market is marked at Rs 5250 and sold after a 24% discount. What is the selling price in rupees?",
+  "options": [
+    "1260",
+    "3990",
+    "5250",
+    "6510"
+  ],
+  "key": 1,
+  "hint": "Calculate 24% of the marked price and subtract it.",
+  "steps": [
+    "A discount subtracts a fraction of the marked price. Multiply by the retained percentage.",
+    "5250 × 76/100 = 3990 Rs",
+    "Pitfall — Giving the discount amount instead of the amount paid."
+  ],
+  "evidence": null,
+  "reading": {
+    "method": 12,
+    "support": "marked at Rs 5250",
+    "sufficient": true,
+    "givens": [
+      5250,
+      24
+    ],
+    "relation": "other"
+  },
+  "read_hash": "ce6c72e4d3bfb97a18ee46b7053544ed45df1869c72a74ba3594be2c5be3b2fc",
+  "seed": 452,
+  "model": "athena:4b",
+  "mode": "Off",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: An item marked at Rs 5250 sells after a 24% discount. What is the selling price in rupees?\nOptional reference notes: \nEditorial focus: ",
+      "prompt_hash": "1fff39a0eec530d7dd52538d6718b17adfb754c02da8d54c207103d2f2a0bf8b",
+      "response": "{\n  \"hint\": \"Calculate 24% of the marked price and subtract it.\",\n  \"question\": \"A vintage clock in Mumbai's old city market is marked at Rs 5250 and sold after a 24% discount. What is the selling price in rupees?\"\n}",
+      "seconds": 2.508,
+      "tokens": 217
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: A vintage clock in Mumbai's old city market is marked at Rs 5250 and sold after a 24% discount. What is the selling price in rupees?",
+      "prompt_hash": "1564f8463423ae1c2a3e862a351d22e00457b3d150113577329a9d5cc2d6acda",
+      "response": "{\n  \"method\": 12,\n  \"sufficient\": true,\n  \"support\": \"marked at Rs 5250\"\n}",
+      "seconds": 1.828,
+      "tokens": 240
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "witnesses": [
+      "3990"
+    ],
+    "nearest": null
+  }
+}

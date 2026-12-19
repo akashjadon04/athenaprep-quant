@@ -1,0 +1,92 @@
+{
+  "rule": 0,
+  "args": [
+    864,
+    64,
+    16
+  ],
+  "topic": "Motion",
+  "level": "Easy",
+  "skill": "Journey duration",
+  "unit": "min",
+  "stem": "Rohan drives 864 kilometers at 64 kilometers per hour and then stops for 16 minutes in Chennai. How many minutes elapse from his departure to the end of the stop?",
+  "options": [
+    "794",
+    "810",
+    "826",
+    "880"
+  ],
+  "key": 2,
+  "hint": "Use the formula time equals distance divided by speed.",
+  "steps": [
+    "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+    "60 × 864/64 + 16 = 826 min",
+    "Pitfall — Confusing driving time with total elapsed time."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-05",
+        "name": "Hidden distance",
+        "method": "Equal lengths require the harmonic mean while moving. Elapsed time includes the pause. Solve the resulting linear equation for the distance.",
+        "trap": "Equal driving times give a different moving speed.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 30.19
+  },
+  "reading": {
+    "method": 0,
+    "support": "How many minutes elapse from his departure to the end of the stop?",
+    "sufficient": true,
+    "givens": [
+      864,
+      64,
+      16
+    ],
+    "relation": "other"
+  },
+  "read_hash": "306c09b66da51aaab5f7359835d313e03203e654aa4457e30deeaa325e160d95",
+  "seed": 211,
+  "model": "athena:4b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: A vehicle covers 864 km at 64 km/h and then stops for 16 minutes. How many minutes elapse from departure to the end of the stop?\nOptional reference notes: Divide distance by speed to obtain hours. Convert to minutes before adding the stop. The difference between the two journey times equals the sum of the early and late margins. Distances match. Equal lengths require the harmonic mean while moving. Elapsed time includes the pause. Solve the resulting linear equation for the distance.\nEditorial focus: ",
+      "prompt_hash": "5ff4bdf95e185a15de9515fc0f476fddb83a8f3f639aa76f91b61a3dadfd3c0c",
+      "response": "{\n  \"hint\": \"Use the formula time equals distance divided by speed.\",\n  \"question\": \"Rohan drives 864 kilometers at 64 kilometers per hour and then stops for 16 minutes in Chennai. How many minutes elapse from his departure to the end of the stop?\"\n}",
+      "seconds": 2.902,
+      "tokens": 289
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: Rohan drives 864 kilometers at 64 kilometers per hour and then stops for 16 minutes in Chennai. How many minutes elapse from his departure to the end of the stop?",
+      "prompt_hash": "d452ac1e3a6728c866fe3bfcb9dc124ab23ff7fd6c783d7b3b84f36d5813e671",
+      "response": "{\n  \"method\": 0,\n  \"sufficient\": true,\n  \"support\": \"How many minutes elapse from his departure to the end of the stop?\"\n}",
+      "seconds": 1.93,
+      "tokens": 249
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "witnesses": [
+      "826"
+    ],
+    "nearest": null
+  }
+}

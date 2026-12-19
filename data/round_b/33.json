@@ -1,0 +1,110 @@
+{
+  "pipeline": 2,
+  "rule": 9,
+  "args": [
+    4,
+    24,
+    90,
+    8
+  ],
+  "variant": 1,
+  "topic": "Mixtures",
+  "level": "Medium",
+  "skill": "Blending strengths",
+  "unit": "kg",
+  "stem": "At Banyan Foods, two batches of syrup contain 4% and 24% sugar by mass. Only these batches are mixed to obtain 90 kg of a blend with 8% sugar by mass. How many kg of sugar does the weaker batch contribute to the blend?",
+  "options": [
+    "0.72",
+    "4.32",
+    "2.88",
+    "7.2"
+  ],
+  "key": 2,
+  "hint": "The total sugar in the final mixture equals the sum of the sugar from each component batch. If you calculate the sugar needed for the final blend and subtract the sugar contributed by the stronger batch, the remainder is the sugar from the weaker batch.",
+  "steps": [
+    "Using only the weaker solution would supply 3.6 kg of sugar. The deficit is 3.6 kg. Each kg switched to the stronger batch adds 0.2 kg of sugar.",
+    "90 × (8 − 4)/(24 − 4) = 18 kg",
+    "The weaker batch contributes 72 kg of mixture at 4% sugar. The answer is 2.88 kg.",
+    "Pitfall — Reversing the weights gives the quantity of the weaker solution."
+  ],
+  "option_notes": [
+    "Swap the mixture weights",
+    "Report sugar from the stronger batch",
+    "Correct result",
+    "Report all sugar"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-10",
+        "name": "Blending strengths",
+        "method": "Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution.",
+        "trap": "Reversing the weights gives the quantity of the weaker solution.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-07",
+        "name": "Dissolved mass",
+        "method": "Multiply the original mass by the sugar fraction. Add only the new pure sugar.",
+        "trap": "Applying the original percentage to the enlarged mass.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-12",
+        "name": "Reverse concentration",
+        "method": "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+        "trap": "Multiplying by the retention factor a second time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 248.34,
+    "query": "Blending strengths At Banyan Foods, two batches of syrup contain 14% and 34% sugar by mass. Only these batches are mixed to obtain 135 kg of a blend with 26% sugar by mass. How many kg of sugar does the weaker batch contribute to the blend?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "support": "Only these batches are mixed to obtain 90 kg of a blend with 8% sugar by mass.",
+    "level": "Easy"
+  },
+  "read_hash": "6a2c2d4236d2a330bce699aaf3f3732e92defd1fd73e62690e349f206cd94210",
+  "seed": 1381159395,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Medium · Blending strengths\nVerified reference: Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution. Reversing the weights gives the quantity of the weaker solution. Related retrieved comparisons: Applying the original percentage to the enlarged mass. Multiplying by the retention factor a second time.\nCandidates: 0. At Banyan Foods, two batches of syrup contain 14% and 34% sugar by mass. Only these batches are mixed to obtain 135 kg of a blend with 26% sugar by mass. How many kg of sugar does the weaker batch contribute to the blend?\n1. At Horizon Foods, two batches of fruit puree contain 4% and 24% sugar by mass. Only these batches are mixed to obtain 90 kg of a blend with 8% sugar by mass. How many kg of sugar does the weaker batch contribute to the blend?\n2. At Regal Foods, two batches of nectar contain 16% and 51% sugar by mass. Only these batches are mixed to obtain 165 kg of a blend with 23% sugar by mass. How many kg of sugar does the weaker batch contribute to the blend?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "f12e868cb4e6758ba2ade1f0810d74132266e9f792ad94953bb80e617862fd21",
+      "response": "{\n  \"candidate\": 1,\n  \"context\": \"syrup\",\n  \"hint\": \"The total sugar in the final mixture equals the sum of the sugar from each component batch. If you calculate the sugar needed for the final blend and subtract the sugar contributed by the stronger batch, the remainder is the sugar from the weaker batch.\",\n  \"name\": \"Banyan\"\n}",
+      "seconds": 4.094,
+      "tokens": 471
+    },
+    "reader": {
+      "prompt": "You are reviewing a CAT Quant question without seeing any solution or key. Determine if one answer follows. Quote a short exact fragment carrying a necessary condition. Grade by the shortest reasoning route: Easy for direct application, Medium for linked inputs, Hard for reverse or interacting constraints. Return no answer key. Question: At Banyan Foods, two batches of syrup contain 4% and 24% sugar by mass. Only these batches are mixed to obtain 90 kg of a blend with 8% sugar by mass. How many kg of sugar does the weaker batch contribute to the blend?",
+      "prompt_hash": "207853492dc02ce62a6cd79ba77732f01fe512c837a6ba1fbbf4abfc533c5dfa",
+      "response": "{\n  \"level\": \"Easy\",\n  \"sufficient\": true,\n  \"support\": \"Only these batches are mixed to obtain 90 kg of a blend with 8% sugar by mass.\"\n}",
+      "seconds": 2.171,
+      "tokens": 179
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement"
+    ],
+    "substitution": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "witnesses": [
+      "2.88"
+    ],
+    "nearest": {
+      "stem": "At Olive Foods, two batches of nectar contain 10% and 45% sugar by mass. Only these batches are mixed to obtain 115 kg of a blend with 24% sugar by mass. How many kg are taken from the stronger batch?",
+      "score": 0.85972
+    }
+  }
+}

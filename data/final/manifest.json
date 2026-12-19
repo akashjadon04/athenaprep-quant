@@ -1,0 +1,28 @@
+{
+  "tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "model": "athena:4b",
+  "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a",
+  "seed": 436718,
+  "hashes": {
+    "data/final/briefs.json": "a167713301b39dc36db2e906a0a95a5738183b19256ce1a17852402f7ef51fc0",
+    "app/engine.py": "a8f1b2878f34a4cf2a3378d73a4dddd3adc388069b0add0f6bbbb2fbb3cf3dc9",
+    "app/guided.py": "e2a2c0eacb73e5e6feff01494482fd6d325d157995517fa8c5044dadecbb2785",
+    "scripts/final_types.py": "c40bf2f3fdae61a2e4544bb06790e9ff47de6524522d9a317d6a0ed2d4bccd19",
+    "app/options.py": "c0cc14aaafb00df813cbff753cb602907c4a10ed55eaf2f1a5516391e6bddddf"
+  },
+  "criteria": "New assessment briefs. Existing operations may recur. Four per level, one attempt per brief, missing records count as failures. Use the verified key and original reference derivation. The model writes the stem, proposes distractors and independently classifies from stem only. Count any change of meaning as failure. Keep proposed choices before filtering.",
+  "started": 1797647760.031397
+}

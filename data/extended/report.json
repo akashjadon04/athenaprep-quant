@@ -1,0 +1,1027 @@
+{
+  "name": "Third run · no key",
+  "matrix": [
+    [
+      6,
+      2,
+      0,
+      0
+    ],
+    [
+      1,
+      7,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      4,
+      2
+    ]
+  ],
+  "n": 24,
+  "correct": 20,
+  "agreement": 17,
+  "usable": 17,
+  "produced": 22,
+  "extra_calls": 8,
+  "calls": 54,
+  "without_repair": 15,
+  "macro_f1": 0.735,
+  "rows": [
+    {
+      "id": 0,
+      "type": "Exterior turn",
+      "brief": "A regular polygon has 15 sides. Ask for the measure of one exterior turning angle in degrees.",
+      "answer": 24,
+      "note": "Divide a full turn by the side count.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A regular polygon has 15 sides. What is the measure in degrees of one exterior turning angle?",
+        "options": [
+          60,
+          24,
+          30,
+          45
+        ],
+        "key": 1,
+        "answer": 24,
+        "steps": [
+          "The sum of all exterior angles of any convex polygon is always 360 degrees, so divide 360 by the number of sides.",
+          "360/15 = 24"
+        ],
+        "level": "Easy",
+        "reason": "The quantities can be used in one direct operation.",
+        "flags": [],
+        "reader": {
+          "answer": 24,
+          "unique": true,
+          "route": "formula",
+          "reason": "The exterior angle of a regular polygon is found by dividing 360 degrees by the number of sides.",
+          "solution": "The exterior angle of a regular polygon is found by dividing 360 degrees by the number of sides. 360 / 15 = 24"
+        },
+        "proposed": [
+          24,
+          30,
+          45,
+          60
+        ],
+        "model": "athena:9b",
+        "seed": 95831
+      }
+    },
+    {
+      "id": 1,
+      "type": "Tree invariant",
+      "brief": "An undirected graph is a tree with 43 vertices. Ask how many edges it has.",
+      "answer": 42,
+      "note": "Apply the edge count of a tree.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "An undirected graph is a tree with 43 vertices. How many edges does it have?",
+        "options": [
+          86,
+          43,
+          42,
+          44
+        ],
+        "key": 2,
+        "answer": 42,
+        "steps": [
+          "A tree with n vertices always has exactly n minus 1 edges.",
+          "43-1 = 42"
+        ],
+        "level": "Easy",
+        "reason": "The quantities can be used in one direct operation.",
+        "flags": [],
+        "reader": {
+          "answer": 42,
+          "unique": true,
+          "route": "formula",
+          "reason": "A tree with n vertices always has exactly n-1 edges, so subtract 1 from 43.",
+          "solution": "A tree with n vertices always has exactly n-1 edges, so subtract 1 from 43. 43 - 1 = 42"
+        },
+        "proposed": [
+          42,
+          44,
+          43,
+          86
+        ],
+        "model": "athena:9b",
+        "seed": 95841
+      }
+    },
+    {
+      "id": 2,
+      "type": "Temperature conversion",
+      "brief": "A temperature reading is 35 degrees Celsius. Ask for the corresponding temperature in degrees Fahrenheit.",
+      "answer": 95,
+      "note": "Direct conversion formula.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A temperature reading is 35 degrees Celsius. What is the corresponding temperature in degrees Fahrenheit?",
+        "options": [
+          89,
+          91,
+          95,
+          90
+        ],
+        "key": 2,
+        "answer": 95,
+        "steps": [
+          "Multiply the Celsius value by 9/5 to scale the interval, then add 32 to shift the zero point.",
+          "35 * 9 / 5 + 32 = 95"
+        ],
+        "level": "Medium",
+        "reason": "The solution combines relationships or uses an intermediate quantity.",
+        "flags": [],
+        "reader": {
+          "answer": 95,
+          "unique": true,
+          "route": "formula",
+          "reason": "Convert Celsius to Fahrenheit by multiplying by 9/5 and adding 32.",
+          "solution": "Convert Celsius to Fahrenheit by multiplying by 9/5 and adding 32. 35 * 9 / 5 + 32 = 95"
+        },
+        "proposed": [
+          89,
+          90,
+          91,
+          92
+        ],
+        "model": "athena:9b",
+        "seed": 95851
+      }
+    },
+    {
+      "id": 3,
+      "type": "Minor arc",
+      "brief": "A circle has radius 14 cm. Ask for the length in cm of a 90 degree minor arc, using pi = 22/7.",
+      "answer": 22,
+      "note": "Apply the arc length formula with given radius.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 3,
+      "result": {
+        "stem": "A circle has radius 14 cm. What is the length in cm of a 90 degree minor arc, using pi = 22/7?",
+        "options": [
+          44,
+          154,
+          22,
+          77
+        ],
+        "key": 2,
+        "answer": 22,
+        "steps": [
+          "Calculate the circle's circumference using the radius and pi, then multiply by the fraction of the circle represented by the 90-degree angle.",
+          "2 * (22/7) * 14 * (90/360) = 22"
+        ],
+        "level": "Easy",
+        "reason": "A direct formula, definition or substitution is sufficient.",
+        "flags": [],
+        "reader": {
+          "answer": 22,
+          "unique": true,
+          "route": "formula",
+          "reason": "Multiply the circle's circumference by the fraction of the circle represented by the 90-degree angle.",
+          "solution": "Multiply the circle's circumference by the fraction of the circle represented by the 90-degree angle. 2 * 22/7 * 14 * (90/360) = 22"
+        },
+        "proposed": [
+          22,
+          44,
+          77,
+          154
+        ],
+        "model": "athena:9b",
+        "seed": 95861
+      }
+    },
+    {
+      "id": 4,
+      "type": "Reflection",
+      "brief": "A point (8, 11) is reflected in the horizontal line y = 3. Ask for the y-coordinate of its image.",
+      "answer": -5,
+      "note": "Use symmetry about the given coordinate.",
+      "level": "Easy",
+      "valid": false,
+      "issue": "The method describes adding twice the distance to the mirror line. The displayed subtraction is correct but contradicts this sentence.",
+      "calls": 3,
+      "result": {
+        "stem": "A point with coordinates (8, 11) is reflected across the horizontal line y = 3. What is the y-coordinate of the image point?",
+        "options": [
+          5,
+          7,
+          9,
+          -5
+        ],
+        "key": 3,
+        "answer": -5,
+        "steps": [
+          "Reflecting a point across a horizontal line requires calculating the distance from the point to the line and adding twice that distance to the line's y-value.",
+          "11 - 2 * (11 - 3) = -5"
+        ],
+        "level": "Easy",
+        "reason": "A direct formula, definition or substitution is sufficient.",
+        "flags": [],
+        "reader": {
+          "answer": -5,
+          "unique": true,
+          "route": "formula",
+          "reason": "Reflect the point across the line by adding the distance from the point to the line twice to the line's coordinate.",
+          "solution": "Reflect the point across the line by adding the distance from the point to the line twice to the line's coordinate. 11 + 2 * (3 - 11) = -5"
+        },
+        "proposed": [
+          5,
+          7,
+          9,
+          13
+        ],
+        "model": "athena:9b",
+        "seed": 95871
+      }
+    },
+    {
+      "id": 5,
+      "type": "Knockout invariant",
+      "brief": "A 12 team single elimination tournament has a single winner. There are no draws, every game eliminates one team and byes are allowed. Ask for the total number of games played.",
+      "answer": 11,
+      "note": "One elimination per game.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "In a single-elimination tournament with 12 teams where every game eliminates exactly one team and byes are allowed, how many total games are played to determine a single winner?",
+        "options": [
+          13,
+          12,
+          11,
+          24
+        ],
+        "key": 2,
+        "answer": 11,
+        "steps": [
+          "Since each game eliminates one team and only one winner remains, the number of games equals the number of teams eliminated.",
+          "12-1 = 11"
+        ],
+        "level": "Easy",
+        "reason": "The quantities can be used in one direct operation.",
+        "flags": [],
+        "reader": {
+          "answer": 11,
+          "unique": true,
+          "route": "formula",
+          "reason": "In a single-elimination tournament, every game eliminates exactly one team, so to eliminate 11 teams and leave one winner, exactly 11 games are needed.",
+          "solution": "In a single-elimination tournament, every game eliminates exactly one team, so to eliminate 11 teams and leave one winner, exactly 11 games are needed. 12 - 1 = 11"
+        },
+        "proposed": [
+          11,
+          12,
+          13,
+          24
+        ],
+        "model": "athena:9b",
+        "seed": 95881
+      }
+    },
+    {
+      "id": 6,
+      "type": "Dot product",
+      "brief": "Two vectors have coordinates (3, 5) and (7, 2). Ask for their scalar dot product.",
+      "answer": 31,
+      "note": "Apply the component product formula.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "Two vectors have coordinates (3, 5) and (7, 2). What is their scalar dot product?",
+        "options": [
+          29,
+          31,
+          41,
+          37
+        ],
+        "key": 1,
+        "answer": 31,
+        "steps": [
+          "Multiply corresponding components of the vectors and sum the results to find the dot product.",
+          "3*7 + 5*2 = 31"
+        ],
+        "level": "Easy",
+        "reason": "A direct formula, definition or substitution is sufficient.",
+        "flags": [],
+        "reader": {
+          "answer": 31,
+          "unique": true,
+          "route": "formula",
+          "reason": "Multiply corresponding components of the two vectors and sum the results to find the dot product.",
+          "solution": "Multiply corresponding components of the two vectors and sum the results to find the dot product. 3*7 + 5*2 = 31"
+        },
+        "proposed": [
+          29,
+          41,
+          37,
+          50
+        ],
+        "model": "athena:9b",
+        "seed": 95891
+      }
+    },
+    {
+      "id": 7,
+      "type": "Polynomial remainder",
+      "brief": "A polynomial P(x) = 2*x^3 - x + 4 is divided by x - 3. Ask for the remainder.",
+      "answer": 55,
+      "note": "Direct substitution via the remainder theorem.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A polynomial P(x) = 2*x^3 - x + 4 is divided by x - 3. What is the remainder?",
+        "options": [
+          53,
+          54,
+          56,
+          55
+        ],
+        "key": 3,
+        "answer": 55,
+        "steps": [
+          "By the Remainder Theorem, the remainder equals the polynomial's value when x is set to the divisor's root, which is 3.",
+          "2*(3**3) - 3 + 4 = 55"
+        ],
+        "level": "Medium",
+        "reason": "The solution combines relationships or uses an intermediate quantity.",
+        "flags": [],
+        "reader": {
+          "answer": 55,
+          "unique": true,
+          "route": "formula",
+          "reason": "Use the Remainder Theorem to substitute x=3 into the polynomial to find the remainder directly.",
+          "solution": "Use the Remainder Theorem to substitute x=3 into the polynomial to find the remainder directly. 2*(3**3) - 3 + 4 = 55"
+        },
+        "proposed": [
+          53,
+          54,
+          55,
+          56
+        ],
+        "model": "athena:9b",
+        "seed": 95901
+      }
+    },
+    {
+      "id": 8,
+      "type": "Equal allocation after reserve",
+      "brief": "A father gives 4 children equal amounts from a fund of 890 rupees. After paying each child he has a total of 50 rupees left over at the end. Ask how many rupees each child received.",
+      "answer": 210,
+      "note": "Subtract the reserve then distribute the rest.",
+      "level": "Medium",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A father distributes an equal amount from a fund of 890 rupees to 4 children, leaving 50 rupees remaining. How many rupees did each child receive?",
+        "options": [
+          225,
+          215,
+          210,
+          220
+        ],
+        "key": 2,
+        "answer": 210,
+        "steps": [
+          "Subtract the remaining amount from the total fund and divide the result by the number of children.",
+          "(890-50)//4 = 210"
+        ],
+        "level": "Medium",
+        "reason": "The shortest explanation links two separate operations.",
+        "flags": [],
+        "reader": {
+          "answer": 210,
+          "unique": true,
+          "route": "formula",
+          "reason": "Subtract the remaining amount from the total fund and divide by the number of children.",
+          "solution": "Subtract the remaining amount from the total fund and divide by the number of children. (890 - 50) / 4 = 210"
+        },
+        "proposed": [
+          210,
+          225,
+          220,
+          215
+        ],
+        "model": "athena:9b",
+        "seed": 95911
+      }
+    },
+    {
+      "id": 9,
+      "type": "Rolling without slipping",
+      "brief": "A circular wheel of circumference 150 cm rolls without slipping for 45 metres in a straight line. Ask for the number of complete revolutions.",
+      "answer": 30,
+      "note": "Convert units then compare distance to circumference.",
+      "level": "Medium",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A circular wheel with a circumference of 150 cm rolls without slipping for a distance of 45 metres. How many complete revolutions does it make?",
+        "options": [
+          45,
+          75,
+          60,
+          30
+        ],
+        "key": 3,
+        "answer": 30,
+        "steps": [
+          "Convert the distance to centimeters to match the circumference unit, then divide the total distance by the circumference to find the total revolutions.",
+          "45*100//150 = 30"
+        ],
+        "level": "Medium",
+        "reason": "The shortest explanation links two separate operations.",
+        "flags": [],
+        "reader": {
+          "answer": 30,
+          "unique": true,
+          "route": "formula",
+          "reason": "Convert the total distance to centimeters, then divide by the circumference to find the number of revolutions.",
+          "solution": "Convert the total distance to centimeters, then divide by the circumference to find the number of revolutions. 4500 / 150 = 30"
+        },
+        "proposed": [
+          30,
+          45,
+          60,
+          75
+        ],
+        "model": "athena:9b",
+        "seed": 95921
+      }
+    },
+    {
+      "id": 10,
+      "type": "Population ratio from difference",
+      "brief": "The ratio of girls to boys in a club is 5 to 3. There are 12 more girls than boys. Ask for the total club membership if everyone is counted in those two groups.",
+      "answer": 48,
+      "note": "Find the ratio unit from a difference and reconstruct the total.",
+      "level": "Medium",
+      "valid": true,
+      "issue": "",
+      "calls": 4,
+      "result": {
+        "stem": "In a club, the ratio of girls to boys is 5 to 3, and there are 12 more girls than boys. What is the total club membership?",
+        "options": [
+          60,
+          72,
+          84,
+          48
+        ],
+        "key": 3,
+        "answer": 48,
+        "steps": [
+          "Let the common multiplier be x; multiply the ratio parts by x, set the difference equal to 12 to solve for x, then sum the resulting girl and boy counts.",
+          "(5*6)+(3*6) = 48"
+        ],
+        "level": "Easy",
+        "reason": "A direct formula, definition or substitution is sufficient.",
+        "flags": [],
+        "reader": {
+          "answer": 48,
+          "unique": true,
+          "route": "formula",
+          "reason": "Let the common ratio be x, so girls are 5x and boys are 3x; subtracting boys from girls gives 2x equals 12, so x is 6.",
+          "solution": "Let the common ratio be x, so girls are 5x and boys are 3x; subtracting boys from girls gives 2x equals 12, so x is 6. (12) / (5 - 3) * (5 + 3) = 48"
+        },
+        "proposed": [
+          48,
+          60,
+          72,
+          84
+        ],
+        "model": "athena:9b",
+        "seed": 95931
+      }
+    },
+    {
+      "id": 11,
+      "type": "Cube edge sum from volume",
+      "brief": "A cube has volume 729 cubic centimetres. Ask for the sum of lengths of all its edges in centimetres.",
+      "answer": 108,
+      "note": "Recover the edge from volume then count edges.",
+      "level": "Medium",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A cube has a volume of 729 cubic centimetres. What is the sum of the lengths of all its edges in centimetres?",
+        "options": [
+          243,
+          81,
+          108,
+          54
+        ],
+        "key": 2,
+        "answer": 108,
+        "steps": [
+          "Find the side length by taking the cube root of the volume, then multiply by 12 since a cube has 12 equal edges.",
+          "12*(729**(1/3)) = 108"
+        ],
+        "level": "Medium",
+        "reason": "The shortest explanation links two separate operations.",
+        "flags": [],
+        "reader": {
+          "answer": 108,
+          "unique": true,
+          "route": "formula",
+          "reason": "Find the cube's edge length by taking the cube root of the volume, then multiply by 12 since a cube has 12 edges.",
+          "solution": "Find the cube's edge length by taking the cube root of the volume, then multiply by 12 since a cube has 12 edges. 12 * (729 ** (1/3)) = 108"
+        },
+        "proposed": [
+          54,
+          81,
+          108,
+          243
+        ],
+        "model": "athena:9b",
+        "seed": 95941
+      }
+    },
+    {
+      "id": 12,
+      "type": "Unpainted height",
+      "brief": "A cable hangs from the top of a vertical pole to a point on level ground. The cable is 26 metres long and its lower end is 10 metres from the base of the pole. A 6 metre strip at the top of the pole is painted blue. Ask for the unpainted length of the pole in metres, assuming a taut cable and no other paint.",
+      "answer": 18,
+      "note": "Recover the height before subtracting the painted section.",
+      "level": "Medium",
+      "valid": false,
+      "issue": "The cable is the hypotenuse. The prose calls the pole the hypotenuse despite using the correct subtraction.",
+      "calls": 2,
+      "result": {
+        "stem": "A cable hangs from the top of a vertical pole to a point on level ground. The cable is 26 metres long and its lower end is 10 metres from the base of the pole. A 6 metre strip at the top of the pole is painted blue. What is the unpainted length of the pole in metres, assuming a taut cable and no other paint?",
+        "options": [
+          24,
+          20,
+          18,
+          14
+        ],
+        "key": 2,
+        "answer": 18,
+        "steps": [
+          "The pole height is the hypotenuse minus the painted strip, so find the hypotenuse using the cable length and ground distance, then subtract the blue strip.",
+          "sqrt(26**2 - 10**2) - 6 = 18"
+        ],
+        "level": "Medium",
+        "reason": "The shortest explanation links two separate operations.",
+        "flags": [],
+        "reader": {
+          "answer": 18,
+          "unique": true,
+          "route": "formula",
+          "reason": "Use the Pythagorean theorem to find the pole's total height, then subtract the painted blue section.",
+          "solution": "Use the Pythagorean theorem to find the pole's total height, then subtract the painted blue section. sqrt(26**2 - 10**2) - 6 = 18"
+        },
+        "proposed": [
+          20,
+          14,
+          24,
+          18
+        ],
+        "model": "athena:9b",
+        "seed": 95951
+      }
+    },
+    {
+      "id": 13,
+      "type": "Area coverage",
+      "brief": "A rectangular field is 60 metres long and 40 metres wide. A machine covers 80 square metres each minute at a uniform rate with no overlap. Ask how many minutes are required to cover the field.",
+      "answer": 30,
+      "note": "Compute area and apply the coverage rate.",
+      "level": "Medium",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A rectangular field is 60 metres long and 40 metres wide. A machine covers 80 square metres each minute at a uniform rate with no overlap. How many minutes are required to cover the field?",
+        "options": [
+          240,
+          480,
+          600,
+          30
+        ],
+        "key": 3,
+        "answer": 30,
+        "steps": [
+          "Divide the total area of the rectangle by the rate of coverage per minute.",
+          "(60*40)/80 = 30"
+        ],
+        "level": "Medium",
+        "reason": "The shortest explanation links two separate operations.",
+        "flags": [],
+        "reader": {
+          "answer": 30,
+          "unique": true,
+          "route": "formula",
+          "reason": "Calculate the field's total area by multiplying length and width, then divide by the machine's rate to find the time.",
+          "solution": "Calculate the field's total area by multiplying length and width, then divide by the machine's rate to find the time. 60 * 40 / 80 = 30"
+        },
+        "proposed": [
+          240,
+          480,
+          600,
+          800
+        ],
+        "model": "athena:9b",
+        "seed": 95961
+      }
+    },
+    {
+      "id": 14,
+      "type": "Platform clearance",
+      "brief": "A train 180 metres long clears a platform 270 metres long at 15 metres per second. Ask for the time in seconds from the front entering to the rear leaving the platform.",
+      "answer": 30,
+      "note": "Combine the lengths before calculating elapsed time.",
+      "level": "Medium",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A train 180 metres long clears a platform 270 metres long at 15 metres per second. What is the time in seconds from the front entering to the rear leaving the platform?",
+        "options": [
+          18,
+          30,
+          20,
+          22
+        ],
+        "key": 1,
+        "answer": 30,
+        "steps": [
+          "The train must travel its own length plus the platform length to completely clear it, so add the two distances and divide by the speed.",
+          "(180+270)/15 = 30"
+        ],
+        "level": "Medium",
+        "reason": "The shortest explanation links two separate operations.",
+        "flags": [],
+        "reader": {
+          "answer": 30,
+          "unique": true,
+          "route": "formula",
+          "reason": "Add the train length and platform length to get the total distance, then divide by the speed.",
+          "solution": "Add the train length and platform length to get the total distance, then divide by the speed. (180 + 270) / 15 = 30"
+        },
+        "proposed": [
+          18,
+          20,
+          22,
+          25
+        ],
+        "model": "athena:9b",
+        "seed": 95971
+      }
+    },
+    {
+      "id": 15,
+      "type": "Reduced fraction after removal",
+      "brief": "A box holds 12 red, 8 blue and 10 green tokens. All blue tokens are removed. Ask for the fraction of the remaining tokens that are red, reporting only the denominator in lowest terms.",
+      "answer": 11,
+      "note": "Update the denominator and simplify the fraction.",
+      "level": "Medium",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A box holds 12 red, 8 blue and 10 green tokens. All blue tokens are removed. What is the denominator of the fraction representing the proportion of red tokens among the remaining tokens, expressed in lowest terms?",
+        "options": [
+          11,
+          8,
+          6,
+          5
+        ],
+        "key": 0,
+        "answer": 11,
+        "steps": [
+          "Subtract the removed blue tokens from the total to find the new count, then divide the red count by this new total and reduce the fraction.",
+          "denominator(12/(12+10)) = 11"
+        ],
+        "level": "Medium",
+        "reason": "The shortest explanation links two separate operations.",
+        "flags": [],
+        "reader": {
+          "answer": 11,
+          "unique": true,
+          "route": "formula",
+          "reason": "Remove blue tokens to find the new total, then divide the red count by this total and reduce the fraction.",
+          "solution": "Remove blue tokens to find the new total, then divide the red count by this total and reduce the fraction. denominator(12 / (12 + 10)) = 11"
+        },
+        "proposed": [
+          5,
+          6,
+          8,
+          10
+        ],
+        "model": "athena:9b",
+        "seed": 95981
+      }
+    },
+    {
+      "id": 16,
+      "type": "Digit-sum divisors",
+      "brief": "Ask how many integers from 10 to 99 inclusive are divisible by the sum of their decimal digits.",
+      "answer": 23,
+      "note": "Each candidate determines its own divisor, which changes across digit pairs.",
+      "level": "Hard",
+      "valid": false,
+      "issue": "No draft passed the calculator or schema checks. expected range or explicit values",
+      "calls": 2
+    },
+    {
+      "id": 17,
+      "type": "Lattice under a product bound",
+      "brief": "Consider the ordered pairs of positive integers (a, b) with a and b each at most 12. Ask how many such pairs satisfy a*b < 40 and a + b > 11.",
+      "answer": 25,
+      "note": "An upper bound on product competes with a lower bound on sum.",
+      "level": "Hard",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "Consider ordered pairs of positive integers (a, b) where each number is at most 12. How many such pairs satisfy the conditions a*b < 40 and a + b > 11?",
+        "options": [
+          12,
+          25,
+          18,
+          15
+        ],
+        "key": 1,
+        "answer": 25,
+        "steps": [
+          "Count valid pairs by iterating through possible values of a and checking if b meets both the product and sum constraints.",
+          "sum(1 for a in range(1, 13) for b in range(1, 13) if a*b < 40 and a+b > 11) = 25"
+        ],
+        "level": "Hard",
+        "reason": "The route involves interacting constraints, case analysis or optimisation.",
+        "flags": [],
+        "reader": {
+          "answer": 25,
+          "unique": true,
+          "route": "cases",
+          "reason": "Count all pairs with product under 40, then subtract those where the sum is 11 or less.",
+          "solution": "Count all pairs with product under 40, then subtract those where the sum is 11 or less. sum(1 for a in range(1, 13) for b in range(1, 13) if a*b < 40 and a+b > 11) = 25"
+        },
+        "proposed": [
+          12,
+          15,
+          18,
+          21
+        ],
+        "model": "athena:9b",
+        "seed": 96001
+      }
+    },
+    {
+      "id": 18,
+      "type": "Monotone digit sum",
+      "brief": "A positive 3 digit number has strictly increasing digits from left to right. Ask how many such numbers have digit sum 15.",
+      "answer": 8,
+      "note": "Enforce strict ordering together with the sum.",
+      "level": "Hard",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "How many positive 3-digit numbers have strictly increasing digits from left to right and a digit sum of 15?",
+        "options": [
+          12,
+          14,
+          10,
+          8
+        ],
+        "key": 3,
+        "answer": 8,
+        "steps": [
+          "Select 3 distinct digits from 1 to 9 that sum to 15, as each unique set forms exactly one valid number.",
+          "sum(1 for i in range(1,10) for j in range(i+1,10) for k in range(j+1,10) if i+j+k==15) = 8"
+        ],
+        "level": "Hard",
+        "reason": "The route involves interacting constraints, case analysis or optimisation.",
+        "flags": [],
+        "reader": {
+          "answer": 8,
+          "unique": true,
+          "route": "cases",
+          "reason": "Select 3 distinct digits from 1-9 that sum to 15; their unique ascending arrangement forms exactly one valid number.",
+          "solution": "Select 3 distinct digits from 1-9 that sum to 15; their unique ascending arrangement forms exactly one valid number. sum(1 for i in range(1, 10) for j in range(i+1, 10) for k in range(j+1, 10) if i+j+k==15) = 8"
+        },
+        "proposed": [
+          10,
+          12,
+          14,
+          16
+        ],
+        "model": "athena:9b",
+        "seed": 96011
+      }
+    },
+    {
+      "id": 19,
+      "type": "Colour coverage",
+      "brief": "A bag has 4 red, 3 blue and 2 green balls. All 9 balls are individually labelled. Select a set of 4 balls. Ask for the number of selections containing at least one ball of every colour.",
+      "answer": 72,
+      "note": "Sum the mutually exclusive choices for the repeated colour.",
+      "level": "Hard",
+      "valid": false,
+      "issue": "No draft passed the calculator or schema checks. Preserve all given digits in the stem",
+      "calls": 2
+    },
+    {
+      "id": 20,
+      "type": "Exchange with returns",
+      "brief": "A trader can exchange any 3 empty bottles for 1 full bottle. Each full bottle yields an empty bottle after drinking. Start with 25 full bottles and no empty ones. Borrowing is forbidden. Ask for the maximum number of bottles the trader can drink, including the original bottles.",
+      "answer": 37,
+      "note": "Track net resource consumption and check the final threshold.",
+      "level": "Hard",
+      "valid": false,
+      "issue": "Each additional drink consumes two empty bottles net. The explanation instead mentions a cost of two thirds of a bottle.",
+      "calls": 2,
+      "result": {
+        "stem": "A trader starts with 25 full bottles; each full bottle yields 1 empty bottle after drinking, and any 3 empty bottles can be exchanged for 1 new full bottle. Borrowing is forbidden. What is the maximum number of bottles the trader can drink?",
+        "options": [
+          34,
+          37,
+          35,
+          33
+        ],
+        "key": 1,
+        "answer": 37,
+        "steps": [
+          "Each drink consumes one bottle but creates one empty, so the net cost per drink is two-thirds of a bottle until the final exchange threshold.",
+          "25 + (25-1)//2 = 37"
+        ],
+        "level": "Medium",
+        "reason": "The shortest explanation links two separate operations.",
+        "flags": [],
+        "reader": {
+          "answer": 37,
+          "unique": true,
+          "route": "chain",
+          "reason": "Start with 25 full bottles, drink them to get 25 empties, then repeatedly exchange 3 empties for 1 full bottle until fewer than 3 empties remain.",
+          "solution": "Start with 25 full bottles, drink them to get 25 empties, then repeatedly exchange 3 empties for 1 full bottle until fewer than 3 empties remain. 25 + (25 // 3) + ((25 // 3) + (25 % 3)) // 3 + (((25 // 3) + (25 % 3)) // 3 + ((25 // 3) + (25 % 3)) % 3) // 3 + ((((25 // 3) + (25 % 3)) // 3 + ((25 // 3) + (25 % 3)) % 3) // 3 + (((25 // 3) + (25 % 3)) // 3 + ((25 // 3) + (25 % 3)) % 3) % 3) // 3 = 37"
+        },
+        "proposed": [
+          33,
+          34,
+          35,
+          36
+        ],
+        "model": "athena:9b",
+        "seed": 96031
+      }
+    },
+    {
+      "id": 21,
+      "type": "Interior circle lattice",
+      "brief": "Ask how many integer lattice points (x,y) lie strictly inside the circle x*x + y*y = 25 and have x and y both positive.",
+      "answer": 13,
+      "note": "Count positive lattice points inside a strict boundary.",
+      "level": "Hard",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "How many integer lattice points (x,y) lie strictly inside the circle x*x + y*y = 25 with both x and y positive?",
+        "options": [
+          8,
+          4,
+          13,
+          6
+        ],
+        "key": 2,
+        "answer": 13,
+        "steps": [
+          "Count valid integer pairs by checking each positive x value against the inequality x*x + y*y < 25.",
+          "sum(1 for x in range(1,6) for y in range(1,6) if x*x + y*y < 25) = 13"
+        ],
+        "level": "Hard",
+        "reason": "The route involves interacting constraints, case analysis or optimisation.",
+        "flags": [],
+        "reader": {
+          "answer": 13,
+          "unique": true,
+          "route": "cases",
+          "reason": "Count integer pairs (x,y) where x and y are positive integers strictly less than 5, since 5 squared equals 25.",
+          "solution": "Count integer pairs (x,y) where x and y are positive integers strictly less than 5, since 5 squared equals 25. sum(1 for x in range(1,5) for y in range(1,5) if x*x + y*y < 25) = 13"
+        },
+        "proposed": [
+          4,
+          6,
+          8,
+          10
+        ],
+        "model": "athena:9b",
+        "seed": 96041
+      }
+    },
+    {
+      "id": 22,
+      "type": "Mandatory seat and gaps",
+      "brief": "A cinema has 9 seats in one row numbered 1 through 9. Three people choose 3 seats, with no consecutive seat numbers and with seat 5 occupied. Ask for the number of possible sets of occupied seats, ignoring who sits where.",
+      "answer": 11,
+      "note": "A central seat splits the feasible positions and excludes adjacent pairs.",
+      "level": "Hard",
+      "valid": false,
+      "issue": "Wrong key. Reader missed the result. Choosing any two remaining seats ignores adjacent pairs. Both inference passes make the same error.",
+      "calls": 3,
+      "result": {
+        "stem": "A cinema row has 9 seats numbered 1 through 9. Three people choose 3 seats such that no two seats are consecutive and seat 5 is occupied. How many possible sets of occupied seats exist?",
+        "options": [
+          10,
+          12,
+          15,
+          16
+        ],
+        "key": 2,
+        "answer": 15,
+        "steps": [
+          "Fix seat 5, then choose 2 non-consecutive seats from the remaining 8 seats excluding neighbors of 5.",
+          "comb(6, 2) = 15"
+        ],
+        "level": "Medium",
+        "reason": "The shortest explanation links two separate operations.",
+        "flags": [],
+        "reader": {
+          "answer": 15,
+          "unique": true,
+          "route": "cases",
+          "reason": "Fix seat 5, then choose 2 non-consecutive seats from the remaining 8 seats excluding neighbors of 5.",
+          "solution": "Fix seat 5, then choose 2 non-consecutive seats from the remaining 8 seats excluding neighbors of 5. comb(6, 2) = 15"
+        },
+        "proposed": [
+          10,
+          12,
+          15,
+          16
+        ],
+        "model": "athena:9b",
+        "seed": 96051
+      }
+    },
+    {
+      "id": 23,
+      "type": "Standings reconstruction",
+      "brief": "A game awards 2 points for a win, 1 for a draw and 0 for a loss. A team plays 12 matches, earns exactly 16 points and has more wins than draws. Ask how many different triples of win, draw and loss counts are possible.",
+      "answer": 3,
+      "note": "Combine point and match totals with an ordering restriction.",
+      "level": "Hard",
+      "valid": false,
+      "issue": "Wrong key. Held by the automatic checks. The search starts draws at one, omitting a feasible zero-draw season.",
+      "calls": 3,
+      "result": {
+        "stem": "A game awards 2 points for a win, 1 for a draw and 0 for a loss. A team plays 12 matches, earns exactly 16 points and has more wins than draws. How many different triples of win, draw and loss counts are possible?",
+        "options": [
+          3,
+          5,
+          2,
+          4
+        ],
+        "key": 2,
+        "answer": 2,
+        "steps": [
+          "Define wins, draws, and losses as variables summing to 12 with a weighted point total of 16, then count integer solutions where wins exceed draws.",
+          "sum(1 for w in range(1,13) for d in range(1,13) if w+d<=12 and 2*w+1*d==16 and w>d) = 2"
+        ],
+        "level": "Hard",
+        "reason": "The route involves interacting constraints, case analysis or optimisation.",
+        "flags": [
+          "Three different results"
+        ],
+        "reader": {
+          "answer": 3,
+          "unique": true,
+          "route": "cases",
+          "reason": "Let W, D, L be wins, draws, losses; solve W+D+L=12 and 2W+D=16 for non-negative integers where W>D.",
+          "solution": "Let W, D, L be wins, draws, losses; solve W+D+L=12 and 2W+D=16 for non-negative integers where W>D. sum(1 for W in range(13) if (16-2*W)>=0 and (16-2*W)%1==0 and (12-W-(16-2*W))>=0 and W>(16-2*W)) = 3"
+        },
+        "proposed": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "model": "athena:9b",
+        "seed": 96061
+      }
+    }
+  ],
+  "criteria": "One pipeline invocation per brief. Up to two calls per stage on validation errors. Blind third solve on disagreement. Count every failure. Check the key with an offline solution only after generating, require four distinct options, unique meaning, preserved constraints, correct teaching and calculation, no unresolved flags. Grade difficulty against precommitted routes on every assignment."
+}

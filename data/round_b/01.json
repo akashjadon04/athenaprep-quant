@@ -1,0 +1,108 @@
+{
+  "pipeline": 2,
+  "rule": 6,
+  "args": [
+    60,
+    6,
+    4
+  ],
+  "variant": 0,
+  "topic": "Mixtures",
+  "level": "Easy",
+  "skill": "Dissolved mass",
+  "unit": "kg",
+  "stem": "At Orchid Foods, a 60 kg batch of fruit concentrate contains 6% sugar by mass. A further 4 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?",
+  "options": [
+    "7.6",
+    "64",
+    "3.84",
+    "3.6"
+  ],
+  "key": 0,
+  "hint": "First, calculate the exact mass of sugar already present in the initial batch. Then, add this amount to the pure sugar introduced to find the total sugar content. Finally, divide the total sugar by the new combined mass of the mixture to determine the updated percentage.",
+  "steps": [
+    "Initially there are 3.6 kg of sugar. The addition contributes exactly 4 kg more.",
+    "60 × 6/100 + 4 = 7.6 kg",
+    "Pitfall — Applying the original percentage to the enlarged mass."
+  ],
+  "option_notes": [
+    "Correct result",
+    "Report the mass of the entire mixture",
+    "Keep the initial concentration",
+    "Ignore added sugar"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-07",
+        "name": "Dissolved mass",
+        "method": "Multiply the original mass by the sugar fraction. Add only the new pure sugar.",
+        "trap": "Applying the original percentage to the enlarged mass.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-10",
+        "name": "Blending strengths",
+        "method": "Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution.",
+        "trap": "Reversing the weights gives the quantity of the weaker solution.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-09",
+        "name": "Dilution",
+        "method": "Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.",
+        "trap": "Reporting the final mass instead of the water added.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 173.92,
+    "query": "Dissolved mass At Banyan Foods, a 140 kg batch of jam contains 36% sugar by mass. A further 20 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "support": "The final batch contains 60 kg of original concentrate plus 4 kg of added sugar, totaling 64 kg. The original 60 kg portion contains 6% sugar, which is 3.6 kg. Adding the 4 kg of pure sugar results in a total of 7.6 kg of sugar.",
+    "level": "Easy"
+  },
+  "read_hash": "4a899727fe90a0533110df1b6a2b3aae3b62dada541c3a752b0542cd8f3e3481",
+  "seed": 235469604,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Easy · Dissolved mass\nVerified reference: Multiply the original mass by the sugar fraction. Add only the new pure sugar. Applying the original percentage to the enlarged mass. Related retrieved comparisons: Reversing the weights gives the quantity of the weaker solution. Reporting the final mass instead of the water added.\nCandidates: 0. At Banyan Foods, a 140 kg batch of jam contains 36% sugar by mass. A further 20 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?\n1. At Mango Foods, a 110 kg batch of syrup contains 16% sugar by mass. A further 23 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?\n2. At Orchid Foods, a 60 kg batch of fruit concentrate contains 6% sugar by mass. A further 4 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "aa705eb46dd66a1296a8fdc8c5440ceca13deb26dd5eb439b83c74535992e182",
+      "response": "{\n  \"candidate\": 2,\n  \"context\": \"fruit concentrate\",\n  \"hint\": \"First, calculate the exact mass of sugar already present in the initial batch. Then, add this amount to the pure sugar introduced to find the total sugar content. Finally, divide the total sugar by the new combined mass of the mixture to determine the updated percentage.\",\"name\": \"Orchid\"\n}",
+      "seconds": 3.697,
+      "tokens": 430
+    },
+    "reader": {
+      "prompt": "You are reviewing a CAT Quant question without seeing any solution or key. Determine if one answer follows. Quote a short exact fragment carrying a necessary condition. Grade by the shortest reasoning route: Easy for direct application, Medium for linked inputs, Hard for reverse or interacting constraints. Return no answer key. Question: At Orchid Foods, a 60 kg batch of fruit concentrate contains 6% sugar by mass. A further 4 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?",
+      "prompt_hash": "dd4219346bb54afac94b8273494e7986fe29e324407b4573dcc9b4acb193147c",
+      "response": "{\n  \"level\": \"Easy\",\n  \"sufficient\": true,\n  \"support\": \"The final batch contains 60 kg of original concentrate plus 4 kg of added sugar, totaling 64 kg. The original 60 kg portion contains 6% sugar, which is 3.6 kg. Adding the 4 kg of pure sugar results in a total of 7.6 kg of sugar.\"\n}",
+      "seconds": 3.129,
+      "tokens": 213
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Reader quote unmatched"
+    ],
+    "substitution": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "witnesses": [
+      "7.6"
+    ],
+    "nearest": {
+      "stem": "A 480 kg sugar blend contains 25% sugar by mass. If 8 kg of pure sugar is added without loss, how many kg of sugar are present?",
+      "score": 0.76533
+    }
+  }
+}

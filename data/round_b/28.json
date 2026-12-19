@@ -1,0 +1,108 @@
+{
+  "pipeline": 2,
+  "rule": 7,
+  "args": [
+    11,
+    3,
+    168
+  ],
+  "variant": 0,
+  "topic": "Mixtures",
+  "level": "Easy",
+  "skill": "Ratio split",
+  "unit": "kg",
+  "stem": "At Aspen Blends a batch contains only flour and spices in the mass ratio 11 to 3, respectively. Its total mass is 168 kg. How many kg of flour are in the batch?",
+  "options": [
+    "96",
+    "36",
+    "132",
+    "12"
+  ],
+  "key": 2,
+  "hint": "Treat the total mass as a single unit divided into equal shares based on the sum of the ratio parts. Once you determine the mass of one share, multiply it by the specific part representing the ingredient in question.",
+  "steps": [
+    "There are 14 parts of 12 kg each. The first ingredient accounts for 11 parts.",
+    "168 × 11/(11 + 3) = 132 kg",
+    "Pitfall — Using the ratio of tea to spices as a fraction of the whole."
+  ],
+  "option_notes": [
+    "Report the difference instead of the first mass",
+    "Report the other ingredient",
+    "Correct result",
+    "Report one part"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-08",
+        "name": "Ratio split",
+        "method": "Divide the total mass by the sum of ratio parts. Multiply by the parts of tea.",
+        "trap": "Using the ratio of tea to spices as a fraction of the whole.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-10",
+        "name": "Blending strengths",
+        "method": "Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution.",
+        "trap": "Reversing the weights gives the quantity of the weaker solution.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-09",
+        "name": "Dilution",
+        "method": "Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.",
+        "trap": "Reporting the final mass instead of the water added.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 613.26,
+    "query": "Ratio split At Cedar Blends a batch contains only tea and spices in the mass ratio 11 to 3, respectively. Its total mass is 112 kg. How many kg of tea are in the batch?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "support": "The total mass is 168 kg and the ratio of flour to spices is 11 to 3, so flour constitutes 11/14 of the total mass.",
+    "level": "Easy"
+  },
+  "read_hash": "252310180ab153f9e4aa4ed85c90f95d399467d691beeaa37b3e605801126366",
+  "seed": 953297550,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Easy · Ratio split\nVerified reference: Divide the total mass by the sum of ratio parts. Multiply by the parts of tea. Using the ratio of tea to spices as a fraction of the whole. Related retrieved comparisons: Reversing the weights gives the quantity of the weaker solution. Reporting the final mass instead of the water added.\nCandidates: 0. At Cedar Blends a batch contains only tea and spices in the mass ratio 11 to 3, respectively. Its total mass is 112 kg. How many kg of tea are in the batch?\n1. At Pearl Blends a batch contains only rice and spices in the mass ratio 5 to 2, respectively. Its total mass is 119 kg. How many kg of rice are in the batch?\n2. At Aspen Blends a batch contains only flour and spices in the mass ratio 11 to 3, respectively. Its total mass is 168 kg. How many kg of flour are in the batch?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "765dc93ea02cc48883e461472363d6457f51cfd4996ee69504b63be81b1affd0",
+      "response": "{\n  \"candidate\": 2,\n  \"context\": \"flour\",\n  \"hint\": \"Treat the total mass as a single unit divided into equal shares based on the sum of the ratio parts. Once you determine the mass of one share, multiply it by the specific part representing the ingredient in question.\",\"name\": \"Aspen\"}",
+      "seconds": 4.14,
+      "tokens": 411
+    },
+    "reader": {
+      "prompt": "You are reviewing a CAT Quant question without seeing any solution or key. Determine if one answer follows. Quote a short exact fragment carrying a necessary condition. Grade by the shortest reasoning route: Easy for direct application, Medium for linked inputs, Hard for reverse or interacting constraints. Return no answer key. Question: At Aspen Blends a batch contains only flour and spices in the mass ratio 11 to 3, respectively. Its total mass is 168 kg. How many kg of flour are in the batch?",
+      "prompt_hash": "5ec73b957ab0c4a3cebb5c0dcbbf427402cf15e64d8af4dbf5cf96253f54ce6d",
+      "response": "{\n  \"level\": \"Easy\",\n  \"sufficient\": true,\n  \"support\": \"The total mass is 168 kg and the ratio of flour to spices is 11 to 3, so flour constitutes 11/14 of the total mass.\"\n}",
+      "seconds": 2.959,
+      "tokens": 181
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Reader quote unmatched"
+    ],
+    "substitution": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "witnesses": [
+      "132"
+    ],
+    "nearest": {
+      "stem": "A spice blend in Delhi contains tea and spices in a mass ratio of 8 to 7. The total mixture weighs 630 kg. How many kilograms of tea are in the blend?",
+      "score": 0.74702
+    }
+  }
+}

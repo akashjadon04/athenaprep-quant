@@ -1,0 +1,33 @@
+{
+  "stem": "Two pumps operate at constant rates. Pump A fills a certain tank alone in 12 hours, and Pump B fills the same empty tank alone in 18 hours. If both pumps work simultaneously on the empty tank with no leaks, how many minutes will it take to fill the tank?",
+  "options": [
+    432,
+    144,
+    216,
+    324
+  ],
+  "key": 0,
+  "answer": 432,
+  "flags": [],
+  "level": "Easy",
+  "reason": "Sum rates, convert to minutes.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Two constant-rate pumps individually fill the same empty tank in 12 and 18 hours. Ask how many minutes they take together, no leak.\nVerified integer key for distractor design only: 432",
+      "prompt_hash": "48e651b5348b06dc41203dc60b8a3d85768d70dd01a0e481d43e0f331af7fff6",
+      "response": "{\n  \"first_error\": 324,\n  \"question\": \"Two pumps operate at constant rates. Pump A fills a certain tank alone in 12 hours, and Pump B fills the same empty tank alone in 18 hours. If both pumps work simultaneously on the empty tank with no leaks, how many minutes will it take to fill the tank?\",\n  \"second_error\": 216,\n  \"third_error\": 144\n}",
+      "seconds": 3.333,
+      "tokens": 227
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: Two pumps operate at constant rates. Pump A fills a certain tank alone in 12 hours, and Pump B fills the same empty tank alone in 18 hours. If both pumps work simultaneously on the empty tank with no leaks, how many minutes will it take to fill the tank?",
+      "prompt_hash": "4beb46743f1d76011713dbc1080cba02452a2bb2f0bf7133459bec8f6334d5dd",
+      "response": "{\n  \"route\": \"Direct\",\n  \"shortest_method\": \"Sum rates, convert to minutes.\"\n}",
+      "seconds": 1.913,
+      "tokens": 205
+    }
+  },
+  "steps": [
+    "Their rates sum to 5/36 tank per hour. One tank takes 36/5 hours, or 432 minutes."
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "rule": 7,
+  "args": [
+    5,
+    3,
+    96
+  ],
+  "topic": "Mixtures",
+  "level": "Easy",
+  "skill": "Ratio split",
+  "unit": "kg",
+  "stem": "Ramesh's spice shop in Jaipur sells a blend of tea and spices in the mass ratio 5 to 3. The blend weighs 96 kg. How many kilograms of tea does it contain?",
+  "options": [
+    "160",
+    "60",
+    "12",
+    "36"
+  ],
+  "key": 1,
+  "hint": "Split the total mass by the sum of ratio parts.",
+  "steps": [
+    "Divide the total mass by the sum of ratio parts. Multiply by the parts of tea.",
+    "96 × 5/(5 + 3) = 60 kg",
+    "Pitfall — Using the ratio of tea to spices as a fraction of the whole."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-08",
+        "name": "Ratio split",
+        "method": "Divide the total mass by the sum of ratio parts. Multiply by the parts of tea.",
+        "trap": "Using the ratio of tea to spices as a fraction of the whole.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-07",
+        "name": "Dissolved mass",
+        "method": "Multiply the original mass by the sugar fraction. Add only the new pure sugar.",
+        "trap": "Applying the original percentage to the enlarged mass.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-10",
+        "name": "Blending strengths",
+        "method": "Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution.",
+        "trap": "Reversing the weights gives the quantity of the weaker solution.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 37.28
+  },
+  "reading": {
+    "method": 7,
+    "support": "mass ratio 5 to 3",
+    "sufficient": true,
+    "givens": [
+      5,
+      3,
+      96
+    ],
+    "relation": "other"
+  },
+  "read_hash": "280948a1585924ff639ab65d3c5526751ebdaaef1686d362e53a5264f5821642",
+  "seed": 903,
+  "model": "athena:9b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: A blend contains only tea and spices in the mass ratio 5 to 3. The blend weighs 96 kg. How many kilograms of tea does it contain?\nOptional reference notes: Divide the total mass by the sum of ratio parts. Multiply by the parts of tea. Multiply the original mass by the sugar fraction. Add only the new pure sugar. Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution.\nEditorial focus: ",
+      "prompt_hash": "2c197090c1a8cfd48fae364a15596a96df0145c8d680f2a966b220a321dff572",
+      "response": "{\n  \"hint\": \"Split the total mass by the sum of ratio parts.\",\n  \"question\": \"Ramesh's spice shop in Jaipur sells a blend of tea and spices in the mass ratio 5 to 3. The blend weighs 96 kg. How many kilograms of tea does it contain?\"\n}",
+      "seconds": 6.137,
+      "tokens": 298
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: Ramesh's spice shop in Jaipur sells a blend of tea and spices in the mass ratio 5 to 3. The blend weighs 96 kg. How many kilograms of tea does it contain?",
+      "prompt_hash": "99b5e7e4e1d2bb912194bad2c73ed0419533e9e84aa497d12df5029408c43784",
+      "response": "{\n  \"method\": 7,\n  \"sufficient\": true,\n  \"support\": \"mass ratio 5 to 3\"\n}",
+      "seconds": 2.867,
+      "tokens": 244
+    },
+    "digest": "63389498bd45a2809bb107f4ad93917158522efd9054dd4d6822a627d6931b0e"
+  },
+  "checks": {
+    "flags": [],
+    "witnesses": [
+      "60"
+    ],
+    "nearest": null
+  }
+}

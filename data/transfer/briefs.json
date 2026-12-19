@@ -1,0 +1,170 @@
+[
+  {
+    "type": "Interior angles",
+    "brief": "Give a convex polygon with 11 sides. Ask for the sum of its interior angles in degrees.",
+    "answer": 1620,
+    "note": "Triangulate from one vertex into 9 triangles. Each contributes 180 degrees, so the sum is 1620.",
+    "level": "Easy"
+  },
+  {
+    "type": "Median",
+    "brief": "Seven scores are 23, 15, 19, 28, 17, 16 and 32. Ask for the median.",
+    "answer": 19,
+    "note": "Sort as 15, 16, 17, 19, 23, 28, 32. The fourth entry is 19.",
+    "level": "Easy"
+  },
+  {
+    "type": "Linear substitution",
+    "brief": "A fixed fee of 85 rupees plus 12 rupees per page, for 15 pages. Ask total cost in rupees.",
+    "answer": 265,
+    "note": "The pages cost 12 × 15 = 180 rupees. Adding 85 gives 265.",
+    "level": "Easy"
+  },
+  {
+    "type": "Square diagonal",
+    "brief": "Square plot has side 13 metres. Ask for the square of the diagonal length, in square metres.",
+    "answer": 338,
+    "note": "By Pythagoras the squared diagonal is 13² + 13² = 338.",
+    "level": "Easy"
+  },
+  {
+    "type": "Arithmetic progression",
+    "brief": "First term 5, common difference 4. Ask for the 18th term.",
+    "answer": 73,
+    "note": "There are 17 increments from the first term. Adding 68 to 5 gives 73.",
+    "level": "Easy"
+  },
+  {
+    "type": "Common divisor",
+    "brief": "84 red and 126 blue beads. Use them all for identical packs with the same number of each colour in every pack. Ask maximum packs.",
+    "answer": 42,
+    "note": "Each count must be divisible by the number of packs. Their gcd is 42, attained with 2 red and 3 blue.",
+    "level": "Easy"
+  },
+  {
+    "type": "Powers",
+    "brief": "Find the positive integer x if 3 raised to x is 729.",
+    "answer": 6,
+    "note": "Multiplying 3 by itself six times gives 729. Powers of 3 strictly increase.",
+    "level": "Easy"
+  },
+  {
+    "type": "Manhattan distance",
+    "brief": "Grid points (2, 3) and (11, 15). Only horizontal and vertical unit moves. Ask minimum number of moves.",
+    "answer": 21,
+    "note": "Nine horizontal and twelve vertical moves are necessary and sufficient. Their sum is 21.",
+    "level": "Easy"
+  },
+  {
+    "type": "Two sets",
+    "brief": "Of 87 pupils, 49 study Hindi and 45 study French. Exactly 11 study neither. Ask number studying both.",
+    "answer": 18,
+    "note": "The union has 76 pupils. The two counts total 94, so the overlap is 18.",
+    "level": "Medium"
+  },
+  {
+    "type": "Combined work",
+    "brief": "Two constant-rate pumps individually fill the same empty tank in 12 and 18 hours. Ask how many minutes they take together, no leak.",
+    "answer": 432,
+    "note": "Their rates sum to 5/36 tank per hour. One tank takes 36/5 hours, or 432 minutes.",
+    "level": "Medium"
+  },
+  {
+    "type": "Quadratic roots",
+    "brief": "Two real roots have sum 13 and product 30. Ask for the sum of their squares.",
+    "answer": 109,
+    "note": "The square of the sum counts the product twice. Subtract 60 from 169 to get 109.",
+    "level": "Medium"
+  },
+  {
+    "type": "Geometric series",
+    "brief": "A theatre has five rows. First row seats 4. Each successive row seats twice the previous row. Ask total seats.",
+    "answer": 124,
+    "note": "The five row sizes are 4, 8, 16, 32 and 64. Together they seat 124.",
+    "level": "Medium"
+  },
+  {
+    "type": "Divisor count",
+    "brief": "Ask how many positive divisors the number 360 has.",
+    "answer": 24,
+    "note": "360 = 2³ × 3² × 5. The three exponents have 4, 3 and 2 choices. Their product is 24.",
+    "level": "Medium"
+  },
+  {
+    "type": "Coordinate area",
+    "brief": "Triangle vertices (1,2), (9,2), (5,11). Ask area in square units.",
+    "answer": 36,
+    "note": "The horizontal base spans 8. The height is 11 − 2 = 9. Half their product is 36.",
+    "level": "Medium"
+  },
+  {
+    "type": "Conditional counting",
+    "brief": "Two distinct fair six-sided dice show a sum of 8. Ask number of possible ordered pairs with that sum.",
+    "answer": 5,
+    "note": "The first die may show 2 through 6. Each determines a different valid second result, giving 5 ordered pairs.",
+    "level": "Medium"
+  },
+  {
+    "type": "Changed mean",
+    "brief": "Average of 9 scores is 32. A score of 20 is removed, two scores of 35 and 47 are added. Ask the new mean.",
+    "answer": 35,
+    "note": "The new total is 9 × 32 − 20 + 35 + 47 = 350 across ten scores. The mean is 35.",
+    "level": "Medium"
+  },
+  {
+    "type": "Constrained arrangements",
+    "brief": "Arrange 5 distinct novels and 3 distinct dictionaries in a row on a shelf. No two dictionaries adjacent. Ask number of arrangements.",
+    "answer": 14400,
+    "note": "The novels have 120 orders. Six gaps remain. Assign three distinct dictionaries to different gaps in 6 × 5 × 4 ways. Multiply to obtain 14400.",
+    "level": "Hard"
+  },
+  {
+    "type": "Bounded integer solutions",
+    "brief": "Count ordered triples of nonnegative integers with sum 14, each entry at most 6.",
+    "answer": 15,
+    "note": "Replace each entry x by 6 − x. The new entries total 4, so the upper bounds are automatic. Stars and bars gives 6 choose 2 = 15.",
+    "level": "Hard"
+  },
+  {
+    "type": "Integer optimisation",
+    "brief": "Positive integers x and y satisfy 3x + 2y = 40. Ask for the maximum possible product xy.",
+    "answer": 66,
+    "note": "x must be even. The concave product x(40 − 3x)/2 peaks at x = 20/3 over the reals. Test 6 and 8 for products 66 and 64. Maximum 66.",
+    "level": "Hard"
+  },
+  {
+    "type": "Simultaneous remainders",
+    "brief": "Least positive integer that leaves remainders 2, 3 and 4 when divided by 5, 7 and 9 respectively.",
+    "answer": 157,
+    "note": "Doubling and adding 1 gives a multiple of 5, 7 and 9. The least positive common multiple is 315. Halve 314 for 157.",
+    "level": "Hard"
+  },
+  {
+    "type": "Absolute value regions",
+    "brief": "Ask number of integers x satisfying |x − 2| + |x + 5| ≤ 13 and x divisible by 3.",
+    "answer": 4,
+    "note": "Inside [−5, 2] the sum is 7. The outside slopes are ±2 so it extends 3 units each way to [−8, 5]. Multiples of 3 are −6, −3, 0, 3, giving 4.",
+    "level": "Hard"
+  },
+  {
+    "type": "Three sets",
+    "brief": "Among 100 people, 53 play chess, 46 play tennis, 41 swim. Pairwise intersections including the triple are 22 for chess and tennis, 18 for chess and swimming and 17 for tennis and swimming. Exactly 8 participate in none. Ask how many participate in exactly one.",
+    "answer": 53,
+    "note": "The union is 92. Inclusion-exclusion gives a triple of 92 − 140 + 57 = 9. Exactly two totals 57 − 27 = 30. Exactly one is 92 − 30 − 9 = 53.",
+    "level": "Hard"
+  },
+  {
+    "type": "Overlapping paths",
+    "brief": "Shortest lattice paths from (0,0) to (5,4), moving right or up one unit. How many avoid both points (2,1) and (3,3)?",
+    "answer": 33,
+    "note": "126 total. Through the first point there are 3 × 20 = 60. Through the second, 20 × 3 = 60. Through both, 3 × 3 × 3 = 27. Subtract the two counts and add the overlap for 33.",
+    "level": "Hard"
+  },
+  {
+    "type": "Trailing zeros",
+    "brief": "Ask for the smallest positive integer n such that n factorial ends in exactly 24 zeros in base ten.",
+    "answer": 100,
+    "note": "A factor of five is limiting. At 100 there are 20 + 4 factors of five. At 99 there are only 19 + 3. Hence 100 is the minimum.",
+    "level": "Hard"
+  }
+]

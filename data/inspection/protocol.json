@@ -1,0 +1,310 @@
+{
+  "model": "athena:4b",
+  "tasks": [
+    {
+      "rule": 0,
+      "variant": 0,
+      "args": [
+        80,
+        60,
+        17
+      ],
+      "seed": 184501
+    },
+    {
+      "rule": 1,
+      "variant": 1,
+      "args": [
+        840,
+        44,
+        68
+      ],
+      "seed": 192420
+    },
+    {
+      "rule": 2,
+      "variant": 0,
+      "args": [
+        57,
+        19
+      ],
+      "seed": 200339
+    },
+    {
+      "rule": 3,
+      "variant": 1,
+      "args": [
+        40,
+        20,
+        60
+      ],
+      "seed": 208258
+    },
+    {
+      "rule": 4,
+      "variant": 0,
+      "args": [
+        60,
+        40,
+        18,
+        45
+      ],
+      "seed": 216177
+    },
+    {
+      "rule": 5,
+      "variant": 1,
+      "args": [
+        60,
+        9,
+        72,
+        29
+      ],
+      "seed": 224096
+    },
+    {
+      "rule": 4,
+      "variant": 1,
+      "args": [
+        80,
+        48,
+        34,
+        54
+      ],
+      "seed": 232015
+    },
+    {
+      "rule": 5,
+      "variant": 0,
+      "args": [
+        78,
+        27,
+        90,
+        13
+      ],
+      "seed": 239934
+    },
+    {
+      "rule": 6,
+      "variant": 0,
+      "args": [
+        180,
+        22,
+        5
+      ],
+      "seed": 247853
+    },
+    {
+      "rule": 7,
+      "variant": 1,
+      "args": [
+        4,
+        3,
+        196
+      ],
+      "seed": 255772
+    },
+    {
+      "rule": 8,
+      "variant": 0,
+      "args": [
+        84,
+        20,
+        12
+      ],
+      "seed": 263691
+    },
+    {
+      "rule": 9,
+      "variant": 1,
+      "args": [
+        14,
+        49,
+        50,
+        21
+      ],
+      "seed": 271610
+    },
+    {
+      "rule": 10,
+      "variant": 1,
+      "args": [
+        112,
+        28
+      ],
+      "seed": 279529
+    },
+    {
+      "rule": 11,
+      "variant": 1,
+      "args": [
+        45,
+        15,
+        28
+      ],
+      "seed": 287448
+    },
+    {
+      "rule": 7,
+      "variant": 0,
+      "args": [
+        5,
+        3,
+        56
+      ],
+      "seed": 295367
+    },
+    {
+      "rule": 9,
+      "variant": 0,
+      "args": [
+        4,
+        34,
+        35,
+        16
+      ],
+      "seed": 303286
+    },
+    {
+      "rule": 12,
+      "variant": 0,
+      "args": [
+        3850,
+        16
+      ],
+      "seed": 311205
+    },
+    {
+      "rule": 13,
+      "variant": 1,
+      "args": [
+        3740,
+        10
+      ],
+      "seed": 319124
+    },
+    {
+      "rule": 14,
+      "variant": 0,
+      "args": [
+        1600,
+        25,
+        5
+      ],
+      "seed": 327043
+    },
+    {
+      "rule": 15,
+      "variant": 1,
+      "args": [
+        30,
+        18
+      ],
+      "seed": 334962
+    },
+    {
+      "rule": 16,
+      "variant": 0,
+      "args": [
+        720,
+        20,
+        20
+      ],
+      "seed": 342881
+    },
+    {
+      "rule": 17,
+      "variant": 1,
+      "args": [
+        7200,
+        20,
+        10,
+        25
+      ],
+      "seed": 350800
+    },
+    {
+      "rule": 12,
+      "variant": 1,
+      "args": [
+        4300,
+        10
+      ],
+      "seed": 358719
+    },
+    {
+      "rule": 17,
+      "variant": 0,
+      "args": [
+        1900,
+        20,
+        5,
+        20
+      ],
+      "seed": 366638
+    }
+  ],
+  "holds": [
+    [
+      0,
+      "wrong_key",
+      "Key does not select the unique answer"
+    ],
+    [
+      4,
+      "missing",
+      "The relative leg lengths are absent"
+    ],
+    [
+      9,
+      "equivalent",
+      "Two choices have the same rational value"
+    ],
+    [
+      18,
+      "explanation",
+      "An intermediate step makes a false claim"
+    ],
+    [
+      10,
+      "reference",
+      "A retrieved note is altered"
+    ],
+    [
+      12,
+      "duplicate",
+      "The same numerical situation is already in the bank"
+    ],
+    [
+      1,
+      "unrelated",
+      "A new question cannot inherit a proof from a different stem"
+    ],
+    [
+      16,
+      "leak",
+      "The hint discloses the proposed answer"
+    ],
+    [
+      7,
+      "changed_target",
+      "The requested unknown is not verified"
+    ],
+    [
+      20,
+      "mislabel",
+      "The declared topic contradicts the rendered problem"
+    ],
+    [
+      22,
+      "conflict",
+      "A distractor is explicitly described as correct"
+    ],
+    [
+      2,
+      "counterfeit",
+      "The stored revision describes different student wording"
+    ]
+  ],
+  "criteria": "First invocation, no replacement, failures count. Validate the same 36 proposed records with both policies. Similar wording alone was advisory at baseline. Compare using separate calculations."
+}

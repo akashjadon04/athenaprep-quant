@@ -1,0 +1,40 @@
+{
+  "stem": "Two runners start together from the same point and run in the same direction around a 400-metre track at constant speeds of 7 metres per second and 5 metres per second, respectively. How many times, including the starting point and any subsequent meetings at the starting point, do they meet at the starting point within the first 25 minutes?",
+  "options": [
+    4,
+    3,
+    6,
+    2
+  ],
+  "key": 1,
+  "answer": 3,
+  "flags": [],
+  "level": "Hard",
+  "reason": "Find LCM of laps per runner within 25 minutes.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Two runners start together from the same point and run in the same direction around a 400 metre track at constant speeds of 7 and 5 metres per second. Ask how many times after the start they are together at the starting point within the first 25 minutes, including the endpoint.\nVerified integer key for distractor design only: 3",
+      "prompt_hash": "8eac5f700de8cfcfcb0e5cf9dd8d46950cee61c56afc8a62b9e3c1554441ff75",
+      "response": "{\n  \"first_error\": 4,\n  \"question\": \"Two runners start together from the same point and run in the same direction around a 400-metre track at constant speeds of 7 metres per second and 5 metres per second, respectively. How many times, including the starting point and any subsequent meetings at the starting point, do they meet at the starting point within the first 25 minutes?\",\n  \"second_error\": 6,\n  \"third_error\": 2\n}",
+      "seconds": 3.579,
+      "tokens": 259
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: Two runners start together from the same point and run in the same direction around a 400-metre track at constant speeds of 7 metres per second and 5 metres per second, respectively. How many times, including the starting point and any subsequent meetings at the starting point, do they meet at the starting point within the first 25 minutes?",
+      "prompt_hash": "6981724074e9144171422798bd30ac541387efa4a8b3018aca90bc67355d34ac",
+      "response": "{\n  \"route\": \"Interacting\",\n  \"shortest_method\": \"Find LCM of laps per runner within 25 minutes.\"\n}",
+      "seconds": 1.587,
+      "tokens": 206
+    }
+  },
+  "proposed": [
+    6,
+    3,
+    4,
+    2
+  ],
+  "proposal_flags": [],
+  "steps": [
+    "For simultaneous returns, both 7t and 5t must be multiples of 400. Since 7 and 5 are coprime this requires t to be a multiple of 400 seconds. Up to 1500 seconds these are 400, 800 and 1200."
+  ]
+}

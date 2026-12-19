@@ -1,0 +1,107 @@
+{
+  "pipeline": 2,
+  "rule": 7,
+  "args": [
+    4,
+    3,
+    119
+  ],
+  "variant": 1,
+  "topic": "Mixtures",
+  "level": "Easy",
+  "skill": "Ratio split",
+  "unit": "kg",
+  "stem": "At Silver Blends a batch contains only tea and spices in the mass ratio 4 to 3, respectively. Its total mass is 119 kg. By how many kg does the mass of tea exceed the mass of spices?",
+  "options": [
+    "68",
+    "51",
+    "17",
+    "18"
+  ],
+  "key": 2,
+  "hint": "Imagine the total mass is a single pie cut into 7 equal slices based on the ratio. To find the difference, determine how many slices represent the tea portion and how many represent the spice portion, then calculate the value of one slice and multiply by the difference in slices.",
+  "steps": [
+    "There are 7 parts of 17 kg each. The first ingredient accounts for 4 parts.",
+    "119 × 4/(4 + 3) = 68 kg",
+    "The spices weigh 51 kg. Subtract that quantity from the first ingredient's mass. The answer is 17 kg.",
+    "Pitfall — Using the ratio of tea to spices as a fraction of the whole."
+  ],
+  "option_notes": [
+    "Report the first mass",
+    "Report the second mass",
+    "Correct result",
+    "Arithmetic slip in the final operation"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-08",
+        "name": "Ratio split",
+        "method": "Divide the total mass by the sum of ratio parts. Multiply by the parts of tea.",
+        "trap": "Using the ratio of tea to spices as a fraction of the whole.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-09",
+        "name": "Dilution",
+        "method": "Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.",
+        "trap": "Reporting the final mass instead of the water added.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-10",
+        "name": "Blending strengths",
+        "method": "Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution.",
+        "trap": "Reversing the weights gives the quantity of the weaker solution.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 271.81,
+    "query": "Ratio split At Silver Blends a batch contains only tea and spices in the mass ratio 4 to 3, respectively. Its total mass is 119 kg. By how many kg does the mass of tea exceed the mass of spices?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "support": "mass ratio 4 to 3",
+    "level": "Easy"
+  },
+  "read_hash": "856467788650d4c8d5a66d1c2bb0169a362ee0f387c5ffd32e16f56b49479e0d",
+  "seed": 274245413,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Easy · Ratio split\nVerified reference: Divide the total mass by the sum of ratio parts. Multiply by the parts of tea. Using the ratio of tea to spices as a fraction of the whole. Related retrieved comparisons: Reporting the final mass instead of the water added. Reversing the weights gives the quantity of the weaker solution.\nCandidates: 0. At Silver Blends a batch contains only tea and spices in the mass ratio 4 to 3, respectively. Its total mass is 119 kg. By how many kg does the mass of tea exceed the mass of spices?\n1. At Asha Blends a batch contains only rice and spices in the mass ratio 4 to 3, respectively. Its total mass is 154 kg. By how many kg does the mass of rice exceed the mass of spices?\n2. At River Blends a batch contains only flour and spices in the mass ratio 11 to 3, respectively. Its total mass is 336 kg. By how many kg does the mass of flour exceed the mass of spices?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "0e207cc729fea2f34d0a653f6ffe575105fd88a0871dc710dde5e45f4e56701c",
+      "response": "{\n  \"candidate\": 0,\n  \"context\": \"tea\",\n  \"hint\": \"Imagine the total mass is a single pie cut into 7 equal slices based on the ratio. To find the difference, determine how many slices represent the tea portion and how many represent the spice portion, then calculate the value of one slice and multiply by the difference in slices.\",\"name\": \"Silver\"\n}",
+      "seconds": 3.683,
+      "tokens": 438
+    },
+    "reader": {
+      "prompt": "You are reviewing a CAT Quant question without seeing any solution or key. Determine if one answer follows. Quote a short exact fragment carrying a necessary condition. Grade by the shortest reasoning route: Easy for direct application, Medium for linked inputs, Hard for reverse or interacting constraints. Return no answer key. Question: At Silver Blends a batch contains only tea and spices in the mass ratio 4 to 3, respectively. Its total mass is 119 kg. By how many kg does the mass of tea exceed the mass of spices?",
+      "prompt_hash": "08a4c8eed58fa1479e08d8de008f64d8691b0b578a7633386df6c4126d743d77",
+      "response": "{\n  \"level\": \"Easy\",\n  \"sufficient\": true,\n  \"support\": \"mass ratio 4 to 3\"\n}",
+      "seconds": 2.378,
+      "tokens": 155
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [],
+    "substitution": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "witnesses": [
+      "17"
+    ],
+    "nearest": {
+      "stem": "A spice blend in a Mumbai shop weighs 320 kg and consists only of tea and spices in a mass ratio of 11 to 5. How many kilograms of tea does the blend contain?",
+      "score": 0.83546
+    }
+  }
+}

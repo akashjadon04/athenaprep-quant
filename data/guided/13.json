@@ -1,0 +1,35 @@
+{
+  "stem": "Triangle ABC has vertices at coordinates A(1, 2), B(9, 2), and C(5, 11). Find the area of triangle ABC in square units.",
+  "options": [
+    36,
+    36,
+    45,
+    25
+  ],
+  "key": 0,
+  "answer": 36,
+  "flags": [
+    "Equivalent options"
+  ],
+  "level": "Easy",
+  "reason": "Use base times height divided by two.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Triangle vertices (1,2), (9,2), (5,11). Ask area in square units.\nVerified integer key for distractor design only: 36",
+      "prompt_hash": "0844de9bc525b7b0a9eca6504a79c3e309a54767f8b77debedf1407ed9141400",
+      "response": "{\n  \"first_error\": 25,\n  \"question\": \"Triangle ABC has vertices at coordinates A(1, 2), B(9, 2), and C(5, 11). Find the area of triangle ABC in square units.\",\n  \"second_error\": 45,\n  \"third_error\": 36\n}",
+      "seconds": 2.726,
+      "tokens": 194
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: Triangle ABC has vertices at coordinates A(1, 2), B(9, 2), and C(5, 11). Find the area of triangle ABC in square units.",
+      "prompt_hash": "4d634eace5224419ebd7c7b45098de44fc4bf832cb16435348f5b14e4ae04ee4",
+      "response": "{\n  \"route\": \"Direct\",\n  \"shortest_method\": \"Use base times height divided by two.\"\n}",
+      "seconds": 1.401,
+      "tokens": 166
+    }
+  },
+  "steps": [
+    "The horizontal base spans 8. The height is 11 − 2 = 9. Half their product is 36."
+  ]
+}

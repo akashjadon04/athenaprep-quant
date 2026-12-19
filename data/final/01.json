@@ -1,0 +1,42 @@
+{
+  "stem": "What is the value of \\( \\log_2 128 \\)?",
+  "options": [
+    8,
+    9,
+    7,
+    6
+  ],
+  "key": 2,
+  "answer": 7,
+  "flags": [],
+  "level": "Easy",
+  "reason": "Recognize 128 as 2^7, so the log base 2 is 7.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Ask for the base 2 logarithm of 128.\nVerified integer key for distractor design only: 7",
+      "prompt_hash": "a3359011966792e7fe744eb48560d3bedf4a711b2e3bc39071f3cfc5511401a9",
+      "response": "{\n  \"first_error\": 7,\n  \"question\": \"What is the value of \\\\( \\\\log_2 128 \\\\)?\",\n  \"second_error\": 8,\n  \"third_error\": 9\n}",
+      "seconds": 2.152,
+      "tokens": 163
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: What is the value of \\( \\log_2 128 \\)?",
+      "prompt_hash": "7c0c30b53b723d5ad5e7fbec13af5df3b2b84c454caa1d4dcf95677ed0f8615e",
+      "response": "{\n  \"route\": \"Direct\",\n  \"shortest_method\": \"Recognize 128 as 2^7, so the log base 2 is 7.\"\n}",
+      "seconds": 1.696,
+      "tokens": 157
+    }
+  },
+  "proposed": [
+    9,
+    7,
+    7,
+    8
+  ],
+  "proposal_flags": [
+    "Equivalent options"
+  ],
+  "steps": [
+    "The logarithm asks for the exponent. Since 2 multiplied by itself seven times gives 128, the exponent is 7."
+  ]
+}

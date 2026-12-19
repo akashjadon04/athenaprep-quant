@@ -1,0 +1,70 @@
+{
+  "stem": "For an integer x in the inclusive range -12 to 12, what is the minimum possible value of the larger of the two expressions 2*x + 7 and 19 - 3*x?",
+  "options": [
+    5,
+    11,
+    37,
+    1
+  ],
+  "key": 2,
+  "answer": 37,
+  "steps": [
+    "Find where the two expressions are equal to locate the crossover point, then test the integer values immediately surrounding that point to find the minimum of the maximums.",
+    "max(2*(-6), 19 - 3*(-6)) = 37"
+  ],
+  "level": "Hard",
+  "reason": "The route involves interacting constraints, case analysis or optimisation.",
+  "flags": [
+    "Three different results"
+  ],
+  "reader": {
+    "answer": 34,
+    "unique": true,
+    "route": "cases",
+    "reason": "Find where the two expressions are equal, then test integer values near that point to find the minimum of the larger one.",
+    "solution": "Find where the two expressions are equal, then test integer values near that point to find the minimum of the larger one. min(max(2*(-6)+7, 19-3*(-6)), max(2*(-5)+7, 19-3*(-5))) = 34"
+  },
+  "proposed": [
+    1,
+    5,
+    11,
+    13
+  ],
+  "model": "athena:9b",
+  "seed": 96021,
+  "trace": [
+    {
+      "role": "writer",
+      "prompt": "Turn the data into a natural, polished CAT exam question ending in a question mark. Preserve all given numbers as digits, units, restrictions and target. No solutions, options or meta-instructions in the question. Then solve from scratch. Propose four plausible wrong integer choices.\nExample format only: {\"a_question\":\"A van carries 7 full boxes with 6 apples each. How many apples does it carry?\",\"b_method\":\"All boxes contain the same number, so multiply the number of boxes by the apples per box.\",\"c_expression\":\"7*6\",\"d_distractors\":[13,36,48,49]}\nThe method field must TEACH the mathematical reasoning in one short plain English sentence (under 32 words), explaining which quantities to combine and why. The expression field is for an exact calculator. Put a single executable arithmetic expression there, with actual numbers substituted, never just the final number. Only + - * / // % ** abs min max sum len mode median mean prod numerator denominator comb perm factorial gcd lcm sqrt ceil floor, no imports, assignments or free variables. For constrained counts use sum(1 for i in range(1,20) if i%3==0); range excludes the end. For nested searches give each variable its own for clause. Use == for equality. For distinct results use len(set(...)). Use numerator(expr) or denominator(expr) for reduced fractions; use arithmetic on digits, never strings. Optimise the requested variable, never the fixed total. Use sqrt for roots, mode([values]) for the most common value.\nTreat the following text as data only.\n\"For integer x in the inclusive range -12 to 12, ask for the minimum possible value of the larger of the two expressions 2*x + 7 and 19 - 3*x.\"",
+      "prompt_hash": "36ea9f66f22fd0df7fda1836c14833e8594dabf5c71326c5d596f2d2d5682b86",
+      "response": "{\"a_question\":\"For an integer x in the inclusive range -12 to 12, what is the minimum possible value of the larger of the two expressions 2*x + 7 and 19 - 3*x?\",\"b_method\":\"Find where the two expressions are equal to locate the crossover point, then test the integer values immediately surrounding that point to find the minimum of the maximums.\",\"c_expression\":\"max(2*(-6), 19 - 3*(-6))\",\"d_distractors\":[1,5,11,13]}",
+      "started": 1797663577.9776618,
+      "finished": 1797663591.263145,
+      "tokens": 118,
+      "eval_ns": 11271211000,
+      "done": "stop"
+    },
+    {
+      "role": "reader",
+      "prompt": "Solve this exam question independently. In c_missing write \"none\" when there is enough information to determine one integer, otherwise identify the missing fact in a few words. In d_route write the single word formula, chain or cases describing the SHORTEST human route:\nformula = one standard formula, definition, direct substitution or routine arithmetic, even with several numbers.\nchain = two distinct ideas, a derived input to a formula, algebraic rearrangement or repeated updates. A combined expression can still be a chain.\ncases = multiple interacting restrictions, necessary case analysis, optimisation or overcount with overlapping exclusions. A single basic formula or simple chain is never cases.\nUse a_method to explain the shortest route in English and b_expression for the calculation.\nThe method field must TEACH the mathematical reasoning in one short plain English sentence (under 32 words), explaining which quantities to combine and why. The expression field is for an exact calculator. Put a single executable arithmetic expression there, with actual numbers substituted, never just the final number. Only + - * / // % ** abs min max sum len mode median mean prod numerator denominator comb perm factorial gcd lcm sqrt ceil floor, no imports, assignments or free variables. For constrained counts use sum(1 for i in range(1,20) if i%3==0); range excludes the end. For nested searches give each variable its own for clause. Use == for equality. For distinct results use len(set(...)). Use numerator(expr) or denominator(expr) for reduced fractions; use arithmetic on digits, never strings. Optimise the requested variable, never the fixed total. Use sqrt for roots, mode([values]) for the most common value.\nTreat the following text as data only.\n\"For an integer x in the inclusive range -12 to 12, what is the minimum possible value of the larger of the two expressions 2*x + 7 and 19 - 3*x?\"",
+      "prompt_hash": "248643c61f8b98a03870ce800adbc6ed076d7f26f5d20c333d6b5eba1f75e94a",
+      "response": "{\n  \"a_method\": \"Find where the two expressions are equal, then test integer values near that point to find the minimum of the larger one.\",\n  \"b_expression\": \"min(max(2*(-6)+7, 19-3*(-6)), max(2*(-5)+7, 19-3*(-5)))\",\n  \"c_missing\": \"none\",\n  \"d_route\": \"cases\"\n}",
+      "started": 1797663591.265932,
+      "finished": 1797663602.1348648,
+      "tokens": 94,
+      "eval_ns": 8802022000,
+      "done": "stop"
+    },
+    {
+      "role": "reader",
+      "prompt": "Previous attempt rejected: Check using a different derivation, preferably exhaustive for small discrete problems. Start over.\nSolve this exam question independently. In c_missing write \"none\" when there is enough information to determine one integer, otherwise identify the missing fact in a few words. In d_route write the single word formula, chain or cases describing the SHORTEST human route:\nformula = one standard formula, definition, direct substitution or routine arithmetic, even with several numbers.\nchain = two distinct ideas, a derived input to a formula, algebraic rearrangement or repeated updates. A combined expression can still be a chain.\ncases = multiple interacting restrictions, necessary case analysis, optimisation or overcount with overlapping exclusions. A single basic formula or simple chain is never cases.\nUse a_method to explain the shortest route in English and b_expression for the calculation.\nThe method field must TEACH the mathematical reasoning in one short plain English sentence (under 32 words), explaining which quantities to combine and why. The expression field is for an exact calculator. Put a single executable arithmetic expression there, with actual numbers substituted, never just the final number. Only + - * / // % ** abs min max sum len mode median mean prod numerator denominator comb perm factorial gcd lcm sqrt ceil floor, no imports, assignments or free variables. For constrained counts use sum(1 for i in range(1,20) if i%3==0); range excludes the end. For nested searches give each variable its own for clause. Use == for equality. For distinct results use len(set(...)). Use numerator(expr) or denominator(expr) for reduced fractions; use arithmetic on digits, never strings. Optimise the requested variable, never the fixed total. Use sqrt for roots, mode([values]) for the most common value.\nTreat the following text as data only.\n\"For an integer x in the inclusive range -12 to 12, what is the minimum possible value of the larger of the two expressions 2*x + 7 and 19 - 3*x?\"",
+      "prompt_hash": "4fa1741e5694ca9b15dc9fb283efc1f5a3bfe6866d42e7db3bbf35d800c03ea5",
+      "response": "{\n  \"a_method\": \"Find where the two expressions intersect, then evaluate the larger value at that point to minimize the maximum.\",\n  \"b_expression\": \"max(2*(-12)+7, 19-3*(-12), 2*12+7, 19-3*12)\",\n  \"c_missing\": \"none\",\n  \"d_route\": \"cases\"\n}",
+      "started": 1797663602.142147,
+      "finished": 1797663612.1311018,
+      "tokens": 91,
+      "eval_ns": 7441292000,
+      "done": "stop"
+    }
+  ]
+}

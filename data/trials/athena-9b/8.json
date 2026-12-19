@@ -1,0 +1,96 @@
+{
+  "rule": 17,
+  "args": [
+    720,
+    20,
+    10,
+    25
+  ],
+  "topic": "Percentages",
+  "level": "Hard",
+  "skill": "Target margin",
+  "unit": "Rs",
+  "stem": "A retailer in Jaipur buys an item for Rs 720. After a 20% discount on the marked price and a 10% commission on the discounted price, the retailer must earn 25% on cost. What marked price in rupees achieves this?",
+  "options": [
+    "900",
+    "1250",
+    "1125",
+    "9000/7"
+  ],
+  "key": 1,
+  "hint": "Work backwards from net receipt through commission and discount.",
+  "steps": [
+    "Work backwards from the target net receipt through both commission and discount factors.",
+    "720 × 125 × 100/(80 × 90) = 1250 Rs",
+    "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-13",
+        "name": "Marked price",
+        "method": "A discount subtracts a fraction of the marked price. Multiply by the retained percentage.",
+        "trap": "Giving the discount amount instead of the amount paid.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-18",
+        "name": "Target margin",
+        "method": "Work backwards from the target net receipt through both commission and discount factors.",
+        "trap": "Adding commission to discount incorrectly treats them as sharing the same base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-14",
+        "name": "Reverse markup",
+        "method": "Express the sale as a multiple of cost. Invert the profit multiplier.",
+        "trap": "Subtracting the profit percentage from the selling price uses the wrong base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 46.58
+  },
+  "reading": {
+    "method": 12,
+    "support": "What marked price in rupees achieves this?",
+    "sufficient": true,
+    "givens": [
+      720,
+      20,
+      10,
+      25
+    ],
+    "relation": "other"
+  },
+  "read_hash": "e36947a1d5acdd5ad8dcc7fe2bbc286660c12cf44a5aadb33bcb558a3a78a3e2",
+  "seed": 908,
+  "model": "athena:9b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: A retailer pays Rs 720 for an item. After a discount of 20% on the marked price and a commission of 10% on the discounted price, the retailer must earn 25% on cost. What marked price in rupees achieves this?\nOptional reference notes: A discount subtracts a fraction of the marked price. Multiply by the retained percentage. Work backwards from the target net receipt through both commission and discount factors. Express the sale as a multiple of cost. Invert the profit multiplier.\nEditorial focus: ",
+      "prompt_hash": "ed1359c52cf4b8a49a3af3b9b615e79867bbf152a9718b269aba484bda9eea4d",
+      "response": "{\n    \"hint\": \"Work backwards from net receipt through commission and discount.\",\n    \"question\": \"A retailer in Jaipur buys an item for Rs 720. After a 20% discount on the marked price and a 10% commission on the discounted price, the retailer must earn 25% on cost. What marked price in rupees achieves this?\"\n    }",
+      "seconds": 6.493,
+      "tokens": 329
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: A retailer in Jaipur buys an item for Rs 720. After a 20% discount on the marked price and a 10% commission on the discounted price, the retailer must earn 25% on cost. What marked price in rupees achieves this?",
+      "prompt_hash": "9e295233b747dd1f9675ac250653a67c4c1edd89db544c434494c318a26a1117",
+      "response": "{\n  \"method\": 12,\n  \"sufficient\": true,\n  \"support\": \"What marked price in rupees achieves this?\"\n}",
+      "seconds": 2.963,
+      "tokens": 261
+    },
+    "digest": "63389498bd45a2809bb107f4ad93917158522efd9054dd4d6822a627d6931b0e"
+  },
+  "checks": {
+    "flags": [
+      "Constraint drift"
+    ],
+    "witnesses": [
+      "1250"
+    ],
+    "nearest": null
+  }
+}

@@ -1,0 +1,579 @@
+[
+  {
+    "id": 1,
+    "source": "first/00.json",
+    "edited": false,
+    "status": "evaluation sample",
+    "topic": "Motion",
+    "level": "Easy",
+    "skill": "Journey duration",
+    "stem": "Rohan drives 864 kilometers at 64 kilometers per hour and then stops for 16 minutes in Chennai. How many minutes elapse from his departure to the end of the stop?",
+    "unit": "min",
+    "options": [
+      "794",
+      "810",
+      "826",
+      "880"
+    ],
+    "key": 2,
+    "answer": "826",
+    "steps": [
+      "Driving time is 864/64 = 13.5 hours.",
+      "Convert to 810 minutes. The stop adds 16 minutes, giving 826 minutes."
+    ],
+    "reference": 1
+  },
+  {
+    "id": 2,
+    "source": "first/01.json",
+    "edited": true,
+    "status": "evaluation sample",
+    "topic": "Motion",
+    "level": "Easy",
+    "skill": "Closing speed",
+    "stem": "Rohan and Meera leave opposite ends of a 720 km highway at the same time. They drive towards one another at constant speeds of 48 and 60 km/h. How many minutes pass before they meet?",
+    "unit": "min",
+    "options": [
+      "900",
+      "3600",
+      "720",
+      "400"
+    ],
+    "key": 3,
+    "answer": "400",
+    "steps": [
+      "The gap shrinks at 48 + 60 = 108 km/h.",
+      "At that rate 720 km takes 20/3 hours, or 400 minutes."
+    ],
+    "reference": 2
+  },
+  {
+    "id": 3,
+    "source": "first/19.json",
+    "edited": false,
+    "status": "evaluation sample",
+    "topic": "Motion",
+    "level": "Easy",
+    "skill": "Closing speed",
+    "stem": "Arjun and Meera depart simultaneously from opposite ends of a 567 km highway, driving towards each other at 54 and 72 km/h. After how many minutes do they meet?",
+    "unit": "min",
+    "options": [
+      "472.5",
+      "1890",
+      "270",
+      "630"
+    ],
+    "key": 2,
+    "answer": "270",
+    "steps": [
+      "Together the drivers cover 54 + 72 = 126 km per hour.",
+      "They meet after 567/126 = 4.5 hours. Multiplying by 60 gives 270 minutes."
+    ],
+    "reference": 2
+  },
+  {
+    "id": 4,
+    "source": "first/02.json",
+    "edited": true,
+    "status": "evaluation sample",
+    "topic": "Motion",
+    "level": "Medium",
+    "skill": "Return journey",
+    "stem": "Rajesh drives from Mumbai to Pune at 52 km/h and returns along the same road at 26 km/h without stopping. What is the average speed in km/h over the entire trip?",
+    "unit": "km/h",
+    "options": [
+      "26",
+      "39",
+      "104/3",
+      "52"
+    ],
+    "key": 2,
+    "answer": "104/3",
+    "steps": [
+      "Take 52 km as a convenient length for each leg. The distance cancels in the average.",
+      "The outward leg takes 1 hour and the return takes 2. Divide 104 km by 3 hours to get 104/3 km/h."
+    ],
+    "reference": 3
+  },
+  {
+    "id": 5,
+    "source": "first/03.json",
+    "edited": true,
+    "status": "evaluation sample",
+    "topic": "Motion",
+    "level": "Medium",
+    "skill": "Delayed pursuit",
+    "stem": "A van leaves Rameshpur at 45 km/h. After 24 minutes a car leaves the same point at 72 km/h on the same road. Both maintain their speeds. How many minutes after the car starts does it catch the van?",
+    "unit": "min",
+    "options": [
+      "64",
+      "40",
+      "15",
+      "30"
+    ],
+    "key": 1,
+    "answer": "40",
+    "steps": [
+      "The van's lead is 45 times 24/60 = 18 km.",
+      "The car gains 72 - 45 = 27 km each hour. Closing 18 km takes 2/3 hour, or 40 minutes."
+    ],
+    "reference": 4
+  },
+  {
+    "id": 6,
+    "source": "first/20.json",
+    "edited": true,
+    "status": "evaluation sample",
+    "topic": "Motion",
+    "level": "Medium",
+    "skill": "Return journey",
+    "stem": "A vehicle travels from Delhi to Chandigarh at 60 km/h and returns along the identical route at 40 km/h without stopping. Find its overall average speed in km/h.",
+    "unit": "km/h",
+    "options": [
+      "40",
+      "60",
+      "48",
+      "50"
+    ],
+    "key": 2,
+    "answer": "48",
+    "steps": [
+      "Choose 120 km each way. The two durations are 2 and 3 hours.",
+      "Total distance is 240 km in 5 hours. The average speed is 48 km/h."
+    ],
+    "reference": 3
+  },
+  {
+    "id": 7,
+    "source": "first/04.json",
+    "edited": false,
+    "status": "evaluation sample",
+    "topic": "Motion",
+    "level": "Hard",
+    "skill": "Hidden distance",
+    "stem": "A vehicle travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 20-minute stop, its average speed is 45 km/h. What is the total distance in km?",
+    "unit": "km",
+    "options": [
+      "240",
+      "15",
+      "120",
+      "150"
+    ],
+    "key": 0,
+    "answer": "240",
+    "steps": [
+      "Take total distance D. Driving time is D/120 + D/80 = D/48 hours.",
+      "Elapsed time is D/45 hours, so D/45 - D/48 = 20/60.",
+      "The difference is D/720. Therefore D = 240 km. Five hours of driving and a third of an hour stopped confirm 45 km/h."
+    ],
+    "reference": 5
+  },
+  {
+    "id": 8,
+    "source": "first/05.json",
+    "edited": true,
+    "status": "evaluation sample",
+    "topic": "Motion",
+    "level": "Hard",
+    "skill": "Schedule gap",
+    "stem": "A driver always leaves home at the same time for an appointment. At 48 km/h the driver arrives 20 minutes late. At 72 km/h the driver arrives 7 minutes early. What is the length of the route in km?",
+    "unit": "km",
+    "options": [
+      "64.8",
+      "31.2",
+      "8.4",
+      "16"
+    ],
+    "key": 0,
+    "answer": "64.8",
+    "steps": [
+      "The faster journey saves 20 + 7 = 27 minutes because the arrival times straddle the appointment.",
+      "For distance D, D/48 - D/72 = 27/60 hours. Hence D/144 = 0.45 and D = 64.8 km."
+    ],
+    "reference": 6
+  },
+  {
+    "id": 9,
+    "source": "first/06.json",
+    "edited": false,
+    "status": "evaluation sample",
+    "topic": "Mixtures",
+    "level": "Easy",
+    "skill": "Dissolved mass",
+    "stem": "A 150 kg blend contains 24% sugar by mass. If 9 kg of pure sugar is added without loss, how many kg of sugar are present?",
+    "unit": "kg",
+    "options": [
+      "36",
+      "45",
+      "38.16",
+      "159"
+    ],
+    "key": 1,
+    "answer": "45",
+    "steps": [
+      "The original blend contains 150 times 0.24 = 36 kg of sugar.",
+      "The extra 9 kg is pure sugar, so the total becomes 45 kg."
+    ],
+    "reference": 7
+  },
+  {
+    "id": 10,
+    "source": "first/07.json",
+    "edited": true,
+    "status": "evaluation sample",
+    "topic": "Mixtures",
+    "level": "Easy",
+    "skill": "Ratio split",
+    "stem": "A Delhi merchant packs 160 kg of a blend made only of tea and spices. Their masses are in the ratio 11 to 5 respectively. How many kilograms of the blend are tea?",
+    "unit": "kg",
+    "options": [
+      "352",
+      "110",
+      "50",
+      "10"
+    ],
+    "key": 1,
+    "answer": "110",
+    "steps": [
+      "There are 11 + 5 = 16 equal parts by mass.",
+      "Each part weighs 160/16 = 10 kg. Tea accounts for 11 parts, or 110 kg."
+    ],
+    "reference": 8
+  },
+  {
+    "id": 11,
+    "source": "first/08.json",
+    "edited": false,
+    "status": "evaluation sample",
+    "topic": "Mixtures",
+    "level": "Medium",
+    "skill": "Dilution",
+    "stem": "Mr. Sharma has 420 kg of a solution that is 30% salt by mass. How many kg of pure water must he add to make the solution 18% salt without removing any mixture?",
+    "unit": "kg",
+    "options": [
+      "50.4",
+      "700",
+      "280",
+      "252"
+    ],
+    "key": 2,
+    "answer": "280",
+    "steps": [
+      "There are 420 times 0.30 = 126 kg of salt. Water leaves this mass unchanged.",
+      "For 126 kg to represent 18%, the final mass must be 700 kg. Add 700 - 420 = 280 kg."
+    ],
+    "reference": 9
+  },
+  {
+    "id": 12,
+    "source": "first/09.json",
+    "edited": false,
+    "status": "evaluation sample",
+    "topic": "Mixtures",
+    "level": "Medium",
+    "skill": "Blending strengths",
+    "stem": "A shopkeeper mixes two solutions containing 15% and 45% sugar by mass to create 720 kg of a 35% sugar mixture. How many kg of the stronger solution are needed?",
+    "unit": "kg",
+    "options": [
+      "480",
+      "240",
+      "252",
+      "560"
+    ],
+    "key": 0,
+    "answer": "480",
+    "steps": [
+      "If x kg is stronger, the sugar balance is 0.45x + 0.15(720 - x) = 0.35 times 720.",
+      "Subtract the weak baseline. Then 0.30x = 144 and x = 480 kg."
+    ],
+    "reference": 10
+  },
+  {
+    "id": 13,
+    "source": "first/26.json",
+    "edited": false,
+    "status": "evaluation sample",
+    "topic": "Mixtures",
+    "level": "Medium",
+    "skill": "Dilution",
+    "stem": "A 192 kg solution is 15% salt by mass. How many kg of pure water must be added to make it 12% salt without removing any solution?",
+    "unit": "kg",
+    "options": [
+      "5.76",
+      "153.6",
+      "240",
+      "48"
+    ],
+    "key": 3,
+    "answer": "48",
+    "steps": [
+      "Salt mass stays at 192 times 0.15 = 28.8 kg.",
+      "The final solution weighs 28.8/0.12 = 240 kg. Add 48 kg of water."
+    ],
+    "reference": 9
+  },
+  {
+    "id": 14,
+    "source": "first/10.json",
+    "edited": false,
+    "status": "evaluation sample",
+    "topic": "Mixtures",
+    "level": "Hard",
+    "skill": "Repeated replacement",
+    "stem": "A shopkeeper has 400 litres of pure mango syrup in a container. Each time, 10 litres of the well-mixed contents are removed and replaced by water. After two such cycles, how many litres of the original mango syrup remain? Assume additive volumes.",
+    "unit": "L",
+    "options": [
+      "19.75",
+      "380",
+      "380.25",
+      "390"
+    ],
+    "key": 2,
+    "answer": "380.25",
+    "steps": [
+      "Each cycle removes 10/400 of the syrup then present, leaving a factor of 39/40.",
+      "After the first draw 390 litres remain. After the second, 390 times 39/40 = 380.25 litres."
+    ],
+    "reference": 11
+  },
+  {
+    "id": 15,
+    "source": "first/11.json",
+    "edited": true,
+    "status": "evaluation sample",
+    "topic": "Mixtures",
+    "level": "Hard",
+    "skill": "Reverse concentration",
+    "stem": "A shopkeeper has 60 litres of a uniform sugar solution. He removes 15 litres of the mixture and tops it back up with water. The result is 39% sugar by volume. What percentage of the original volume was sugar? Assume additive volumes.",
+    "unit": "%",
+    "options": [
+      "64",
+      "39",
+      "52",
+      "29.25"
+    ],
+    "key": 2,
+    "answer": "52",
+    "steps": [
+      "Replacing 15 of 60 litres removes one quarter of the sugar. Volume returns to 60 litres.",
+      "The new concentration equals 3/4 of the original. Solve 0.75p = 39 to obtain 52%."
+    ],
+    "reference": 12
+  },
+  {
+    "id": 16,
+    "source": "first/28.json",
+    "edited": false,
+    "status": "evaluation sample",
+    "topic": "Mixtures",
+    "level": "Hard",
+    "skill": "Repeated replacement",
+    "stem": "A shopkeeper has 160 litres of pure mango juice. Each time, 20 litres of the well-mixed contents are removed and replaced by water. After two such cycles, how many litres of the original mango juice remain? Assume additive volumes.",
+    "unit": "L",
+    "options": [
+      "140",
+      "37.5",
+      "122.5",
+      "120"
+    ],
+    "key": 2,
+    "answer": "122.5",
+    "steps": [
+      "Each replacement leaves 140/160 = 7/8 of the original juice then in the tank.",
+      "The first leaves 140 litres. The next leaves 140 times 7/8 = 122.5 litres."
+    ],
+    "reference": 11
+  },
+  {
+    "id": 17,
+    "source": "first/12.json",
+    "edited": false,
+    "status": "evaluation sample",
+    "topic": "Percentages",
+    "level": "Easy",
+    "skill": "Marked price",
+    "stem": "A laptop at a shop in Mumbai marked at Rs 5250 sells after a 24% discount. What is the selling price in rupees?",
+    "unit": "Rs",
+    "options": [
+      "1260",
+      "3990",
+      "5250",
+      "6510"
+    ],
+    "key": 1,
+    "answer": "3990",
+    "steps": [
+      "The discount is 5250 times 0.24 = Rs 1260.",
+      "Subtract the saving from the marked price. The seller receives Rs 3990."
+    ],
+    "reference": 13
+  },
+  {
+    "id": 18,
+    "source": "first/13.json",
+    "edited": false,
+    "status": "evaluation sample",
+    "topic": "Percentages",
+    "level": "Easy",
+    "skill": "Reverse markup",
+    "stem": "Rajesh sold a bicycle in Delhi for Rs 2520 at a profit of 20% on cost. What was the cost price of the bicycle in rupees?",
+    "unit": "Rs",
+    "options": [
+      "3024",
+      "2520",
+      "2100",
+      "2016"
+    ],
+    "key": 2,
+    "answer": "2100",
+    "steps": [
+      "The selling price is 120% of the original cost.",
+      "Divide 2520 by 1.20 to get Rs 2100. The Rs 420 difference is one fifth of cost."
+    ],
+    "reference": 14
+  },
+  {
+    "id": 19,
+    "source": "first/30.json",
+    "edited": false,
+    "status": "evaluation sample",
+    "topic": "Percentages",
+    "level": "Easy",
+    "skill": "Marked price",
+    "stem": "A vintage clock in Jaipur's old market was marked at Rs 3750 and sold after a 16% discount. What is the selling price in rupees?",
+    "unit": "Rs",
+    "options": [
+      "4350",
+      "3150",
+      "3750",
+      "600"
+    ],
+    "key": 1,
+    "answer": "3150",
+    "steps": [
+      "The buyer pays 84% of the marked price.",
+      "Multiply 3750 by 0.84 to obtain Rs 3150."
+    ],
+    "reference": 13
+  },
+  {
+    "id": 20,
+    "source": "first/14.json",
+    "edited": true,
+    "status": "evaluation sample",
+    "topic": "Percentages",
+    "level": "Medium",
+    "skill": "Successive discounts",
+    "stem": "Mr Sharma sees a bicycle marked at Rs 6400. The shopkeeper offers 15% off the marked price and then a further 10% off the reduced price. How many rupees does Mr Sharma pay?",
+    "unit": "Rs",
+    "options": [
+      "4896",
+      "5760",
+      "4800",
+      "5440"
+    ],
+    "key": 0,
+    "answer": "4896",
+    "steps": [
+      "After 15% off, the price becomes 6400 times 0.85 = Rs 5440.",
+      "The second discount is Rs 544. Subtract it to obtain Rs 4896."
+    ],
+    "reference": 15
+  },
+  {
+    "id": 21,
+    "source": "first/15.json",
+    "edited": false,
+    "status": "evaluation sample",
+    "topic": "Percentages",
+    "level": "Medium",
+    "skill": "Revenue change",
+    "stem": "If the price of a unit of spices in a Delhi grocery shop rises by 26% while units sold fall by 17%, by what percentage does the total revenue rise over its original value?",
+    "unit": "%",
+    "options": [
+      "4.42",
+      "43",
+      "9",
+      "4.58"
+    ],
+    "key": 3,
+    "answer": "4.58",
+    "steps": [
+      "Start with a revenue index of 100. Prices become 1.26 times as large and volume becomes 0.83 times as large.",
+      "The new revenue index is 104.58. Its increase over 100 is 4.58%."
+    ],
+    "reference": 16
+  },
+  {
+    "id": 22,
+    "source": "first/16.json",
+    "edited": true,
+    "status": "evaluation sample",
+    "topic": "Percentages",
+    "level": "Hard",
+    "skill": "Break-even sale",
+    "stem": "Arjun sells two sarees for Rs 10800 each. The first earns 20% on its cost and the second loses 25% on its cost. What is the combined loss in rupees?",
+    "unit": "Rs",
+    "options": [
+      "0",
+      "540",
+      "2700",
+      "1800"
+    ],
+    "key": 3,
+    "answer": "1800",
+    "steps": [
+      "The costs are 10800/1.20 = Rs 9000 and 10800/0.75 = Rs 14400.",
+      "The total cost is Rs 23400. Receipts are Rs 21600. The loss is Rs 1800."
+    ],
+    "reference": 17
+  },
+  {
+    "id": 23,
+    "source": "first/17.json",
+    "edited": true,
+    "status": "evaluation sample",
+    "topic": "Percentages",
+    "level": "Hard",
+    "skill": "Target margin",
+    "stem": "Arjun buys a laptop for Rs 5700. He offers a buyer a 20% discount on the marked price and pays a platform fee of 5% of the discounted price. What marked price in rupees gives him a net profit of 20% on cost?",
+    "unit": "Rs",
+    "options": [
+      "9000",
+      "9120",
+      "6840",
+      "8550"
+    ],
+    "key": 0,
+    "answer": "9000",
+    "steps": [
+      "Required net proceeds are 5700 times 1.20 = Rs 6840.",
+      "The seller keeps 95% of the 80% paid, or 76% of the mark. Divide 6840 by 0.76 to obtain Rs 9000."
+    ],
+    "reference": 18
+  },
+  {
+    "id": 24,
+    "source": "first/35.json",
+    "edited": true,
+    "status": "evaluation sample",
+    "topic": "Percentages",
+    "level": "Hard",
+    "skill": "Target margin",
+    "stem": "A shopkeeper pays Rs 3600 for a watch. A buyer receives 20% off the marked price, and the shopkeeper pays an agent 10% of what the buyer paid. What price in rupees should be marked to earn 25% on cost after commission?",
+    "unit": "Rs",
+    "options": [
+      "6250",
+      "5625",
+      "4500",
+      "45000/7"
+    ],
+    "key": 0,
+    "answer": "6250",
+    "steps": [
+      "The target is 3600 times 1.25 = Rs 4500. The agent keeps one tenth, so the buyer must pay Rs 5000.",
+      "The buyer pays 80% of the mark. Divide 5000 by 0.80 to obtain Rs 6250."
+    ],
+    "reference": 18
+  }
+]

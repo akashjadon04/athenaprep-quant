@@ -1,0 +1,64 @@
+{
+  "rule": 15,
+  "args": [
+    37,
+    18
+  ],
+  "topic": "Percentages",
+  "level": "Medium",
+  "skill": "Revenue change",
+  "unit": "%",
+  "stem": "In a Mumbai electronics shop, the unit price of a gadget rises by 37% while units sold fall by 18%. By what percentage does total revenue rise over its original value?",
+  "options": [
+    "55",
+    "12.34",
+    "6.66",
+    "19"
+  ],
+  "key": 1,
+  "hint": "Apply the percentage change formula to the product of price and quantity.",
+  "steps": [
+    "Revenue equals price times volume. Multiply their growth factors and subtract one to recover the relative change.",
+    "(137 × 82/100) − 100 = 12.34 %",
+    "Pitfall — Simply subtracting rates ignores their interaction."
+  ],
+  "evidence": null,
+  "reading": {
+    "method": 15,
+    "support": "total revenue rise",
+    "sufficient": true,
+    "givens": [
+      37,
+      18
+    ],
+    "relation": "other"
+  },
+  "read_hash": "3b156d2844e0a577ea95f50fea2ee3475381bb01eeb2db060179de5d3d3c8d45",
+  "seed": 455,
+  "model": "athena:4b",
+  "mode": "Off",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: The unit price rises by 37% while units sold fall by 18%. By what percentage does revenue rise over its original value?\nOptional reference notes: \nEditorial focus: ",
+      "prompt_hash": "73ad34bf4db6e0c75ea28e1b8999b639d83e275b7ad2afdd4ead6a252bda7149",
+      "response": "{\n  \"hint\": \"Apply the percentage change formula to the product of price and quantity.\",\n  \"question\": \"In a Mumbai electronics shop, the unit price of a gadget rises by 37% while units sold fall by 18%. By what percentage does total revenue rise over its original value?\"\n}",
+      "seconds": 2.5,
+      "tokens": 220
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: In a Mumbai electronics shop, the unit price of a gadget rises by 37% while units sold fall by 18%. By what percentage does total revenue rise over its original value?",
+      "prompt_hash": "c67161e58eb5c1212a979c360a7ba5c9df48b4e5384c67e9e104a4fe7142b856",
+      "response": "{\n  \"method\": 15,\n  \"sufficient\": true,\n  \"support\": \"total revenue rise\"\n}",
+      "seconds": 1.679,
+      "tokens": 237
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "witnesses": [
+      "12.34"
+    ],
+    "nearest": null
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "seed": 175320664,
+  "model": "athena:4b",
+  "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a",
+  "mode": "Rerank",
+  "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+  "code": {
+    "app/author.py": "a3d3a0ca551ece2294e8cc56288d48bf1ce0a5b90dd08ab44fb54abc8374e77b",
+    "app/lessons.py": "c92a51c8baa17c5c9e369799551470f67d8615c77e2e84ffee3e951ddcbaec5a",
+    "app/domain.py": "03b11a2617813860ca92d174dece32e9fd666112c32fe0e5f0de5b1bdf08e262",
+    "app/engine.py": "a8f1b2878f34a4cf2a3378d73a4dddd3adc388069b0add0f6bbbb2fbb3cf3dc9",
+    "app/search.py": "b97c8c0cb3cbeb5705303235ee2d03bd87bb240844a2f945d4040b78680c5a25",
+    "scripts/holdout.py": "5de314a493a7f9b56b7926499b5ed3fb54177fe2166af6e930eb025fcb9ee906"
+  },
+  "created": 1797604002.516768,
+  "excluded": 184,
+  "tasks": [
+    {
+      "rule": 17,
+      "variant": 1,
+      "seed": 1972862176
+    },
+    {
+      "rule": 14,
+      "variant": 0,
+      "seed": 442842274
+    },
+    {
+      "rule": 7,
+      "variant": 0,
+      "seed": 1955531552
+    },
+    {
+      "rule": 16,
+      "variant": 1,
+      "seed": 1762543629
+    },
+    {
+      "rule": 9,
+      "variant": 0,
+      "seed": 962824111
+    },
+    {
+      "rule": 10,
+      "variant": 0,
+      "seed": 1401857825
+    },
+    {
+      "rule": 2,
+      "variant": 0,
+      "seed": 1776614331
+    },
+    {
+      "rule": 6,
+      "variant": 0,
+      "seed": 1906084517
+    },
+    {
+      "rule": 13,
+      "variant": 1,
+      "seed": 108360678
+    },
+    {
+      "rule": 14,
+      "variant": 1,
+      "seed": 1151980094
+    },
+    {
+      "rule": 0,
+      "variant": 0,
+      "seed": 440487152
+    },
+    {
+      "rule": 7,
+      "variant": 1,
+      "seed": 750243640
+    },
+    {
+      "rule": 3,
+      "variant": 1,
+      "seed": 1255733987
+    },
+    {
+      "rule": 6,
+      "variant": 1,
+      "seed": 848550829
+    },
+    {
+      "rule": 11,
+      "variant": 0,
+      "seed": 1901108885
+    },
+    {
+      "rule": 4,
+      "variant": 1,
+      "seed": 738718339
+    },
+    {
+      "rule": 5,
+      "variant": 1,
+      "seed": 160914017
+    },
+    {
+      "rule": 17,
+      "variant": 0,
+      "seed": 1620706172
+    },
+    {
+      "rule": 1,
+      "variant": 0,
+      "seed": 809744789
+    },
+    {
+      "rule": 4,
+      "variant": 0,
+      "seed": 1055700008
+    },
+    {
+      "rule": 15,
+      "variant": 0,
+      "seed": 1736017639
+    },
+    {
+      "rule": 15,
+      "variant": 1,
+      "seed": 666328759
+    },
+    {
+      "rule": 1,
+      "variant": 1,
+      "seed": 702074939
+    },
+    {
+      "rule": 13,
+      "variant": 0,
+      "seed": 385136637
+    },
+    {
+      "rule": 3,
+      "variant": 0,
+      "seed": 1461675168
+    },
+    {
+      "rule": 16,
+      "variant": 0,
+      "seed": 1361633892
+    },
+    {
+      "rule": 5,
+      "variant": 0,
+      "seed": 641746142
+    },
+    {
+      "rule": 11,
+      "variant": 1,
+      "seed": 1060156479
+    },
+    {
+      "rule": 10,
+      "variant": 1,
+      "seed": 1358102702
+    },
+    {
+      "rule": 0,
+      "variant": 1,
+      "seed": 75823563
+    },
+    {
+      "rule": 9,
+      "variant": 1,
+      "seed": 1328397754
+    },
+    {
+      "rule": 8,
+      "variant": 1,
+      "seed": 1880188301
+    },
+    {
+      "rule": 12,
+      "variant": 1,
+      "seed": 599753942
+    },
+    {
+      "rule": 2,
+      "variant": 1,
+      "seed": 468712316
+    },
+    {
+      "rule": 12,
+      "variant": 0,
+      "seed": 120805983
+    },
+    {
+      "rule": 8,
+      "variant": 0,
+      "seed": 792015925
+    }
+  ],
+  "rubric": "One attempt per task. Usable requires sufficient, unambiguous, feasible wording, four distinct choices, a single correct key and a consistent worked result. Missing outputs count as failures. Score correctness, completeness and clarity from 0 to 2. Difficulty by shortest path. Locked before inference. All 36 target combinations use known method families."
+}

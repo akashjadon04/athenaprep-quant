@@ -1,0 +1,91 @@
+{
+  "rule": 3,
+  "args": [
+    48,
+    25,
+    68
+  ],
+  "topic": "Motion",
+  "level": "Medium",
+  "skill": "Delayed pursuit",
+  "unit": "min",
+  "stem": "A van leaves at 48 km/h. After two and a half hours, a car starts from the same point at 68 km/h to catch it. How many minutes after the car starts does it arrive?",
+  "options": [
+    "85",
+    "300/17",
+    "60",
+    "45"
+  ],
+  "key": 2,
+  "hint": "The gap closes at the rate of the speed difference.",
+  "steps": [
+    "Compute the van's head start. Divide it by the difference in speeds to find the pursuit time.",
+    "48 × 25/(68 − 48) = 60 min",
+    "Pitfall — Including the initial delay in the requested time."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-04",
+        "name": "Delayed pursuit",
+        "method": "Compute the van's head start. Divide it by the difference in speeds to find the pursuit time.",
+        "trap": "Including the initial delay in the requested time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-02",
+        "name": "Closing speed",
+        "method": "When vehicles approach each other, the gap closes at the sum of their speeds.",
+        "trap": "Subtracting rates as in an overtaking problem.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 47.58
+  },
+  "reading": {
+    "method": 3,
+    "support": "to catch it",
+    "sufficient": true,
+    "givens": [
+      48,
+      68
+    ],
+    "relation": "other"
+  },
+  "read_hash": "149297f27f43f0c3d2e9b1cc8c8e03dc695d8cc81ecc29199a63ec0cdcbc8f14",
+  "seed": 902,
+  "model": "athena:4b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: A van sets out at 48 km/h. After 25 minutes a car leaves the same point on the same road at 68 km/h in pursuit. How many minutes after the car starts does it catch the van?\nOptional reference notes: Compute the van's head start. Divide it by the difference in speeds to find the pursuit time. When vehicles approach each other, the gap closes at the sum of their speeds. Divide distance by speed to obtain hours. Convert to minutes before adding the stop.\nEditorial focus: ",
+      "prompt_hash": "35c869a649b26292caab74c035c12296008006a1cd997628fe0d5663dea92444",
+      "response": "{\n\"hint\": \"The gap closes at the rate of the speed difference.\",\n\"question\": \"A van leaves at 48 km/h. After two and a half hours, a car starts from the same point at 68 km/h to catch it. How many minutes after the car starts does it arrive?\"\n}",
+      "seconds": 5.636,
+      "tokens": 293
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: A van leaves at 48 km/h. After two and a half hours, a car starts from the same point at 68 km/h to catch it. How many minutes after the car starts does it arrive?",
+      "prompt_hash": "d4c582ac0d09295547ff1e8baeb4e347b51c0ce81edaf46191fc55d2050305f6",
+      "response": "{\n  \"method\": 3,\n  \"sufficient\": true,\n  \"support\": \"to catch it\"\n}",
+      "seconds": 3.455,
+      "tokens": 242
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [
+      "Constraint drift"
+    ],
+    "witnesses": [],
+    "nearest": null
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "pipeline": 2,
+  "rule": 2,
+  "args": [
+    57,
+    19
+  ],
+  "variant": 0,
+  "topic": "Motion",
+  "level": "Medium",
+  "skill": "Return journey",
+  "unit": "km/h",
+  "stem": "A delivery van leaves Madurai at 57 km/h and returns along the same route at 19 km/h. There are no stops and each speed is constant. What is the average speed for the round trip in km/h?",
+  "options": [
+    "19",
+    "28.5",
+    "38",
+    "29"
+  ],
+  "key": 1,
+  "hint": "The average speed for a round trip is not the simple average of the two speeds. Instead, calculate the total distance traveled and divide it by the total time taken for both legs of the journey.",
+  "steps": [
+    "Choose any one-way distance D. The total time is D/57 + D/19 hours, so D cancels when we divide 2D by that time. Faster travel takes less time and gets less weight.",
+    "2 × 57 × 19/(57 + 19) = 28.5 km/h",
+    "Check — At 28.5 km/h, covering 2 km takes 4/57 h, exactly 1/57 + 1/19 h.",
+    "Pitfall — Taking the arithmetic mean assumes equal driving times."
+  ],
+  "option_notes": [
+    "Use the return speed only",
+    "Correct result",
+    "Assume equal driving times",
+    "Overstate the result by half a unit"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-03",
+        "name": "Return journey",
+        "method": "Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times.",
+        "trap": "Taking the arithmetic mean assumes equal driving times.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-04",
+        "name": "Delayed pursuit",
+        "method": "Compute the van's head start. Divide it by the difference in speeds to find the pursuit time.",
+        "trap": "Including the initial delay in the requested time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 171.84,
+    "query": "Return journey A delivery van leaves Madurai at 57 km/h and returns along the same route at 19 km/h. There are no stops and each speed is constant. What is the average speed for the round trip in km/h?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Easy",
+    "fact": 1,
+    "support": "There are no stops and each speed is constant."
+  },
+  "read_hash": "3fffac419e9cbdb145827a6690ea33cb9f7d542668a9e54ee57db6e4907052e2",
+  "seed": 200339,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: Original Indian business or travel context\nIntended level and method: Medium · Return journey\nVerified reference: Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times. Taking the arithmetic mean assumes equal driving times. Related retrieved comparisons: Including the initial delay in the requested time. Confusing driving time with total elapsed time.\nCandidates: 0. A delivery van leaves Madurai at 57 km/h and returns along the same route at 19 km/h. There are no stops and each speed is constant. What is the average speed for the round trip in km/h?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "65fb157f761ff1d430bf010d5cea99dd324313298287d4c86ce609a0b754aab3",
+      "response": "{\n  \"candidate\": 0,\n  \"context\": \"delivery van\",\n  \"hint\": \"The average speed for a round trip is not the simple average of the two speeds. Instead, calculate the total distance traveled and divide it by the total time taken for both legs of the journey.\",\"name\": \"Madurai\"\n}",
+      "seconds": 5.451,
+      "tokens": 319
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. A delivery van leaves Madurai at 57 km/h and returns along the same route at 19 km/h. 1. There are no stops and each speed is constant.\nQuestion: What is the average speed for the round trip in km/h?",
+      "prompt_hash": "6f625604cee5937be0993161be1b44e1cbbee9b2c1550d1e99f31be0136b0c49",
+      "response": "{\n  \"fact\": 1,\n  \"level\": \"Easy\",\n  \"sufficient\": true\n}",
+      "seconds": 2.096,
+      "tokens": 193
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement"
+    ],
+    "substitution": [
+      false,
+      true,
+      false,
+      false
+    ],
+    "witnesses": [
+      "28.5"
+    ],
+    "nearest": null
+  },
+  "edition": 1,
+  "target_level": "Medium",
+  "level_reason": "Compare equal distances through their unequal times."
+}

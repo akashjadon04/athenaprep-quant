@@ -1,0 +1,1412 @@
+{
+  "development": [
+    {
+      "query": "Time on the road plus a lunch break",
+      "expected": 0,
+      "similarity": 0.6293690204620361
+    },
+    {
+      "query": "Closing velocity on a straight highway",
+      "expected": 1,
+      "similarity": 0.7607928514480591
+    },
+    {
+      "query": "Two solutions with different sugar fractions",
+      "expected": 9,
+      "similarity": 0.697106122970581
+    },
+    {
+      "query": "profit as percentage of cost price",
+      "expected": 13,
+      "similarity": 0.8125316500663757
+    },
+    {
+      "query": "A discounted marked price and a second discount",
+      "expected": 14,
+      "similarity": 0.8003446459770203
+    },
+    {
+      "query": "juice removed twice then replaced",
+      "expected": 10,
+      "similarity": 0.7863950729370117
+    },
+    {
+      "query": "A van leaves before another faster vehicle",
+      "expected": 3,
+      "similarity": 0.7083149552345276
+    },
+    {
+      "query": "Equal lengths including a pause",
+      "expected": 4,
+      "similarity": 0.7324104905128479
+    },
+    {
+      "query": "Which integer is prime?",
+      "expected": null,
+      "similarity": 0.5643983483314514
+    },
+    {
+      "query": "Area inside a circle",
+      "expected": null,
+      "similarity": 0.5421057939529419
+    },
+    {
+      "query": "Calculate simple interest",
+      "expected": null,
+      "similarity": 0.6621977090835571
+    },
+    {
+      "query": "Permutations of letters",
+      "expected": null,
+      "similarity": 0.5300706624984741
+    }
+  ],
+  "threshold": 0.57,
+  "held": [
+    {
+      "method": "BM25",
+      "query": "Convert a trip in hours to minutes and include rest",
+      "expected": 0,
+      "ids": [
+        0,
+        3,
+        14
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7695505619049072,
+      "ms": 23.86
+    },
+    {
+      "method": "BM25",
+      "query": "Cars moving towards one another from opposite ends",
+      "expected": 1,
+      "ids": [
+        4,
+        15,
+        2
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.7420158386230469,
+      "ms": 5.76
+    },
+    {
+      "method": "BM25",
+      "query": "Out and back over the same path without breaks at unequal speeds",
+      "expected": 2,
+      "ids": [
+        1,
+        17,
+        10
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.7302660942077637,
+      "ms": 8.96
+    },
+    {
+      "method": "BM25",
+      "query": "How long after the late starter departs will the faster rider catch up?",
+      "expected": 3,
+      "ids": [
+        5,
+        6,
+        13
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.6798542737960815,
+      "ms": 9.48
+    },
+    {
+      "method": "BM25",
+      "query": "Infer kilometres from the overall average with a break and equal legs",
+      "expected": 4,
+      "ids": [
+        16,
+        5,
+        4
+      ],
+      "rank": 3,
+      "accepted": true,
+      "similarity": 0.721695601940155,
+      "ms": 8.81
+    },
+    {
+      "method": "BM25",
+      "query": "Same appointment but arriving early or late depending on speed",
+      "expected": 5,
+      "ids": [
+        5,
+        10,
+        17
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.6391785740852356,
+      "ms": 6.25
+    },
+    {
+      "method": "BM25",
+      "query": "How much sweetener remains after adding pure sugar to a blend?",
+      "expected": 6,
+      "ids": [
+        6,
+        9,
+        14
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7198919653892517,
+      "ms": 9.02
+    },
+    {
+      "method": "BM25",
+      "query": "Tea as a share of total parts in a blend",
+      "expected": 7,
+      "ids": [
+        7,
+        14,
+        1
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7833436131477356,
+      "ms": 6.71
+    },
+    {
+      "method": "BM25",
+      "query": "Bring down the salt fraction with fresh water",
+      "expected": 8,
+      "ids": [
+        8,
+        0,
+        11
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7580949068069458,
+      "ms": 6.76
+    },
+    {
+      "method": "BM25",
+      "query": "How many kilograms of the higher concentration should be blended?",
+      "expected": 9,
+      "ids": [
+        11,
+        8,
+        5
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.7182117104530334,
+      "ms": 8.43
+    },
+    {
+      "method": "BM25",
+      "query": "After two identical withdrawals and refills find the original juice left",
+      "expected": 10,
+      "ids": [
+        5,
+        10,
+        8
+      ],
+      "rank": 2,
+      "accepted": true,
+      "similarity": 0.838708758354187,
+      "ms": 8.28
+    },
+    {
+      "method": "BM25",
+      "query": "Find original syrup strength from the diluted concentration after one withdrawal",
+      "expected": 11,
+      "ids": [
+        8,
+        6,
+        11
+      ],
+      "rank": 3,
+      "accepted": true,
+      "similarity": 0.741098165512085,
+      "ms": 8.13
+    },
+    {
+      "method": "BM25",
+      "query": "A single markdown on a price tag, what will I pay?",
+      "expected": 12,
+      "ids": [
+        12,
+        13,
+        15
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7338844537734985,
+      "ms": 8.03
+    },
+    {
+      "method": "BM25",
+      "query": "Recover purchase cost from a known selling value and profit rate",
+      "expected": 13,
+      "ids": [
+        13,
+        16,
+        15
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.8039320707321167,
+      "ms": 6.96
+    },
+    {
+      "method": "BM25",
+      "query": "One coupon after another on the reduced amount",
+      "expected": 14,
+      "ids": [
+        12,
+        2,
+        15
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.7547156810760498,
+      "ms": 7.06
+    },
+    {
+      "method": "BM25",
+      "query": "Compute turnover growth after demand drops and prices increase",
+      "expected": 15,
+      "ids": [
+        15,
+        3,
+        16
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7727170586585999,
+      "ms": 7.03
+    },
+    {
+      "method": "BM25",
+      "query": "Two equal receipts with one gain and one loss. Find loss overall",
+      "expected": 16,
+      "ids": [
+        16,
+        2,
+        15
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7799029350280762,
+      "ms": 9.09
+    },
+    {
+      "method": "BM25",
+      "query": "Set a list price to earn a required profit after the agent takes commission and the buyer gets a discount",
+      "expected": 17,
+      "ids": [
+        12,
+        17,
+        13
+      ],
+      "rank": 2,
+      "accepted": true,
+      "similarity": 0.696160614490509,
+      "ms": 10.33
+    },
+    {
+      "method": "BM25",
+      "query": "Probability of drawing two red cards",
+      "expected": null,
+      "ids": [
+        5,
+        0,
+        15
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.6446491479873657,
+      "ms": 4.69
+    },
+    {
+      "method": "BM25",
+      "query": "Factor a cubic polynomial",
+      "expected": null,
+      "ids": [
+        11,
+        10,
+        12
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.610812783241272,
+      "ms": 5.01
+    },
+    {
+      "method": "BM25",
+      "query": "Surface area of a cone",
+      "expected": null,
+      "ids": [
+        12,
+        14,
+        13
+      ],
+      "rank": 0,
+      "accepted": false,
+      "similarity": 0.5525466203689575,
+      "ms": 5.26
+    },
+    {
+      "method": "BM25",
+      "query": "Find the median age in a group",
+      "expected": null,
+      "ids": [
+        3,
+        14,
+        8
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.5747858285903931,
+      "ms": 5.91
+    },
+    {
+      "method": "BM25",
+      "query": "Number of possible circular seatings",
+      "expected": null,
+      "ids": [
+        0,
+        15,
+        14
+      ],
+      "rank": 0,
+      "accepted": false,
+      "similarity": 0.5505908131599426,
+      "ms": 4.91
+    },
+    {
+      "method": "BM25",
+      "query": "Count divisors of a positive integer",
+      "expected": null,
+      "ids": [
+        12,
+        14,
+        13
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.5939563512802124,
+      "ms": 6.42
+    },
+    {
+      "method": "Dense",
+      "query": "Convert a trip in hours to minutes and include rest",
+      "expected": 0,
+      "ids": [
+        0,
+        2,
+        5
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7695505619049072,
+      "ms": 6.49
+    },
+    {
+      "method": "Dense",
+      "query": "Cars moving towards one another from opposite ends",
+      "expected": 1,
+      "ids": [
+        1,
+        4,
+        3
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7420158386230469,
+      "ms": 6.79
+    },
+    {
+      "method": "Dense",
+      "query": "Out and back over the same path without breaks at unequal speeds",
+      "expected": 2,
+      "ids": [
+        1,
+        4,
+        2
+      ],
+      "rank": 3,
+      "accepted": true,
+      "similarity": 0.7302660942077637,
+      "ms": 8.63
+    },
+    {
+      "method": "Dense",
+      "query": "How long after the late starter departs will the faster rider catch up?",
+      "expected": 3,
+      "ids": [
+        3,
+        1,
+        0
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.6798542737960815,
+      "ms": 10.77
+    },
+    {
+      "method": "Dense",
+      "query": "Infer kilometres from the overall average with a break and equal legs",
+      "expected": 4,
+      "ids": [
+        2,
+        5,
+        1
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.721695601940155,
+      "ms": 9.18
+    },
+    {
+      "method": "Dense",
+      "query": "Same appointment but arriving early or late depending on speed",
+      "expected": 5,
+      "ids": [
+        5,
+        3,
+        0
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.6391785740852356,
+      "ms": 6.27
+    },
+    {
+      "method": "Dense",
+      "query": "How much sweetener remains after adding pure sugar to a blend?",
+      "expected": 6,
+      "ids": [
+        9,
+        6,
+        10
+      ],
+      "rank": 2,
+      "accepted": true,
+      "similarity": 0.7198919653892517,
+      "ms": 8.51
+    },
+    {
+      "method": "Dense",
+      "query": "Tea as a share of total parts in a blend",
+      "expected": 7,
+      "ids": [
+        7,
+        9,
+        10
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7833436131477356,
+      "ms": 6.87
+    },
+    {
+      "method": "Dense",
+      "query": "Bring down the salt fraction with fresh water",
+      "expected": 8,
+      "ids": [
+        8,
+        6,
+        10
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7580949068069458,
+      "ms": 6.94
+    },
+    {
+      "method": "Dense",
+      "query": "How many kilograms of the higher concentration should be blended?",
+      "expected": 9,
+      "ids": [
+        9,
+        6,
+        11
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7182117104530334,
+      "ms": 7.15
+    },
+    {
+      "method": "Dense",
+      "query": "After two identical withdrawals and refills find the original juice left",
+      "expected": 10,
+      "ids": [
+        10,
+        11,
+        8
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.838708758354187,
+      "ms": 9.28
+    },
+    {
+      "method": "Dense",
+      "query": "Find original syrup strength from the diluted concentration after one withdrawal",
+      "expected": 11,
+      "ids": [
+        8,
+        10,
+        11
+      ],
+      "rank": 3,
+      "accepted": true,
+      "similarity": 0.741098165512085,
+      "ms": 9.26
+    },
+    {
+      "method": "Dense",
+      "query": "A single markdown on a price tag, what will I pay?",
+      "expected": 12,
+      "ids": [
+        13,
+        12,
+        16
+      ],
+      "rank": 2,
+      "accepted": true,
+      "similarity": 0.7338844537734985,
+      "ms": 8.53
+    },
+    {
+      "method": "Dense",
+      "query": "Recover purchase cost from a known selling value and profit rate",
+      "expected": 13,
+      "ids": [
+        13,
+        16,
+        15
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.8039320707321167,
+      "ms": 7.72
+    },
+    {
+      "method": "Dense",
+      "query": "One coupon after another on the reduced amount",
+      "expected": 14,
+      "ids": [
+        14,
+        12,
+        17
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7547156810760498,
+      "ms": 7.11
+    },
+    {
+      "method": "Dense",
+      "query": "Compute turnover growth after demand drops and prices increase",
+      "expected": 15,
+      "ids": [
+        15,
+        16,
+        12
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7727170586585999,
+      "ms": 7.57
+    },
+    {
+      "method": "Dense",
+      "query": "Two equal receipts with one gain and one loss. Find loss overall",
+      "expected": 16,
+      "ids": [
+        16,
+        13,
+        12
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7799029350280762,
+      "ms": 8.94
+    },
+    {
+      "method": "Dense",
+      "query": "Set a list price to earn a required profit after the agent takes commission and the buyer gets a discount",
+      "expected": 17,
+      "ids": [
+        13,
+        17,
+        12
+      ],
+      "rank": 2,
+      "accepted": true,
+      "similarity": 0.696160614490509,
+      "ms": 10.0
+    },
+    {
+      "method": "Dense",
+      "query": "Probability of drawing two red cards",
+      "expected": null,
+      "ids": [
+        14,
+        10,
+        11
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.6446491479873657,
+      "ms": 5.15
+    },
+    {
+      "method": "Dense",
+      "query": "Factor a cubic polynomial",
+      "expected": null,
+      "ids": [
+        11,
+        9,
+        15
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.610812783241272,
+      "ms": 4.75
+    },
+    {
+      "method": "Dense",
+      "query": "Surface area of a cone",
+      "expected": null,
+      "ids": [
+        9,
+        4,
+        6
+      ],
+      "rank": 0,
+      "accepted": false,
+      "similarity": 0.5525466203689575,
+      "ms": 5.51
+    },
+    {
+      "method": "Dense",
+      "query": "Find the median age in a group",
+      "expected": null,
+      "ids": [
+        2,
+        7,
+        11
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.5747858285903931,
+      "ms": 5.96
+    },
+    {
+      "method": "Dense",
+      "query": "Number of possible circular seatings",
+      "expected": null,
+      "ids": [
+        2,
+        14,
+        5
+      ],
+      "rank": 0,
+      "accepted": false,
+      "similarity": 0.5505908131599426,
+      "ms": 5.21
+    },
+    {
+      "method": "Dense",
+      "query": "Count divisors of a positive integer",
+      "expected": null,
+      "ids": [
+        11,
+        2,
+        14
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.5939563512802124,
+      "ms": 5.9
+    },
+    {
+      "method": "Hybrid",
+      "query": "Convert a trip in hours to minutes and include rest",
+      "expected": 0,
+      "ids": [
+        0,
+        3,
+        5
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7695505619049072,
+      "ms": 6.36
+    },
+    {
+      "method": "Hybrid",
+      "query": "Cars moving towards one another from opposite ends",
+      "expected": 1,
+      "ids": [
+        4,
+        2,
+        5
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.7420158386230469,
+      "ms": 6.63
+    },
+    {
+      "method": "Hybrid",
+      "query": "Out and back over the same path without breaks at unequal speeds",
+      "expected": 2,
+      "ids": [
+        1,
+        3,
+        5
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.7302660942077637,
+      "ms": 8.84
+    },
+    {
+      "method": "Hybrid",
+      "query": "How long after the late starter departs will the faster rider catch up?",
+      "expected": 3,
+      "ids": [
+        5,
+        3,
+        1
+      ],
+      "rank": 2,
+      "accepted": true,
+      "similarity": 0.6798542737960815,
+      "ms": 8.64
+    },
+    {
+      "method": "Hybrid",
+      "query": "Infer kilometres from the overall average with a break and equal legs",
+      "expected": 4,
+      "ids": [
+        5,
+        16,
+        2
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.721695601940155,
+      "ms": 9.27
+    },
+    {
+      "method": "Hybrid",
+      "query": "Same appointment but arriving early or late depending on speed",
+      "expected": 5,
+      "ids": [
+        5,
+        0,
+        2
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.6391785740852356,
+      "ms": 6.37
+    },
+    {
+      "method": "Hybrid",
+      "query": "How much sweetener remains after adding pure sugar to a blend?",
+      "expected": 6,
+      "ids": [
+        6,
+        9,
+        10
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7198919653892517,
+      "ms": 8.91
+    },
+    {
+      "method": "Hybrid",
+      "query": "Tea as a share of total parts in a blend",
+      "expected": 7,
+      "ids": [
+        7,
+        14,
+        11
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7833436131477356,
+      "ms": 6.82
+    },
+    {
+      "method": "Hybrid",
+      "query": "Bring down the salt fraction with fresh water",
+      "expected": 8,
+      "ids": [
+        8,
+        6,
+        11
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7580949068069458,
+      "ms": 5.98
+    },
+    {
+      "method": "Hybrid",
+      "query": "How many kilograms of the higher concentration should be blended?",
+      "expected": 9,
+      "ids": [
+        11,
+        8,
+        6
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.7182117104530334,
+      "ms": 7.3
+    },
+    {
+      "method": "Hybrid",
+      "query": "After two identical withdrawals and refills find the original juice left",
+      "expected": 10,
+      "ids": [
+        10,
+        8,
+        5
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.838708758354187,
+      "ms": 7.93
+    },
+    {
+      "method": "Hybrid",
+      "query": "Find original syrup strength from the diluted concentration after one withdrawal",
+      "expected": 11,
+      "ids": [
+        8,
+        10,
+        11
+      ],
+      "rank": 3,
+      "accepted": true,
+      "similarity": 0.741098165512085,
+      "ms": 8.31
+    },
+    {
+      "method": "Hybrid",
+      "query": "A single markdown on a price tag, what will I pay?",
+      "expected": 12,
+      "ids": [
+        12,
+        13,
+        15
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7338844537734985,
+      "ms": 8.15
+    },
+    {
+      "method": "Hybrid",
+      "query": "Recover purchase cost from a known selling value and profit rate",
+      "expected": 13,
+      "ids": [
+        13,
+        16,
+        15
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.8039320707321167,
+      "ms": 7.3
+    },
+    {
+      "method": "Hybrid",
+      "query": "One coupon after another on the reduced amount",
+      "expected": 14,
+      "ids": [
+        12,
+        15,
+        2
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.7547156810760498,
+      "ms": 7.58
+    },
+    {
+      "method": "Hybrid",
+      "query": "Compute turnover growth after demand drops and prices increase",
+      "expected": 15,
+      "ids": [
+        15,
+        16,
+        12
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7727170586585999,
+      "ms": 7.31
+    },
+    {
+      "method": "Hybrid",
+      "query": "Two equal receipts with one gain and one loss. Find loss overall",
+      "expected": 16,
+      "ids": [
+        16,
+        2,
+        15
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7799029350280762,
+      "ms": 8.9
+    },
+    {
+      "method": "Hybrid",
+      "query": "Set a list price to earn a required profit after the agent takes commission and the buyer gets a discount",
+      "expected": 17,
+      "ids": [
+        12,
+        13,
+        17
+      ],
+      "rank": 3,
+      "accepted": true,
+      "similarity": 0.696160614490509,
+      "ms": 10.91
+    },
+    {
+      "method": "Hybrid",
+      "query": "Probability of drawing two red cards",
+      "expected": null,
+      "ids": [
+        14,
+        5,
+        10
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.6446491479873657,
+      "ms": 5.26
+    },
+    {
+      "method": "Hybrid",
+      "query": "Factor a cubic polynomial",
+      "expected": null,
+      "ids": [
+        11,
+        10,
+        15
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.610812783241272,
+      "ms": 5.62
+    },
+    {
+      "method": "Hybrid",
+      "query": "Surface area of a cone",
+      "expected": null,
+      "ids": [
+        4,
+        11,
+        12
+      ],
+      "rank": 0,
+      "accepted": false,
+      "similarity": 0.5525466203689575,
+      "ms": 5.23
+    },
+    {
+      "method": "Hybrid",
+      "query": "Find the median age in a group",
+      "expected": null,
+      "ids": [
+        8,
+        7,
+        11
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.5747858285903931,
+      "ms": 6.14
+    },
+    {
+      "method": "Hybrid",
+      "query": "Number of possible circular seatings",
+      "expected": null,
+      "ids": [
+        14,
+        0,
+        2
+      ],
+      "rank": 0,
+      "accepted": false,
+      "similarity": 0.5505908131599426,
+      "ms": 5.71
+    },
+    {
+      "method": "Hybrid",
+      "query": "Count divisors of a positive integer",
+      "expected": null,
+      "ids": [
+        11,
+        14,
+        12
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.5939563512802124,
+      "ms": 6.1
+    },
+    {
+      "method": "Rerank",
+      "query": "Convert a trip in hours to minutes and include rest",
+      "expected": 0,
+      "ids": [
+        0,
+        2,
+        5
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7695505619049072,
+      "ms": 83.94
+    },
+    {
+      "method": "Rerank",
+      "query": "Cars moving towards one another from opposite ends",
+      "expected": 1,
+      "ids": [
+        1,
+        4,
+        2
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7420158386230469,
+      "ms": 78.78
+    },
+    {
+      "method": "Rerank",
+      "query": "Out and back over the same path without breaks at unequal speeds",
+      "expected": 2,
+      "ids": [
+        1,
+        2,
+        4
+      ],
+      "rank": 2,
+      "accepted": true,
+      "similarity": 0.7302660942077637,
+      "ms": 84.98
+    },
+    {
+      "method": "Rerank",
+      "query": "How long after the late starter departs will the faster rider catch up?",
+      "expected": 3,
+      "ids": [
+        3,
+        0,
+        5
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.6798542737960815,
+      "ms": 88.18
+    },
+    {
+      "method": "Rerank",
+      "query": "Infer kilometres from the overall average with a break and equal legs",
+      "expected": 4,
+      "ids": [
+        16,
+        2,
+        4
+      ],
+      "rank": 3,
+      "accepted": true,
+      "similarity": 0.721695601940155,
+      "ms": 83.68
+    },
+    {
+      "method": "Rerank",
+      "query": "Same appointment but arriving early or late depending on speed",
+      "expected": 5,
+      "ids": [
+        5,
+        3,
+        1
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.6391785740852356,
+      "ms": 79.58
+    },
+    {
+      "method": "Rerank",
+      "query": "How much sweetener remains after adding pure sugar to a blend?",
+      "expected": 6,
+      "ids": [
+        6,
+        9,
+        10
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7198919653892517,
+      "ms": 86.25
+    },
+    {
+      "method": "Rerank",
+      "query": "Tea as a share of total parts in a blend",
+      "expected": 7,
+      "ids": [
+        7,
+        9,
+        11
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7833436131477356,
+      "ms": 78.43
+    },
+    {
+      "method": "Rerank",
+      "query": "Bring down the salt fraction with fresh water",
+      "expected": 8,
+      "ids": [
+        8,
+        11,
+        10
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7580949068069458,
+      "ms": 77.99
+    },
+    {
+      "method": "Rerank",
+      "query": "How many kilograms of the higher concentration should be blended?",
+      "expected": 9,
+      "ids": [
+        9,
+        11,
+        8
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7182117104530334,
+      "ms": 82.53
+    },
+    {
+      "method": "Rerank",
+      "query": "After two identical withdrawals and refills find the original juice left",
+      "expected": 10,
+      "ids": [
+        10,
+        8,
+        6
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.838708758354187,
+      "ms": 84.6
+    },
+    {
+      "method": "Rerank",
+      "query": "Find original syrup strength from the diluted concentration after one withdrawal",
+      "expected": 11,
+      "ids": [
+        8,
+        11,
+        10
+      ],
+      "rank": 2,
+      "accepted": true,
+      "similarity": 0.741098165512085,
+      "ms": 83.44
+    },
+    {
+      "method": "Rerank",
+      "query": "A single markdown on a price tag, what will I pay?",
+      "expected": 12,
+      "ids": [
+        12,
+        13,
+        16
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7338844537734985,
+      "ms": 87.05
+    },
+    {
+      "method": "Rerank",
+      "query": "Recover purchase cost from a known selling value and profit rate",
+      "expected": 13,
+      "ids": [
+        16,
+        13,
+        15
+      ],
+      "rank": 2,
+      "accepted": true,
+      "similarity": 0.8039320707321167,
+      "ms": 81.74
+    },
+    {
+      "method": "Rerank",
+      "query": "One coupon after another on the reduced amount",
+      "expected": 14,
+      "ids": [
+        14,
+        12,
+        17
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7547156810760498,
+      "ms": 72.47
+    },
+    {
+      "method": "Rerank",
+      "query": "Compute turnover growth after demand drops and prices increase",
+      "expected": 15,
+      "ids": [
+        15,
+        11,
+        12
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7727170586585999,
+      "ms": 71.92
+    },
+    {
+      "method": "Rerank",
+      "query": "Two equal receipts with one gain and one loss. Find loss overall",
+      "expected": 16,
+      "ids": [
+        16,
+        15,
+        17
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.7799029350280762,
+      "ms": 78.5
+    },
+    {
+      "method": "Rerank",
+      "query": "Set a list price to earn a required profit after the agent takes commission and the buyer gets a discount",
+      "expected": 17,
+      "ids": [
+        17,
+        12,
+        14
+      ],
+      "rank": 1,
+      "accepted": true,
+      "similarity": 0.696160614490509,
+      "ms": 94.34
+    },
+    {
+      "method": "Rerank",
+      "query": "Probability of drawing two red cards",
+      "expected": null,
+      "ids": [
+        11,
+        5,
+        10
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.6446491479873657,
+      "ms": 68.19
+    },
+    {
+      "method": "Rerank",
+      "query": "Factor a cubic polynomial",
+      "expected": null,
+      "ids": [
+        11,
+        7,
+        6
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.610812783241272,
+      "ms": 65.73
+    },
+    {
+      "method": "Rerank",
+      "query": "Surface area of a cone",
+      "expected": null,
+      "ids": [
+        11,
+        6,
+        14
+      ],
+      "rank": 0,
+      "accepted": false,
+      "similarity": 0.5525466203689575,
+      "ms": 68.85
+    },
+    {
+      "method": "Rerank",
+      "query": "Find the median age in a group",
+      "expected": null,
+      "ids": [
+        11,
+        8,
+        7
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.5747858285903931,
+      "ms": 78.57
+    },
+    {
+      "method": "Rerank",
+      "query": "Number of possible circular seatings",
+      "expected": null,
+      "ids": [
+        11,
+        7,
+        15
+      ],
+      "rank": 0,
+      "accepted": false,
+      "similarity": 0.5505908131599426,
+      "ms": 69.26
+    },
+    {
+      "method": "Rerank",
+      "query": "Count divisors of a positive integer",
+      "expected": null,
+      "ids": [
+        11,
+        2,
+        14
+      ],
+      "rank": 0,
+      "accepted": true,
+      "similarity": 0.5939563512802124,
+      "ms": 75.0
+    }
+  ],
+  "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa"
+}

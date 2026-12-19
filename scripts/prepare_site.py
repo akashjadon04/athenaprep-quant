@@ -1,0 +1,52 @@
+"""Assemble a service with a fixed allowlist. Never deploy the development repo."""
+
+from pathlib import Path
+import shutil
+from app.compact import check, folder, FILES
+
+
+def prepare():
+    root = Path("site")
+    for part in ("app", "public", "weights/compact"):
+        (root / part).mkdir(parents=True, exist_ok=True)
+    for name in FILES:
+        check(folder() / name)
+        shutil.copyfile(folder() / name, root / "weights/compact" / name)
+    for name in (
+        "__init__",
+        "compact",
+        "challenge",
+        "exam_check",
+        "solution_check",
+        "portal",
+    ):
+        shutil.copyfile(f"app/{name}.py", root / f"app/{name}.py")
+    for name in (
+        "index.html",
+        "Overview.png",
+        "Third-party-notices.txt",
+        "AthenaPrep-Submission.pdf",
+        "AthenaPrep-Submission.mp4",
+        "AthenaPrep-24-Verified.pdf",
+        "examples.json",
+        "qualification.json",
+        "hard.json",
+        "challenges.json",
+        "confirm.json",
+    ):
+        shutil.copyfile(Path("docs") / name, root / "public" / name)
+    assets = root / "public/interactive"
+    assets.mkdir(exist_ok=True)
+    keep = set()
+    for asset in Path("docs/interactive").iterdir():
+        if asset.is_file() and asset.suffix in {".js", ".css", ".woff", ".woff2"}:
+            shutil.copyfile(asset, assets / asset.name)
+            keep.add(asset.name)
+    for stale in assets.glob("index-*"):
+        if stale.name not in keep and stale.suffix in {".css", ".js"}:
+            stale.unlink()
+    print("Standalone reviewer service prepared locally. No deployment performed.")
+
+
+if __name__ == "__main__":
+    prepare()

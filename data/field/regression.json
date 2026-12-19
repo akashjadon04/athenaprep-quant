@@ -1,0 +1,405 @@
+{
+  "stats": {
+    "before": {
+      "assigned": 36,
+      "produced": 32,
+      "correct": 25,
+      "unflagged": 21,
+      "wrong_unflagged": 2
+    },
+    "after": {
+      "assigned": 36,
+      "produced": 32,
+      "correct": 29,
+      "unflagged": 19,
+      "wrong_unflagged": 0
+    }
+  },
+  "rows": [
+    {
+      "id": 0,
+      "expected": 44,
+      "before": 44,
+      "after": 44,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    },
+    {
+      "id": 1,
+      "expected": 36,
+      "before": 36,
+      "after": 36,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    },
+    {
+      "id": 2,
+      "expected": 125,
+      "before": 125,
+      "after": 125,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    },
+    {
+      "id": 3,
+      "expected": 29,
+      "before": 29,
+      "after": 29,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    },
+    {
+      "id": 4,
+      "expected": 204,
+      "before": 204,
+      "after": 204,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    },
+    {
+      "id": 5,
+      "expected": 39,
+      "before": 46,
+      "after": 46,
+      "old_flags": [
+        "Different answers. Writer 46, separate reader 39, recheck 46. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "flags": [
+        "Different answers. Writer 46, separate reader 39, recheck 46. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "proof": null
+    },
+    {
+      "id": 6,
+      "expected": 8,
+      "before": 81,
+      "after": 8,
+      "old_flags": [],
+      "flags": [
+        "Model disagreement with the independent calculation. Review the corrected solution."
+      ],
+      "proof": "log",
+      "steps": [
+        "The required exponent tells us how many factors of 3 make 6561.",
+        "It takes 8 exact divisions by 3 to reach 1.",
+        "Check in the original direction. 3^8 = 6561."
+      ]
+    },
+    {
+      "id": 7,
+      "expected": 1495,
+      "before": 1495,
+      "after": 1495,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    },
+    {
+      "id": 8,
+      "expected": 37,
+      "failure": "ValueError"
+    },
+    {
+      "id": 9,
+      "expected": 15,
+      "before": 15,
+      "after": 15,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    },
+    {
+      "id": 10,
+      "expected": 342,
+      "before": 342,
+      "after": 342,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    },
+    {
+      "id": 11,
+      "expected": 102,
+      "failure": "ValueError"
+    },
+    {
+      "id": 12,
+      "expected": 24,
+      "before": 24,
+      "after": 24,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    },
+    {
+      "id": 13,
+      "expected": 34,
+      "before": 34,
+      "after": 34,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    },
+    {
+      "id": 14,
+      "expected": 40,
+      "before": 40,
+      "after": 40,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    },
+    {
+      "id": 15,
+      "expected": 10,
+      "before": 5,
+      "after": 5,
+      "old_flags": [
+        "Different answers. Writer 5, separate reader 10, recheck 10. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "flags": [
+        "Different answers. Writer 5, separate reader 10, recheck 10. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "proof": null
+    },
+    {
+      "id": 16,
+      "expected": 62,
+      "before": 62,
+      "after": 62,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    },
+    {
+      "id": 17,
+      "expected": 1400,
+      "before": 1400,
+      "after": 1400,
+      "old_flags": [
+        "Different answers. Writer 1400, separate reader 14000, recheck 14000. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "flags": [
+        "Different answers. Writer 1400, separate reader 14000, recheck 14000. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "proof": null
+    },
+    {
+      "id": 18,
+      "expected": 320,
+      "before": 320,
+      "after": 320,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    },
+    {
+      "id": 19,
+      "expected": 22,
+      "before": 22,
+      "after": 22,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    },
+    {
+      "id": 20,
+      "expected": 300,
+      "before": 300,
+      "after": 300,
+      "old_flags": [
+        "Different answers. Writer 300, separate reader 200, recheck 200. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "flags": [
+        "Different answers. Writer 300, separate reader 200, recheck 200. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "proof": null
+    },
+    {
+      "id": 21,
+      "expected": 18,
+      "failure": "ValueError"
+    },
+    {
+      "id": 22,
+      "expected": 10,
+      "before": 11,
+      "after": 10,
+      "old_flags": [
+        "Different answers. Writer 11, separate reader 10, recheck 10. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "flags": [
+        "Different answers. Writer 11, separate reader 10, recheck 10. Verify the conditions manually. A repeated answer cannot override a conflict.",
+        "Model disagreement with the independent calculation. Review the corrected solution."
+      ],
+      "proof": "population",
+      "steps": [
+        "The population mean is 24 ÷ 4 = 6.",
+        "Square the distance of each observation from that mean. The squares are 16, 4, 4, 16.",
+        "Divide their sum by the full population size. 40 ÷ 4 = 10."
+      ]
+    },
+    {
+      "id": 23,
+      "expected": 20,
+      "before": 20,
+      "after": 20,
+      "old_flags": [
+        "Different answers. Writer 20, separate reader 120, recheck 120. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "flags": [
+        "Different answers. Writer 20, separate reader 120, recheck 120. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "proof": null
+    },
+    {
+      "id": 24,
+      "expected": 28,
+      "before": 28,
+      "after": 28,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    },
+    {
+      "id": 25,
+      "expected": 43,
+      "before": 30,
+      "after": 43,
+      "old_flags": [
+        "Different answers. Writer 30, separate reader 42, recheck 42. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "flags": [
+        "Different answers. Writer 30, separate reader 42, recheck 42. Verify the conditions manually. A repeated answer cannot override a conflict.",
+        "Model disagreement with the independent calculation. Review the corrected solution."
+      ],
+      "proof": "multiples",
+      "steps": [
+        "Test every integer from 1 through 120 against 4, 9, 25.",
+        "Of 120 integers, 77 have no matching divisor, 39 have one and 4 have several.",
+        "Count those with at least one matching divisor. The result is 43."
+      ]
+    },
+    {
+      "id": 26,
+      "expected": 350,
+      "before": 381,
+      "after": 350,
+      "old_flags": [],
+      "flags": [
+        "Model disagreement with the independent calculation. Review the corrected solution."
+      ],
+      "proof": "groups",
+      "steps": [
+        "Split the 5 seats by group. Require at least 2 poets and 2 painters. Within each group order does not matter.",
+        "Choose 2 of 5 poets and 3 of 6 painters. This gives 10 × 20 = 200 committees.",
+        "Choose 3 of 5 poets and 2 of 6 painters. This gives 10 × 15 = 150 committees.",
+        "The cases cannot overlap. Their sum is 350."
+      ]
+    },
+    {
+      "id": 27,
+      "expected": 2,
+      "before": 2,
+      "after": 2,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    },
+    {
+      "id": 28,
+      "expected": 30,
+      "failure": "ValueError"
+    },
+    {
+      "id": 29,
+      "expected": 8,
+      "before": 8,
+      "after": 8,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    },
+    {
+      "id": 30,
+      "expected": 480,
+      "before": 280,
+      "after": 280,
+      "old_flags": [
+        "Different answers. The writer found 280 and the separate reading gave 480."
+      ],
+      "flags": [
+        "Different answers. The writer found 280 and the separate reading gave 480."
+      ],
+      "proof": null
+    },
+    {
+      "id": 31,
+      "expected": 3,
+      "before": 3,
+      "after": 3,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    },
+    {
+      "id": 32,
+      "expected": 3,
+      "before": 3,
+      "after": 3,
+      "old_flags": [
+        "Different answers. Writer 3, separate reader 6, recheck 6. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "flags": [
+        "Different answers. Writer 3, separate reader 6, recheck 6. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "proof": null
+    },
+    {
+      "id": 33,
+      "expected": 58,
+      "before": 58,
+      "after": 58,
+      "old_flags": [
+        "Different answers. Writer 58, separate reader 61, recheck 68. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "flags": [
+        "Different answers. Writer 58, separate reader 61, recheck 68. Verify the conditions manually. A repeated answer cannot override a conflict.",
+        "Model disagreement with the independent calculation. Review the corrected solution."
+      ],
+      "proof": "multiples",
+      "steps": [
+        "Test every integer from 1 through 250 against 6, 10, 15.",
+        "Of 250 integers, 184 have no matching divisor, 58 have one and 8 have several.",
+        "Count those with exactly one matching divisor. The result is 58."
+      ]
+    },
+    {
+      "id": 34,
+      "expected": 17,
+      "before": 17,
+      "after": 17,
+      "old_flags": [
+        "Different answers. Writer 17, separate reader 16, recheck 16. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "flags": [
+        "Different answers. Writer 17, separate reader 16, recheck 16. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "proof": null
+    },
+    {
+      "id": 35,
+      "expected": 165,
+      "before": 165,
+      "after": 165,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "pipeline": 2,
+  "rule": 10,
+  "args": [
+    256,
+    32
+  ],
+  "variant": 0,
+  "topic": "Mixtures",
+  "level": "Hard",
+  "skill": "Repeated replacement",
+  "unit": "L",
+  "stem": "At Willow Foods a tank holds 256 litres of pure apple juice. In each of two cycles, 32 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. Assume additive volumes. How many litres of the original juice remain after both cycles?",
+  "options": [
+    "224",
+    "192",
+    "196",
+    "60"
+  ],
+  "key": 2,
+  "hint": "Consider the fraction of juice that survives each withdrawal; the amount remaining after the second cycle is found by applying this survival fraction twice to the initial quantity.",
+  "steps": [
+    "Each withdrawal leaves a fraction 0.875 of the juice then present. The first leaves 224 L. Apply the same factor once more.",
+    "256 × (1 − 32/256)² = 196 L",
+    "Pitfall — Treating the second withdrawal as pure juice."
+  ],
+  "option_notes": [
+    "Stop after one withdrawal",
+    "Assume both withdrawals are pure juice",
+    "Correct result",
+    "Report water rather than juice"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-11",
+        "name": "Repeated replacement",
+        "method": "Each cycle retains the same fraction of the juice then present. Apply the retention factor twice.",
+        "trap": "Treating the second withdrawal as pure juice.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-12",
+        "name": "Reverse concentration",
+        "method": "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+        "trap": "Multiplying by the retention factor a second time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-18",
+        "name": "Target margin",
+        "method": "Work backwards from the target net receipt through both commission and discount factors.",
+        "trap": "Adding commission to discount incorrectly treats them as sharing the same base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 882.58,
+    "query": "Repeated replacement At Asha Foods a tank holds 108 litres of pure mango juice. In each of two cycles, 18 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. Assume additive volumes. How many litres of the original juice remain after both cycles?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "support": "After the first cycle, 256 - 32 = 224 litres of juice remain. Since 224 is 7/8 of 256, the fraction of juice remaining is 7/8. After the second cycle, 224 - 32 = 192 litres of juice remain. Since 192 is 7/8 of 224, the fraction of juice remaining is (7/8) * (7/8) = 49/64. The amount of juice remaining is 256 * (49/64) = 196 litres.",
+    "level": "Easy"
+  },
+  "read_hash": "30bf0d3ecd4f8315f232b49e4934b8fd702f22d9e8a2313ffdc14995149a68aa",
+  "seed": 1745883331,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Hard · Repeated replacement\nVerified reference: Each cycle retains the same fraction of the juice then present. Apply the retention factor twice. Treating the second withdrawal as pure juice. Related retrieved comparisons: Multiplying by the retention factor a second time. Adding commission to discount incorrectly treats them as sharing the same base.\nCandidates: 0. At Asha Foods a tank holds 108 litres of pure mango juice. In each of two cycles, 18 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. Assume additive volumes. How many litres of the original juice remain after both cycles?\n1. At Coral Foods a tank holds 27 litres of pure apple juice. In each of two cycles, 9 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. Assume additive volumes. How many litres of the original juice remain after both cycles?\n2. At Willow Foods a tank holds 256 litres of pure grape juice. In each of two cycles, 32 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. Assume additive volumes. How many litres of the original juice remain after both cycles?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "64e90825878e8400c6ceaa17f3e0365f251faa49c7d67758f7d101c496ebd280",
+      "response": "{\n  \"candidate\": 2,\n  \"context\": \"apple juice\",\n  \"hint\": \"Consider the fraction of juice that survives each withdrawal; the amount remaining after the second cycle is found by applying this survival fraction twice to the initial quantity.\",\"name\": \"Willow\"\n}",
+      "seconds": 4.004,
+      "tokens": 441
+    },
+    "reader": {
+      "prompt": "You are reviewing a CAT Quant question without seeing any solution or key. Determine if one answer follows. Quote a short exact fragment carrying a necessary condition. Grade by the shortest reasoning route: Easy for direct application, Medium for linked inputs, Hard for reverse or interacting constraints. Return no answer key. Question: At Willow Foods a tank holds 256 litres of pure apple juice. In each of two cycles, 32 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. Assume additive volumes. How many litres of the original juice remain after both cycles?",
+      "prompt_hash": "eb889a55fc62b14cf48361bfaaf3e4c34e1afd8842609c12b36c6a3db61df2b1",
+      "response": "{\n  \"level\": \"Easy\",\n  \"sufficient\": true,\n  \"support\": \"After the first cycle, 256 - 32 = 224 litres of juice remain. Since 224 is 7/8 of 256, the fraction of juice remaining is 7/8. After the second cycle, 224 - 32 = 192 litres of juice remain. Since 192 is 7/8 of 224, the fraction of juice remaining is (7/8) * (7/8) = 49/64. The amount of juice remaining is 256 * (49/64) = 196 litres.\"\n}",
+      "seconds": 5.536,
+      "tokens": 296
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement",
+      "Reader quote unmatched"
+    ],
+    "substitution": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "witnesses": [
+      "196"
+    ],
+    "nearest": {
+      "stem": "A shopkeeper in Chennai has 80 litres of pure orange juice. Each time, 20 litres of the well-mixed contents are removed and replaced by water. After two such cycles, how many litres of the original juice remain? Assume additive volumes.",
+      "score": 0.83387
+    }
+  }
+}

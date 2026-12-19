@@ -1,0 +1,162 @@
+[
+  {
+    "id": 10,
+    "brief": "Ask how many ordered triples (a,b,c) of positive integers satisfy a < b < c, a+b+c = 20 and c < a+b.",
+    "status": 200,
+    "seconds": 59.19,
+    "result": {
+      "stem": "How many ordered triples (a,b,c) of positive integers satisfy a < b < c, a+b+c = 20 and c < a+b?",
+      "options": [
+        16,
+        14,
+        4,
+        12
+      ],
+      "key": 2,
+      "answer": 4,
+      "steps": [
+        "Substitute c with 20-a-b in the inequality c < a+b to find valid ranges for a and b.",
+        "One matching case has a = 3, b = 8.",
+        "Count one for each match. The search gives 4 in total.",
+        "sum(1 for a in range(1, 20) for b in range(a+1, 20) if (20-a-b) > b and (20-a-b) < a+b) = 4"
+      ],
+      "level": "Hard",
+      "reason": "The route involves interacting constraints, case analysis or optimisation.",
+      "flags": [
+        "Different answers. Writer 4, separate reader 8, recheck 8. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "reader": {
+        "answer": 8,
+        "unique": true,
+        "route": "cases",
+        "reason": "Count triples summing to 20 with a<b<c, then subtract those violating c<a+b (which implies c>=11).",
+        "solution": "Count triples summing to 20 with a<b<c, then subtract those violating c<a+b (which implies c>=11). sum(1 for a in range(1, 7) for b in range(a+1, 11) for c in range(b+1, 21) if a+b+c==20) - sum(1 for a in range(1, 7) for b in range(a+1, 11) for c in range(b+1, 21) if a+b+c==20 and c>=11) = 8"
+      },
+      "proposed": [
+        12,
+        14,
+        16,
+        18
+      ],
+      "model": "athena:9b",
+      "seed": 843058097,
+      "inference": {
+        "queue_seconds": 0.0,
+        "calls": [
+          {
+            "role": "writer",
+            "started": 1797665112.919484,
+            "finished": 1797665133.1623938,
+            "tokens": 132,
+            "eval_ns": 11137667000,
+            "done": "stop",
+            "prompt_hash": "a2223e5df03be94690678127cac52a83bbeccbc0a01cad307081758742ab2b10"
+          },
+          {
+            "role": "reader",
+            "started": 1797665133.1993802,
+            "finished": 1797665153.3230548,
+            "tokens": 161,
+            "eval_ns": 17821957000,
+            "done": "stop",
+            "prompt_hash": "92c2b90ac635cdcb38f79b8d9160c09db0d1680f300623f58ec7ddf324e8c8a5"
+          },
+          {
+            "role": "reader",
+            "started": 1797665153.34185,
+            "finished": 1797665171.5662718,
+            "tokens": 161,
+            "eval_ns": 15529088000,
+            "done": "stop",
+            "prompt_hash": "4c54b2d0d5c85aa49762fde9bf000efba0c1c39676c000831cddbdf600a351b5"
+          }
+        ]
+      },
+      "review_required": true
+    }
+  },
+  {
+    "id": 11,
+    "brief": "A box contains cards individually labelled from 1 through 16. Ask how many unordered pairs of distinct cards have both an odd sum and an absolute difference of at least 5.",
+    "status": 200,
+    "seconds": 61.5,
+    "result": {
+      "stem": "A box contains cards labelled 1 through 16. How many unordered pairs of distinct cards have both an odd sum and an absolute difference of at least 5?",
+      "options": [
+        48,
+        64,
+        56,
+        52
+      ],
+      "key": 3,
+      "answer": 52,
+      "steps": [
+        "An odd sum requires one odd and one even number, so count valid pairs by multiplying the count of odds by evens and subtracting those with a difference less than 5.",
+        "8*8 - sum(1 for i in range(1,9) if i%2==1 for j in range(i+1,9) if (j-i)<5) = 52"
+      ],
+      "level": "Hard",
+      "reason": "Several restrictions must be satisfied simultaneously.",
+      "flags": [
+        "Different answers. Writer 52, separate reader 66, recheck 36. Verify the conditions manually. A repeated answer cannot override a conflict.",
+        "Counting check failed. Among 16 consecutive labels, each odd gap d of at least 5 permits 16 \u2212 d pairs. Their total cannot exceed 36. The draft gives 52."
+      ],
+      "reader": {
+        "answer": 66,
+        "unique": true,
+        "route": "cases",
+        "reason": "Count pairs of distinct odd and even numbers where the difference is at least 5, then sum the valid combinations.",
+        "solution": "Count pairs of distinct odd and even numbers where the difference is at least 5, then sum the valid combinations. sum(1 for o in range(1, 17, 2) for e in range(1, 17, 2) if abs(o - e) >= 5) + sum(1 for o in range(2, 17, 2) for e in range(1, 17, 2) if abs(o - e) >= 5) = 66"
+      },
+      "proposed": [
+        48,
+        56,
+        64,
+        72
+      ],
+      "model": "athena:9b",
+      "seed": 1061418225,
+      "inference": {
+        "queue_seconds": 0.0,
+        "calls": [
+          {
+            "role": "writer",
+            "started": 1797665112.9216223,
+            "finished": 1797665135.3870344,
+            "tokens": 138,
+            "eval_ns": 13572406000,
+            "done": "stop",
+            "prompt_hash": "ebe3419dd97a934a0852dc438e96e954a1d5c4d336ee137c4401350e6ff9d576"
+          },
+          {
+            "role": "reader",
+            "started": 1797665135.396597,
+            "finished": 1797665147.3592038,
+            "tokens": 115,
+            "eval_ns": 9661691000,
+            "done": "stop",
+            "prompt_hash": "8add67b809b1b6a0905b0f8433e03d2eb6c5970b01f005c0de114dbebabfc23a"
+          },
+          {
+            "role": "reader",
+            "started": 1797665147.3700278,
+            "finished": 1797665164.04524,
+            "tokens": 142,
+            "eval_ns": 14077675000,
+            "done": "stop",
+            "prompt_hash": "96d939c1911efebec23fd2a3755ad50c9c92e93010e2044044f0d6ef0f8f89ff"
+          },
+          {
+            "role": "reader",
+            "started": 1797665164.094949,
+            "finished": 1797665173.9942384,
+            "tokens": 100,
+            "eval_ns": 6951898000,
+            "done": "stop",
+            "prompt_hash": "01901953646ca4a7e12b7d1eeeada309ea9c5dfdd84e3bee928f6a5384288464"
+          }
+        ]
+      },
+      "review_required": true
+    }
+  }
+]

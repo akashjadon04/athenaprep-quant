@@ -1,0 +1,111 @@
+{
+  "pipeline": 2,
+  "rule": 16,
+  "args": [
+    720,
+    20,
+    20
+  ],
+  "variant": 0,
+  "topic": "Percentages",
+  "level": "Medium",
+  "skill": "Equal selling prices",
+  "unit": "Rs",
+  "stem": "At Maple Stores two different suitcases sell for Rs 720 each. The first sale earns 20% profit on its cost and the second incurs 20% loss on its cost. What is the combined loss in rupees?",
+  "options": [
+    "120",
+    "60",
+    "144",
+    "0"
+  ],
+  "key": 1,
+  "hint": "Determine the cost price of each item by reversing the percentage given on the selling price. Sum these costs to find the total investment, then subtract the total selling price to find the net loss.",
+  "steps": [
+    "Divide each selling price by its own multiplier. The costs are 600 and 900 rupees. Receipts total 1440 rupees.",
+    "720 × 100/120 + 720 × 100/80 − 1440 = 60 Rs",
+    "Check — At the two stated rates, 600 × 120/100 and 900 × 80/100 both give 720 rupees.",
+    "Pitfall — Averaging profit and loss rates assumes equal costs."
+  ],
+  "option_notes": [
+    "Report the profit on the first sale",
+    "Correct result",
+    "Apply only the loss percentage",
+    "Assume equal selling prices imply a wash"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-17",
+        "name": "Break-even sale",
+        "method": "Recover both costs independently by inverting their sale multipliers. Compare their sum with total sales.",
+        "trap": "Averaging profit and loss rates assumes equal costs.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-14",
+        "name": "Reverse markup",
+        "method": "Express the sale as a multiple of cost. Invert the profit multiplier.",
+        "trap": "Subtracting the profit percentage from the selling price uses the wrong base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-18",
+        "name": "Target margin",
+        "method": "Work backwards from the target net receipt through both commission and discount factors.",
+        "trap": "Adding commission to discount incorrectly treats them as sharing the same base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 138.2,
+    "query": "Break-even sale At Lotus Stores two different watches sell for Rs 720 each. The first sale earns 20% profit on its cost and the second incurs 20% loss on its cost. What is the combined loss in rupees?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Hard",
+    "fact": 1,
+    "support": "The first sale earns 20% profit on its cost and the second incurs 20% loss on its cost."
+  },
+  "read_hash": "89c15639473768b32bfc2efb3b696025f3f26c6b6b79552813ba66438bd0583a",
+  "seed": 342881,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: Original Indian business or travel context\nIntended level and method: Hard · Break-even sale\nVerified reference: Recover both costs independently by inverting their sale multipliers. Compare their sum with total sales. Averaging profit and loss rates assumes equal costs. Related retrieved comparisons: Subtracting the profit percentage from the selling price uses the wrong base. Adding commission to discount incorrectly treats them as sharing the same base.\nCandidates: 0. At Lotus Stores two different watches sell for Rs 720 each. The first sale earns 20% profit on its cost and the second incurs 20% loss on its cost. What is the combined loss in rupees?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "0e33cce8c1fc4312ccaa8f7e6ac931d8f751598a02d8bb7dd99b1e508b1ad9cc",
+      "response": "{\n  \"candidate\": 0,\n  \"context\": \"suitcases\",\n  \"hint\": \"Determine the cost price of each item by reversing the percentage given on the selling price. Sum these costs to find the total investment, then subtract the total selling price to find the net loss.\",\n  \"name\": \"Maple\"\n}",
+      "seconds": 5.802,
+      "tokens": 337
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. At Maple Stores two different suitcases sell for Rs 720 each. 1. The first sale earns 20% profit on its cost and the second incurs 20% loss on its cost.\nQuestion: What is the combined loss in rupees?",
+      "prompt_hash": "b13c7cc2e7ec30ba6019a1b208d6c1c525c3f6bb364620f5fcb83e9e22d6fa26",
+      "response": "{\n  \"fact\": 1,\n  \"level\": \"Hard\",\n  \"sufficient\": true\n}",
+      "seconds": 2.096,
+      "tokens": 197
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement",
+      "Reclassified from Hard"
+    ],
+    "substitution": [
+      false,
+      true,
+      false,
+      false
+    ],
+    "witnesses": [
+      "60"
+    ],
+    "nearest": null
+  },
+  "edition": 1,
+  "target_level": "Hard",
+  "level_reason": "Reverse each sale separately and compare totals."
+}

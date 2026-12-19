@@ -1,0 +1,109 @@
+{
+  "pipeline": 2,
+  "rule": 5,
+  "args": [
+    78,
+    27,
+    90,
+    13
+  ],
+  "variant": 0,
+  "topic": "Motion",
+  "level": "Hard",
+  "skill": "Schedule gap",
+  "unit": "km",
+  "stem": "A train must reach Kochi at a fixed time. For the same departure time and route, travelling at 78 km/h makes it 27 minutes late, while travelling at 90 km/h makes it 13 minutes early. There are no stops. Find the length of the route in km.",
+  "options": [
+    "136.5",
+    "390",
+    "19.5",
+    "35.1"
+  ],
+  "key": 1,
+  "hint": "The fixed arrival time acts as the anchor. The difference in speeds creates a difference in travel durations, which must be reconciled with the sum of the early and late time margins to isolate the distance.",
+  "steps": [
+    "Going faster saves 27 + 13 = 40 minutes because the arrivals straddle the scheduled time. The saving per km is 60/78 − 60/90 = 4/39 min. Divide the time gap by the saving per km.",
+    "((27 + 13)/60) ÷ (1/78 − 1/90) = 390 km",
+    "Check — The durations are 300 and 260 min. Their difference is 40 min as required.",
+    "Pitfall — Subtracting the early margin from the lateness."
+  ],
+  "option_notes": [
+    "Subtract the early and late margins",
+    "Correct result",
+    "Use only the early margin",
+    "Use only the late margin"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-02",
+        "name": "Closing speed",
+        "method": "When vehicles approach each other, the gap closes at the sum of their speeds.",
+        "trap": "Subtracting rates as in an overtaking problem.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 169.06,
+    "query": "Schedule gap A coach must reach Kochi at a fixed time. For the same departure time and route, travelling at 78 km/h makes it 27 minutes late, while travelling at 90 km/h makes it 13 minutes early. There are no stops. Find the length of the route in km.",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Hard",
+    "fact": 1,
+    "support": "For the same departure time and route, travelling at 78 km/h makes it 27 minutes late, while travelling at 90 km/h makes it 13 minutes early."
+  },
+  "read_hash": "6813ef4b72f882c97ecc20f1658698ab9afe7ef55009732ced8b4273ebb51e33",
+  "seed": 239934,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: Original Indian business or travel context\nIntended level and method: Hard · Schedule gap\nVerified reference: The difference between the two journey times equals the sum of the early and late margins. Distances match. Subtracting the early margin from the lateness. Related retrieved comparisons: Subtracting rates as in an overtaking problem. Confusing driving time with total elapsed time.\nCandidates: 0. A coach must reach Kochi at a fixed time. For the same departure time and route, travelling at 78 km/h makes it 27 minutes late, while travelling at 90 km/h makes it 13 minutes early. There are no stops. Find the length of the route in km.\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "5bd6103d911fd6717b98d91250046837287bf3c055f51d192e203e5c97725d83",
+      "response": "{\n  \"candidate\": 0,\n  \"context\": \"train\",\n  \"hint\": \"The fixed arrival time acts as the anchor. The difference in speeds creates a difference in travel durations, which must be reconciled with the sum of the early and late time margins to isolate the distance.\",\"name\": \"Kochi\"}",
+      "seconds": 5.322,
+      "tokens": 336
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. A train must reach Kochi at a fixed time. 1. For the same departure time and route, travelling at 78 km/h makes it 27 minutes late, while travelling at 90 km/h makes it 13 minutes early. 2. There are no stops.\nQuestion: Find the length of the route in km.",
+      "prompt_hash": "4a63794020cce70d3b180d559e54b9fa2a44cf6035ab56795da40f4c3d53706a",
+      "response": "{\n  \"fact\": 1,\n  \"level\": \"Hard\",\n  \"sufficient\": true\n}",
+      "seconds": 3.008,
+      "tokens": 213
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [],
+    "substitution": [
+      false,
+      true,
+      false,
+      false
+    ],
+    "witnesses": [
+      "390"
+    ],
+    "nearest": null
+  },
+  "edition": 1,
+  "target_level": "Hard",
+  "level_reason": "Solve the same route under two different schedule constraints."
+}

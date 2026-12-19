@@ -1,0 +1,12 @@
+{
+  "inputs": "c28d36f6d4a2efcdc9cc33647a7de0524ee8434c2076c4a4b6c07c821a00db15",
+  "policy": {
+    "app/checked_open.py": "90744e8bcd979be6e23643d78199403922495023eaa1031c4daa357f0dcf1ab3",
+    "app/refinery.py": "9d78d4c0f279c062bbd9a4f76045550e0833befebd1c1f9bc2720bd1cf2b6740",
+    "app/open_math.py": "75758e31f7d6d0060e8a2b87121644aa5dff4c27e0888057b58d4870dee06916",
+    "scripts/field_sample.py": "1c0ad6f35b8d81ba3a44dbfda4d3d9753c896ed6e190d598e895f90b590cfd93"
+  },
+  "count": 8,
+  "model": "athena:4b",
+  "seed": 680135
+}

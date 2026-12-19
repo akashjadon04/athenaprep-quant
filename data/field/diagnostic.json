@@ -1,0 +1,104 @@
+{
+  "stats": {
+    "before": {
+      "assigned": 8,
+      "produced": 7,
+      "correct": 5,
+      "unflagged": 3,
+      "wrong_unflagged": 1
+    },
+    "after": {
+      "assigned": 8,
+      "produced": 7,
+      "correct": 5,
+      "unflagged": 3,
+      "wrong_unflagged": 1
+    }
+  },
+  "rows": [
+    {
+      "id": 0,
+      "expected": 94,
+      "before": 94,
+      "after": 94,
+      "old_flags": [
+        "Different answers. Writer 94, separate reader 1406, recheck 1406. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "flags": [
+        "Different answers. Writer 94, separate reader 1406, recheck 1406. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "proof": null
+    },
+    {
+      "id": 1,
+      "expected": 15,
+      "failure": "ValueError"
+    },
+    {
+      "id": 2,
+      "expected": 3,
+      "before": 3,
+      "after": 3,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    },
+    {
+      "id": 3,
+      "expected": 19,
+      "before": 2,
+      "after": 2,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    },
+    {
+      "id": 4,
+      "expected": 20,
+      "before": 30,
+      "after": 30,
+      "old_flags": [
+        "Different answers. Writer 30, separate reader 20, recheck 20. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "flags": [
+        "Different answers. Writer 30, separate reader 20, recheck 20. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "proof": null
+    },
+    {
+      "id": 5,
+      "expected": 66,
+      "before": 66,
+      "after": 66,
+      "old_flags": [
+        "Different answers. Writer 66, separate reader -9, recheck 48. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "flags": [
+        "Different answers. Writer 66, separate reader -9, recheck 48. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "proof": null
+    },
+    {
+      "id": 6,
+      "expected": 15,
+      "before": 15,
+      "after": 15,
+      "old_flags": [
+        "Different answers. Writer 15, separate reader 30, recheck 15. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "flags": [
+        "Different answers. Writer 15, separate reader 30, recheck 15. Verify the conditions manually. A repeated answer cannot override a conflict."
+      ],
+      "proof": null
+    },
+    {
+      "id": 7,
+      "expected": 36,
+      "before": 36,
+      "after": 36,
+      "old_flags": [],
+      "flags": [],
+      "proof": null
+    }
+  ]
+}

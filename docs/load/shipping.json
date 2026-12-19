@@ -1,0 +1,57 @@
+{
+  "port": 18765,
+  "bank": 74,
+  "keepalive": 24,
+  "failures": {},
+  "extended": true,
+  "profiles": [
+    {
+      "concurrency": 1,
+      "requests": 60,
+      "errors": 0,
+      "seconds": 0.454,
+      "rps": 132.2,
+      "p50": 5.8,
+      "p95": 15.1,
+      "p99": 17.4,
+      "max": 17.4
+    },
+    {
+      "concurrency": 8,
+      "requests": 240,
+      "errors": 0,
+      "seconds": 1.246,
+      "rps": 192.6,
+      "p50": 35.9,
+      "p95": 76.7,
+      "p99": 132.0,
+      "max": 164.2
+    },
+    {
+      "concurrency": 24,
+      "requests": 480,
+      "errors": 0,
+      "seconds": 3.654,
+      "rps": 131.4,
+      "p50": 113.8,
+      "p95": 491.7,
+      "p99": 656.8,
+      "max": 859.0
+    }
+  ],
+  "clock": "milliseconds, end to end, including JSON verification",
+  "writes": {
+    "retries": 16,
+    "batches": 1,
+    "completed": 1,
+    "model": "athena:4b",
+    "seconds": 9.92,
+    "status": "review",
+    "proof": [
+      "99"
+    ],
+    "digest": "8c77171cc506435298e22dda72b2cc3939b314ce836f71f8034b34086b8c2b81",
+    "reads_during": 230,
+    "read_errors": 0
+  }
+}

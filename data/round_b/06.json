@@ -1,0 +1,111 @@
+{
+  "pipeline": 2,
+  "rule": 4,
+  "args": [
+    60,
+    40,
+    31,
+    45
+  ],
+  "variant": 1,
+  "topic": "Motion",
+  "level": "Hard",
+  "skill": "Hidden distance",
+  "unit": "min",
+  "stem": "A shuttle based in Bhopal travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 31-minute halt, the overall average speed is 45 km/h. How many more minutes does the slower leg take than the faster leg, excluding the halt?",
+  "options": [
+    "186",
+    "279",
+    "124",
+    "93"
+  ],
+  "key": 3,
+  "hint": "The average speed of 45 km/h represents the total distance divided by the total time, which includes the pause. To find the unknown time difference, first calculate the total time required to cover the distance at the average speed, subtract the halt duration to get the pure driving time, then use the relationship between the two speeds and the equal distances to solve for the specific leg durations.",
+  "steps": [
+    "Let D be the total km. Moving time is D/120 + D/80 hours. Total time D/45 includes 31/60 hours at rest. Subtract moving time and solve for D.",
+    "(31/60) ÷ (1/45 − 1/120 − 1/80) = 372 km",
+    "Each leg is 186 km. The two driving times are 186 and 279 minutes. Take the difference. The answer is 93 min.",
+    "Pitfall — Equal driving times give a different moving speed."
+  ],
+  "option_notes": [
+    "Report the faster leg",
+    "Report the slower leg",
+    "Count the stop as extra driving time",
+    "Correct result"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-05",
+        "name": "Hidden distance",
+        "method": "Equal lengths require the harmonic mean while moving. Elapsed time includes the pause. Solve the resulting linear equation for the distance.",
+        "trap": "Equal driving times give a different moving speed.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-03",
+        "name": "Return journey",
+        "method": "Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times.",
+        "trap": "Taking the arithmetic mean assumes equal driving times.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 293.82,
+    "query": "Hidden distance A tour bus based in Surat travels two legs of equal distance at 96 and 64 km/h respectively. Including a single 12-minute halt, the overall average speed is 72 km/h. How many more minutes does the slower leg take than the faster leg, excluding the halt?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "support": "The problem provides the speeds for both legs (60 km/h and 40 km/h), the total average speed (45 km/h), and the halt duration (31 minutes), which allows setting up an equation for the distance $d$ using the formula $\\text{Average Speed} = \\frac{\\text{Total Distance}}{\\text{Total Time}}$. Solving for $d$ yields a specific value, from which the time taken for each leg can be calculated directly, making the comparison of their durations possible without needing the answer key.",
+    "level": "Medium"
+  },
+  "read_hash": "0c56110212063efbb89730a94f4e141d5384a3f3d8c835db72b4176be65e6a2b",
+  "seed": 428400991,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Hard · Hidden distance\nVerified reference: Equal lengths require the harmonic mean while moving. Elapsed time includes the pause. Solve the resulting linear equation for the distance. Equal driving times give a different moving speed. Related retrieved comparisons: Taking the arithmetic mean assumes equal driving times. Subtracting the early margin from the lateness.\nCandidates: 0. A tour bus based in Surat travels two legs of equal distance at 96 and 64 km/h respectively. Including a single 12-minute halt, the overall average speed is 72 km/h. How many more minutes does the slower leg take than the faster leg, excluding the halt?\n1. A shuttle based in Bhopal travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 31-minute halt, the overall average speed is 45 km/h. How many more minutes does the slower leg take than the faster leg, excluding the halt?\n2. A taxi based in Mumbai travels two legs of equal distance at 90 and 60 km/h respectively. Including a single 35-minute halt, the overall average speed is 66 km/h. How many more minutes does the slower leg take than the faster leg, excluding the halt?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "49c99d37b81e480809f45490ea3d214c43047cbba9bae58e4125d269c358fbec",
+      "response": "{\n  \"candidate\": 1,\n  \"context\": \"shuttle\",\n  \"hint\": \"The average speed of 45 km/h represents the total distance divided by the total time, which includes the pause. To find the unknown time difference, first calculate the total time required to cover the distance at the average speed, subtract the halt duration to get the pure driving time, then use the relationship between the two speeds and the equal distances to solve for the specific leg durations.\",\"name\": \"Bhopal\"\n}",
+      "seconds": 5.268,
+      "tokens": 501
+    },
+    "reader": {
+      "prompt": "You are reviewing a CAT Quant question without seeing any solution or key. Determine if one answer follows. Quote a short exact fragment carrying a necessary condition. Grade by the shortest reasoning route: Easy for direct application, Medium for linked inputs, Hard for reverse or interacting constraints. Return no answer key. Question: A shuttle based in Bhopal travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 31-minute halt, the overall average speed is 45 km/h. How many more minutes does the slower leg take than the faster leg, excluding the halt?",
+      "prompt_hash": "2d762ff8358d17ebd5d422b5e71610cf5c698de9d90d63bee3660aea41c2e6af",
+      "response": "{\n  \"level\": \"Medium\",\n  \"sufficient\": true,\n  \"support\": \"The problem provides the speeds for both legs (60 km/h and 40 km/h), the total average speed (45 km/h), and the halt duration (31 minutes), which allows setting up an equation for the distance $d$ using the formula $\\\\text{Average Speed} = \\\\frac{\\\\text{Total Distance}}{\\\\text{Total Time}}$. Solving for $d$ yields a specific value, from which the time taken for each leg can be calculated directly, making the comparison of their durations possible without needing the answer key.\"\n}",
+      "seconds": 4.771,
+      "tokens": 278
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement",
+      "Reader quote unmatched"
+    ],
+    "substitution": [
+      false,
+      false,
+      false,
+      true
+    ],
+    "witnesses": [
+      "93"
+    ],
+    "nearest": {
+      "stem": "A taxi based in Bhopal travels two legs of equal distance at 72 and 48 km/h respectively. Including a single 35-minute halt, the overall average speed is 54 km/h. Find the total distance in km.",
+      "score": 0.86733
+    }
+  }
+}

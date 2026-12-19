@@ -1,0 +1,35 @@
+{
+  "stem": "A circular park has a radius of 14 metres. Using the value of π = 22/7, calculate the circumference of the park in metres.",
+  "options": [
+    88,
+    88,
+    176,
+    44
+  ],
+  "key": 0,
+  "answer": 88,
+  "flags": [
+    "Equivalent options"
+  ],
+  "level": "Easy",
+  "reason": "Circumference = 2 * pi * radius",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: A circular park has radius 14 metres. Use π = 22/7 and ask for the circumference in metres.\nVerified integer key for distractor design only: 88",
+      "prompt_hash": "17c11f57efc9c9f0576beac16ff634ef1482cdc3addf16b60fee3b72ef3f7b7a",
+      "response": "{\n  \"first_error\": 88,\n  \"question\": \"A circular park has a radius of 14 metres. Using the value of π = 22/7, calculate the circumference of the park in metres.\",\n  \"second_error\": 44,\n  \"third_error\": 176\n}",
+      "seconds": 2.614,
+      "tokens": 191
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: A circular park has a radius of 14 metres. Using the value of π = 22/7, calculate the circumference of the park in metres.",
+      "prompt_hash": "dfd63bffed23e003800bb51e8e593b0431c8ee108796e22dc5c8ed766bb9190b",
+      "response": "{\n  \"route\": \"Direct\",\n  \"shortest_method\": \"Circumference = 2 * pi * radius\"\n}",
+      "seconds": 2.022,
+      "tokens": 184
+    }
+  },
+  "steps": [
+    "The diameter is 28 metres. Multiply by 22/7 for a circumference of 88 metres."
+  ]
+}

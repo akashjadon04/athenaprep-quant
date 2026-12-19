@@ -1,0 +1,108 @@
+{
+  "pipeline": 2,
+  "rule": 8,
+  "args": [
+    84,
+    20,
+    12
+  ],
+  "variant": 0,
+  "topic": "Mixtures",
+  "level": "Medium",
+  "skill": "Dilution",
+  "unit": "kg",
+  "stem": "At Banyan Labs an 84 kg batch of salt solution is 20% salt by mass. Pure water is added until the concentration falls to 12% salt by mass. Nothing is removed. How many kg of water are added?",
+  "options": [
+    "50.4",
+    "140",
+    "56",
+    "6.72"
+  ],
+  "key": 2,
+  "hint": "Recall that the actual amount of salt does not change when water is added. Calculate the new total weight by dividing the fixed salt amount by the new percentage, then subtract the original total weight to find the water added.",
+  "steps": [
+    "The salt mass stays at 16.8 kg. At 12% salt the final mass must be 140 kg. Subtract 84 kg.",
+    "84 × 20/12 − 84 = 56 kg",
+    "Check — 12% of 140 kg equals the original 16.8 kg of salt.",
+    "Pitfall — Reporting the final mass instead of the water added."
+  ],
+  "option_notes": [
+    "Invert the concentration ratio",
+    "Report final mass",
+    "Correct result",
+    "Apply the percentage-point change to the initial mass"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-09",
+        "name": "Dilution",
+        "method": "Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.",
+        "trap": "Reporting the final mass instead of the water added.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-12",
+        "name": "Reverse concentration",
+        "method": "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+        "trap": "Multiplying by the retention factor a second time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-07",
+        "name": "Dissolved mass",
+        "method": "Multiply the original mass by the sugar fraction. Add only the new pure sugar.",
+        "trap": "Applying the original percentage to the enlarged mass.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 140.61,
+    "query": "Dilution At Banyan Labs a 84 kg batch of brine is 20% salt by mass. Pure water is added until the concentration falls to 12% salt by mass. Nothing is removed. How many kg of water are added?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Medium",
+    "fact": 1,
+    "support": "Pure water is added until the concentration falls to 12% salt by mass."
+  },
+  "read_hash": "e4db9c9d92306d60a5942e926dab0b140a45b48146e482a7d90c65a84107338c",
+  "seed": 263691,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: Original Indian business or travel context\nIntended level and method: Medium · Dilution\nVerified reference: Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass. Reporting the final mass instead of the water added. Related retrieved comparisons: Multiplying by the retention factor a second time. Applying the original percentage to the enlarged mass.\nCandidates: 0. At Banyan Labs a 84 kg batch of brine is 20% salt by mass. Pure water is added until the concentration falls to 12% salt by mass. Nothing is removed. How many kg of water are added?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "f42eb61cfa9ac6094b17eeab2f0a54bbeadfdd0869582746c87f75e660bfb1b0",
+      "response": "{\n  \"candidate\": 0,\n  \"context\": \"salt solution\",\n  \"hint\": \"Recall that the actual amount of salt does not change when water is added. Calculate the new total weight by dividing the fixed salt amount by the new percentage, then subtract the original total weight to find the water added.\",\n  \"name\": \"Banyan\"\n}",
+      "seconds": 5.8,
+      "tokens": 336
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. At Banyan Labs a 84 kg batch of salt solution is 20% salt by mass. 1. Pure water is added until the concentration falls to 12% salt by mass. 2. Nothing is removed.\nQuestion: How many kg of water are added?",
+      "prompt_hash": "a5aac8cfec7df22280f5a34dd4ade0160020c230194ffd28f83d3036f3448e7e",
+      "response": "{\n  \"fact\": 1,\n  \"level\": \"Medium\",\n  \"sufficient\": true\n}",
+      "seconds": 2.737,
+      "tokens": 200
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [],
+    "substitution": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "witnesses": [
+      "56"
+    ],
+    "nearest": null
+  },
+  "edition": 1,
+  "target_level": "Medium",
+  "level_reason": "Conserve salt, find final mass and take the difference."
+}

@@ -1,0 +1,35 @@
+{
+  "stem": "A convex polygon has exactly 11 sides. What is the sum of its interior angles in degrees?",
+  "options": [
+    1800,
+    1980,
+    1620,
+    1620
+  ],
+  "key": 2,
+  "answer": 1620,
+  "flags": [
+    "Equivalent options"
+  ],
+  "level": "Easy",
+  "reason": "Sum = (n-2) × 180° = 9 × 180°.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Give a convex polygon with 11 sides. Ask for the sum of its interior angles in degrees.\nVerified integer key for distractor design only: 1620",
+      "prompt_hash": "abba7523445321e673390f383080993b1b76cae3a2643d783a4c292fe024e6df",
+      "response": "{\n  \"first_error\": 1620,\n  \"question\": \"A convex polygon has exactly 11 sides. What is the sum of its interior angles in degrees?\",\n  \"second_error\": 1800,\n  \"third_error\": 1980\n}",
+      "seconds": 2.322,
+      "tokens": 181
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: A convex polygon has exactly 11 sides. What is the sum of its interior angles in degrees?",
+      "prompt_hash": "4d7ffdf793b306c2c6f069c2bc1bdcb98d2e99aa2f074ae4f111084886dbf247",
+      "response": "{\n  \"route\": \"Direct\",\n  \"shortest_method\": \"Sum = (n-2) × 180° = 9 × 180°.\"\n}",
+      "seconds": 1.628,
+      "tokens": 163
+    }
+  },
+  "steps": [
+    "Triangulate from one vertex into 9 triangles. Each contributes 180 degrees, so the sum is 1620."
+  ]
+}

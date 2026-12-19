@@ -1,0 +1,40 @@
+{
+  "stem": "A rhombus has diagonals measuring 12 cm and 16 cm respectively. What is the area of the rhombus in square centimeters?",
+  "options": [
+    96,
+    64,
+    48,
+    128
+  ],
+  "key": 0,
+  "answer": 96,
+  "flags": [],
+  "level": "Easy",
+  "reason": "Area = (d1 × d2) / 2 = (12 × 16) / 2",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Rhombus diagonals are 12 and 16 cm. Ask for its area in square cm.\nVerified integer key for distractor design only: 96",
+      "prompt_hash": "b4fc8a5dbad65ef557e596544d17dedef73d8e6ab38a5d7b4b4826ce3aa88657",
+      "response": "{\n  \"first_error\": 48,\n  \"question\": \"A rhombus has diagonals measuring 12 cm and 16 cm respectively. What is the area of the rhombus in square centimeters?\",\n  \"second_error\": 64,\n  \"third_error\": 128\n}",
+      "seconds": 2.67,
+      "tokens": 188
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: A rhombus has diagonals measuring 12 cm and 16 cm respectively. What is the area of the rhombus in square centimeters?",
+      "prompt_hash": "faa60d55171385dc701802021a58f8b0438bb5751f91d12b01991c8e79e36087",
+      "response": "{\n  \"route\": \"Direct\",\n  \"shortest_method\": \"Area = (d1 × d2) / 2 = (12 × 16) / 2\"\n}",
+      "seconds": 1.678,
+      "tokens": 177
+    }
+  },
+  "proposed": [
+    64,
+    128,
+    48,
+    96
+  ],
+  "proposal_flags": [],
+  "steps": [
+    "The diagonals split the rhombus into four right triangles, each with legs 6 and 8. Their areas add to 4 × 24 = 96 square cm."
+  ]
+}

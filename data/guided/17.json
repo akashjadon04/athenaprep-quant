@@ -1,0 +1,35 @@
+{
+  "stem": "How many ordered triples of nonnegative integers “(a, b, c)” satisfy the conditions that a + b + c = 14 and each of a, b, and c is at most 6?",
+  "options": [
+    21,
+    42,
+    15,
+    15
+  ],
+  "key": 2,
+  "answer": 15,
+  "flags": [
+    "Equivalent options"
+  ],
+  "level": "Hard",
+  "reason": "Use inclusion-exclusion on total solutions minus those violating the upper bound of 6.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Count ordered triples of nonnegative integers with sum 14, each entry at most 6.\nVerified integer key for distractor design only: 15",
+      "prompt_hash": "84cdafc41520ba913b1c938263664db20f8f0be3886151da3751db75eaa2fa5c",
+      "response": "{\n  \"first_error\": 15,\n  \"question\": \"How many ordered triples of nonnegative integers \\u201c(a, b, c)\\u201d satisfy the conditions that a + b + c = 14 and each of a, b, and c is at most 6?\",\n  \"second_error\": 21,\n  \"third_error\": 42\n}",
+      "seconds": 3.37,
+      "tokens": 206
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: How many ordered triples of nonnegative integers “(a, b, c)” satisfy the conditions that a + b + c = 14 and each of a, b, and c is at most 6?",
+      "prompt_hash": "9f758a2cf12a8779848f8cf04923cf3ee41fef515a3345f420310301d88a7c6a",
+      "response": "{\n  \"route\": \"Interacting\",\n  \"shortest_method\": \"Use inclusion-exclusion on total solutions minus those violating the upper bound of 6.\"\n}",
+      "seconds": 1.971,
+      "tokens": 181
+    }
+  },
+  "steps": [
+    "Replace each entry x by 6 − x. The new entries total 4, so the upper bounds are automatic. Stars and bars gives 6 choose 2 = 15."
+  ]
+}

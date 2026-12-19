@@ -1,0 +1,25 @@
+{
+  "stem": "A rectangular field measures 34 metres by 17 metres. What is the total length of fencing in metres around the boundary of the field?",
+  "options": [
+    101,
+    103,
+    102,
+    105
+  ],
+  "key": 2,
+  "answer": 102,
+  "flags": [
+    "Author-supplied solution. Confirm that the generated wording preserves every condition."
+  ],
+  "level": "Easy",
+  "reason": "Perimeter = 2 × (34 + 17)",
+  "proposed": [
+    101,
+    105,
+    102,
+    103
+  ],
+  "steps": [
+    "Each pair of adjacent sides measures 34 + 17 = 51 metres. The two pairs total 102 metres."
+  ]
+}

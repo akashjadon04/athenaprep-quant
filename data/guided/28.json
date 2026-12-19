@@ -1,0 +1,33 @@
+{
+  "stem": "What is the units digit of 7 raised to the power of 2026?",
+  "options": [
+    3,
+    9,
+    0,
+    1
+  ],
+  "key": 1,
+  "answer": 9,
+  "flags": [],
+  "level": "Medium",
+  "reason": "Find cycle of 7^n units digits (7,9,3,1) and divide 2026 by 4.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Ask for the units digit of 7 raised to the power 2026.\nVerified integer key for distractor design only: 9",
+      "prompt_hash": "596a1d3674ed622ae2bf7446a38ece52e506bc6b4f0b0a2f06f3a5fab679d39f",
+      "response": "{\n  \"first_error\": 0,\n  \"question\": \"What is the units digit of 7 raised to the power of 2026?\",\n  \"second_error\": 1,\n  \"third_error\": 3\n}",
+      "seconds": 2.14,
+      "tokens": 168
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: What is the units digit of 7 raised to the power of 2026?",
+      "prompt_hash": "d088e56f61ce7984e0e138d54429aa6285c3135a84fd2d3a0a756532bf593af2",
+      "response": "{\n  \"route\": \"Linked\",\n  \"shortest_method\": \"Find cycle of 7^n units digits (7,9,3,1) and divide 2026 by 4.\"\n}",
+      "seconds": 1.713,
+      "tokens": 166
+    }
+  },
+  "steps": [
+    "The units digits repeat as 7, 9, 3, 1. The exponent 2026 leaves remainder 2 on division by 4. Take the second digit, 9."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "stem": "Five distinct letters are addressed to five distinct recipients. If each letter is placed into one of the five envelopes, such that exactly two letters are in their correct envelopes, how many such arrangements are possible?",
+  "options": [
+    20,
+    24,
+    22,
+    18
+  ],
+  "key": 0,
+  "answer": 20,
+  "flags": [],
+  "level": "Hard",
+  "reason": "Total permutations minus derangements and cases with 0, 1, or 3+ matches.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Five different letters and five envelopes, each addressed to one distinct letter's recipient. Put one random letter in each envelope. Ask for number of assignments with exactly two letters correctly placed.\nVerified integer key for distractor design only: 20",
+      "prompt_hash": "d0340635d8dd57b840d3d54ef80a67972e9ad8be9c910c185b7a59440bfcbd09",
+      "response": "{\n  \"first_error\": 22,\n  \"question\": \"Five distinct letters are addressed to five distinct recipients. If each letter is placed into one of the five envelopes, such that exactly two letters are in their correct envelopes, how many such arrangements are possible?\",\n  \"second_error\": 24,\n  \"third_error\": 18\n}",
+      "seconds": 2.773,
+      "tokens": 207
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: Five distinct letters are addressed to five distinct recipients. If each letter is placed into one of the five envelopes, such that exactly two letters are in their correct envelopes, how many such arrangements are possible?",
+      "prompt_hash": "d5fca1d4f3e02fc5f24bd1470598e00c5bd47d6556bae2848993a7cb7af96cb5",
+      "response": "{ \"route\": \"Interacting\", \"shortest_method\": \"Total permutations minus derangements and cases with 0, 1, or 3+ matches.\" }",
+      "seconds": 1.563,
+      "tokens": 176
+    }
+  },
+  "proposed": [
+    18,
+    22,
+    20,
+    24
+  ],
+  "proposal_flags": [],
+  "steps": [
+    "Choose the two correct letters in 10 ways. The other three must form one of the two cycles with no fixed points. This gives 10 × 2 = 20 assignments."
+  ]
+}

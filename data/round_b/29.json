@@ -1,0 +1,109 @@
+{
+  "pipeline": 2,
+  "rule": 11,
+  "args": [
+    150,
+    25,
+    35
+  ],
+  "variant": 0,
+  "topic": "Mixtures",
+  "level": "Hard",
+  "skill": "Reverse concentration",
+  "unit": "%",
+  "stem": "At Olive Labs a tank contains 150 litres of a uniform mixture of juice and water. A 25-litre sample is removed and replaced with an equal volume of pure water. The result contains 35% juice by volume. Assume additive volumes. What was the original percentage of juice by volume?",
+  "options": [
+    "41",
+    "35",
+    "42",
+    "43"
+  ],
+  "key": 2,
+  "hint": "First, determine the fraction of the original mixture that remains in the tank after the dilution. Then, recognize that the final concentration is the original concentration multiplied by this retained fraction. To find the original concentration, divide the final percentage by the retained fraction.",
+  "steps": [
+    "The sample removes 1/6 of the original syrup. The final volume is unchanged, so 35% equals 5/6 of the initial concentration.",
+    "35 × 150/(150 − 25) = 42 %",
+    "Pitfall — Multiplying by the retention factor a second time."
+  ],
+  "option_notes": [
+    "Arithmetic slip in the final operation",
+    "Ignore the withdrawal",
+    "Correct result",
+    "Arithmetic slip in the final operation"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-12",
+        "name": "Reverse concentration",
+        "method": "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+        "trap": "Multiplying by the retention factor a second time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-09",
+        "name": "Dilution",
+        "method": "Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.",
+        "trap": "Reporting the final mass instead of the water added.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-14",
+        "name": "Reverse markup",
+        "method": "Express the sale as a multiple of cost. Invert the profit multiplier.",
+        "trap": "Subtracting the profit percentage from the selling price uses the wrong base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 301.44,
+    "query": "Reverse concentration At Regal Labs a tank contains 25 litres of a uniform mixture of syrup and water. A 5-litre sample is removed and replaced with an equal volume of pure water. The result contains 40% syrup by volume. Assume additive volumes. What was the original percentage of syrup by volume?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "support": "The problem provides the initial volume (150 litres), the removed volume (25 litres), the final concentration (35%), and the nature of the replacement (pure water), allowing direct calculation of the remaining juice volume to find the original percentage.",
+    "level": "Easy"
+  },
+  "read_hash": "b0c4fb5e729a19c4b52e49e7080d1f71923a5d117439f488833dc5eefb67cdf8",
+  "seed": 1169224413,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Hard · Reverse concentration\nVerified reference: The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction. Multiplying by the retention factor a second time. Related retrieved comparisons: Reporting the final mass instead of the water added. Subtracting the profit percentage from the selling price uses the wrong base.\nCandidates: 0. At Regal Labs a tank contains 25 litres of a uniform mixture of syrup and water. A 5-litre sample is removed and replaced with an equal volume of pure water. The result contains 40% syrup by volume. Assume additive volumes. What was the original percentage of syrup by volume?\n1. At Maple Labs a tank contains 88 litres of a uniform mixture of concentrate and water. A 11-litre sample is removed and replaced with an equal volume of pure water. The result contains 28% concentrate by volume. Assume additive volumes. What was the original percentage of concentrate by volume?\n2. At Olive Labs a tank contains 150 litres of a uniform mixture of juice and water. A 25-litre sample is removed and replaced with an equal volume of pure water. The result contains 35% juice by volume. Assume additive volumes. What was the original percentage of juice by volume?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "9355bcdddaab8c908a44c660952e5fd0c6463f37ab93d871a9b48b7424c01155",
+      "response": "{\n  \"candidate\": 2,\n  \"context\": \"juice\",\n  \"hint\": \"First, determine the fraction of the original mixture that remains in the tank after the dilution. Then, recognize that the final concentration is the original concentration multiplied by this retained fraction. To find the original concentration, divide the final percentage by the retained fraction.\",\n  \"name\": \"Olive\"\n}",
+      "seconds": 4.141,
+      "tokens": 481
+    },
+    "reader": {
+      "prompt": "You are reviewing a CAT Quant question without seeing any solution or key. Determine if one answer follows. Quote a short exact fragment carrying a necessary condition. Grade by the shortest reasoning route: Easy for direct application, Medium for linked inputs, Hard for reverse or interacting constraints. Return no answer key. Question: At Olive Labs a tank contains 150 litres of a uniform mixture of juice and water. A 25-litre sample is removed and replaced with an equal volume of pure water. The result contains 35% juice by volume. Assume additive volumes. What was the original percentage of juice by volume?",
+      "prompt_hash": "0b5586568f5946eccbf3bb7b55055c8d1e50b29f91e8f92019a612654b285a04",
+      "response": "{\n  \"level\": \"Easy\",\n  \"sufficient\": true,\n  \"support\": \"The problem provides the initial volume (150 litres), the removed volume (25 litres), the final concentration (35%), and the nature of the replacement (pure water), allowing direct calculation of the remaining juice volume to find the original percentage.\"\n}",
+      "seconds": 3.056,
+      "tokens": 214
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement",
+      "Reader quote unmatched"
+    ],
+    "substitution": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "witnesses": [
+      "42"
+    ],
+    "nearest": {
+      "stem": "At Willow Foods a tank holds 256 litres of pure apple juice. In each of two cycles, 32 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. Assume additive volumes. How many litres of the original juice remain after both cycles?",
+      "score": 0.7916
+    }
+  }
+}

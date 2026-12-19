@@ -1,0 +1,108 @@
+{
+  "pipeline": 2,
+  "rule": 0,
+  "args": [
+    80,
+    60,
+    17
+  ],
+  "variant": 0,
+  "topic": "Motion",
+  "level": "Easy",
+  "skill": "Journey duration",
+  "unit": "min",
+  "stem": "A van from Silver Logistics covers 80 km at a constant 60 km/h and then waits for 17 minutes. How many minutes pass between departure and the end of the wait?",
+  "options": [
+    "98",
+    "80",
+    "97",
+    "63"
+  ],
+  "key": 2,
+  "hint": "Calculate the travel time in minutes by converting the speed ratio, then add the waiting period to find the total elapsed time from departure.",
+  "steps": [
+    "At 60 km/h the driving time is 80 minutes. The wait adds 17 minutes to the clock.",
+    "60 × 80/60 + 17 = 97 min",
+    "Check — The travel time of 80 min covers 80 km at 60 km/h.",
+    "Pitfall — Confusing driving time with total elapsed time."
+  ],
+  "option_notes": [
+    "Arithmetic slip in the final operation",
+    "Exclude the waiting time",
+    "Correct result",
+    "Subtract the wait"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-04",
+        "name": "Delayed pursuit",
+        "method": "Compute the van's head start. Divide it by the difference in speeds to find the pursuit time.",
+        "trap": "Including the initial delay in the requested time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-03",
+        "name": "Return journey",
+        "method": "Equal distances weight speed by time. Divide twice the one-way distance by the sum of both travel times.",
+        "trap": "Taking the arithmetic mean assumes equal driving times.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 269.81,
+    "query": "Journey duration A van from Silver Logistics covers 80 km at a constant 60 km/h and then waits for 17 minutes. How many minutes pass between departure and the end of the wait?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Easy",
+    "fact": 0,
+    "support": "A van from Silver Logistics covers 80 km at a constant 60 km/h and then waits for 17 minutes."
+  },
+  "read_hash": "71873e56c80a426b1ead5853344c2e607243bce339c495c88b5d038b9ae414f8",
+  "seed": 184501,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: Original Indian business or travel context\nIntended level and method: Easy · Journey duration\nVerified reference: Divide distance by speed to obtain hours. Convert to minutes before adding the stop. Confusing driving time with total elapsed time. Related retrieved comparisons: Including the initial delay in the requested time. Taking the arithmetic mean assumes equal driving times.\nCandidates: 0. A van from Silver Logistics covers 80 km at a constant 60 km/h and then waits for 17 minutes. How many minutes pass between departure and the end of the wait?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "c242b21f14f76d182aed0ac7265bcf129bcba568abeefdba2bb037ac24570a6f",
+      "response": "{\n  \"candidate\": 0,\n  \"context\": \"van\",\n  \"hint\": \"Calculate the travel time in minutes by converting the speed ratio, then add the waiting period to find the total elapsed time from departure.\",\"name\": \"Silver\"\n}",
+      "seconds": 9.57,
+      "tokens": 291
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. A van from Silver Logistics covers 80 km at a constant 60 km/h and then waits for 17 minutes.\nQuestion: How many minutes pass between departure and the end of the wait?",
+      "prompt_hash": "242a75bd7aeb9864fbd83180306cefc0ce008cc439d960695c6c22f287552cba",
+      "response": "{\n  \"fact\": 0,\n  \"level\": \"Easy\",\n  \"sufficient\": true\n}",
+      "seconds": 2.583,
+      "tokens": 183
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [],
+    "substitution": [
+      false,
+      false,
+      true,
+      false
+    ],
+    "witnesses": [
+      "97"
+    ],
+    "nearest": null
+  },
+  "edition": 1,
+  "target_level": "Easy",
+  "level_reason": "Convert travel time once and include the halt."
+}

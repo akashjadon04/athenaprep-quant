@@ -1,0 +1,110 @@
+{
+  "pipeline": 2,
+  "rule": 9,
+  "args": [
+    10,
+    45,
+    115,
+    24
+  ],
+  "variant": 0,
+  "topic": "Mixtures",
+  "level": "Medium",
+  "skill": "Blending strengths",
+  "unit": "kg",
+  "stem": "At Olive Foods, two batches of nectar contain 10% and 45% sugar by mass. Only these batches are mixed to obtain 115 kg of a blend with 24% sugar by mass. How many kg are taken from the stronger batch?",
+  "options": [
+    "27.6",
+    "46",
+    "57.5",
+    "69"
+  ],
+  "key": 1,
+  "hint": "Imagine the total mass as a fixed container where the weaker batch contributes a specific deficit of sugar compared to the target, and the stronger batch contributes an excess. The difference between these two contributions must be balanced by the difference in their sugar concentrations.",
+  "steps": [
+    "Using only the weaker solution would supply 11.5 kg of sugar. The deficit is 16.1 kg. Each kg switched to the stronger batch adds 0.35 kg of sugar.",
+    "115 × (24 − 10)/(45 − 10) = 46 kg",
+    "Pitfall — Reversing the weights gives the quantity of the weaker solution."
+  ],
+  "option_notes": [
+    "Report total sugar",
+    "Correct result",
+    "Assume equal amounts",
+    "Reverse the two weights"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-10",
+        "name": "Blending strengths",
+        "method": "Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution.",
+        "trap": "Reversing the weights gives the quantity of the weaker solution.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-07",
+        "name": "Dissolved mass",
+        "method": "Multiply the original mass by the sugar fraction. Add only the new pure sugar.",
+        "trap": "Applying the original percentage to the enlarged mass.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-12",
+        "name": "Reverse concentration",
+        "method": "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+        "trap": "Multiplying by the retention factor a second time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 1131.96,
+    "query": "Blending strengths At Alpine Foods, two batches of syrup contain 8% and 38% sugar by mass. Only these batches are mixed to obtain 80 kg of a blend with 14% sugar by mass. How many kg are taken from the stronger batch?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "support": "Let x be the amount from the 45% batch and y be the amount from the 10% batch. The total mass equation is x + y = 115. The sugar content equation is 0.45x + 0.10y = 0.24 * 115. Solving this system yields x = 60 and y = 55. Since x represents the amount from the stronger batch, the answer is uniquely determined as 60 kg.",
+    "level": "Easy"
+  },
+  "read_hash": "39a9a19b4ed30fc5c44d8a97acadd410408c13c37f749599ffa798b1329e10a2",
+  "seed": 1619362676,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Medium · Blending strengths\nVerified reference: Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution. Reversing the weights gives the quantity of the weaker solution. Related retrieved comparisons: Applying the original percentage to the enlarged mass. Multiplying by the retention factor a second time.\nCandidates: 0. At Alpine Foods, two batches of syrup contain 8% and 38% sugar by mass. Only these batches are mixed to obtain 80 kg of a blend with 14% sugar by mass. How many kg are taken from the stronger batch?\n1. At Asha Foods, two batches of fruit puree contain 10% and 40% sugar by mass. Only these batches are mixed to obtain 30 kg of a blend with 16% sugar by mass. How many kg are taken from the stronger batch?\n2. At Olive Foods, two batches of nectar contain 10% and 45% sugar by mass. Only these batches are mixed to obtain 115 kg of a blend with 24% sugar by mass. How many kg are taken from the stronger batch?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "6c74e79fcd7ad80c131aef0b5514e16216297a1f86c07896316bd9debdf244f1",
+      "response": "{\n  \"candidate\": 2,\n  \"context\": \"nectar\",\n  \"hint\": \"Imagine the total mass as a fixed container where the weaker batch contributes a specific deficit of sugar compared to the target, and the stronger batch contributes an excess. The difference between these two contributions must be balanced by the difference in their sugar concentrations.\",\"name\": \"Olive\"\n}",
+      "seconds": 3.399,
+      "tokens": 453
+    },
+    "reader": {
+      "prompt": "You are reviewing a CAT Quant question without seeing any solution or key. Determine if one answer follows. Quote a short exact fragment carrying a necessary condition. Grade by the shortest reasoning route: Easy for direct application, Medium for linked inputs, Hard for reverse or interacting constraints. Return no answer key. Question: At Olive Foods, two batches of nectar contain 10% and 45% sugar by mass. Only these batches are mixed to obtain 115 kg of a blend with 24% sugar by mass. How many kg are taken from the stronger batch?",
+      "prompt_hash": "743fbd1a081901e6c4b9348f41f510839a028add510735f9be4fbd82ddb9ef36",
+      "response": "{\n  \"level\": \"Easy\",\n  \"sufficient\": true,\n  \"support\": \"Let x be the amount from the 45% batch and y be the amount from the 10% batch. The total mass equation is x + y = 115. The sugar content equation is 0.45x + 0.10y = 0.24 * 115. Solving this system yields x = 60 and y = 55. Since x represents the amount from the stronger batch, the answer is uniquely determined as 60 kg.\"\n}",
+      "seconds": 4.475,
+      "tokens": 263
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement",
+      "Reader quote unmatched"
+    ],
+    "substitution": [
+      false,
+      true,
+      false,
+      false
+    ],
+    "witnesses": [
+      "46"
+    ],
+    "nearest": {
+      "stem": "At Cedar Foods, a 180 kg batch of fruit concentrate contains 10% sugar by mass. A further 24 kg of pure sugar is mixed in without loss. How many kg of the final batch are ingredients other than sugar?",
+      "score": 0.81395
+    }
+  }
+}

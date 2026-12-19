@@ -1,0 +1,35 @@
+{
+  "stem": "Two distinct fair six-sided dice are rolled. If the sum of the numbers showing on the two dice is 8, how many possible ordered pairs of outcomes exist?",
+  "options": [
+    5,
+    9,
+    7,
+    5
+  ],
+  "key": 0,
+  "answer": 5,
+  "flags": [
+    "Equivalent options"
+  ],
+  "level": "Medium",
+  "reason": "List pairs summing to 8: (2,6), (3,5), (4,4), (5,3), (6,2). Count is 5.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Two distinct fair six-sided dice show a sum of 8. Ask number of possible ordered pairs with that sum.\nVerified integer key for distractor design only: 5",
+      "prompt_hash": "8f3a2da9f9a987268b2d2eb70d4c73aef4ff055912a26bca47bbc1655bffc9c4",
+      "response": "{\n  \"first_error\": 5,\n  \"question\": \"Two distinct fair six-sided dice are rolled. If the sum of the numbers showing on the two dice is 8, how many possible ordered pairs of outcomes exist?\",\n  \"second_error\": 7,\n  \"third_error\": 9\n}",
+      "seconds": 2.364,
+      "tokens": 183
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: Two distinct fair six-sided dice are rolled. If the sum of the numbers showing on the two dice is 8, how many possible ordered pairs of outcomes exist?",
+      "prompt_hash": "da92f8337c09a46808b734e4cfc37d66a6a56d3246288e8ba8315304bff88077",
+      "response": "{\n  \"route\": \"Linked\",\n  \"shortest_method\": \"List pairs summing to 8: (2,6), (3,5), (4,4), (5,3), (6,2). Count is 5.\"\n}",
+      "seconds": 2.164,
+      "tokens": 190
+    }
+  },
+  "steps": [
+    "The first die may show 2 through 6. Each determines a different valid second result, giving 5 ordered pairs."
+  ]
+}

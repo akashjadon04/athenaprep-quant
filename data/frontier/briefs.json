@@ -1,0 +1,14 @@
+[
+ "The parallel sides of a parallelogram are each 23 cm long and their perpendicular separation is 14 cm. Ask for its area in square cm.",
+ "A positive data set consists of the numbers 6 and 12. Ask for their harmonic mean.",
+ "A stack stores 512 bytes per block. A file uses exactly 13 full blocks with no overhead. Ask for its size in bytes.",
+ "In the coordinate plane, a point has coordinates (-17, 8). Ask for its perpendicular distance in units from the vertical line x = 5.",
+ "A shop packs 18 cartons with 24 identical cups per carton. During shipment 35 cups break and are discarded. Ask how many intact cups the shop receives.",
+ "A cylindrical tank with an internal base area of 250 square cm contains water to a depth of 32 cm. Ask how many litres of water it holds, given that 1 litre equals 1000 cubic cm.",
+ "A square tile has perimeter 36 cm. Ask for the length in cm of the boundary of a row of 7 such tiles placed edge to edge to form a rectangle with no gaps.",
+ "A machine prints 48 labels each minute and runs continuously for 35 minutes. Exactly 1 label in every 8 printed is defective. Ask for the number of usable labels produced.",
+ "Ask how many integers n from 1 to 80 inclusive satisfy both conditions that n and 36 have greatest common divisor 4 and n is greater than 25.",
+ "A trader must buy exactly 15 fruit, each either a mango costing 11 rupees or a pear costing 7 rupees. The bill must be at most 145 rupees and the number of mangoes must be a multiple of 3. Ask for the greatest possible number of mangoes.",
+ "Ask how many ordered triples (a,b,c) of positive integers satisfy a < b < c, a+b+c = 20 and c < a+b.",
+ "A box contains cards individually labelled from 1 through 16. Ask how many unordered pairs of distinct cards have both an odd sum and an absolute difference of at least 5."
+]

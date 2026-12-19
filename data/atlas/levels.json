@@ -1,0 +1,242 @@
+[
+  [
+    "Polygon diagonals",
+    "Easy",
+    "Exclude sides from vertex pairs."
+  ],
+  [
+    "Sum of squares",
+    "Easy",
+    "Apply the standard finite sum formula."
+  ],
+  [
+    "Vector midpoint",
+    "Easy",
+    "Average the specified coordinates."
+  ],
+  [
+    "Combination with repetition",
+    "Easy",
+    "Use the multiset selection formula."
+  ],
+  [
+    "Inverse variation",
+    "Easy",
+    "Use a fixed product."
+  ],
+  [
+    "Floor of a radical",
+    "Easy",
+    "Bracket by consecutive squares."
+  ],
+  [
+    "Decile lookup",
+    "Easy",
+    "Locate a ranked observation."
+  ],
+  [
+    "Zero polynomial coefficient",
+    "Easy",
+    "Use the binomial theorem."
+  ],
+  [
+    "Target of a map",
+    "Easy",
+    "Directly apply the stated operator."
+  ],
+  [
+    "Complementary probability",
+    "Easy",
+    "Subtract a single probability from certainty."
+  ],
+  [
+    "Arithmetic remainder",
+    "Easy",
+    "Compute a remainder directly."
+  ],
+  [
+    "Clock rollover",
+    "Easy",
+    "Use one day as the period."
+  ],
+  [
+    "Regular prism vertices",
+    "Easy",
+    "Count the two bases."
+  ],
+  [
+    "Factorial cancellation",
+    "Easy",
+    "Cancel common factors."
+  ],
+  [
+    "Sampling interval",
+    "Easy",
+    "Count the gaps between measurements."
+  ],
+  [
+    "Odd-number sum",
+    "Easy",
+    "Use the square identity."
+  ],
+  [
+    "Cash allocation",
+    "Medium",
+    "Subtract the fixed guarantee and split the remaining profit."
+  ],
+  [
+    "Circular walking strip",
+    "Medium",
+    "Infer the outer radius before subtracting two areas."
+  ],
+  [
+    "Common root recovery",
+    "Medium",
+    "Determine the root and substitute into a second relationship."
+  ],
+  [
+    "Consecutive pages",
+    "Medium",
+    "Split single and double digit groups."
+  ],
+  [
+    "Profit share by time",
+    "Medium",
+    "Find investment weights before apportionment."
+  ],
+  [
+    "Inverted exam mean",
+    "Medium",
+    "Use a replacement difference to recover group size."
+  ],
+  [
+    "Diagonal of a cuboid",
+    "Medium",
+    "Find the missing dimension from volume and apply spatial Pythagoras."
+  ],
+  [
+    "Two successive remainders",
+    "Medium",
+    "Resolve a nested division."
+  ],
+  [
+    "Rate with a threshold",
+    "Medium",
+    "Compute excess usage after the included allowance."
+  ],
+  [
+    "Coating an open box",
+    "Medium",
+    "Distinguish the base from the walls and combine their areas."
+  ],
+  [
+    "Scale change of area",
+    "Medium",
+    "Apply two independent scale factors to area."
+  ],
+  [
+    "Discount in quantity",
+    "Medium",
+    "Normalise purchases and compare the effective unit cost."
+  ],
+  [
+    "Repeated roots",
+    "Medium",
+    "Use the zero discriminant and select a sign."
+  ],
+  [
+    "Shifted digit reversal",
+    "Medium",
+    "Relate digits through sum and reversal."
+  ],
+  [
+    "Weighted group removal",
+    "Medium",
+    "Reconstruct the original total and remove a subgroup."
+  ],
+  [
+    "Complement of a square",
+    "Medium",
+    "Use a difference of squares and undo a linear relation."
+  ],
+  [
+    "Disjoint divisors",
+    "Hard",
+    "Constrain divisors by both a residue and magnitude."
+  ],
+  [
+    "Rectangular grid of squares",
+    "Hard",
+    "Sum contributions over possible side lengths."
+  ],
+  [
+    "Bounded sums of coins",
+    "Hard",
+    "Count representations with asymmetric supply limits."
+  ],
+  [
+    "Integer rectangle under a fence",
+    "Hard",
+    "Reconcile area, side order and perimeter bounds."
+  ],
+  [
+    "Nearest allowed square",
+    "Hard",
+    "Maximise a square under digit and size restrictions."
+  ],
+  [
+    "Lattice on a line",
+    "Hard",
+    "Combine an equation with strict order and upper limits."
+  ],
+  [
+    "Divisibility of a difference",
+    "Hard",
+    "Remove ordering symmetry and enforce residue classes."
+  ],
+  [
+    "Adjacent digit restrictions",
+    "Hard",
+    "Combine positional restrictions with a residue."
+  ],
+  [
+    "Packing and leftovers",
+    "Hard",
+    "Intersect feasible capacities with a remainder range."
+  ],
+  [
+    "Integer log window",
+    "Hard",
+    "Intersect a power window with two exclusions."
+  ],
+  [
+    "Cyclic positions",
+    "Hard",
+    "Count pairs under a circular distance restriction."
+  ],
+  [
+    "Feasible product maximum",
+    "Hard",
+    "Search feasible factor pairs subject to joint restrictions."
+  ],
+  [
+    "Remainder coincidence",
+    "Hard",
+    "Compare remainders across two moduli with a third condition."
+  ],
+  [
+    "Bounded floor sums",
+    "Hard",
+    "Evaluate each branch where the integer quotient changes."
+  ],
+  [
+    "Ordered fractions",
+    "Hard",
+    "Enforce reducedness and strict interval endpoints."
+  ],
+  [
+    "Average constrained selection",
+    "Hard",
+    "Couple total, inclusion and spread constraints."
+  ]
+]

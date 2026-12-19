@@ -1,0 +1,1781 @@
+{
+  "stats": {
+    "original": {
+      "produced": 30,
+      "correct": 25,
+      "clear": 20,
+      "usable": 19,
+      "calls": 90,
+      "wrong_clear": 1,
+      "explanation": 7,
+      "wording": 0,
+      "matches": 28,
+      "macro_f1": 0.847
+    },
+    "revised": {
+      "produced": 32,
+      "correct": 25,
+      "clear": 21,
+      "usable": 19,
+      "calls": 103,
+      "wrong_clear": 2,
+      "explanation": 8,
+      "wording": 0,
+      "matches": 29,
+      "macro_f1": 0.852
+    }
+  },
+  "rows": [
+    {
+      "id": 0,
+      "skill": "Circular arc",
+      "level": "Easy",
+      "why": "A fraction of the circumference.",
+      "brief": "A wheel of radius 21 cm turns through 120 degrees. Use pi = 22/7. Ask how many cm a point on its rim moves along its arc.",
+      "expected": "44",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 44,
+        "read": 44,
+        "calls": 2,
+        "steps": [
+          "The arc length equals the radius multiplied by the central angle converted to radians.",
+          "120 * 22 = 2640",
+          "7 * 180 = 1260",
+          "120 * 22 / (7 * 180) = 44/21",
+          "21 * (120 * 22 / (7 * 180)) = 44"
+        ],
+        "stem": "A wheel of radius 21 cm turns through 120 degrees. Using pi = 22/7, how many centimeters does a point on its rim move along the arc?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 44,
+        "read": 44,
+        "calls": 2,
+        "steps": [
+          "The arc length equals the radius multiplied by the central angle converted to radians.",
+          "120  ×  22 = 2640",
+          "7  ×  180 = 1260",
+          "120  ×  22 / (7  ×  180) = 44/21",
+          "21  ×  (120  ×  22 / (7  ×  180)) = 44",
+          "Check by dividing back. 44 ÷ (44/21) = 21."
+        ],
+        "stem": "A wheel of radius 21 cm turns through 120 degrees. Using pi = 22/7, how many centimeters does a point on its rim move along the arc?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 1,
+      "skill": "Symmetric matrix",
+      "level": "Easy",
+      "why": "Choose free entries on and above the diagonal.",
+      "brief": "How many entries can be independently chosen in a real symmetric matrix with 8 rows and 8 columns?",
+      "expected": "36",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 36,
+        "read": 36,
+        "calls": 2,
+        "steps": [
+          "Count the diagonal elements plus the unique off-diagonal pairs, since symmetry forces matching values.",
+          "8 * 7 = 56",
+          "8 * 7 // 2 = 28",
+          "8 + (8*7)//2 = 36"
+        ],
+        "stem": "How many independent entries can be chosen in a real symmetric matrix with 8 rows and 8 columns?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 36,
+        "read": 36,
+        "calls": 2,
+        "steps": [
+          "Count the diagonal elements plus the unique off-diagonal pairs, since symmetry forces matching values.",
+          "Here div means divide and round down to the nearest integer.",
+          "8  ×  7 = 56",
+          "8  ×  7  div  2 = 28",
+          "8 + 8  ×  7  div  2 = 36",
+          "Check the sum. 36 − (28) = 8."
+        ],
+        "stem": "How many independent entries can be chosen in a real symmetric matrix with 8 rows and 8 columns?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 2,
+      "skill": "Unit price index",
+      "level": "Easy",
+      "why": "Ratio to a base of one hundred.",
+      "brief": "The price of a fixed basket rises from 480 to 600 rupees. The old price index was 100. Ask for the new index.",
+      "expected": "125",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 125,
+        "read": 125,
+        "calls": 2,
+        "steps": [
+          "Multiply the old index by the ratio of the new total price to the old total price.",
+          "600 / 480 = 5/4",
+          "100 * (600 / 480) = 125"
+        ],
+        "stem": "The price of a fixed basket rises from 480 to 600 rupees, and the old price index was 100; what is the new index?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 125,
+        "read": 125,
+        "calls": 2,
+        "steps": [
+          "Multiply the old index by the ratio of the new total price to the old total price.",
+          "600 / 480 = 5/4",
+          "100  ×  (600 / 480) = 125",
+          "Check by dividing back. 125 ÷ (5/4) = 100."
+        ],
+        "stem": "The price of a fixed basket rises from 480 to 600 rupees, and the old price index was 100; what is the new index?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 3,
+      "skill": "Complex modulus",
+      "level": "Easy",
+      "why": "Apply the modulus formula once.",
+      "brief": "Ask for the modulus of the complex number 20 minus 21i.",
+      "expected": "29",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 29,
+        "read": 29,
+        "calls": 2,
+        "steps": [
+          "The modulus of a complex number a plus bi is the square root of the sum of the squares of its real and imaginary parts.",
+          "20 ** 2 = 400",
+          "21 ** 2 = 441",
+          "20 ** 2 + 21 ** 2 = 841",
+          "sqrt(20**2 + 21**2) = 29"
+        ],
+        "stem": "What is the modulus of the complex number 20 minus 21i?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 29,
+        "read": 29,
+        "calls": 2,
+        "steps": [
+          "The modulus of a complex number a plus bi is the square root of the sum of the squares of its real and imaginary parts.",
+          "20 ^ 2 = 400",
+          "21 ^ 2 = 441",
+          "20 ^ 2 + 21 ^ 2 = 841",
+          "sqrt(20 ^ 2 + 21 ^ 2) = 29"
+        ],
+        "stem": "What is the modulus of the complex number 20 minus 21i?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 4,
+      "skill": "Kite area",
+      "level": "Easy",
+      "why": "The perpendicular diagonal formula.",
+      "brief": "A kite has perpendicular diagonals of 24 and 17 centimetres. Ask its area in square centimetres.",
+      "expected": "204",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 204,
+        "read": 204,
+        "calls": 2,
+        "steps": [
+          "The area of a kite equals half the product of its perpendicular diagonals.",
+          "24 * 17 = 408",
+          "(24*17)//2 = 204"
+        ],
+        "stem": "A kite has perpendicular diagonals of 24 and 17 centimetres. What is its area in square centimetres?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 204,
+        "read": 204,
+        "calls": 2,
+        "steps": [
+          "The area of a kite equals half the product of its perpendicular diagonals.",
+          "Here div means divide and round down to the nearest integer.",
+          "24  ×  17 = 408",
+          "24  ×  17  div  2 = 204"
+        ],
+        "stem": "A kite has perpendicular diagonals of 24 and 17 centimetres. What is its area in square centimetres?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 5,
+      "skill": "Array storage",
+      "level": "Easy",
+      "why": "Direct row-major indexing.",
+      "brief": "A rectangular array has 7 columns. Elements are numbered consecutively starting with 1, left to right row by row. Ask for the number in row 6, column 4, counting rows and columns from 1.",
+      "expected": "39",
+      "original": {
+        "produced": true,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 46, separate reader 39, recheck 46. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Medium",
+        "answer": 46,
+        "read": 39,
+        "calls": 4,
+        "steps": [
+          "Calculate the total elements in the first 5 full rows and add the offset of the target column.",
+          "6 * 7 = 42",
+          "6*7 + 4 = 46"
+        ],
+        "stem": "A rectangular array has 7 columns. Elements are numbered consecutively starting with 1, left to right row by row. What is the number in row 6, column 4, counting rows and columns from 1?",
+        "issues": {
+          "explanation": "Only five rows precede the target. The method mentions five but the expression counts six."
+        }
+      },
+      "revised": {
+        "produced": true,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 46, separate reader 39, recheck 46. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Medium",
+        "answer": 46,
+        "read": 39,
+        "calls": 4,
+        "steps": [
+          "Calculate the total elements in the first 5 full rows and add the offset of the target column.",
+          "6  ×  7 = 42",
+          "6  ×  7 + 4 = 46",
+          "Check the sum. 46 − (4) = 42."
+        ],
+        "stem": "A rectangular array has 7 columns. Elements are numbered consecutively starting with 1, left to right row by row. What is the number in row 6, column 4, counting rows and columns from 1?",
+        "issues": {
+          "explanation": "Only five rows precede the target. The method mentions five but the expression counts six."
+        }
+      }
+    },
+    {
+      "id": 6,
+      "skill": "Log value",
+      "level": "Easy",
+      "why": "Read a logarithm as an exponent.",
+      "brief": "Ask for the logarithm of 6561 to base 3.",
+      "expected": "8",
+      "original": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "show a calculation"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 2,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": false,
+        "clear": true,
+        "usable": false,
+        "flags": [],
+        "level": "Easy",
+        "answer": 81,
+        "read": 81,
+        "calls": 4,
+        "steps": [
+          "Recognize that 6561 is a power of 3, so divide the exponent by 1 to find the logarithm.",
+          "3 ^ 4 = 81",
+          "3 ^ 4 / 1 = 81",
+          "Check by multiplying back. 81 × 1 = 81."
+        ],
+        "stem": "What is the value of log base 3 of 6561?",
+        "issues": {
+          "explanation": "The calculation evaluates 3 to the fourth power. It does not find the exponent that gives 6561. That exponent is 8."
+        }
+      }
+    },
+    {
+      "id": 7,
+      "skill": "Simple annuity",
+      "level": "Easy",
+      "why": "Multiply a fixed deposit by its count.",
+      "brief": "A commuter puts 65 rupees aside every working day for 23 working days with no interest. Ask how many rupees are set aside in all.",
+      "expected": "1495",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 1495,
+        "read": 1495,
+        "calls": 2,
+        "steps": [
+          "Multiply the daily amount by the number of days to find the total.",
+          "65*23 = 1495"
+        ],
+        "stem": "A commuter puts 65 rupees aside every working day for 23 working days with no interest. How many rupees are set aside in all?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 1495,
+        "read": 1495,
+        "calls": 2,
+        "steps": [
+          "Multiply the daily amount by the number of days to find the total.",
+          "65  ×  23 = 1495",
+          "Check by dividing back. 1495 ÷ (23) = 65."
+        ],
+        "stem": "A commuter puts 65 rupees aside every working day for 23 working days with no interest. How many rupees are set aside in all?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 8,
+      "skill": "Circle tangent",
+      "level": "Easy",
+      "why": "Use the equality of tangent lengths.",
+      "brief": "Two tangents from an external point touch a circle at P and Q. The tangent segment to P is 37 cm. Ask for the length of the tangent segment to Q in cm.",
+      "expected": "37",
+      "original": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "show a calculation"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 2,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      },
+      "revised": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "No checkable writer calculation"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 4,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      }
+    },
+    {
+      "id": 9,
+      "skill": "Power of a product",
+      "level": "Easy",
+      "why": "Use index laws directly.",
+      "brief": "Ask for the exponent of 2 when 8 raised to the power 5 is written as a power of 2.",
+      "expected": "15",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 15,
+        "read": 15,
+        "calls": 2,
+        "steps": [
+          "Rewrite the base 8 as 2 cubed, then multiply the outer exponent 5 by the inner exponent 3.",
+          "5*3 = 15"
+        ],
+        "stem": "If 8 raised to the power of 5 is written as a power of 2, what is the exponent of 2?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 15,
+        "read": 15,
+        "calls": 2,
+        "steps": [
+          "Rewrite the base 8 as 2 cubed, then multiply the outer exponent 5 by the inner exponent 3.",
+          "5  ×  3 = 15",
+          "Check by dividing back. 15 ÷ (3) = 5."
+        ],
+        "stem": "If 8 raised to the power of 5 is written as a power of 2, what is the exponent of 2?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 10,
+      "skill": "Mutual introductions",
+      "level": "Easy",
+      "why": "One directed greeting per ordered pair.",
+      "brief": "Each of 19 delegates sends one private greeting to every other delegate. Ask how many greetings are sent.",
+      "expected": "342",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 342,
+        "read": 342,
+        "calls": 2,
+        "steps": [
+          "Multiply the number of delegates by the count of other delegates each one contacts.",
+          "19 - 1 = 18",
+          "19*(19-1) = 342"
+        ],
+        "stem": "Each of 19 delegates sends one private greeting to every other delegate. How many greetings are sent?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 342,
+        "read": 342,
+        "calls": 2,
+        "steps": [
+          "Multiply the number of delegates by the count of other delegates each one contacts.",
+          "19 - 1 = 18",
+          "19  ×  (19 - 1) = 342",
+          "Check by dividing back. 342 ÷ (18) = 19."
+        ],
+        "stem": "Each of 19 delegates sends one private greeting to every other delegate. How many greetings are sent?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 11,
+      "skill": "Harmonic progression",
+      "level": "Easy",
+      "why": "Take the reciprocal of the indicated arithmetic term.",
+      "brief": "The reciprocals of a sequence start at 4 and increase by 7 each term. Ask for the reciprocal of the 15th term of the original sequence.",
+      "expected": "102",
+      "original": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "expected integer"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 2,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      },
+      "revised": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "No checkable writer calculation"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 4,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      }
+    },
+    {
+      "id": 12,
+      "skill": "Capacity after breakage",
+      "level": "Medium",
+      "why": "Recover the intact stock and allocate by capacity.",
+      "brief": "A delivery of 22 trays of 18 eggs loses 12 eggs to damage. The rest go into full boxes of 16 eggs. Ask for the number of full boxes.",
+      "expected": "24",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Medium",
+        "answer": 24,
+        "read": 24,
+        "calls": 2,
+        "steps": [
+          "Subtract the damaged eggs from the total to find the remaining count, then divide by the box capacity.",
+          "22 * 18 = 396",
+          "22 * 18 - 12 = 384",
+          "(22*18-12)//16 = 24"
+        ],
+        "stem": "A delivery of 22 trays of 18 eggs loses 12 eggs to damage. The rest go into full boxes of 16 eggs. How many full boxes can be made?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Medium",
+        "answer": 24,
+        "read": 24,
+        "calls": 2,
+        "steps": [
+          "Subtract the damaged eggs from the total to find the remaining count, then divide by the box capacity.",
+          "Here div means divide and round down to the nearest integer.",
+          "22  ×  18 = 396",
+          "22  ×  18 - 12 = 384",
+          "(22  ×  18 - 12)  div  16 = 24"
+        ],
+        "stem": "A delivery of 22 trays of 18 eggs loses 12 eggs to damage. The rest go into full boxes of 16 eggs. How many full boxes can be made?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 13,
+      "skill": "Nested averages",
+      "level": "Medium",
+      "why": "Infer totals before isolating the common element.",
+      "brief": "The mean of 7 numbers is 30. The first 4 have mean 26 and the last 4 have mean 35. Ask for the fourth number.",
+      "expected": "34",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Medium",
+        "answer": 34,
+        "read": 34,
+        "calls": 2,
+        "steps": [
+          "Calculate the total sum of all 7 numbers, subtract the sum of the first 4, and subtract the sum of the last 4, then add the overlapping fourth number back to find its value.",
+          "Substituting x = 34 gives 0 on both sides.",
+          "(30*7) - (26*4) - (35*4) + x = 0  ⇒  x = 34"
+        ],
+        "stem": "The mean of 7 numbers is 30. The first 4 numbers have a mean of 26, and the last 4 numbers have a mean of 35. What is the value of the fourth number?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Medium",
+        "answer": 34,
+        "read": 34,
+        "calls": 2,
+        "steps": [
+          "Calculate the total sum of all 7 numbers, subtract the sum of the first 4, and subtract the sum of the last 4, then add the overlapping fourth number back to find its value.",
+          "(30 × 7) - (26 × 4) - (35 × 4) + x = 0",
+          "Substituting x = 34 gives 0 on both sides."
+        ],
+        "stem": "The mean of 7 numbers is 30. The first 4 numbers have a mean of 26, and the last 4 numbers have a mean of 35. What is the value of the fourth number?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 14,
+      "skill": "Cylinder melting",
+      "level": "Medium",
+      "why": "Equate volumes before extracting a dimension.",
+      "brief": "A solid metal cylinder of radius 6 cm and height 10 cm is melted into a cylinder of radius 3 cm without loss. Ask for the new height in cm.",
+      "expected": "40",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Medium",
+        "answer": 40,
+        "read": 40,
+        "calls": 3,
+        "steps": [
+          "Since volume is conserved, equate the initial volume to the final volume and solve for the unknown height.",
+          "6 ** 2 = 36",
+          "10 * 6 ** 2 = 360",
+          "3 ** 2 = 9",
+          "10*(6**2)/(3**2) = 40"
+        ],
+        "stem": "A solid metal cylinder of radius 6 cm and height 10 cm is melted into a cylinder of radius 3 cm without loss. What is the new height in cm?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Medium",
+        "answer": 40,
+        "read": 40,
+        "calls": 3,
+        "steps": [
+          "Since volume is conserved, equate the initial volume to the final volume and solve for the unknown height.",
+          "6 ^ 2 = 36",
+          "10  ×  6 ^ 2 = 360",
+          "3 ^ 2 = 9",
+          "10  ×  6 ^ 2 / 3 ^ 2 = 40",
+          "Check by multiplying back. 40 × 9 = 360."
+        ],
+        "stem": "A solid metal cylinder of radius 6 cm and height 10 cm is melted into a cylinder of radius 3 cm without loss. What is the new height in cm?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 15,
+      "skill": "Pairwise work",
+      "level": "Medium",
+      "why": "Add pair rates and correct double counting.",
+      "brief": "A and B finish a task in 12 days, B and C in 15 days and C and A in 20 days. All have constant additive rates. Ask how many days all three need together.",
+      "expected": "10",
+      "original": {
+        "produced": true,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 5, separate reader 10, recheck 10. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Medium",
+        "answer": 5,
+        "read": 10,
+        "calls": 3,
+        "steps": [
+          "Sum the individual rates derived from each pair to get the total combined rate, then divide one task by this sum.",
+          "1 / 12 = 1/12",
+          "1 / 15 = 1/15",
+          "1 / 12 + 1 / 15 = 3/20",
+          "1 / 20 = 1/20",
+          "1/(1/12 + 1/15 + 1/20) = 5"
+        ],
+        "stem": "A and B finish a task in 12 days, B and C in 15 days, and C and A in 20 days. If all three work together at their constant additive rates, how many days will they need to complete the task?",
+        "issues": {
+          "explanation": "Adding all three pair rates counts every worker twice. That sum needs to be halved before inversion."
+        }
+      },
+      "revised": {
+        "produced": true,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 5, separate reader 10, recheck 10. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Medium",
+        "answer": 5,
+        "read": 10,
+        "calls": 3,
+        "steps": [
+          "Sum the individual rates derived from each pair to get the total combined rate, then divide one task by this sum.",
+          "1 / 12 = 1/12",
+          "1 / 15 = 1/15",
+          "1 / 12 + 1 / 15 = 3/20",
+          "1 / 20 = 1/20",
+          "1 / (1 / 12 + 1 / 15 + 1 / 20) = 5",
+          "Check by multiplying back. 5 × 1/5 = 1."
+        ],
+        "stem": "A and B finish a task in 12 days, B and C in 15 days, and C and A in 20 days. If all three work together at their constant additive rates, how many days will they need to complete the task?",
+        "issues": {
+          "explanation": "Adding all three pair rates counts every worker twice. That sum needs to be halved before inversion."
+        }
+      }
+    },
+    {
+      "id": 16,
+      "skill": "Algebraic reciprocal",
+      "level": "Medium",
+      "why": "Use the square identity then remove cross terms.",
+      "brief": "If x plus its reciprocal equals 8, ask for the sum of the square of x and the square of its reciprocal.",
+      "expected": "62",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Medium",
+        "answer": 62,
+        "read": 62,
+        "calls": 2,
+        "steps": [
+          "Use the identity (a+b)^2 = a^2 + b^2 + 2ab to find the sum of squares from the known sum and product.",
+          "8 ** 2 = 64",
+          "2 * 1 = 2",
+          "8**2 - 2*1 = 62"
+        ],
+        "stem": "If a number x plus its reciprocal equals 8, what is the sum of the square of x and the square of its reciprocal?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 62,
+        "read": 62,
+        "calls": 2,
+        "steps": [
+          "Use the identity (a+b)^2 = a^2 + b^2 + 2ab to find the sum of squares from the known sum and product.",
+          "8 ^ 2 = 64",
+          "2  ×  1 = 2",
+          "8 ^ 2 - 2  ×  1 = 62",
+          "Add the removed quantity back. 62 + 2 = 64."
+        ],
+        "stem": "If a number x plus its reciprocal equals 8, what is the sum of the square of x and the square of its reciprocal?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 17,
+      "skill": "Withholding tax",
+      "level": "Medium",
+      "why": "Reverse a net payment and separate the withheld portion.",
+      "brief": "A contractor receives 12600 rupees after 10 percent is withheld from the gross invoice. Ask how many rupees were withheld.",
+      "expected": "1400",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 1400, separate reader 14000, recheck 14000. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Medium",
+        "answer": 1400,
+        "read": 14000,
+        "calls": 3,
+        "steps": [
+          "The received amount represents 90 percent of the total, so divide the received amount by 0.9 to find the total, then subtract the received amount to get the withheld portion.",
+          "12600 / 0.9 = 14000",
+          "12600/0.9-12600 = 1400"
+        ],
+        "stem": "A contractor receives 12600 rupees after 10 percent is withheld from the gross invoice. How many rupees were withheld?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 1400, separate reader 14000, recheck 14000. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Medium",
+        "answer": 1400,
+        "read": 14000,
+        "calls": 3,
+        "steps": [
+          "The received amount represents 90 percent of the total, so divide the received amount by 0.9 to find the total, then subtract the received amount to get the withheld portion.",
+          "12600 / 0.9 = 14000",
+          "12600 / 0.9 - 12600 = 1400",
+          "Add the removed quantity back. 1400 + 12600 = 14000."
+        ],
+        "stem": "A contractor receives 12600 rupees after 10 percent is withheld from the gross invoice. How many rupees were withheld?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 18,
+      "skill": "Train and platform",
+      "level": "Medium",
+      "why": "Derive speed from a pole then subtract train length.",
+      "brief": "A train 180 metres long passes a pole in 9 seconds and crosses an entire platform in 25 seconds at the same speed. Ask the platform length in metres.",
+      "expected": "320",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Medium",
+        "answer": 320,
+        "read": 320,
+        "calls": 2,
+        "steps": [
+          "Find the train's speed by dividing its length by the time to pass a pole, then multiply that speed by the extra time taken to cross the platform.",
+          "180 / 9 = 20",
+          "25 - 9 = 16",
+          "180/9*(25-9) = 320"
+        ],
+        "stem": "A train 180 metres long passes a pole in 9 seconds and crosses an entire platform in 25 seconds at the same speed. What is the length of the platform in metres?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Medium",
+        "answer": 320,
+        "read": 320,
+        "calls": 2,
+        "steps": [
+          "Find the train's speed by dividing its length by the time to pass a pole, then multiply that speed by the extra time taken to cross the platform.",
+          "180 / 9 = 20",
+          "25 - 9 = 16",
+          "180 / 9  ×  (25 - 9) = 320",
+          "Check by dividing back. 320 ÷ (16) = 20."
+        ],
+        "stem": "A train 180 metres long passes a pole in 9 seconds and crosses an entire platform in 25 seconds at the same speed. What is the length of the platform in metres?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 19,
+      "skill": "Reflected point",
+      "level": "Medium",
+      "why": "Find the foot on the mirror and extend by equal distance.",
+      "brief": "A point (4,7) is reflected in the vertical line x = 13. Ask for the x coordinate of its image.",
+      "expected": "22",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 22,
+        "read": 22,
+        "calls": 2,
+        "steps": [
+          "The distance from the original x-coordinate to the line of reflection equals the distance from the line to the image x-coordinate.",
+          "13 - 4 = 9",
+          "2 * (13 - 4) = 18",
+          "4 + 2 * (13 - 4) = 22"
+        ],
+        "stem": "A point with coordinates (4, 7) is reflected across the vertical line x = 13. What is the x-coordinate of the image point?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Easy",
+        "answer": 22,
+        "read": 22,
+        "calls": 2,
+        "steps": [
+          "The distance from the original x-coordinate to the line of reflection equals the distance from the line to the image x-coordinate.",
+          "13 - 4 = 9",
+          "2  ×  (13 - 4) = 18",
+          "4 + 2  ×  (13 - 4) = 22",
+          "Check the sum. 22 − (18) = 4."
+        ],
+        "stem": "A point with coordinates (4, 7) is reflected across the vertical line x = 13. What is the x-coordinate of the image point?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 20,
+      "skill": "Break-even units",
+      "level": "Medium",
+      "why": "Combine two per-unit charges then solve the break-even condition.",
+      "brief": "A printer has a fixed charge of 4800 rupees, material cost of 12 rupees and labour cost of 8 rupees per unit. Each unit sells for 36 rupees. Ask how many units sold give zero profit.",
+      "expected": "300",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 300, separate reader 200, recheck 200. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Medium",
+        "answer": 300,
+        "read": 200,
+        "calls": 3,
+        "steps": [
+          "Zero profit means total revenue equals total cost, so set the selling price times units equal to the fixed charge plus the variable cost per unit times units.",
+          "Substituting x = 300 gives 10800 on both sides.",
+          "36*x = 4800 + (12+8)*x  ⇒  x = 300"
+        ],
+        "stem": "A printer has a fixed charge of 4800 rupees, material cost of 12 rupees and labour cost of 8 rupees per unit, with each unit selling for 36 rupees; how many units must be sold to achieve zero profit?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 300, separate reader 200, recheck 200. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Medium",
+        "answer": 300,
+        "read": 200,
+        "calls": 3,
+        "steps": [
+          "Zero profit means total revenue equals total cost, so set the selling price times units equal to the fixed charge plus the variable cost per unit times units.",
+          "36 × x = 4800 + (12+8) × x",
+          "Substituting x = 300 gives 10800 on both sides."
+        ],
+        "stem": "A printer has a fixed charge of 4800 rupees, material cost of 12 rupees and labour cost of 8 rupees per unit, with each unit selling for 36 rupees; how many units must be sold to achieve zero profit?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 21,
+      "skill": "Reverse fraction",
+      "level": "Medium",
+      "why": "Set up a changed numerator and denominator and solve.",
+      "brief": "The numerator of a positive fraction is 5 smaller than its denominator. Adding 2 to both gives a fraction equal to 3/4. Ask for the original denominator.",
+      "expected": "18",
+      "original": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "use one linear equation or a finite search"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 2,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      },
+      "revised": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "No checkable writer calculation"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 4,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      }
+    },
+    {
+      "id": 22,
+      "skill": "Combined variance",
+      "level": "Medium",
+      "why": "Compute the mean before squaring deviations.",
+      "brief": "Ask for the population variance of the four values 2, 4, 8, 10.",
+      "expected": "10",
+      "original": {
+        "produced": true,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 11, separate reader 10, recheck 10. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Medium",
+        "answer": 11,
+        "read": 10,
+        "calls": 3,
+        "steps": [
+          "Calculate the mean of the four numbers, then find the average of the squared differences between each number and that mean.",
+          "2 - 5 = -3",
+          "(2 - 5) ** 2 = 9",
+          "4 - 5 = -1",
+          "(4 - 5) ** 2 = 1",
+          "( (2-5)**2 + (4-5)**2 + (8-5)**2 + (10-5)**2 ) / 4 = 11"
+        ],
+        "stem": "What is the population variance of the four values 2, 4, 8, and 10?",
+        "issues": {
+          "explanation": "The calculation uses a mean of five. The actual mean is six."
+        }
+      },
+      "revised": {
+        "produced": true,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 11, separate reader 10, recheck 10. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Medium",
+        "answer": 11,
+        "read": 10,
+        "calls": 3,
+        "steps": [
+          "Calculate the mean of the four numbers, then find the average of the squared differences between each number and that mean.",
+          "2 - 5 = -3",
+          "(2 - 5) ^ 2 = 9",
+          "4 - 5 = -1",
+          "(4 - 5) ^ 2 = 1",
+          "((2 - 5) ^ 2 + (4 - 5) ^ 2 + (8 - 5) ^ 2 + (10 - 5) ^ 2) / 4 = 11",
+          "Check by multiplying back. 11 × 4 = 44."
+        ],
+        "stem": "What is the population variance of the four values 2, 4, 8, and 10?",
+        "issues": {
+          "explanation": "The calculation uses a mean of five. The actual mean is six."
+        }
+      }
+    },
+    {
+      "id": 23,
+      "skill": "Profit after wastage",
+      "level": "Medium",
+      "why": "Charge the full cost across the surviving items.",
+      "brief": "A trader buys 80 fruit for 600 rupees. Of these 8 spoil. She sells every remaining fruit for 10 rupees each. Ask the profit percentage on total cost.",
+      "expected": "20",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 20, separate reader 120, recheck 120. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Medium",
+        "answer": 20,
+        "read": 120,
+        "calls": 3,
+        "steps": [
+          "Calculate the selling price of the remaining fruits, subtract the original cost to find profit, then divide by cost and multiply by 100.",
+          "72 * 10 = 720",
+          "72 * 10 - 600 = 120",
+          "(72 * 10 - 600) / 600 = 1/5",
+          "((72*10 - 600) / 600) * 100 = 20"
+        ],
+        "stem": "A trader buys 80 fruits for 600 rupees. If 8 fruits spoil and the remaining fruits are sold for 10 rupees each, what is the profit percentage on the total cost?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 20, separate reader 120, recheck 120. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Medium",
+        "answer": 20,
+        "read": 120,
+        "calls": 3,
+        "steps": [
+          "Calculate the selling price of the remaining fruits, subtract the original cost to find profit, then divide by cost and multiply by 100.",
+          "72  ×  10 = 720",
+          "72  ×  10 - 600 = 120",
+          "(72  ×  10 - 600) / 600 = 1/5",
+          "(72  ×  10 - 600) / 600  ×  100 = 20",
+          "Check by dividing back. 20 ÷ (100) = 1/5."
+        ],
+        "stem": "A trader buys 80 fruits for 600 rupees. If 8 fruits spoil and the remaining fruits are sold for 10 rupees each, what is the profit percentage on the total cost?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 24,
+      "skill": "Colour inventory",
+      "level": "Hard",
+      "why": "Count bounded allocations with a fixed total.",
+      "brief": "How many ordered triples of nonnegative integers sum to 16 if the first is at most 7, the second at most 6 and the third at most 9?",
+      "expected": "28",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Hard",
+        "answer": 28,
+        "read": 28,
+        "calls": 3,
+        "steps": [
+          "Iterate through all valid combinations of the first two variables within their bounds, calculate the required third value, and count only those cases where the third value satisfies its specific upper limit.",
+          "One matching case has x = 1, y = 6, z = 9.",
+          "Count one for each match. The search gives 28 in total.",
+          "sum(1 for x in range(8) for y in range(7) for z in range(10) if x+y+z==16) = 28"
+        ],
+        "stem": "How many ordered triples of nonnegative integers (x, y, z) sum to 16 if x is at most 7, y is at most 6, and z is at most 9?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Hard",
+        "answer": 28,
+        "read": 28,
+        "calls": 3,
+        "steps": [
+          "Take x from 0 towards 8 (excluded), step 1.",
+          "Take y from 0 towards 7 (excluded), step 1.",
+          "Take z from 0 towards 10 (excluded), step 1.",
+          "Keep only cases where x + y + z = 16.",
+          "Group by x = 1, 2, 3, 4, 5, 6, 7, in that order.",
+          "1 + 2 + 3 + 4 + 5 + 6 + 7 = 28.",
+          "First matches for x, y, z are (1, 6, 9), (2, 5, 9), (2, 6, 8), (3, 4, 9), (3, 5, 8), (3, 6, 7), (4, 3, 9), (4, 4, 8), (4, 5, 7), (4, 6, 6), (5, 2, 9), (5, 3, 8).",
+          "Count each match once to obtain 28."
+        ],
+        "stem": "How many ordered triples of nonnegative integers (x, y, z) sum to 16 if x is at most 7, y is at most 6, and z is at most 9?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 25,
+      "skill": "Repeated prime factors",
+      "level": "Hard",
+      "why": "Combine distinct prime square tests and a union.",
+      "brief": "Ask how many integers from 1 through 120 are divisible by at least one of 4, 9 or 25.",
+      "expected": "43",
+      "original": {
+        "produced": true,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 30, separate reader 42, recheck 42. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Hard",
+        "answer": 30,
+        "read": 42,
+        "calls": 3,
+        "steps": [
+          "Count multiples of each divisor, subtract overlaps of pairs, then add back the triple overlap to avoid double-counting.",
+          "120 // 4 = 30",
+          "120 // 9 = 13",
+          "120 // 4 + 120 // 9 = 43",
+          "120 // 25 = 4",
+          "120//4 + 120//9 + 120//25 - (120//36 + 120//100 + 120//9) + 120//900 = 30"
+        ],
+        "stem": "How many integers from 1 through 120 are divisible by at least one of 4, 9, or 25?",
+        "issues": {
+          "explanation": "The common multiple for 9 and 25 is 225. Subtracting every multiple of 9 removes too many cases."
+        }
+      },
+      "revised": {
+        "produced": true,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 30, separate reader 42, recheck 42. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Hard",
+        "answer": 30,
+        "read": 42,
+        "calls": 3,
+        "steps": [
+          "Count multiples of each divisor, subtract overlaps of pairs, then add back the triple overlap to avoid double-counting.",
+          "Here div means divide and round down to the nearest integer.",
+          "120  div  4 = 30",
+          "120  div  9 = 13",
+          "120  div  4 + 120  div  9 = 43",
+          "120  div  25 = 4",
+          "120  div  4 + 120  div  9 + 120  div  25 - (120  div  36 + 120  div  100 + 120  div  9) + 120  div  900 = 30",
+          "Check the sum. 30 − (0) = 30."
+        ],
+        "stem": "How many integers from 1 through 120 are divisible by at least one of 4, 9, or 25?",
+        "issues": {
+          "explanation": "The common multiple for 9 and 25 is 225. Subtracting every multiple of 9 removes too many cases."
+        }
+      }
+    },
+    {
+      "id": 26,
+      "skill": "Two-stage selection",
+      "level": "Hard",
+      "why": "Split into committee compositions with upper and lower limits.",
+      "brief": "From 5 poets and 6 painters, all distinct, form a committee of 5 people. Ask how many committees have at least 2 poets and at least 2 painters.",
+      "expected": "350",
+      "original": {
+        "produced": true,
+        "correct": false,
+        "clear": true,
+        "usable": false,
+        "flags": [],
+        "level": "Hard",
+        "answer": 381,
+        "read": 381,
+        "calls": 2,
+        "steps": [
+          "Sum the valid combinations of poets and painters for each possible split that meets the minimum count requirements.",
+          "comb(5, 2) = 10",
+          "comb(6, 3) = 20",
+          "comb(5, 2) * comb(6, 3) = 200",
+          "comb(5, 3) = 10",
+          "comb(5,2)*comb(6,3) + comb(5,3)*comb(6,2) + comb(5,4)*comb(6,1) + comb(5,5)*comb(6,0) = 381"
+        ],
+        "stem": "From 5 distinct poets and 6 distinct painters, how many committees of 5 people can be formed with at least 2 poets and at least 2 painters?",
+        "issues": {
+          "explanation": "The last two terms admit fewer than two painters. Only 2 + 3 and 3 + 2 meet the composition requirements."
+        }
+      },
+      "revised": {
+        "produced": true,
+        "correct": false,
+        "clear": true,
+        "usable": false,
+        "flags": [],
+        "level": "Hard",
+        "answer": 381,
+        "read": 381,
+        "calls": 2,
+        "steps": [
+          "Sum the valid combinations of poets and painters for each possible split that meets the minimum count requirements.",
+          "comb(5, 2) = 10",
+          "comb(6, 3) = 20",
+          "comb(5, 2)  ×  comb(6, 3) = 200",
+          "comb(5, 3) = 10",
+          "comb(5, 2)  ×  comb(6, 3) + comb(5, 3)  ×  comb(6, 2) + comb(5, 4)  ×  comb(6, 1) + comb(5, 5)  ×  comb(6, 0) = 381",
+          "Check the sum. 381 − (1) = 380."
+        ],
+        "stem": "From 5 distinct poets and 6 distinct painters, how many committees of 5 people can be formed with at least 2 poets and at least 2 painters?",
+        "issues": {
+          "explanation": "The last two terms admit fewer than two painters. Only 2 + 3 and 3 + 2 meet the composition requirements."
+        }
+      }
+    },
+    {
+      "id": 27,
+      "skill": "Budgeted attendance",
+      "level": "Hard",
+      "why": "Reconcile ticket revenue, inventory and party size.",
+      "brief": "Adult tickets cost 11 rupees and child tickets 6 rupees. Ask how many pairs of positive adult and child ticket counts give exactly 198 rupees with at most 30 tickets in all.",
+      "expected": "2",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Hard",
+        "answer": 2,
+        "read": 2,
+        "calls": 2,
+        "steps": [
+          "Set up a linear equation for the total cost and iterate through possible adult ticket counts to find valid integer solutions.",
+          "Matching values of a include 6, 12.",
+          "Count one for each match. The search gives 2 in total.",
+          "sum(1 for a in range(1, 31) if (198 - 11*a) > 0 and (198 - 11*a) % 6 == 0 and a + (198 - 11*a)//6 <= 30) = 2"
+        ],
+        "stem": "Adult tickets cost 11 rupees and child tickets 6 rupees. How many pairs of positive adult and child ticket counts give exactly 198 rupees with at most 30 tickets in all?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Hard",
+        "answer": 2,
+        "read": 2,
+        "calls": 2,
+        "steps": [
+          "In the calculation, div denotes division rounded down.",
+          "In the calculation, % gives the remainder after division.",
+          "Take a from 1 towards 31 (excluded), step 1.",
+          "Keep only cases where 198 - 11  ×  a > 0 and (198 - 11  ×  a) % 6 = 0 and (a + (198 - 11  ×  a)  div  6 ≤ 30).",
+          "All matches for a are 6, 12.",
+          "Count each match once to obtain 2."
+        ],
+        "stem": "Adult tickets cost 11 rupees and child tickets 6 rupees. How many pairs of positive adult and child ticket counts give exactly 198 rupees with at most 30 tickets in all?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 28,
+      "skill": "Power endings",
+      "level": "Hard",
+      "why": "Combine a periodic residue with exclusions.",
+      "brief": "Ask how many positive integers n up to 180 are odd, not multiples of 3 and make 7 raised to n end in 3.",
+      "expected": "30",
+      "original": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "unsupported arithmetic"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 2,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      },
+      "revised": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "No checkable writer calculation"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 4,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      }
+    },
+    {
+      "id": 29,
+      "skill": "Digit runs",
+      "level": "Hard",
+      "why": "Intersect strict digit order with a fixed digit sum.",
+      "brief": "Ask how many 3-digit numbers have strictly increasing digits from left to right and digit sum 15.",
+      "expected": "8",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Hard",
+        "answer": 8,
+        "read": 8,
+        "calls": 2,
+        "steps": [
+          "Count all combinations of three distinct digits that sum to 15, since any such set forms exactly one valid number.",
+          "One matching case has a = 1, b = 5, c = 9.",
+          "Count one for each match. The search gives 8 in total.",
+          "sum(1 for a in range(1,10) for b in range(a+1,10) for c in range(b+1,10) if a+b+c==15) = 8"
+        ],
+        "stem": "How many 3-digit numbers have strictly increasing digits from left to right and a digit sum of 15?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Hard",
+        "answer": 8,
+        "read": 8,
+        "calls": 2,
+        "steps": [
+          "Take a from 1 towards 10 (excluded), step 1.",
+          "Take b from a + 1 towards 10 (excluded), step 1.",
+          "Take c from b + 1 towards 10 (excluded), step 1.",
+          "Keep only cases where a + b + c = 15.",
+          "Group by a = 1, 2, 3, 4, in that order.",
+          "2 + 3 + 2 + 1 = 8.",
+          "All matches for a, b, c are (1, 5, 9), (1, 6, 8), (2, 4, 9), (2, 5, 8), (2, 6, 7), (3, 4, 8), (3, 5, 7), (4, 5, 6).",
+          "Count each match once to obtain 8."
+        ],
+        "stem": "How many 3-digit numbers have strictly increasing digits from left to right and a digit sum of 15?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 30,
+      "skill": "Maximum box volume",
+      "level": "Hard",
+      "why": "Optimise over integral cuts subject to dimensions.",
+      "brief": "Squares of positive integer side length are cut from all four corners of a 22 cm by 16 cm sheet. Fold up to make an open box. Ask for its maximum possible volume in cubic cm.",
+      "expected": "480",
+      "original": {
+        "produced": false,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "invalid arithmetic"
+        ],
+        "level": null,
+        "answer": null,
+        "read": null,
+        "calls": 2,
+        "steps": [],
+        "stem": null,
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": false,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. The writer found 280 and the separate reading gave 480."
+        ],
+        "level": "Hard",
+        "answer": 280,
+        "read": 480,
+        "calls": 5,
+        "steps": [
+          "The volume equals the product of the base dimensions and height, so maximize (22-2x)(16-2x)x by testing integer x values.",
+          "2  ×  1 = 2",
+          "22 - 2  ×  1 = 20",
+          "16 - 2  ×  1 = 14",
+          "(22 - 2  ×  1)  ×  (16 - 2  ×  1) = 280",
+          "(22 - 2  ×  1)  ×  (16 - 2  ×  1)  ×  1 = 280",
+          "Check by dividing back. 280 ÷ (1) = 280."
+        ],
+        "stem": "Squares of positive integer side length are cut from all four corners of a 22 cm by 16 cm sheet. Fold up to make an open box. What is the maximum possible volume in cubic cm?",
+        "issues": {
+          "explanation": "Only the one-centimetre cut was tested. A three-centimetre cut yields 480 cubic centimetres."
+        }
+      }
+    },
+    {
+      "id": 31,
+      "skill": "Coprime denominator",
+      "level": "Hard",
+      "why": "Count reduced numerators with a residue restriction.",
+      "brief": "How many positive integers below 90 are relatively prime to 90 and have remainder 2 on division by 7?",
+      "expected": "3",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Hard",
+        "answer": 3,
+        "read": 3,
+        "calls": 2,
+        "steps": [
+          "Count integers in the range that satisfy the remainder condition, then filter those that share no common factors with 90.",
+          "Matching values of n include 23, 37, 79.",
+          "Count one for each match. The search gives 3 in total.",
+          "sum(1 for n in range(1,90) if n%7==2 and gcd(n,90)==1) = 3"
+        ],
+        "stem": "How many positive integers below 90 are relatively prime to 90 and leave a remainder of 2 when divided by 7?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Hard",
+        "answer": 3,
+        "read": 3,
+        "calls": 2,
+        "steps": [
+          "In the calculation, % gives the remainder after division.",
+          "Take n from 1 towards 90 (excluded), step 1.",
+          "Keep only cases where n % 7 = 2 and gcd(n, 90) = 1.",
+          "All matches for n are 23, 37, 79.",
+          "Count each match once to obtain 3."
+        ],
+        "stem": "How many positive integers below 90 are relatively prime to 90 and leave a remainder of 2 when divided by 7?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 32,
+      "skill": "Linked score rules",
+      "level": "Hard",
+      "why": "Combine score, attempts and a minimum on omissions.",
+      "brief": "An exam has 30 questions. A correct answer earns 4 marks, a wrong answer loses 1 and a blank scores zero. Ask how many triples of counts of correct, wrong and blank answers yield 60 marks with at least 3 blanks.",
+      "expected": "3",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 3, separate reader 6, recheck 6. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Hard",
+        "answer": 3,
+        "read": 6,
+        "calls": 5,
+        "steps": [
+          "Set up a system of two equations for the total count and total marks, then iterate through possible blank counts to find integer solutions.",
+          "Matching values of b include 5, 10, 15.",
+          "Count one for each match. The search gives 3 in total.",
+          "sum(1 for b in range(3, 31) if (60 + b) % 5 == 0 and (60 + b) // 5 <= 30 - b) = 3"
+        ],
+        "stem": "An exam has 30 questions where a correct answer earns 4 marks, a wrong answer loses 1, and a blank scores zero. How many triples of counts for correct, wrong, and blank answers yield exactly 60 marks with at least 3 blanks?",
+        "issues": {
+          "explanation": "With b blanks, five times the number correct is 90 minus b. The displayed calculation uses 60 plus b and obtains the same count by coincidence."
+        }
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 3, separate reader 6, recheck 6. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Hard",
+        "answer": 3,
+        "read": 6,
+        "calls": 5,
+        "steps": [
+          "In the calculation, div denotes division rounded down.",
+          "In the calculation, % gives the remainder after division.",
+          "Take b from 3 towards 31 (excluded), step 1.",
+          "Keep only cases where (60 + b) % 5 = 0 and (60 + b)  div  5 ≤ 30 - b.",
+          "All matches for b are 5, 10, 15.",
+          "Count each match once to obtain 3."
+        ],
+        "stem": "An exam has 30 questions where a correct answer earns 4 marks, a wrong answer loses 1, and a blank scores zero. How many triples of counts for correct, wrong, and blank answers yield exactly 60 marks with at least 3 blanks?",
+        "issues": {
+          "explanation": "With b blanks, five times the number correct is 90 minus b. The displayed calculation uses 60 plus b and obtains the same count by coincidence."
+        }
+      }
+    },
+    {
+      "id": 33,
+      "skill": "Inclusive multiples",
+      "level": "Hard",
+      "why": "Count exact membership, excluding intersections.",
+      "brief": "Ask how many integers from 1 through 250 are divisible by exactly one of 6, 10 and 15.",
+      "expected": "58",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 58, separate reader 61, recheck 68. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Hard",
+        "answer": 58,
+        "read": 61,
+        "calls": 3,
+        "steps": [
+          "Count multiples of each divisor, subtract those divisible by pairs of divisors, then add back those divisible by all three to isolate numbers divisible by exactly one.",
+          "Matching values of i include 6, 10, 12, 15.",
+          "Count one for each match. The search gives 58 in total.",
+          "sum(1 for i in range(1,251) if (i%6==0 and i%10!=0 and i%15!=0) or (i%6!=0 and i%10==0 and i%15!=0) or (i%6!=0 and i%10!=0 and i%15==0)) = 58"
+        ],
+        "stem": "How many integers from 1 through 250 are divisible by exactly one of 6, 10, and 15?",
+        "issues": {
+          "explanation": "The prose gives the union rule. Counting exactly one membership requires subtracting twice each pair count and adding three times the triple count."
+        }
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 58, separate reader 61, recheck 68. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Hard",
+        "answer": 58,
+        "read": 61,
+        "calls": 3,
+        "steps": [
+          "In the calculation, % gives the remainder after division.",
+          "Take i from 1 towards 251 (excluded), step 1.",
+          "Keep only cases where i % 6 = 0 and i % 10 ≠ 0 and (i % 15 ≠ 0) or (i % 6 ≠ 0 and i % 10 = 0 and (i % 15 ≠ 0)) or (i % 6 ≠ 0 and i % 10 ≠ 0 and (i % 15 = 0)).",
+          "First matches for i are 6, 10, 12, 15, 18, 20, 24, 36, 40, 42, 45, 48.",
+          "Count each match once to obtain 58."
+        ],
+        "stem": "How many integers from 1 through 250 are divisible by exactly one of 6, 10, and 15?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 34,
+      "skill": "Monotone factor triples",
+      "level": "Hard",
+      "why": "Enforce divisibility, order and an upper bound.",
+      "brief": "Ask how many triples of positive integers a less than b less than c have product 360 and c at most 30.",
+      "expected": "17",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 17, separate reader 16, recheck 16. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Hard",
+        "answer": 17,
+        "read": 16,
+        "calls": 6,
+        "steps": [
+          "Iterate through possible values of c from 1 to 30, then for each c find pairs of factors a and b of 360/c that satisfy a < b < c.",
+          "One matching case has c = 9, b = 8, a = 5.",
+          "Count one for each match. The search gives 17 in total.",
+          "sum(1 for c in range(1, 31) if 360 % c == 0 for b in range(1, c) if 360 % (c*b) == 0 for a in range(1, b) if a*b*c == 360) = 17"
+        ],
+        "stem": "How many triples of positive integers (a, b, c) exist such that a < b < c, their product is 360, and c is at most 30?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": false,
+        "usable": false,
+        "flags": [
+          "Different answers. Writer 17, separate reader 16, recheck 16. Verify the conditions manually. A repeated answer cannot override a conflict."
+        ],
+        "level": "Hard",
+        "answer": 17,
+        "read": 16,
+        "calls": 6,
+        "steps": [
+          "In the calculation, % gives the remainder after division.",
+          "Take c from 1 towards 31 (excluded), step 1.",
+          "Keep only cases where 360 % c = 0.",
+          "Take b from 1 towards c (excluded), step 1.",
+          "Keep only cases where 360 % (c  ×  b) = 0.",
+          "Take a from 1 towards b (excluded), step 1.",
+          "Keep only cases where a  ×  b  ×  c = 360.",
+          "Group by c = 9, 10, 12, 15, 18, 20, 24, 30, in that order.",
+          "1 + 1 + 2 + 3 + 2 + 3 + 2 + 3 = 17.",
+          "First matches for c, b, a are (9, 8, 5), (10, 9, 4), (12, 6, 5), (12, 10, 3), (15, 6, 4), (15, 8, 3), (15, 12, 2), (18, 5, 4), (18, 10, 2), (20, 6, 3), (20, 9, 2), (20, 18, 1).",
+          "Count each match once to obtain 17."
+        ],
+        "stem": "How many triples of positive integers (a, b, c) exist such that a < b < c, their product is 360, and c is at most 30?",
+        "issues": {}
+      }
+    },
+    {
+      "id": 35,
+      "skill": "Shortest taxi route",
+      "level": "Hard",
+      "why": "Find a minimum across options after applying all costs.",
+      "brief": "A firm needs at least 47 seats. A small vehicle seats 4 and costs 15 rupees, a large one seats 7 and costs 24 rupees. At most 5 large vehicles are available. Ask the least possible total cost in rupees.",
+      "expected": "165",
+      "original": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Hard",
+        "answer": 165,
+        "read": 165,
+        "calls": 2,
+        "steps": [
+          "Minimize cost by maximizing the use of the cheaper-per-seat large vehicles up to their limit, then fill remaining seats with small vehicles.",
+          "24 * 5 = 120",
+          "7 * 5 = 35",
+          "47 - 7 * 5 = 12",
+          "47 - 7 * 5 + 3 = 15",
+          "24*5 + 15*((47 - 7*5 + 3) // 4) = 165"
+        ],
+        "stem": "A firm needs at least 47 seats. A small vehicle seats 4 and costs 15 rupees, a large one seats 7 and costs 24 rupees. At most 5 large vehicles are available. What is the least possible total cost in rupees?",
+        "issues": {}
+      },
+      "revised": {
+        "produced": true,
+        "correct": true,
+        "clear": true,
+        "usable": true,
+        "flags": [],
+        "level": "Hard",
+        "answer": 165,
+        "read": 165,
+        "calls": 2,
+        "steps": [
+          "Minimize cost by maximizing the use of the cheaper-per-seat large vehicles up to their limit, then fill remaining seats with small vehicles.",
+          "Here div means divide and round down to the nearest integer.",
+          "24  ×  5 = 120",
+          "7  ×  5 = 35",
+          "47 - 7  ×  5 = 12",
+          "47 - 7  ×  5 + 3 = 15",
+          "24  ×  5 + 15  ×  ((47 - 7  ×  5 + 3)  div  4) = 165",
+          "Check the sum. 165 − (45) = 120."
+        ],
+        "stem": "A firm needs at least 47 seats. A small vehicle seats 4 and costs 15 rupees, a large one seats 7 and costs 24 rupees. At most 5 large vehicles are available. What is the least possible total cost in rupees?",
+        "issues": {}
+      }
+    }
+  ]
+}

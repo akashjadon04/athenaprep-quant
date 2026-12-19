@@ -1,0 +1,109 @@
+{
+  "pipeline": 2,
+  "rule": 6,
+  "args": [
+    180,
+    10,
+    24
+  ],
+  "variant": 1,
+  "topic": "Mixtures",
+  "level": "Easy",
+  "skill": "Dissolved mass",
+  "unit": "kg",
+  "stem": "At Cedar Foods, a 180 kg batch of fruit concentrate contains 10% sugar by mass. A further 24 kg of pure sugar is mixed in without loss. How many kg of the final batch are ingredients other than sugar?",
+  "options": [
+    "162",
+    "138",
+    "42",
+    "204"
+  ],
+  "key": 0,
+  "hint": "First, determine the mass of the non-sugar ingredients in the original batch. Since adding pure sugar does not change the amount of non-sugar ingredients, this value remains constant. Finally, divide this constant non-sugar mass by the new total mass to find the final percentage of non-sugar ingredients.",
+  "steps": [
+    "Initially there are 18 kg of sugar. The addition contributes exactly 24 kg more.",
+    "180 × 10/100 + 24 = 42 kg",
+    "Subtract the sugar mass from 204 kg. The non-sugar mass never changed. The answer is 162 kg.",
+    "Pitfall — Applying the original percentage to the enlarged mass."
+  ],
+  "option_notes": [
+    "Correct result",
+    "Subtract the added sugar twice",
+    "Report sugar mass",
+    "Report all ingredients"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-07",
+        "name": "Dissolved mass",
+        "method": "Multiply the original mass by the sugar fraction. Add only the new pure sugar.",
+        "trap": "Applying the original percentage to the enlarged mass.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-10",
+        "name": "Blending strengths",
+        "method": "Write sugar mass as the weak baseline plus the incremental sugar contributed by each kg of stronger solution.",
+        "trap": "Reversing the weights gives the quantity of the weaker solution.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-09",
+        "name": "Dilution",
+        "method": "Salt mass stays fixed. Divide this mass by the final concentration to find the new total, then subtract the original mass.",
+        "trap": "Reporting the final mass instead of the water added.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 209.59,
+    "query": "Dissolved mass At Banyan Foods, a 140 kg batch of jam contains 30% sugar by mass. A further 11 kg of pure sugar is mixed in without loss. How many kg of the final batch are ingredients other than sugar?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "support": "The final batch contains 180 kg + 24 kg = 204 kg total mass, and the problem states the initial batch contained 10% sugar by mass, meaning 90% of the initial mass was non-sugar ingredients. Since 24 kg of pure sugar is added, the mass of non-sugar ingredients remains constant at 90% of 180 kg, which is 162 kg. Therefore, the final batch contains 162 kg of ingredients other than sugar.",
+    "level": "Easy"
+  },
+  "read_hash": "ddfe338917bee2112c7837df9e8406f14030e5067a47cab4a877e2b96be9223d",
+  "seed": 1472678874,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Easy · Dissolved mass\nVerified reference: Multiply the original mass by the sugar fraction. Add only the new pure sugar. Applying the original percentage to the enlarged mass. Related retrieved comparisons: Reversing the weights gives the quantity of the weaker solution. Reporting the final mass instead of the water added.\nCandidates: 0. At Banyan Foods, a 140 kg batch of jam contains 30% sugar by mass. A further 11 kg of pure sugar is mixed in without loss. How many kg of the final batch are ingredients other than sugar?\n1. At Juniper Foods, a 160 kg batch of syrup contains 14% sugar by mass. A further 11 kg of pure sugar is mixed in without loss. How many kg of the final batch are ingredients other than sugar?\n2. At Cedar Foods, a 180 kg batch of fruit concentrate contains 10% sugar by mass. A further 24 kg of pure sugar is mixed in without loss. How many kg of the final batch are ingredients other than sugar?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "003c2a1a5e1e5f474e75e2bc27871426719d631adf7ab7f4f9c48f696ece02d8",
+      "response": "{\n  \"candidate\": 2,\n  \"context\": \"fruit concentrate\",\n  \"hint\": \"First, determine the mass of the non-sugar ingredients in the original batch. Since adding pure sugar does not change the amount of non-sugar ingredients, this value remains constant. Finally, divide this constant non-sugar mass by the new total mass to find the final percentage of non-sugar ingredients.\",\"name\": \"Cedar\"\n}",
+      "seconds": 3.807,
+      "tokens": 447
+    },
+    "reader": {
+      "prompt": "You are reviewing a CAT Quant question without seeing any solution or key. Determine if one answer follows. Quote a short exact fragment carrying a necessary condition. Grade by the shortest reasoning route: Easy for direct application, Medium for linked inputs, Hard for reverse or interacting constraints. Return no answer key. Question: At Cedar Foods, a 180 kg batch of fruit concentrate contains 10% sugar by mass. A further 24 kg of pure sugar is mixed in without loss. How many kg of the final batch are ingredients other than sugar?",
+      "prompt_hash": "7f552c73294dea360ab3f438fe03a86cbfc18e89bb543bc0521089a480331e05",
+      "response": "{\n  \"level\": \"Easy\",\n  \"sufficient\": true,\n  \"support\": \"The final batch contains 180 kg + 24 kg = 204 kg total mass, and the problem states the initial batch contained 10% sugar by mass, meaning 90% of the initial mass was non-sugar ingredients. Since 24 kg of pure sugar is added, the mass of non-sugar ingredients remains constant at 90% of 180 kg, which is 162 kg. Therefore, the final batch contains 162 kg of ingredients other than sugar.\"\n}",
+      "seconds": 4.431,
+      "tokens": 261
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Reader quote unmatched"
+    ],
+    "substitution": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "witnesses": [
+      "162"
+    ],
+    "nearest": {
+      "stem": "At Orchid Foods, a 60 kg batch of fruit concentrate contains 6% sugar by mass. A further 4 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?",
+      "score": 0.8243
+    }
+  }
+}

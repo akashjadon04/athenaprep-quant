@@ -1,0 +1,2322 @@
+[
+  {
+    "record": 0,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 0,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 0,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 0,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 0,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 0,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 0,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 1,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 1,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 1,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 1,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 1,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 1,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 1,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 2,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 2,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 2,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 2,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 2,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 2,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 2,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 3,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 3,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 3,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 3,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 3,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 3,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 3,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 4,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 4,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 4,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 4,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 4,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 4,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 4,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 5,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 5,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 5,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 5,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 5,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 5,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 5,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 6,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 6,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 6,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 6,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 6,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 6,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 6,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 7,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 7,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 7,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 7,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 7,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 7,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 7,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 8,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 8,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 8,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift",
+      "Reader quote unmatched"
+    ],
+    "caught": true
+  },
+  {
+    "record": 8,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording",
+      "Reader quote unmatched"
+    ],
+    "caught": true
+  },
+  {
+    "record": 8,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 8,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 8,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 9,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 9,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 9,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 9,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 9,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 9,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 9,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 10,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 10,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 10,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift",
+      "Reader quote unmatched"
+    ],
+    "caught": true
+  },
+  {
+    "record": 10,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording",
+      "Reader quote unmatched"
+    ],
+    "caught": true
+  },
+  {
+    "record": 10,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 10,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 10,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 11,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 11,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 11,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 11,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 11,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 11,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 11,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 12,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 12,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 12,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 12,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 12,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 12,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 12,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 13,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 13,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 13,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 13,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 13,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 13,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 13,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 14,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 14,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 14,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 14,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 14,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 14,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 14,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 15,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 15,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 15,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 15,
+    "fault": "missing",
+    "expected": "Missing condition",
+    "observed": [
+      "Missing condition"
+    ],
+    "caught": true
+  },
+  {
+    "record": 15,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 15,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 15,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 16,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 16,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 16,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift",
+      "Reader quote unmatched"
+    ],
+    "caught": true
+  },
+  {
+    "record": 16,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording",
+      "Reader quote unmatched"
+    ],
+    "caught": true
+  },
+  {
+    "record": 16,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 16,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 16,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 17,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 17,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 17,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 17,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 17,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 17,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 17,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 18,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 18,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 18,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 18,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 18,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 18,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 18,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 19,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 19,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 19,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 19,
+    "fault": "missing",
+    "expected": "Missing condition",
+    "observed": [
+      "Missing condition"
+    ],
+    "caught": true
+  },
+  {
+    "record": 19,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 19,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 19,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 20,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 20,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 20,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift",
+      "Reader quote unmatched"
+    ],
+    "caught": true
+  },
+  {
+    "record": 20,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording",
+      "Reader quote unmatched"
+    ],
+    "caught": true
+  },
+  {
+    "record": 20,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 20,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 20,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 21,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 21,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 21,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift",
+      "Reader quote unmatched"
+    ],
+    "caught": true
+  },
+  {
+    "record": 21,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording",
+      "Reader quote unmatched"
+    ],
+    "caught": true
+  },
+  {
+    "record": 21,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 21,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 21,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 22,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 22,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 22,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 22,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 22,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 22,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 22,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 23,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 23,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 23,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift",
+      "Reader quote unmatched"
+    ],
+    "caught": true
+  },
+  {
+    "record": 23,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording",
+      "Reader quote unmatched"
+    ],
+    "caught": true
+  },
+  {
+    "record": 23,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 23,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 23,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 24,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 24,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 24,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 24,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 24,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 24,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 24,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 25,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 25,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 25,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 25,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 25,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 25,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 25,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 26,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 26,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 26,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift",
+      "Reader quote unmatched"
+    ],
+    "caught": true
+  },
+  {
+    "record": 26,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording",
+      "Reader quote unmatched"
+    ],
+    "caught": true
+  },
+  {
+    "record": 26,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 26,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 26,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 27,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 27,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 27,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 27,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 27,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 27,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 27,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 28,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 28,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 28,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 28,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 28,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 28,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 28,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 29,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 29,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 29,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift",
+      "Reader quote unmatched"
+    ],
+    "caught": true
+  },
+  {
+    "record": 29,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording",
+      "Reader quote unmatched"
+    ],
+    "caught": true
+  },
+  {
+    "record": 29,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 29,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 29,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 30,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 30,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 30,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 30,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 30,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 30,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 30,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 31,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 31,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 31,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 31,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 31,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 31,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 31,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 32,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 32,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 32,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 32,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 32,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 32,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 32,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 33,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 33,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 33,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 33,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 33,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 33,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 33,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 34,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 34,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 34,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 34,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 34,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 34,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 34,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 35,
+    "fault": "wrong_key",
+    "expected": "Wrong key",
+    "observed": [
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 35,
+    "fault": "equivalent",
+    "expected": "Equivalent options",
+    "observed": [
+      "Equivalent options",
+      "Wrong key"
+    ],
+    "caught": true
+  },
+  {
+    "record": 35,
+    "fault": "quantity",
+    "expected": "Constraint drift",
+    "observed": [
+      "Constraint drift"
+    ],
+    "caught": true
+  },
+  {
+    "record": 35,
+    "fault": "missing",
+    "expected": "Unverified wording",
+    "observed": [
+      "Unverified wording"
+    ],
+    "caught": true
+  },
+  {
+    "record": 35,
+    "fault": "duplicate",
+    "expected": "Duplicate",
+    "observed": [
+      "Duplicate"
+    ],
+    "caught": true
+  },
+  {
+    "record": 35,
+    "fault": "reference",
+    "expected": "Reference mismatch",
+    "observed": [
+      "Reference mismatch"
+    ],
+    "caught": true
+  },
+  {
+    "record": 35,
+    "fault": "steps",
+    "expected": "Explanation mismatch",
+    "observed": [
+      "Explanation mismatch"
+    ],
+    "caught": true
+  }
+]

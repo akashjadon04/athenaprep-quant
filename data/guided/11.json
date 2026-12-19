@@ -1,0 +1,35 @@
+{
+  "stem": "A small theatre has five rows of seats. The first row contains 4 seats. Each subsequent row contains twice as many seats as the row immediately preceding it. What is the total number of seats in the theatre?",
+  "options": [
+    124,
+    124,
+    128,
+    120
+  ],
+  "key": 0,
+  "answer": 124,
+  "flags": [
+    "Equivalent options"
+  ],
+  "level": "Medium",
+  "reason": "Sum geometric series: 4 + 8 + 16 + 32 + 64.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: A theatre has five rows. First row seats 4. Each successive row seats twice the previous row. Ask total seats.\nVerified integer key for distractor design only: 124",
+      "prompt_hash": "8a4fcb8335b74ee2874560c11ef8f1692c97c05dd7b38a54e67d0c349dfd5dcb",
+      "response": "{\n  \"first_error\": 124,\n  \"question\": \"A small theatre has five rows of seats. The first row contains 4 seats. Each subsequent row contains twice as many seats as the row immediately preceding it. What is the total number of seats in the theatre?\",\n  \"second_error\": 120,\n  \"third_error\": 128\n}",
+      "seconds": 2.877,
+      "tokens": 203
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: A small theatre has five rows of seats. The first row contains 4 seats. Each subsequent row contains twice as many seats as the row immediately preceding it. What is the total number of seats in the theatre?",
+      "prompt_hash": "0bd6ca96327371b34a39994fb6cf799225048ca0d806aa6c83bbcc93eb11e408",
+      "response": "{\n  \"route\": \"Linked\",\n  \"shortest_method\": \"Sum geometric series: 4 + 8 + 16 + 32 + 64.\"\n}",
+      "seconds": 1.643,
+      "tokens": 184
+    }
+  },
+  "steps": [
+    "The five row sizes are 4, 8, 16, 32 and 64. Together they seat 124."
+  ]
+}

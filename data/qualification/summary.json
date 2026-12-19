@@ -1,0 +1,40 @@
+{
+  "challenges": {
+    "checked": 120,
+    "distinct": 120,
+    "methods": {
+      "Pursuit with a delayed start": 20,
+      "Two route schedules": 20,
+      "Reverse a partial withdrawal": 20,
+      "Strict concentration threshold": 20,
+      "Overlapping payroll groups": 20,
+      "Repurchase and commission": 20
+    },
+    "key_positions": {
+      "A": 29,
+      "C": 29,
+      "B": 29,
+      "D": 33
+    },
+    "seconds": 343.4,
+    "mutations": 480
+  },
+  "queue": {
+    "drafts": 152,
+    "keys": 120,
+    "first_clear": 99,
+    "clear": 114,
+    "wrong_clear": 0,
+    "seconds": 1610.4,
+    "flags": {
+      "Similar wording": 37,
+      "Duplicate": 1
+    },
+    "topics": {
+      "Mixtures": 40,
+      "Motion": 40,
+      "Percentages": 40
+    },
+    "held": 6
+  }
+}

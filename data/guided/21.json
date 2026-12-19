@@ -1,0 +1,33 @@
+{
+  "stem": "In a group of 100 people, 53 play chess, 46 play tennis, and 41 swim. The number of people who play both chess and tennis is 22, the number who play both chess and swimming is 18, and the number who play both tennis and swimming is 17. It is also known that exactly 8 people in the group participate in none of these activities. How many people participate in exactly one of these activities?",
+  "options": [
+    52,
+    53,
+    54,
+    51
+  ],
+  "key": 1,
+  "answer": 53,
+  "flags": [],
+  "level": "Hard",
+  "reason": "Sum single sets, subtract pairwise overlaps, add triple overlap, subtract total and none.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Among 100 people, 53 play chess, 46 play tennis, 41 swim. Pairwise intersections including the triple are 22 for chess and tennis, 18 for chess and swimming and 17 for tennis and swimming. Exactly 8 participate in none. Ask how many participate in exactly one.\nVerified integer key for distractor design only: 53",
+      "prompt_hash": "1a1f714e3aa661d5e109ca0eaedbc352820c3f8db337e7283dde6fbbb81b415d",
+      "response": "{\n  \"first_error\": 52,\n  \"question\": \"In a group of 100 people, 53 play chess, 46 play tennis, and 41 swim. The number of people who play both chess and tennis is 22, the number who play both chess and swimming is 18, and the number who play both tennis and swimming is 17. It is also known that exactly 8 people in the group participate in none of these activities. How many people participate in exactly one of these activities?\",\n  \"second_error\": 51,\n  \"third_error\": 54\n}",
+      "seconds": 4.207,
+      "tokens": 301
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: In a group of 100 people, 53 play chess, 46 play tennis, and 41 swim. The number of people who play both chess and tennis is 22, the number who play both chess and swimming is 18, and the number who play both tennis and swimming is 17. It is also known that exactly 8 people in the group participate in none of these activities. How many people participate in exactly one of these activities?",
+      "prompt_hash": "5e1a5c75cc74c03162600ebdb93fb4dae3245f8e71c4e72f9e51c463af5b93d3",
+      "response": "{\n  \"route\": \"Interacting\",\n  \"shortest_method\": \"Sum single sets, subtract pairwise overlaps, add triple overlap, subtract total and none.\"\n}",
+      "seconds": 1.782,
+      "tokens": 237
+    }
+  },
+  "steps": [
+    "The union is 92. Inclusion-exclusion gives a triple of 92 − 140 + 57 = 9. Exactly two totals 57 − 27 = 30. Exactly one is 92 − 30 − 9 = 53."
+  ]
+}

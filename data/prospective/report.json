@@ -1,0 +1,895 @@
+{
+  "name": "Second run · no key",
+  "matrix": [
+    [
+      8,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      3,
+      0,
+      3
+    ],
+    [
+      0,
+      0,
+      5,
+      3
+    ]
+  ],
+  "n": 24,
+  "correct": 17,
+  "agreement": 16,
+  "usable": 16,
+  "produced": 18,
+  "extra_calls": 10,
+  "calls": 55,
+  "without_repair": 14,
+  "macro_f1": 0.735,
+  "rows": [
+    {
+      "id": 0,
+      "type": "Supplementary angles",
+      "brief": "An angle of 68 degrees and a second angle form a straight angle together. Ask for the second angle in degrees.",
+      "answer": 112,
+      "note": "Subtract from a straight angle.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "An angle of 68 degrees and a second angle form a straight angle together. What is the measure of the second angle in degrees?",
+        "options": [
+          12,
+          112,
+          28,
+          52
+        ],
+        "key": 1,
+        "answer": 112,
+        "steps": [
+          "A straight angle is always 180 degrees, so subtract the known angle from 180 to find the missing one.",
+          "180-68 = 112"
+        ],
+        "level": "Easy",
+        "reason": "The quantities can be used in one direct operation.",
+        "flags": [],
+        "reader": {
+          "answer": 112,
+          "unique": true,
+          "route": "formula",
+          "reason": "Subtract the known angle from 180 degrees because straight angles sum to 180.",
+          "solution": "Subtract the known angle from 180 degrees because straight angles sum to 180. 180 - 68 = 112"
+        },
+        "proposed": [
+          112,
+          28,
+          52,
+          12
+        ],
+        "model": "athena:9b",
+        "seed": 95831
+      }
+    },
+    {
+      "id": 1,
+      "type": "Podium rankings",
+      "brief": "A group of 8 finalists competes for 3 different medals, gold, silver and bronze. There are no ties and each finalist may win at most one medal. Ask for the number of different podium results.",
+      "answer": 336,
+      "note": "Use the standard ordered selection formula.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A group of 8 finalists competes for 3 different medals, gold, silver and bronze. There are no ties and each finalist may win at most one medal. How many different podium results are possible?",
+        "options": [
+          48,
+          24,
+          336,
+          56
+        ],
+        "key": 2,
+        "answer": 336,
+        "steps": [
+          "Select 3 distinct finalists from 8 and arrange them in the 3 unique medal positions.",
+          "8*7*6 = 336"
+        ],
+        "level": "Easy",
+        "reason": "A direct formula, definition or substitution is sufficient.",
+        "flags": [],
+        "reader": {
+          "answer": 336,
+          "unique": true,
+          "route": "formula",
+          "reason": "Select 3 distinct finalists from 8 and assign them to the 3 specific medal positions in order.",
+          "solution": "Select 3 distinct finalists from 8 and assign them to the 3 specific medal positions in order. 8 * 7 * 6 = 336"
+        },
+        "proposed": [
+          56,
+          24,
+          48,
+          72
+        ],
+        "model": "athena:9b",
+        "seed": 95841
+      }
+    },
+    {
+      "id": 2,
+      "type": "Words with repetition",
+      "brief": "A library label contains exactly 5 characters. Each is independently chosen from 4 letters and letters may repeat. Ask how many different labels can be made.",
+      "answer": 1024,
+      "note": "Use the multiplication rule for independent choices.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A library label contains exactly 5 characters, where each character is independently chosen from 4 distinct letters and letters may repeat. How many different labels can be made?",
+        "options": [
+          16,
+          24,
+          1024,
+          20
+        ],
+        "key": 2,
+        "answer": 1024,
+        "steps": [
+          "Since each of the 5 positions has 4 independent choices, multiply the number of choices per position by itself 5 times.",
+          "4**5 = 1024"
+        ],
+        "level": "Easy",
+        "reason": "The quantities can be used in one direct operation.",
+        "flags": [],
+        "reader": {
+          "answer": 1024,
+          "unique": true,
+          "route": "formula",
+          "reason": "Multiply the number of choices for each of the 5 independent character positions.",
+          "solution": "Multiply the number of choices for each of the 5 independent character positions. 4**5 = 1024"
+        },
+        "proposed": [
+          16,
+          20,
+          24,
+          32
+        ],
+        "model": "athena:9b",
+        "seed": 95851
+      }
+    },
+    {
+      "id": 3,
+      "type": "Production rate",
+      "brief": "A printer produces 18 sheets per minute at a constant rate. Ask for the number of sheets it produces during 25 minutes.",
+      "answer": 450,
+      "note": "Single rate times time.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A printer produces 18 sheets per minute at a constant rate. How many sheets does it produce during 25 minutes?",
+        "options": [
+          16,
+          200,
+          450,
+          43
+        ],
+        "key": 2,
+        "answer": 450,
+        "steps": [
+          "Multiply the constant rate of sheets per minute by the total number of minutes to find the total sheets.",
+          "18*25 = 450"
+        ],
+        "level": "Easy",
+        "reason": "The quantities can be used in one direct operation.",
+        "flags": [],
+        "reader": {
+          "answer": 450,
+          "unique": true,
+          "route": "formula",
+          "reason": "Multiply the production rate of 18 sheets per minute by the duration of 25 minutes to find the total.",
+          "solution": "Multiply the production rate of 18 sheets per minute by the duration of 25 minutes to find the total. 18 * 25 = 450"
+        },
+        "proposed": [
+          16,
+          43,
+          200,
+          450
+        ],
+        "model": "athena:9b",
+        "seed": 95861
+      }
+    },
+    {
+      "id": 4,
+      "type": "Distance to the origin",
+      "brief": "A coordinate point is (6, 8). Ask for the straight line distance from this point to the origin in coordinate units.",
+      "answer": 10,
+      "note": "Direct use of the coordinate distance formula.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A coordinate point is located at (6, 8). What is the straight-line distance from this point to the origin in coordinate units?",
+        "options": [
+          12,
+          14,
+          20,
+          10
+        ],
+        "key": 3,
+        "answer": 10,
+        "steps": [
+          "Apply the Pythagorean theorem by squaring the x and y coordinates, summing them, and taking the square root.",
+          "sqrt(6**2 + 8**2) = 10"
+        ],
+        "level": "Easy",
+        "reason": "A direct formula, definition or substitution is sufficient.",
+        "flags": [],
+        "reader": {
+          "answer": 10,
+          "unique": true,
+          "route": "formula",
+          "reason": "Use the Pythagorean theorem to combine the x and y coordinates as the legs of a right triangle to find the hypotenuse.",
+          "solution": "Use the Pythagorean theorem to combine the x and y coordinates as the legs of a right triangle to find the hypotenuse. sqrt(6**2 + 8**2) = 10"
+        },
+        "proposed": [
+          10,
+          12,
+          14,
+          20
+        ],
+        "model": "athena:9b",
+        "seed": 95871
+      }
+    },
+    {
+      "id": 5,
+      "type": "Trapezium area",
+      "brief": "A trapezium has parallel sides 10 cm and 18 cm long, with perpendicular separation 7 cm. Ask for its area in square cm.",
+      "answer": 98,
+      "note": "All inputs to the standard area formula are given.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A trapezium has parallel sides of 10 cm and 18 cm with a perpendicular separation of 7 cm. What is its area in square cm?",
+        "options": [
+          140,
+          126,
+          98,
+          154
+        ],
+        "key": 2,
+        "answer": 98,
+        "steps": [
+          "The area of a trapezium equals the average of the parallel sides multiplied by the height.",
+          "(10+18)//2*7 = 98"
+        ],
+        "level": "Easy",
+        "reason": "A direct formula, definition or substitution is sufficient.",
+        "flags": [],
+        "reader": {
+          "answer": 98,
+          "unique": true,
+          "route": "formula",
+          "reason": "Multiply the average of the parallel sides by the perpendicular height to find the area.",
+          "solution": "Multiply the average of the parallel sides by the perpendicular height to find the area. (10 + 18) * 7 / 2 = 98"
+        },
+        "proposed": [
+          126,
+          140,
+          154,
+          168
+        ],
+        "model": "athena:9b",
+        "seed": 95881
+      }
+    },
+    {
+      "id": 6,
+      "type": "Toss sequences",
+      "brief": "A fair coin is tossed 4 times. Ask how many possible toss sequences contain exactly 2 heads.",
+      "answer": 6,
+      "note": "Choose the positions occupied by heads.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A fair coin is tossed 4 times. How many possible toss sequences contain exactly 2 heads?",
+        "options": [
+          8,
+          6,
+          12,
+          16
+        ],
+        "key": 1,
+        "answer": 6,
+        "steps": [
+          "Calculate the number of ways to choose 2 positions for heads out of 4 total tosses using combinations.",
+          "comb(4,2) = 6"
+        ],
+        "level": "Easy",
+        "reason": "The quantities can be used in one direct operation.",
+        "flags": [],
+        "reader": {
+          "answer": 6,
+          "unique": true,
+          "route": "formula",
+          "reason": "Count the ways to choose 2 positions for heads out of 4 total tosses using combinations.",
+          "solution": "Count the ways to choose 2 positions for heads out of 4 total tosses using combinations. comb(4, 2) = 6"
+        },
+        "proposed": [
+          8,
+          12,
+          16,
+          24
+        ],
+        "model": "athena:9b",
+        "seed": 95891
+      }
+    },
+    {
+      "id": 7,
+      "type": "Statistical spread",
+      "brief": "The smallest observation in a data set is 17 and the largest is 89. Ask for the statistical range of the data.",
+      "answer": 72,
+      "note": "Subtract the extrema.",
+      "level": "Easy",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "In a data set where the smallest observation is 17 and the largest is 89, what is the statistical range?",
+        "options": [
+          106,
+          62,
+          17,
+          72
+        ],
+        "key": 3,
+        "answer": 72,
+        "steps": [
+          "Subtract the minimum value from the maximum value to find the spread.",
+          "89-17 = 72"
+        ],
+        "level": "Easy",
+        "reason": "The quantities can be used in one direct operation.",
+        "flags": [],
+        "reader": {
+          "answer": 72,
+          "unique": true,
+          "route": "formula",
+          "reason": "Subtract the smallest observation from the largest observation to find the range.",
+          "solution": "Subtract the smallest observation from the largest observation to find the range. 89 - 17 = 72"
+        },
+        "proposed": [
+          72,
+          106,
+          62,
+          17
+        ],
+        "model": "athena:9b",
+        "seed": 95901
+      }
+    },
+    {
+      "id": 8,
+      "type": "Cutting after conversion",
+      "brief": "A 15 metre rope is cut into pieces each 60 centimetres long. Ask how many complete pieces are obtained with no waste.",
+      "answer": 25,
+      "note": "Convert to common units before dividing by piece length.",
+      "level": "Medium",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A 15 metre rope is cut into pieces each 60 centimetres long. How many complete pieces are obtained with no waste?",
+        "options": [
+          24,
+          15,
+          25,
+          23
+        ],
+        "key": 2,
+        "answer": 25,
+        "steps": [
+          "Convert the total length to centimetres, then divide by the piece length and take the integer part.",
+          "15*100//60 = 25"
+        ],
+        "level": "Easy",
+        "reason": "The quantities can be used in one direct operation.",
+        "flags": [],
+        "reader": {
+          "answer": 25,
+          "unique": true,
+          "route": "formula",
+          "reason": "Convert the rope length to centimeters, then divide by the piece length and take the integer part.",
+          "solution": "Convert the rope length to centimeters, then divide by the piece length and take the integer part. 1500 // 60 = 25"
+        },
+        "proposed": [
+          25,
+          24,
+          23,
+          15
+        ],
+        "model": "athena:9b",
+        "seed": 95911
+      }
+    },
+    {
+      "id": 9,
+      "type": "Perimeter to area",
+      "brief": "A square garden has perimeter 72 metres. Ask for its area in square metres.",
+      "answer": 324,
+      "note": "Recover the side, then square it.",
+      "level": "Medium",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A square garden has a perimeter of 72 metres. What is its area in square metres?",
+        "options": [
+          144,
+          576,
+          216,
+          324
+        ],
+        "key": 3,
+        "answer": 324,
+        "steps": [
+          "Divide the perimeter by 4 to find the side length, then multiply that length by itself.",
+          "(72//4)**2 = 324"
+        ],
+        "level": "Medium",
+        "reason": "The solution combines relationships or uses an intermediate quantity.",
+        "flags": [],
+        "reader": {
+          "answer": 324,
+          "unique": true,
+          "route": "formula",
+          "reason": "Divide the perimeter by 4 to find the side length, then square that length to get the area.",
+          "solution": "Divide the perimeter by 4 to find the side length, then square that length to get the area. ((72 // 4) ** 2) = 324"
+        },
+        "proposed": [
+          144,
+          216,
+          324,
+          576
+        ],
+        "model": "athena:9b",
+        "seed": 95921
+      }
+    },
+    {
+      "id": 10,
+      "type": "Score reconstruction",
+      "brief": "In a game a player answers 30 questions, leaving none blank. Each correct response earns 4 points and each incorrect one loses 1 point. The final score is 85. Ask how many answers were correct.",
+      "answer": 23,
+      "note": "Substitute the incorrect count and solve a linear equation.",
+      "level": "Medium",
+      "valid": false,
+      "issue": "No draft passed the calculator or schema checks. invalid arithmetic",
+      "calls": 4
+    },
+    {
+      "id": 11,
+      "type": "Group seating",
+      "brief": "A theatre has 28 rows with 35 seats each. Exactly 84 seats are closed for repairs. Ask how many full groups of 8 can be seated in the remaining seats, if groups need not sit together.",
+      "answer": 112,
+      "note": "Compute capacity, remove the unavailable seats, then take full groups.",
+      "level": "Medium",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A theatre has 28 rows with 35 seats each. Exactly 84 seats are closed for repairs. How many full groups of 8 can be seated in the remaining seats, if groups need not sit together?",
+        "options": [
+          140,
+          132,
+          112,
+          126
+        ],
+        "key": 2,
+        "answer": 112,
+        "steps": [
+          "First calculate total seats, subtract closed seats, then divide the remainder by the group size.",
+          "(28*35-84)//8 = 112"
+        ],
+        "level": "Medium",
+        "reason": "The solution combines relationships or uses an intermediate quantity.",
+        "flags": [],
+        "reader": {
+          "answer": 112,
+          "unique": true,
+          "route": "formula",
+          "reason": "Calculate total seats, subtract closed seats, then divide the remainder by 8 to find full groups.",
+          "solution": "Calculate total seats, subtract closed seats, then divide the remainder by 8 to find full groups. (28 * 35 - 84) // 8 = 112"
+        },
+        "proposed": [
+          112,
+          126,
+          132,
+          140
+        ],
+        "model": "athena:9b",
+        "seed": 95941
+      }
+    },
+    {
+      "id": 12,
+      "type": "Sampling without replacement",
+      "brief": "A jar contains 5 red and 5 green balls. Draw 2 balls uniformly at random without replacement. Ask for the probability that both are red, expressed as the numerator when written as a fraction in lowest terms.",
+      "answer": 2,
+      "note": "Combine changing conditional probabilities and reduce the fraction.",
+      "level": "Medium",
+      "valid": false,
+      "issue": "No draft passed the calculator or schema checks. expected integer",
+      "calls": 3
+    },
+    {
+      "id": 13,
+      "type": "Reserved storage",
+      "brief": "A digital storage device has capacity 8 GB. Use 1 GB = 1024 MB. Exactly 512 MB is reserved. Ask how many files of 128 MB each will fit in the remaining space.",
+      "answer": 60,
+      "note": "Convert units, remove reserved capacity and divide by file size.",
+      "level": "Medium",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A digital storage device has a capacity of 8 GB, where 1 GB equals 1024 MB. Exactly 512 MB is reserved for system use. How many files of 128 MB each will fit in the remaining space?",
+        "options": [
+          64,
+          128,
+          256,
+          60
+        ],
+        "key": 3,
+        "answer": 60,
+        "steps": [
+          "Subtract the reserved space from the total capacity to find available space, then divide by the file size.",
+          "(8*1024-512)//128 = 60"
+        ],
+        "level": "Medium",
+        "reason": "The solution combines relationships or uses an intermediate quantity.",
+        "flags": [],
+        "reader": {
+          "answer": 60,
+          "unique": true,
+          "route": "formula",
+          "reason": "Subtract the reserved system space from the total capacity to find available space, then divide by file size.",
+          "solution": "Subtract the reserved system space from the total capacity to find available space, then divide by file size. (8 * 1024 - 512) // 128 = 60"
+        },
+        "proposed": [
+          64,
+          128,
+          256,
+          512
+        ],
+        "model": "athena:9b",
+        "seed": 95961
+      }
+    },
+    {
+      "id": 14,
+      "type": "Required component mark",
+      "brief": "An exam combines a written test with weight 3 and an interview with weight 2. A candidate scores 80 in the written test. A weighted average of 86 is required. Ask which interview score gives exactly that average.",
+      "answer": 95,
+      "note": "Reconstruct the weighted total, remove one contribution and undo the second weight.",
+      "level": "Medium",
+      "valid": false,
+      "issue": "No draft passed the calculator or schema checks. show a calculation",
+      "calls": 2
+    },
+    {
+      "id": 15,
+      "type": "Repeated perimeter",
+      "brief": "A cyclist completes 3 laps around a rectangular track of length 80 metres and breadth 45 metres. Ask for the total distance cycled in metres.",
+      "answer": 750,
+      "note": "Derive a lap length and scale to the full ride.",
+      "level": "Medium",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "A cyclist completes 3 laps around a rectangular track with length 80 metres and breadth 45 metres. What is the total distance cycled in metres?",
+        "options": [
+          750,
+          720,
+          630,
+          525
+        ],
+        "key": 0,
+        "answer": 750,
+        "steps": [
+          "Calculate the perimeter by adding twice the length and twice the breadth, then multiply by the number of laps.",
+          "3*(2*80+2*45) = 750"
+        ],
+        "level": "Easy",
+        "reason": "A direct formula, definition or substitution is sufficient.",
+        "flags": [],
+        "reader": {
+          "answer": 750,
+          "unique": true,
+          "route": "formula",
+          "reason": "Multiply the track's perimeter by the number of laps.",
+          "solution": "Multiply the track's perimeter by the number of laps. 2 * (80 + 45) * 3 = 750"
+        },
+        "proposed": [
+          525,
+          630,
+          720,
+          810
+        ],
+        "model": "athena:9b",
+        "seed": 95981
+      }
+    },
+    {
+      "id": 16,
+      "type": "Palindromic multiples",
+      "brief": "How many 3 digit positive integers are palindromes and divisible by 7? Use ordinary decimal notation.",
+      "answer": 12,
+      "note": "Combine digit symmetry with a divisibility constraint.",
+      "level": "Hard",
+      "valid": true,
+      "issue": "",
+      "calls": 2,
+      "result": {
+        "stem": "How many 3-digit positive integers are palindromes and divisible by 7?",
+        "options": [
+          63,
+          52,
+          45,
+          12
+        ],
+        "key": 3,
+        "answer": 12,
+        "steps": [
+          "Generate all 3-digit palindromes by iterating the first digit from 1 to 9 and the middle digit from 0 to 9, then count how many satisfy the divisibility condition.",
+          "sum(1 for h in range(1,10) for m in range(10) if (100*h + 10*m + h) % 7 == 0) = 12"
+        ],
+        "level": "Hard",
+        "reason": "The route involves interacting constraints, case analysis or optimisation.",
+        "flags": [],
+        "reader": {
+          "answer": 12,
+          "unique": true,
+          "route": "cases",
+          "reason": "Count palindromes by iterating hundreds digits 1-9 and tens digits 0-9, then sum those divisible by 7.",
+          "solution": "Count palindromes by iterating hundreds digits 1-9 and tens digits 0-9, then sum those divisible by 7. sum(1 for h in range(1,10) for t in range(10) if (101*h + 10*t) % 7 == 0) = 12"
+        },
+        "proposed": [
+          45,
+          52,
+          63,
+          70
+        ],
+        "model": "athena:9b",
+        "seed": 95991
+      }
+    },
+    {
+      "id": 17,
+      "type": "Crate selection",
+      "brief": "A warehouse holds at most 50 kg. It can carry sealed crates of type A weighing 7 kg and worth 11 points or type B weighing 4 kg and worth 5 points. At least 2 crates of each type must be carried. Ask for the maximum possible total points.",
+      "answer": 76,
+      "note": "Integer optimisation with capacity and compulsory lower bounds.",
+      "level": "Hard",
+      "valid": true,
+      "issue": "",
+      "calls": 3,
+      "result": {
+        "stem": "A warehouse holds at most 50 kg. It can carry sealed crates of type A weighing 7 kg and worth 11 points or type B weighing 4 kg and worth 5 points. At least 2 crates of each type must be carried. What is the maximum possible total points?",
+        "options": [
+          107,
+          76,
+          119,
+          112
+        ],
+        "key": 1,
+        "answer": 76,
+        "steps": [
+          "Subtract the minimum required weight for both crate types from the total limit, then distribute the remaining weight to the higher-value-per-kg crate type.",
+          "11*(2 + (50 - 2*7 - 2*4)//7) + 5*2 = 76"
+        ],
+        "level": "Hard",
+        "reason": "The route involves interacting constraints, case analysis or optimisation.",
+        "flags": [],
+        "reader": {
+          "answer": 76,
+          "unique": true,
+          "route": "cases",
+          "reason": "Maximize points by filling the 50 kg limit with the highest value-per-weight item (Type A) while strictly satisfying the minimum count of 2 for both types.",
+          "solution": "Maximize points by filling the 50 kg limit with the highest value-per-weight item (Type A) while strictly satisfying the minimum count of 2 for both types. 11 * (50 - 2*4 - 2*7) // 7 + 11 * 2 + 5 * 2 = 76"
+        },
+        "proposed": [
+          107,
+          112,
+          119,
+          125
+        ],
+        "model": "athena:9b",
+        "seed": 96001
+      }
+    },
+    {
+      "id": 18,
+      "type": "Coprime pairs",
+      "brief": "Consider positive integers x and y with 1 <= x < y <= 20. Ask how many pairs have greatest common divisor 1 and sum 18.",
+      "answer": 3,
+      "note": "Impose the sum, strict order and coprimality simultaneously.",
+      "level": "Hard",
+      "valid": true,
+      "issue": "",
+      "calls": 3,
+      "result": {
+        "stem": "Consider positive integers x and y with 1 <= x < y <= 20. How many pairs have greatest common divisor 1 and sum 18?",
+        "options": [
+          6,
+          8,
+          4,
+          3
+        ],
+        "key": 3,
+        "answer": 3,
+        "steps": [
+          "List all integer pairs summing to 18 within the range, then count those where the greatest common divisor is 1.",
+          "sum(1 for x in range(1, 19) if (18-x) > x and (18-x) <= 20 and gcd(x, 18-x) == 1) = 3"
+        ],
+        "level": "Hard",
+        "reason": "The route involves interacting constraints, case analysis or optimisation.",
+        "flags": [],
+        "reader": {
+          "answer": 3,
+          "unique": true,
+          "route": "cases",
+          "reason": "Count pairs (x, y) where x+y=18 and 1<=x<y<=20, then filter for gcd(x, y)=1.",
+          "solution": "Count pairs (x, y) where x+y=18 and 1<=x<y<=20, then filter for gcd(x, y)=1. sum(1 for x in range(1, 10) if (18-x) <= 20 and gcd(x, 18-x) == 1) = 3"
+        },
+        "proposed": [
+          4,
+          6,
+          8,
+          10
+        ],
+        "model": "athena:9b",
+        "seed": 96011
+      }
+    },
+    {
+      "id": 19,
+      "type": "Discrete minimax",
+      "brief": "For integer x in the inclusive range -12 to 12, ask for the minimum possible value of the larger of the two expressions 2*x + 7 and 19 - 3*x.",
+      "answer": 13,
+      "note": "Identify the crossing and compare feasible integers on both sides.",
+      "level": "Hard",
+      "valid": false,
+      "issue": "Wrong key. Reader missed the result. Held by the automatic checks.",
+      "calls": 3,
+      "result": {
+        "stem": "For an integer x in the inclusive range -12 to 12, what is the minimum possible value of the larger of the two expressions 2*x + 7 and 19 - 3*x?",
+        "options": [
+          5,
+          11,
+          37,
+          1
+        ],
+        "key": 2,
+        "answer": 37,
+        "steps": [
+          "Find where the two expressions are equal to locate the crossover point, then test the integer values immediately surrounding that point to find the minimum of the maximums.",
+          "max(2*(-6), 19 - 3*(-6)) = 37"
+        ],
+        "level": "Hard",
+        "reason": "The route involves interacting constraints, case analysis or optimisation.",
+        "flags": [
+          "Three different results"
+        ],
+        "reader": {
+          "answer": 34,
+          "unique": true,
+          "route": "cases",
+          "reason": "Find where the two expressions are equal, then test integer values near that point to find the minimum of the larger one.",
+          "solution": "Find where the two expressions are equal, then test integer values near that point to find the minimum of the larger one. min(max(2*(-6)+7, 19-3*(-6)), max(2*(-5)+7, 19-3*(-5))) = 34"
+        },
+        "proposed": [
+          1,
+          5,
+          11,
+          13
+        ],
+        "model": "athena:9b",
+        "seed": 96021
+      }
+    },
+    {
+      "id": 20,
+      "type": "Score support",
+      "brief": "A game allows scores of 4, 6 or 9 per round. Ask how many distinct total scores strictly below 35 can occur after exactly 4 rounds. The order of the rounds does not affect the total.",
+      "answer": 14,
+      "note": "Collapse coincident totals under the score and round restrictions.",
+      "level": "Hard",
+      "valid": false,
+      "issue": "No draft passed the calculator or schema checks. show a calculation",
+      "calls": 2
+    },
+    {
+      "id": 21,
+      "type": "Spacing with parity",
+      "brief": "A row of 7 seats is numbered 1 through 7. Two identical markers occupy different seats. Their seat numbers must differ by at least 3, and their sum must be even. Ask how many distinct placements are possible.",
+      "answer": 4,
+      "note": "Enforce separation and parity without double counting placements.",
+      "level": "Hard",
+      "valid": false,
+      "issue": "No draft passed the calculator or schema checks. unsupported arithmetic",
+      "calls": 3
+    },
+    {
+      "id": 22,
+      "type": "Exclusive perfect powers",
+      "brief": "Ask how many integers from 1 through 120 inclusive are perfect squares or perfect cubes but not both.",
+      "answer": 10,
+      "note": "Handle the intersection of two sequences and exclude it from both.",
+      "level": "Hard",
+      "valid": false,
+      "issue": "No draft passed the calculator or schema checks. invalid arithmetic",
+      "calls": 2
+    },
+    {
+      "id": 23,
+      "type": "Aspect ratio with fixed area",
+      "brief": "A rectangular floor has positive integer side lengths in metres and area exactly 180 square metres. The length is strictly greater than the width and at most twice the width. Ask for the smallest possible perimeter in metres.",
+      "answer": 54,
+      "note": "Bound factor pairs, compare valid perimeters and prove minimality.",
+      "level": "Hard",
+      "valid": false,
+      "issue": "The method changes the inclusive ratio bound to a strict inequality. The key happens to survive.",
+      "calls": 2,
+      "result": {
+        "stem": "A rectangular floor has positive integer side lengths in metres and area exactly 180 square metres. The length is strictly greater than the width and at most twice the width. What is the smallest possible perimeter in metres?",
+        "options": [
+          72,
+          90,
+          54,
+          80
+        ],
+        "key": 2,
+        "answer": 54,
+        "steps": [
+          "Find integer factor pairs of 180 where the larger factor is less than twice the smaller one, then calculate the perimeter for each valid pair to find the minimum.",
+          "min([2*(w + 180//w) for w in range(1, 181) if 180%w==0 and 180//w > w and 180//w <= 2*w]) = 54"
+        ],
+        "level": "Hard",
+        "reason": "The route involves interacting constraints, case analysis or optimisation.",
+        "flags": [],
+        "reader": {
+          "answer": 54,
+          "unique": true,
+          "route": "cases",
+          "reason": "Find integer factors of 180 where length is greater than width but at most twice the width, then calculate the perimeter for each valid pair to find the minimum.",
+          "solution": "Find integer factors of 180 where length is greater than width but at most twice the width, then calculate the perimeter for each valid pair to find the minimum. min(2*(180//i + i) for i in range(1, 19) if 180%i==0 and i < 180//i and 180//i <= 2*i) = 54"
+        },
+        "proposed": [
+          72,
+          80,
+          90,
+          100
+        ],
+        "model": "athena:9b",
+        "seed": 96061
+      }
+    }
+  ],
+  "criteria": "One pipeline invocation per brief. Up to two calls per stage on validation errors. Blind third solve on disagreement. Count every failure. Check the key with an offline solution only after generating, require four distinct options, unique meaning, preserved constraints, correct teaching and calculation, no unresolved flags. Grade difficulty against precommitted routes on every assignment."
+}

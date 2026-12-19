@@ -1,0 +1,35 @@
+{
+  "stem": "A committee of four members is to be selected from a group of ten distinct individuals. Among these ten individuals, there are three specific designated members: Member A, Member B, and Member C. The selection must satisfy the following conditions: Member A and Member B cannot both be selected for the committee; however, Member C must definitely be included. How many distinct valid committees can be formed?",
+  "options": [
+    77,
+    99,
+    110,
+    77
+  ],
+  "key": 0,
+  "answer": 77,
+  "flags": [
+    "Equivalent options"
+  ],
+  "level": "Hard",
+  "reason": "Fix C, split into (A only) or (B only) cases, choose 3 from remaining 7 each.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Select a committee of four from ten distinct people. Two designated members cannot both be chosen. A third designated person must be chosen. Ask number of valid committees.\nVerified integer key for distractor design only: 77",
+      "prompt_hash": "707a9644382baf159409008edd92cc863b3d074751320724dd4c8e60e2cead7e",
+      "response": "{\n  \"first_error\": 77,\n  \"question\": \"A committee of four members is to be selected from a group of ten distinct individuals. Among these ten individuals, there are three specific designated members: Member A, Member B, and Member C. The selection must satisfy the following conditions: Member A and Member B cannot both be selected for the committee; however, Member C must definitely be included. How many distinct valid committees can be formed?\",\n  \"second_error\": 99,\n  \"third_error\": 110\n}",
+      "seconds": 3.676,
+      "tokens": 242
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: A committee of four members is to be selected from a group of ten distinct individuals. Among these ten individuals, there are three specific designated members: Member A, Member B, and Member C. The selection must satisfy the following conditions: Member A and Member B cannot both be selected for the committee; however, Member C must definitely be included. How many distinct valid committees can be formed?",
+      "prompt_hash": "55771bc3c68728127111df20a235e1dc702453659dcdab15bee6f9070be0ffad",
+      "response": "{\n  \"route\": \"Interacting\",\n  \"shortest_method\": \"Fix C, split into (A only) or (B only) cases, choose 3 from remaining 7 each.\"\n}",
+      "seconds": 2.626,
+      "tokens": 243
+    }
+  },
+  "steps": [
+    "With the required member fixed there are 9 choose 3 = 84 possibilities. Seven selections contain the forbidden pair. This leaves 77."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "stem": "In an arithmetic progression, the first term is 5 and the common difference is 4. What is the value of the 18th term?",
+  "options": [
+    77,
+    73,
+    73,
+    5
+  ],
+  "key": 1,
+  "answer": 73,
+  "flags": [
+    "Equivalent options"
+  ],
+  "level": "Easy",
+  "reason": "Use a_n = a_1 + (n-1)d with a_1=5, d=4, n=18.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: First term 5, common difference 4. Ask for the 18th term.\nVerified integer key for distractor design only: 73",
+      "prompt_hash": "da80034d3c70948a69434215eba27dfd81cc80a9c53e43d9d36f31b024fb89d0",
+      "response": "{\n  \"first_error\": 5,\n  \"question\": \"In an arithmetic progression, the first term is 5 and the common difference is 4. What is the value of the 18th term?\",\n  \"second_error\": 73,\n  \"third_error\": 77\n}",
+      "seconds": 2.825,
+      "tokens": 182
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: In an arithmetic progression, the first term is 5 and the common difference is 4. What is the value of the 18th term?",
+      "prompt_hash": "ff6d93db1ca5d510c1fa41a4395886c0e1256e601089066f0a54c7c80673bfd1",
+      "response": "{\n  \"route\": \"Direct\",\n  \"shortest_method\": \"Use a_n = a_1 + (n-1)d with a_1=5, d=4, n=18.\"\n}",
+      "seconds": 1.933,
+      "tokens": 177
+    }
+  },
+  "steps": [
+    "There are 17 increments from the first term. Adding 68 to 5 gives 73."
+  ]
+}

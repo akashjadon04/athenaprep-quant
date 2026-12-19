@@ -1,0 +1,1474 @@
+[
+  {
+    "id": "QA-S01",
+    "stem": "A van from Silver Logistics covers 80 km at a constant 60 km/h and then waits for 17 minutes. How many minutes pass between departure and the end of the wait?",
+    "unit": "min",
+    "options": {
+      "A": "98",
+      "B": "80",
+      "C": "97",
+      "D": "63"
+    },
+    "topic": "Motion",
+    "skill": "Journey duration",
+    "difficulty": "Easy",
+    "basis": "Convert travel time once and include the halt.",
+    "hint": "Convert the travel time to minutes. A change in speed affects only the driving part of the journey.",
+    "hint_source": "Editorial method note",
+    "correct": "C",
+    "solution": [
+      "At 60 km/h the driving time is 80 minutes. The wait adds 17 minutes to the clock.",
+      "60 × 80/60 + 17 = 97 min",
+      "Check — The travel time of 80 min covers 80 km at 60 km/h.",
+      "Pitfall — Confusing driving time with total elapsed time."
+    ],
+    "feedback": {
+      "A": "Arithmetic slip in the final operation",
+      "B": "Exclude the waiting time",
+      "C": "Correct result",
+      "D": "Subtract the wait"
+    },
+    "reference": "QA-01",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [],
+      "substitution": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "witnesses": [
+        "97"
+      ],
+      "nearest": null,
+      "certificate": {
+        "method": "Journey duration",
+        "givens": [
+          80,
+          60,
+          17
+        ],
+        "target": 0,
+        "wording": "71873e56c80a426b1ead5853344c2e607243bce339c495c88b5d038b9ae414f8"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S02",
+    "stem": "Two buses leave opposite ends of an 840 km route near Indore at the same time. They travel towards each other at constant speeds of 44 and 68 km/h. How many kilometres has the slower one covered when they meet?",
+    "unit": "km",
+    "options": {
+      "A": "840",
+      "B": "510",
+      "C": "330",
+      "D": "420"
+    },
+    "topic": "Motion",
+    "skill": "Closing speed",
+    "difficulty": "Medium",
+    "basis": "Find the meeting time, then apply one vehicle's speed.",
+    "hint": "Add the speeds to measure how quickly the gap closes. Both vehicles travel for the same time.",
+    "hint_source": "Editorial method note",
+    "correct": "C",
+    "solution": [
+      "The vehicles close 112 km of the gap per hour. Covering 840 km therefore takes 7.5 hours.",
+      "60 × 840/(44 + 68) = 450 min",
+      "The slower speed is 44 km/h. Multiply by 7.5 h to get 330 km.",
+      "Check — In 7.5 h the vehicles cover 330 km and 510 km, together 840 km.",
+      "Pitfall — Subtracting rates as in an overtaking problem."
+    ],
+    "feedback": {
+      "A": "Use the entire road",
+      "B": "Report the faster vehicle's distance",
+      "C": "Correct result",
+      "D": "Assume equal speeds"
+    },
+    "reference": "QA-02",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [
+        "Difficulty disagreement",
+        "Reclassified from Easy"
+      ],
+      "substitution": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "witnesses": [
+        "330"
+      ],
+      "nearest": {
+        "stem": "A van from Silver Logistics covers 80 km at a constant 60 km/h and then waits for 17 minutes. How many minutes pass between departure and the end of the wait?",
+        "score": 0.69361
+      },
+      "certificate": {
+        "method": "Closing speed",
+        "givens": [
+          840,
+          44,
+          68
+        ],
+        "target": 1,
+        "wording": "72df0e85279e6be7a87bb58b5cdb38ae492fead4a28ee687f69a4f2c8b542c86"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S03",
+    "stem": "A delivery van leaves Madurai at 57 km/h and returns along the same route at 19 km/h. There are no stops and each speed is constant. What is the average speed for the round trip in km/h?",
+    "unit": "km/h",
+    "options": {
+      "A": "19",
+      "B": "28.5",
+      "C": "38",
+      "D": "29"
+    },
+    "topic": "Motion",
+    "skill": "Return journey",
+    "difficulty": "Medium",
+    "basis": "Compare equal distances through their unequal times.",
+    "hint": "Take the same distance on each leg and add the times before forming a rate.",
+    "hint_source": "Editorial method note",
+    "correct": "B",
+    "solution": [
+      "Choose any one-way distance D. The total time is D/57 + D/19 hours, so D cancels when we divide 2D by that time. Faster travel takes less time and gets less weight.",
+      "2 × 57 × 19/(57 + 19) = 28.5 km/h",
+      "Check — At 28.5 km/h, covering 2 km takes 4/57 h, exactly 1/57 + 1/19 h.",
+      "Pitfall — Taking the arithmetic mean assumes equal driving times."
+    ],
+    "feedback": {
+      "A": "Use the return speed only",
+      "B": "Correct result",
+      "C": "Assume equal driving times",
+      "D": "Overstate the result by half a unit"
+    },
+    "reference": "QA-03",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [
+        "Difficulty disagreement"
+      ],
+      "substitution": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "witnesses": [
+        "28.5"
+      ],
+      "nearest": {
+        "stem": "A van from Silver Logistics covers 80 km at a constant 60 km/h and then waits for 17 minutes. How many minutes pass between departure and the end of the wait?",
+        "score": 0.75444
+      },
+      "certificate": {
+        "method": "Return journey",
+        "givens": [
+          57,
+          19
+        ],
+        "target": 0,
+        "wording": "3fffac419e9cbdb145827a6690ea33cb9f7d542668a9e54ee57db6e4907052e2"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S04",
+    "stem": "A truck leaves Chennai at 40 km/h. Exactly 20 minutes later, a car leaves the same point in the same direction at 60 km/h. Both maintain their speeds on the same road. How far from the starting point, in km, does the car catch up?",
+    "unit": "km",
+    "options": {
+      "A": "40",
+      "B": "39",
+      "C": "60",
+      "D": "41"
+    },
+    "topic": "Motion",
+    "skill": "Delayed pursuit",
+    "difficulty": "Medium",
+    "basis": "Use the lead and relative speed before finding the distance.",
+    "hint": "Find the lead at the instant the second vehicle starts. Which speed measures how fast that lead disappears?",
+    "hint_source": "Editorial method note",
+    "correct": "A",
+    "solution": [
+      "The lead is 40/3 km when the car leaves. It closes that gap at 20 km/h.",
+      "40 × 20/(60 − 40) = 40 min",
+      "Multiply the car's 60 km/h by 2/3 hours. The answer is 40 km.",
+      "Check — The first vehicle and the car are both 40 km from departure after travelling for 60 and 40 min respectively.",
+      "Pitfall — The car travels only during the chase, not during the earlier head start."
+    ],
+    "feedback": {
+      "A": "Correct result",
+      "B": "Arithmetic slip in the final operation",
+      "C": "Give both vehicles the longer travel time",
+      "D": "Arithmetic slip in the final operation"
+    },
+    "reference": "QA-04",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [
+        "Difficulty disagreement"
+      ],
+      "substitution": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "witnesses": [
+        "40"
+      ],
+      "nearest": {
+        "stem": "A delivery van leaves Madurai at 57 km/h and returns along the same route at 19 km/h. There are no stops and each speed is constant. What is the average speed for the round trip in km/h?",
+        "score": 0.77702
+      },
+      "certificate": {
+        "method": "Delayed pursuit",
+        "givens": [
+          40,
+          20,
+          60
+        ],
+        "target": 1,
+        "wording": "c0938f72a1efe7d1740e9bdf8b8c3b70414a59bd9f2f87ebec4f76b091c30748"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S05",
+    "stem": "A tour bus based in Surat travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 18-minute halt, the overall average speed is 45 km/h. Find the total distance in km.",
+    "unit": "km",
+    "options": {
+      "A": "108",
+      "B": "13.5",
+      "C": "135",
+      "D": "216"
+    },
+    "topic": "Motion",
+    "skill": "Hidden distance",
+    "difficulty": "Hard",
+    "basis": "Infer an unknown distance from a stop and two unequal time rates.",
+    "hint": "Give each leg half the unknown distance. Include the entire halt when writing total elapsed time.",
+    "hint_source": "Editorial method note",
+    "correct": "D",
+    "solution": [
+      "Let D be the total km. Moving time is D/120 + D/80 hours. Total time D/45 includes 18/60 hours at rest. Subtract moving time and solve for D.",
+      "(18/60) ÷ (1/45 − 1/120 − 1/80) = 216 km",
+      "Check — The two legs and the halt take 108 + 162 + 18 = 288 min. The resulting average is 45 km/h.",
+      "Pitfall — Equal driving times give a different moving speed."
+    ],
+    "feedback": {
+      "A": "Report one leg only",
+      "B": "Multiply the average speed by the stop time",
+      "C": "Assume equal driving times",
+      "D": "Correct result"
+    },
+    "reference": "QA-05",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [],
+      "substitution": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "witnesses": [
+        "216"
+      ],
+      "nearest": {
+        "stem": "Two buses leave opposite ends of an 840 km route near Indore at the same time. They travel towards each other at constant speeds of 44 and 68 km/h. How many kilometres has the slower one covered when they meet?",
+        "score": 0.77626
+      },
+      "certificate": {
+        "method": "Hidden distance",
+        "givens": [
+          60,
+          40,
+          18,
+          45
+        ],
+        "target": 0,
+        "wording": "a0597e0653929e4502592611c74aed11f19b3b54b39e925cc1d0479df561dc81"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S06",
+    "stem": "A coach must reach Mysuru at a fixed time. For the same departure time and route, travelling at 60 km/h makes it 9 minutes late, while travelling at 72 km/h makes it 29 minutes early. There are no stops. How many minutes are available between departure and the scheduled arrival?",
+    "unit": "min",
+    "options": {
+      "A": "190",
+      "B": "219",
+      "C": "228",
+      "D": "237"
+    },
+    "topic": "Motion",
+    "skill": "Schedule gap",
+    "difficulty": "Hard",
+    "basis": "Reconcile both arrival offsets with a common schedule.",
+    "hint": "Draw both arrivals on either side of the deadline. How much time does the higher speed save over the full route?",
+    "hint_source": "Editorial method note",
+    "correct": "B",
+    "solution": [
+      "Going faster saves 9 + 29 = 38 minutes because the arrivals straddle the scheduled time. The saving per km is 60/60 − 60/72 = 1/6 min. Divide the time gap by the saving per km.",
+      "((9 + 29)/60) ÷ (1/60 − 1/72) = 228 km",
+      "The slow journey takes 228 minutes. Remove its 9 minutes of lateness. The answer is 219 min.",
+      "Check — The durations are 228 and 190 min. Their difference is 38 min as required.",
+      "Pitfall — Subtracting the early margin from the lateness."
+    ],
+    "feedback": {
+      "A": "Report the fast trip time",
+      "B": "Correct result",
+      "C": "Report the slow trip time",
+      "D": "Add the lateness instead of subtracting"
+    },
+    "reference": "QA-06",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [],
+      "substitution": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "witnesses": [
+        "219"
+      ],
+      "nearest": {
+        "stem": "A delivery van leaves Madurai at 57 km/h and returns along the same route at 19 km/h. There are no stops and each speed is constant. What is the average speed for the round trip in km/h?",
+        "score": 0.72861
+      },
+      "certificate": {
+        "method": "Schedule gap",
+        "givens": [
+          60,
+          9,
+          72,
+          29
+        ],
+        "target": 1,
+        "wording": "934d211fa0cbe7257dd258e4771d91f8882b27c3fb126654cfc256f639e69c5e"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S07",
+    "stem": "A tour bus based in Madurai travels two legs of equal distance at 80 and 48 km/h respectively. Including a single 34-minute halt, the overall average speed is 54 km/h. How many more minutes does the slower leg take than the faster leg, excluding the halt?",
+    "unit": "min",
+    "options": {
+      "A": "110.5",
+      "B": "191.25",
+      "C": "76.5",
+      "D": "114.75"
+    },
+    "topic": "Motion",
+    "skill": "Hidden distance",
+    "difficulty": "Hard",
+    "basis": "Reconstruct the moving time from the average before comparing both legs.",
+    "hint": "Give each leg half the unknown distance. Include the entire halt when writing total elapsed time.",
+    "hint_source": "Editorial method note",
+    "correct": "C",
+    "solution": [
+      "Let D be the total km. Moving time is D/160 + D/96 hours. Total time D/54 includes 34/60 hours at rest. Subtract moving time and solve for D.",
+      "(34/60) ÷ (1/54 − 1/160 − 1/96) = 306 km",
+      "Each leg is 153 km. The two driving times are 114.75 and 191.25 minutes. Take the difference. The answer is 76.5 min.",
+      "Check — The two legs and the halt take 114.75 + 191.25 + 34 = 340 min. The resulting average is 54 km/h.",
+      "Pitfall — Equal driving times give a different moving speed."
+    ],
+    "feedback": {
+      "A": "Count the stop as extra driving time",
+      "B": "Report the slower leg",
+      "C": "Correct result",
+      "D": "Report the faster leg"
+    },
+    "reference": "QA-05",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [],
+      "substitution": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "witnesses": [
+        "76.5"
+      ],
+      "nearest": {
+        "stem": "A tour bus based in Surat travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 18-minute halt, the overall average speed is 45 km/h. Find the total distance in km.",
+        "score": 0.8732
+      },
+      "certificate": {
+        "method": "Hidden distance",
+        "givens": [
+          80,
+          48,
+          34,
+          54
+        ],
+        "target": 1,
+        "wording": "57b228d2e31d7d0ae7c5e8f05ae2f5b02b42ccdd4649753da5a056fd2d6e5525"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S08",
+    "stem": "A train must reach Kochi at a fixed time. For the same departure time and route, travelling at 78 km/h makes it 27 minutes late, while travelling at 90 km/h makes it 13 minutes early. There are no stops. Find the length of the route in km.",
+    "unit": "km",
+    "options": {
+      "A": "136.5",
+      "B": "390",
+      "C": "19.5",
+      "D": "35.1"
+    },
+    "topic": "Motion",
+    "skill": "Schedule gap",
+    "difficulty": "Hard",
+    "basis": "Solve the same route under two different schedule constraints.",
+    "hint": "Draw both arrivals on either side of the deadline. How much time does the higher speed save over the full route?",
+    "hint_source": "Editorial method note",
+    "correct": "B",
+    "solution": [
+      "Going faster saves 27 + 13 = 40 minutes because the arrivals straddle the scheduled time. The saving per km is 60/78 − 60/90 = 4/39 min. Divide the time gap by the saving per km.",
+      "((27 + 13)/60) ÷ (1/78 − 1/90) = 390 km",
+      "Check — The durations are 300 and 260 min. Their difference is 40 min as required.",
+      "Pitfall — Subtracting the early margin from the lateness."
+    ],
+    "feedback": {
+      "A": "Subtract the early and late margins",
+      "B": "Correct result",
+      "C": "Use only the early margin",
+      "D": "Use only the late margin"
+    },
+    "reference": "QA-06",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [],
+      "substitution": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "witnesses": [
+        "390"
+      ],
+      "nearest": {
+        "stem": "A coach must reach Mysuru at a fixed time. For the same departure time and route, travelling at 60 km/h makes it 9 minutes late, while travelling at 72 km/h makes it 29 minutes early. There are no stops. How many minutes are available between departure and the scheduled arrival?",
+        "score": 0.79967
+      },
+      "certificate": {
+        "method": "Schedule gap",
+        "givens": [
+          78,
+          27,
+          90,
+          13
+        ],
+        "target": 0,
+        "wording": "6813ef4b72f882c97ecc20f1658698ab9afe7ef55009732ced8b4273ebb51e33"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S09",
+    "stem": "At Mango Foods, a 180 kg batch of syrup contains 22% sugar by mass. A further 5 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?",
+    "unit": "kg",
+    "options": {
+      "A": "44.6",
+      "B": "40.7",
+      "C": "39.6",
+      "D": "185"
+    },
+    "topic": "Mixtures",
+    "skill": "Dissolved mass",
+    "difficulty": "Easy",
+    "basis": "Add the known sugar mass to the original sugar.",
+    "hint": "Separate the mass of sugar from the rest of the batch. Which of the two masses increases?",
+    "hint_source": "Editorial method note",
+    "correct": "A",
+    "solution": [
+      "Initially there are 39.6 kg of sugar. The addition contributes exactly 5 kg more.",
+      "180 × 22/100 + 5 = 44.6 kg",
+      "Check — The 44.6 kg of sugar plus 140.4 kg of other ingredients give 185 kg.",
+      "Pitfall — Applying the original percentage to the enlarged mass."
+    ],
+    "feedback": {
+      "A": "Correct result",
+      "B": "Keep the initial concentration",
+      "C": "Ignore added sugar",
+      "D": "Report the mass of the entire mixture"
+    },
+    "reference": "QA-07",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [],
+      "substitution": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "witnesses": [
+        "44.6"
+      ],
+      "nearest": {
+        "stem": "A truck leaves Chennai at 40 km/h. Exactly 20 minutes later, a car leaves the same point in the same direction at 60 km/h. Both maintain their speeds on the same road. How far from the starting point, in km, does the car catch up?",
+        "score": 0.48411
+      },
+      "certificate": {
+        "method": "Dissolved mass",
+        "givens": [
+          180,
+          22,
+          5
+        ],
+        "target": 0,
+        "wording": "e6d1405ebafd6f4549b0195aa40f7fe770206d05b1457a6f69ef3ed5283e8c06"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S10",
+    "stem": "At River Blends a batch contains only tea and spices in the mass ratio 4 to 3, respectively. Its total mass is 196 kg. By how many kg does the mass of tea exceed the mass of spices?",
+    "unit": "kg",
+    "options": {
+      "A": "28",
+      "B": "84",
+      "C": "29",
+      "D": "112"
+    },
+    "topic": "Mixtures",
+    "skill": "Ratio split",
+    "difficulty": "Easy",
+    "basis": "The difference of the ratio terms is one share of the total.",
+    "hint": "Find the value of a single ratio part from the total before looking at the requested quantity.",
+    "hint_source": "Editorial method note",
+    "correct": "A",
+    "solution": [
+      "There are 7 parts of 28 kg each. The first ingredient accounts for 4 parts.",
+      "196 × 4/(4 + 3) = 112 kg",
+      "The spices weigh 84 kg. Subtract that quantity from the first ingredient's mass. The answer is 28 kg.",
+      "Check — 112 kg plus 84 kg gives 196 kg, with both masses equal to 28 kg per ratio part.",
+      "Pitfall — Using the ratio of tea to spices as a fraction of the whole."
+    ],
+    "feedback": {
+      "A": "Correct result",
+      "B": "Report the second mass",
+      "C": "Arithmetic slip in the final operation",
+      "D": "Report the first mass"
+    },
+    "reference": "QA-08",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [],
+      "substitution": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "witnesses": [
+        "28"
+      ],
+      "nearest": {
+        "stem": "At Mango Foods, a 180 kg batch of syrup contains 22% sugar by mass. A further 5 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?",
+        "score": 0.67086
+      },
+      "certificate": {
+        "method": "Ratio split",
+        "givens": [
+          4,
+          3,
+          196
+        ],
+        "target": 1,
+        "wording": "58f4cbce5f082b60e8d7b499725c0d1d0d94bd78bb6f3402d5d2f3c8396a4cd7"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S11",
+    "stem": "At Banyan Labs an 84 kg batch of salt solution is 20% salt by mass. Pure water is added until the concentration falls to 12% salt by mass. Nothing is removed. How many kg of water are added?",
+    "unit": "kg",
+    "options": {
+      "A": "50.4",
+      "B": "140",
+      "C": "56",
+      "D": "6.72"
+    },
+    "topic": "Mixtures",
+    "skill": "Dilution",
+    "difficulty": "Medium",
+    "basis": "Conserve salt, find final mass and take the difference.",
+    "hint": "Water changes the mass of the solution while the mass of salt stays fixed.",
+    "hint_source": "Editorial method note",
+    "correct": "C",
+    "solution": [
+      "The salt mass stays at 16.8 kg. At 12% salt the final mass must be 140 kg. Subtract 84 kg.",
+      "84 × 20/12 − 84 = 56 kg",
+      "Check — 12% of 140 kg equals the original 16.8 kg of salt.",
+      "Pitfall — Reporting the final mass instead of the water added."
+    ],
+    "feedback": {
+      "A": "Invert the concentration ratio",
+      "B": "Report final mass",
+      "C": "Correct result",
+      "D": "Apply the percentage-point change to the initial mass"
+    },
+    "reference": "QA-09",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [],
+      "substitution": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "witnesses": [
+        "56"
+      ],
+      "nearest": {
+        "stem": "At River Blends a batch contains only tea and spices in the mass ratio 4 to 3, respectively. Its total mass is 196 kg. By how many kg does the mass of tea exceed the mass of spices?",
+        "score": 0.66958
+      },
+      "certificate": {
+        "method": "Dilution",
+        "givens": [
+          84,
+          20,
+          12
+        ],
+        "target": 0,
+        "wording": "e4db9c9d92306d60a5942e926dab0b140a45b48146e482a7d90c65a84107338c"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S12",
+    "stem": "At Meadow Foods, two batches of syrup contain 14% and 49% sugar by mass. Only these batches are mixed to obtain 50 kg of a blend with 21% sugar by mass. How many kg of sugar does the weaker batch contribute to the blend?",
+    "unit": "kg",
+    "options": {
+      "A": "4.9",
+      "B": "5.6",
+      "C": "1.4",
+      "D": "10.5"
+    },
+    "topic": "Mixtures",
+    "skill": "Blending strengths",
+    "difficulty": "Hard",
+    "basis": "Infer both blend weights and isolate one component's contribution.",
+    "hint": "Imagine first using only the weaker batch. How much more sugar does each kilogram of the stronger batch supply in its place?",
+    "hint_source": "Editorial method note",
+    "correct": "B",
+    "solution": [
+      "Using only the weaker solution would supply 7 kg of sugar. The deficit is 3.5 kg. Each kg switched to the stronger batch adds 0.35 kg of sugar.",
+      "50 × (21 − 14)/(49 − 14) = 10 kg",
+      "The weaker batch contributes 40 kg of mixture at 14% sugar. The answer is 5.6 kg.",
+      "Check — Sugar from the two batches totals 5.6 + 4.9 = 10.5 kg, exactly 21% of 50 kg.",
+      "Pitfall — Reversing the weights gives the quantity of the weaker solution."
+    ],
+    "feedback": {
+      "A": "Report sugar from the stronger batch",
+      "B": "Correct result",
+      "C": "Swap the mixture weights",
+      "D": "Report all sugar"
+    },
+    "reference": "QA-10",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [
+        "Reclassified from Medium"
+      ],
+      "substitution": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "witnesses": [
+        "5.6"
+      ],
+      "nearest": {
+        "stem": "At Mango Foods, a 180 kg batch of syrup contains 22% sugar by mass. A further 5 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?",
+        "score": 0.79314
+      },
+      "certificate": {
+        "method": "Blending strengths",
+        "givens": [
+          14,
+          49,
+          50,
+          21
+        ],
+        "target": 1,
+        "wording": "12be232a00eb8d272f9d191c62ac6662c7e203ecda619b284e756aa2aee4c5ac"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S13",
+    "stem": "At Alpine Foods a tank holds 112 litres of pure mango juice. In each of two cycles, 28 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. Assume additive volumes. How many litres of the original juice leave the tank in the second withdrawal alone?",
+    "unit": "L",
+    "options": {
+      "A": "21",
+      "B": "22",
+      "C": "7",
+      "D": "28"
+    },
+    "topic": "Mixtures",
+    "skill": "Repeated replacement",
+    "difficulty": "Medium",
+    "basis": "Use one dilution to find what leaves on the next draw.",
+    "hint": "Each draw removes the same fraction of the ingredient still present. Track the amount after the first refill.",
+    "hint_source": "Editorial method note",
+    "correct": "A",
+    "solution": [
+      "Each withdrawal leaves a fraction 0.75 of the juice then present. The first leaves 84 L. Apply the same factor once more.",
+      "112 × (1 − 28/112)² = 63 L",
+      "Subtract the final amount from the 84 L remaining just before the second draw. The answer is 21 L.",
+      "Check — The two draws remove 28 L and 21 L of juice. Adding back the 63 L remaining gives 112 L.",
+      "Pitfall — Treating the second withdrawal as pure juice."
+    ],
+    "feedback": {
+      "A": "Correct result",
+      "B": "Arithmetic slip in the final operation",
+      "C": "Report water lost in the second draw",
+      "D": "Treat the second sample as pure juice"
+    },
+    "reference": "QA-11",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [
+        "Difficulty disagreement",
+        "Reclassified from Hard"
+      ],
+      "substitution": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "witnesses": [
+        "21"
+      ],
+      "nearest": {
+        "stem": "At Mango Foods, a 180 kg batch of syrup contains 22% sugar by mass. A further 5 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?",
+        "score": 0.675
+      },
+      "certificate": {
+        "method": "Repeated replacement",
+        "givens": [
+          112,
+          28
+        ],
+        "target": 1,
+        "wording": "6cb52a966855a925905daf2fcf5301fcfd3521fc79f1e354653e421378806b0a"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S14",
+    "stem": "At Maple Labs a tank contains 45 litres of a uniform mixture of syrup and water. A 15-litre sample is removed and replaced with an equal volume of pure water. The result contains 28% syrup by volume. Assume additive volumes. How many litres of syrup were lost in the withdrawn sample?",
+    "unit": "L",
+    "options": {
+      "A": "7.3",
+      "B": "15",
+      "C": "4.2",
+      "D": "6.3"
+    },
+    "topic": "Mixtures",
+    "skill": "Reverse concentration",
+    "difficulty": "Hard",
+    "basis": "Recover a hidden concentration before measuring what left the tank.",
+    "hint": "Use the fraction retained after one draw to link the initial and final concentrations.",
+    "hint_source": "Editorial method note",
+    "correct": "D",
+    "solution": [
+      "The sample removes 1/3 of the original syrup. The final volume is unchanged, so 28% equals 2/3 of the initial concentration.",
+      "28 × 45/(45 − 15) = 42 %",
+      "The withdrawn 15 L had the initial concentration of 42%. The answer is 6.3 L.",
+      "Check — After losing 6.3 L, 12.6 L of the original ingredient remains, or 28% of the tank.",
+      "Pitfall — Multiplying by the retention factor a second time."
+    ],
+    "feedback": {
+      "A": "Arithmetic slip in the final operation",
+      "B": "Treat the sample as pure syrup",
+      "C": "Use final concentration",
+      "D": "Correct result"
+    },
+    "reference": "QA-12",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [
+        "Difficulty disagreement"
+      ],
+      "substitution": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "witnesses": [
+        "6.3"
+      ],
+      "nearest": {
+        "stem": "At Alpine Foods a tank holds 112 litres of pure mango juice. In each of two cycles, 28 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. Assume additive volumes. How many litres of the original juice leave the tank in the second withdrawal alone?",
+        "score": 0.77278
+      },
+      "certificate": {
+        "method": "Reverse concentration",
+        "givens": [
+          45,
+          15,
+          28
+        ],
+        "target": 1,
+        "wording": "dda17e5f04d2b3bbe2ff4a2ea5837a7c8db7be8d73fc7c96c3f9418353780e52"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S15",
+    "stem": "At Kesar Blends a batch contains only tea and spices in the mass ratio 5 to 3, respectively. Its total mass is 56 kg. How many kg of tea are in the batch?",
+    "unit": "kg",
+    "options": {
+      "A": "7",
+      "B": "21",
+      "C": "14",
+      "D": "35"
+    },
+    "topic": "Mixtures",
+    "skill": "Ratio split",
+    "difficulty": "Easy",
+    "basis": "Take a single share of a total.",
+    "hint": "Find the value of a single ratio part from the total before looking at the requested quantity.",
+    "hint_source": "Editorial method note",
+    "correct": "D",
+    "solution": [
+      "There are 8 parts of 7 kg each. The first ingredient accounts for 5 parts.",
+      "56 × 5/(5 + 3) = 35 kg",
+      "Check — 35 kg plus 21 kg gives 56 kg, with both masses equal to 7 kg per ratio part.",
+      "Pitfall — Using the ratio of tea to spices as a fraction of the whole."
+    ],
+    "feedback": {
+      "A": "Report one part",
+      "B": "Report the other ingredient",
+      "C": "Report the difference instead of the first mass",
+      "D": "Correct result"
+    },
+    "reference": "QA-08",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [],
+      "substitution": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "witnesses": [
+        "35"
+      ],
+      "nearest": {
+        "stem": "At River Blends a batch contains only tea and spices in the mass ratio 4 to 3, respectively. Its total mass is 196 kg. By how many kg does the mass of tea exceed the mass of spices?",
+        "score": 0.845
+      },
+      "certificate": {
+        "method": "Ratio split",
+        "givens": [
+          5,
+          3,
+          56
+        ],
+        "target": 0,
+        "wording": "943f31d42ed7e6baf027345988ee3304a5fe47155829bc80ba3624f49deace7e"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S16",
+    "stem": "At Indigo Foods, two batches of syrup contain 4% and 34% sugar by mass. Only these batches are mixed to obtain 35 kg of a blend with 16% sugar by mass. How many kg are taken from the stronger batch?",
+    "unit": "kg",
+    "options": {
+      "A": "5.6",
+      "B": "17.5",
+      "C": "21",
+      "D": "14"
+    },
+    "topic": "Mixtures",
+    "skill": "Blending strengths",
+    "difficulty": "Medium",
+    "basis": "Use the concentration difference to recover a batch mass.",
+    "hint": "Imagine first using only the weaker batch. How much more sugar does each kilogram of the stronger batch supply in its place?",
+    "hint_source": "Editorial method note",
+    "correct": "D",
+    "solution": [
+      "Using only the weaker solution would supply 1.4 kg of sugar. The deficit is 4.2 kg. Each kg switched to the stronger batch adds 0.3 kg of sugar.",
+      "35 × (16 − 4)/(34 − 4) = 14 kg",
+      "Check — Sugar from the two batches totals 0.84 + 4.76 = 5.6 kg, exactly 16% of 35 kg.",
+      "Pitfall — Reversing the weights gives the quantity of the weaker solution."
+    ],
+    "feedback": {
+      "A": "Report total sugar",
+      "B": "Assume equal amounts",
+      "C": "Reverse the two weights",
+      "D": "Correct result"
+    },
+    "reference": "QA-10",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [],
+      "substitution": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "witnesses": [
+        "14"
+      ],
+      "nearest": {
+        "stem": "At Meadow Foods, two batches of syrup contain 14% and 49% sugar by mass. Only these batches are mixed to obtain 50 kg of a blend with 21% sugar by mass. How many kg of sugar does the weaker batch contribute to the blend?",
+        "score": 0.89049
+      },
+      "certificate": {
+        "method": "Blending strengths",
+        "givens": [
+          4,
+          34,
+          35,
+          16
+        ],
+        "target": 0,
+        "wording": "127d7193d685db4c1db57fc330e07ad366c8e5dfb826355421da3e47ac3283b0"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S17",
+    "stem": "At River Stores a lamp has a marked price of Rs 3850. The store offers a 16% discount on this price. How many rupees does the customer pay?",
+    "unit": "Rs",
+    "options": {
+      "A": "616",
+      "B": "3234",
+      "C": "3850",
+      "D": "4466"
+    },
+    "topic": "Percentages",
+    "skill": "Marked price",
+    "difficulty": "Easy",
+    "basis": "Apply one discount.",
+    "hint": "Identify the marked price and the remaining fraction. Check whether the question asks for spending or saving.",
+    "hint_source": "Editorial method note",
+    "correct": "B",
+    "solution": [
+      "The saving is 616 rupees on a base of 3850. Retain 84% to get the selling price.",
+      "3850 × 84/100 = 3234 Rs",
+      "Check — Per item, 3234 paid plus 616 saved restores the 3850 rupee list price.",
+      "Pitfall — Giving the discount amount instead of the amount paid."
+    ],
+    "feedback": {
+      "A": "Report the discount",
+      "B": "Correct result",
+      "C": "Ignore the discount",
+      "D": "Treat the discount as a markup"
+    },
+    "reference": "QA-13",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [],
+      "substitution": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "witnesses": [
+        "3234"
+      ],
+      "nearest": {
+        "stem": "At Indigo Foods, two batches of syrup contain 4% and 34% sugar by mass. Only these batches are mixed to obtain 35 kg of a blend with 16% sugar by mass. How many kg are taken from the stronger batch?",
+        "score": 0.56484
+      },
+      "certificate": {
+        "method": "Marked price",
+        "givens": [
+          3850,
+          16
+        ],
+        "target": 0,
+        "wording": "44fe4133bdce3fd6fc21ba0b84c392144354e2e1ec2beb0c1e9d7ca66859e18f"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S18",
+    "stem": "At Maple Stores a stool sells for Rs 3740 at a profit of 10% on its cost price. How many rupees of profit did the store make?",
+    "unit": "Rs",
+    "options": {
+      "A": "3400",
+      "B": "3740",
+      "C": "374",
+      "D": "340"
+    },
+    "topic": "Percentages",
+    "skill": "Reverse markup",
+    "difficulty": "Easy",
+    "basis": "Convert one selling price into its profit share.",
+    "hint": "Write the selling price as a multiple of cost. The profit is a fraction of the cost.",
+    "hint_source": "Editorial method note",
+    "correct": "D",
+    "solution": [
+      "The selling price is 110% of cost. Divide 3740 by 1.1 to undo the markup.",
+      "3740 × 100/110 = 3400 Rs",
+      "Subtract the cost of 3400 rupees from the sale price of 3740. The answer is 340 Rs.",
+      "Check — The cost of 3400 plus 340 profit equals the sale price of 3740 rupees.",
+      "Pitfall — Subtracting the profit percentage from the selling price uses the wrong base."
+    ],
+    "feedback": {
+      "A": "Report the original cost",
+      "B": "Report total sales",
+      "C": "Use the sale price as base",
+      "D": "Correct result"
+    },
+    "reference": "QA-14",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [],
+      "substitution": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "witnesses": [
+        "340"
+      ],
+      "nearest": {
+        "stem": "At River Stores a lamp has a marked price of Rs 3850. The store offers a 16% discount on this price. How many rupees does the customer pay?",
+        "score": 0.72218
+      },
+      "certificate": {
+        "method": "Reverse markup",
+        "givens": [
+          3740,
+          10
+        ],
+        "target": 1,
+        "wording": "bf3de3184465e94a7fe01c1d37609023feed2334fca047b237c06247dc3fce3d"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S19",
+    "stem": "At River Stores a suitcase is marked at Rs 1600. The shop first discounts the marked price by 25% and then takes 5% off the reduced price. What is the final price in rupees?",
+    "unit": "Rs",
+    "options": {
+      "A": "1120",
+      "B": "1200",
+      "C": "1520",
+      "D": "1140"
+    },
+    "topic": "Percentages",
+    "skill": "Successive discounts",
+    "difficulty": "Medium",
+    "basis": "The second rate acts on a smaller base.",
+    "hint": "Apply the second discount to the price after the first discount. Track the fraction left at each stage.",
+    "hint_source": "Editorial method note",
+    "correct": "D",
+    "solution": [
+      "After the first discount the price is 1200 rupees. The second saving is 60 rupees on that smaller base.",
+      "1600 × 75/100 × 95/100 = 1140 Rs",
+      "Check — The two savings of 400 and 60 rupees plus 1140 paid give 1600 rupees.",
+      "Pitfall — Adding both discount percentages overstates the saving."
+    ],
+    "feedback": {
+      "A": "Add both discounts",
+      "B": "Apply the first discount only",
+      "C": "Apply the second discount only",
+      "D": "Correct result"
+    },
+    "reference": "QA-15",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [
+        "Difficulty disagreement"
+      ],
+      "substitution": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "witnesses": [
+        "1140"
+      ],
+      "nearest": {
+        "stem": "At River Stores a lamp has a marked price of Rs 3850. The store offers a 16% discount on this price. How many rupees does the customer pay?",
+        "score": 0.83798
+      },
+      "certificate": {
+        "method": "Successive discounts",
+        "givens": [
+          1600,
+          25,
+          5
+        ],
+        "target": 0,
+        "wording": "c941276d81623d97886e0df19dce1c77bb5612d570686d70b46facd213cd8b00"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S20",
+    "stem": "At Alpine Stores the unit price of a pen rises by 30% while the number of units sold falls by 18%. By how many percentage points does the actual revenue growth fall short of the simple difference between the price rise and the volume fall?",
+    "unit": "percentage points",
+    "options": {
+      "A": "18",
+      "B": "5.4",
+      "C": "12",
+      "D": "6.6"
+    },
+    "topic": "Percentages",
+    "skill": "Revenue change",
+    "difficulty": "Medium",
+    "basis": "Isolate the product of the two rate changes.",
+    "hint": "Compare new and old revenue on an initial base of 100. Multiply the price factor by the volume factor.",
+    "hint_source": "Editorial method note",
+    "correct": "B",
+    "solution": [
+      "Use an initial revenue index of 100. The price factor is 1.3 and the volume factor is 0.82. Their product gives a new index of 106.6.",
+      "(130 × 82/100) − 100 = 6.6 %",
+      "The simple difference is 12 percentage points. Subtract the actual growth rate. The answer is 5.4 percentage points.",
+      "Check — The net growth is 30 − 18 − 5.4 = 6.6 percentage points on a base of 100.",
+      "Pitfall — Simply subtracting rates ignores their interaction."
+    ],
+    "feedback": {
+      "A": "Use the volume decline",
+      "B": "Correct result",
+      "C": "Give only the simple difference",
+      "D": "Report actual growth"
+    },
+    "reference": "QA-16",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [
+        "Difficulty disagreement"
+      ],
+      "substitution": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "witnesses": [
+        "5.4"
+      ],
+      "nearest": {
+        "stem": "At River Stores a suitcase is marked at Rs 1600. The shop first discounts the marked price by 25% and then takes 5% off the reduced price. What is the final price in rupees?",
+        "score": 0.62612
+      },
+      "certificate": {
+        "method": "Revenue change",
+        "givens": [
+          30,
+          18
+        ],
+        "target": 1,
+        "wording": "0d1605253e34551b5ea329cee5721ba1bb1c1bc8fa069f613a0427aaa4004eeb"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S21",
+    "stem": "At Maple Stores two different suitcases sell for Rs 720 each. The first sale earns 20% profit on its cost and the second incurs 20% loss on its cost. What is the combined loss in rupees?",
+    "unit": "Rs",
+    "options": {
+      "A": "120",
+      "B": "60",
+      "C": "144",
+      "D": "0"
+    },
+    "topic": "Percentages",
+    "skill": "Equal selling prices",
+    "difficulty": "Medium",
+    "basis": "Reverse each sale separately and compare totals.",
+    "hint": "Work backwards from each selling price separately. Each percentage is measured against that item's cost.",
+    "hint_source": "Editorial method note",
+    "correct": "B",
+    "solution": [
+      "Divide each selling price by its own multiplier. The costs are 600 and 900 rupees. Receipts total 1440 rupees.",
+      "720 × 100/120 + 720 × 100/80 − 1440 = 60 Rs",
+      "Check — At the two stated rates, 600 × 120/100 and 900 × 80/100 both give 720 rupees.",
+      "Pitfall — Averaging profit and loss rates assumes equal costs."
+    ],
+    "feedback": {
+      "A": "Report the profit on the first sale",
+      "B": "Correct result",
+      "C": "Apply only the loss percentage",
+      "D": "Assume equal selling prices imply a wash"
+    },
+    "reference": "QA-17",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [
+        "Difficulty disagreement",
+        "Reclassified from Hard"
+      ],
+      "substitution": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "witnesses": [
+        "60"
+      ],
+      "nearest": {
+        "stem": "At Maple Stores a stool sells for Rs 3740 at a profit of 10% on its cost price. How many rupees of profit did the store make?",
+        "score": 0.81305
+      },
+      "certificate": {
+        "method": "Break-even sale",
+        "givens": [
+          720,
+          20,
+          20
+        ],
+        "target": 0,
+        "wording": "89c15639473768b32bfc2efb3b696025f3f26c6b6b79552813ba66438bd0583a"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S22",
+    "stem": "At Willow Stores a desk costs the retailer Rs 7200. A buyer gets 20% off the marked price. The retailer pays a commission of 10% of what the buyer pays. After commission the required profit is 25% of cost. How many rupees must be taken off the marked price as the buyer's discount to achieve this profit?",
+    "unit": "Rs",
+    "options": {
+      "A": "2500",
+      "B": "10000",
+      "C": "1440",
+      "D": "12500"
+    },
+    "topic": "Percentages",
+    "skill": "Target margin",
+    "difficulty": "Hard",
+    "basis": "Find the list price from a required net profit before finding the discount.",
+    "hint": "Start with the required net receipt. Divide by the fraction kept after commission to find the buyer's payment, then undo the discount.",
+    "hint_source": "Editorial method note",
+    "correct": "A",
+    "solution": [
+      "The net receipt must be 7200 × 125/100 = 9000 rupees. The buyer pays 80% of the list price. The retailer keeps 90% of that payment, or 72% of the list price. Divide the required receipt by this fraction.",
+      "7200 × 125 × 100/(80 × 90) = 12500 Rs",
+      "Take 20% of the marked price of 12500 rupees to get the discount amount. The answer is 2500 Rs.",
+      "Check — The buyer pays 10000 rupees. After commission the retailer receives 9000 rupees, exactly 1800 more than cost.",
+      "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+    ],
+    "feedback": {
+      "A": "Correct result",
+      "B": "Report the buyer payment",
+      "C": "Use cost as discount base",
+      "D": "Report the marked price"
+    },
+    "reference": "QA-18",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [],
+      "substitution": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "witnesses": [
+        "2500"
+      ],
+      "nearest": {
+        "stem": "At River Stores a suitcase is marked at Rs 1600. The shop first discounts the marked price by 25% and then takes 5% off the reduced price. What is the final price in rupees?",
+        "score": 0.79683
+      },
+      "certificate": {
+        "method": "Target margin",
+        "givens": [
+          7200,
+          20,
+          10,
+          25
+        ],
+        "target": 1,
+        "wording": "24ad7f1b4fc31e9bf468c16c4e80069776dac1f3ab6c232501a25df9d30dcedd"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S23",
+    "stem": "At Meadow Stores a lamp has a marked price of Rs 4300. The store offers a 10% discount on this price. How many rupees does a customer save by buying a pair at this discount instead of at the marked price?",
+    "unit": "Rs",
+    "options": {
+      "A": "3870",
+      "B": "860",
+      "C": "7740",
+      "D": "430"
+    },
+    "topic": "Percentages",
+    "skill": "Marked price",
+    "difficulty": "Easy",
+    "basis": "Apply one discount to the combined price.",
+    "hint": "Identify the marked price and the remaining fraction. Check whether the question asks for spending or saving.",
+    "hint_source": "Editorial method note",
+    "correct": "B",
+    "solution": [
+      "The saving is 430 rupees on a base of 4300. Retain 90% to get the selling price.",
+      "2 × 4300 × 10/100 = 860 Rs",
+      "Double the saving on one item, which is 430 rupees. The answer is 860 Rs.",
+      "Check — Per item, 3870 paid plus 430 saved restores the 4300 rupee list price.",
+      "Pitfall — Giving the discount amount instead of the amount paid."
+    ],
+    "feedback": {
+      "A": "Report one sale price",
+      "B": "Correct result",
+      "C": "Report the pair's sale price",
+      "D": "Discount just one item"
+    },
+    "reference": "QA-13",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [],
+      "substitution": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "witnesses": [
+        "860"
+      ],
+      "nearest": {
+        "stem": "At River Stores a lamp has a marked price of Rs 3850. The store offers a 16% discount on this price. How many rupees does the customer pay?",
+        "score": 0.8681
+      },
+      "certificate": {
+        "method": "Marked price",
+        "givens": [
+          4300,
+          10
+        ],
+        "target": 1,
+        "wording": "67906f5ee019cb7262a071e2bbc3ea8099a5f85218474e3c888d416772bd3757"
+      }
+    },
+    "status": "Awaiting academic review"
+  },
+  {
+    "id": "QA-S24",
+    "stem": "At Asha Stores a desk costs the retailer Rs 1900. A buyer gets 20% off the marked price. The retailer pays a commission of 5% of what the buyer pays. After commission the required profit is 20% of cost. What marked price in rupees achieves this profit?",
+    "unit": "Rs",
+    "options": {
+      "A": "3040",
+      "B": "3000",
+      "C": "2280",
+      "D": "2850"
+    },
+    "topic": "Percentages",
+    "skill": "Target margin",
+    "difficulty": "Hard",
+    "basis": "Work backwards through profit, commission and a discount.",
+    "hint": "Start with the required net receipt. Divide by the fraction kept after commission to find the buyer's payment, then undo the discount.",
+    "hint_source": "Editorial method note",
+    "correct": "B",
+    "solution": [
+      "The net receipt must be 1900 × 120/100 = 2280 rupees. The buyer pays 80% of the list price. The retailer keeps 95% of that payment, or 76% of the list price. Divide the required receipt by this fraction.",
+      "1900 × 120 × 100/(80 × 95) = 3000 Rs",
+      "Check — The buyer pays 2400 rupees. After commission the retailer receives 2280 rupees, exactly 380 more than cost.",
+      "Pitfall — Adding commission to discount incorrectly treats them as sharing the same base."
+    ],
+    "feedback": {
+      "A": "Add discount and commission",
+      "B": "Correct result",
+      "C": "Report the net receipt",
+      "D": "Omit commission"
+    },
+    "reference": "QA-18",
+    "model": "athena:4b",
+    "validation": {
+      "flags": [],
+      "notes": [],
+      "substitution": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "witnesses": [
+        "3000"
+      ],
+      "nearest": {
+        "stem": "At Willow Stores a desk costs the retailer Rs 7200. A buyer gets 20% off the marked price. The retailer pays a commission of 10% of what the buyer pays. After commission the required profit is 25% of cost. How many rupees must be taken off the marked price as the buyer's discount to achieve this profit?",
+        "score": 0.92724
+      },
+      "certificate": {
+        "method": "Target margin",
+        "givens": [
+          1900,
+          20,
+          5,
+          20
+        ],
+        "target": 0,
+        "wording": "54eec9ddb14adc46aa10061266c25a487ca70ebaec13fd8c09c69f7a16c06323"
+      }
+    },
+    "status": "Awaiting academic review"
+  }
+]

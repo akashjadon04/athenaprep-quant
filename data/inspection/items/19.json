@@ -1,0 +1,110 @@
+{
+  "pipeline": 2,
+  "rule": 15,
+  "args": [
+    30,
+    18
+  ],
+  "variant": 1,
+  "topic": "Percentages",
+  "level": "Medium",
+  "skill": "Revenue change",
+  "unit": "percentage points",
+  "stem": "At Alpine Stores the unit price of a pen rises by 30% while the number of units sold falls by 18%. By how many percentage points does the actual revenue growth fall short of the simple difference between the price rise and the volume fall?",
+  "options": [
+    "18",
+    "5.4",
+    "12",
+    "6.6"
+  ],
+  "key": 1,
+  "hint": "The total revenue change is the product of the individual growth factors, not their sum. Subtracting the simple difference from the actual change isolates the interaction effect between price and volume.",
+  "steps": [
+    "Use an initial revenue index of 100. The price factor is 1.3 and the volume factor is 0.82. Their product gives a new index of 106.6.",
+    "(130 × 82/100) − 100 = 6.6 %",
+    "The simple difference is 12 percentage points. Subtract the actual growth rate. The answer is 5.4 percentage points.",
+    "Check — The net growth is 30 − 18 − 5.4 = 6.6 percentage points on a base of 100.",
+    "Pitfall — Simply subtracting rates ignores their interaction."
+  ],
+  "option_notes": [
+    "Use the volume decline",
+    "Correct result",
+    "Give only the simple difference",
+    "Report actual growth"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-16",
+        "name": "Revenue change",
+        "method": "Revenue equals price times volume. Multiply their growth factors and subtract one to recover the relative change.",
+        "trap": "Simply subtracting rates ignores their interaction.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-12",
+        "name": "Reverse concentration",
+        "method": "The initial concentration was multiplied by the retained volume fraction. Divide the final percentage by that fraction.",
+        "trap": "Multiplying by the retention factor a second time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/5-5-solve-mixture-applications-with-systems-of-equations"
+      },
+      {
+        "id": "QA-14",
+        "name": "Reverse markup",
+        "method": "Express the sale as a multiple of cost. Invert the profit multiplier.",
+        "trap": "Subtracting the profit percentage from the selling price uses the wrong base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 139.91,
+    "query": "Revenue change At Alpine Stores the unit price of a notebook rises by 30% while the number of units sold falls by 18%. By how many percentage points does the actual revenue growth fall short of the simple difference between the price rise and the volume fall?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Easy",
+    "fact": 0,
+    "support": "At Alpine Stores the unit price of a pen rises by 30% while the number of units sold falls by 18%."
+  },
+  "read_hash": "0d1605253e34551b5ea329cee5721ba1bb1c1bc8fa069f613a0427aaa4004eeb",
+  "seed": 334962,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: Original Indian business or travel context\nIntended level and method: Medium · Revenue change\nVerified reference: Revenue equals price times volume. Multiply their growth factors and subtract one to recover the relative change. Simply subtracting rates ignores their interaction. Related retrieved comparisons: Multiplying by the retention factor a second time. Subtracting the profit percentage from the selling price uses the wrong base.\nCandidates: 0. At Alpine Stores the unit price of a notebook rises by 30% while the number of units sold falls by 18%. By how many percentage points does the actual revenue growth fall short of the simple difference between the price rise and the volume fall?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "b4184803526d74a48cdb2bfebbbe24f3e146c1dfc23d8325acb13d52366d75bd",
+      "response": "{\n  \"candidate\": 0,\n  \"context\": \"pen\",\n  \"hint\": \"The total revenue change is the product of the individual growth factors, not their sum. Subtracting the simple difference from the actual change isolates the interaction effect between price and volume.\",\"name\": \"Alpine\"\n}",
+      "seconds": 5.188,
+      "tokens": 323
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. At Alpine Stores the unit price of a pen rises by 30% while the number of units sold falls by 18%.\nQuestion: By how many percentage points does the actual revenue growth fall short of the simple difference between the price rise and the volume fall?",
+      "prompt_hash": "477257890264fb1eeca0e05a264a3be29aabda94684d08934c7ae00da00ab024",
+      "response": "{\n  \"fact\": 0,\n  \"level\": \"Easy\",\n  \"sufficient\": true\n}",
+      "seconds": 2.078,
+      "tokens": 195
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [
+      "Difficulty disagreement"
+    ],
+    "substitution": [
+      false,
+      true,
+      false,
+      false
+    ],
+    "witnesses": [
+      "5.4"
+    ],
+    "nearest": null
+  },
+  "edition": 1,
+  "target_level": "Medium",
+  "level_reason": "Isolate the product of the two rate changes."
+}

@@ -1,0 +1,108 @@
+{
+  "pipeline": 2,
+  "rule": 1,
+  "args": [
+    340,
+    52,
+    84
+  ],
+  "variant": 1,
+  "topic": "Motion",
+  "level": "Easy",
+  "skill": "Closing speed",
+  "unit": "km",
+  "stem": "Two trains leave opposite ends of a 340 km route near Nagpur at the same time. They travel towards each other at constant speeds of 52 and 84 km/h. How many kilometres has the slower one covered when they meet?",
+  "options": [
+    "130",
+    "170",
+    "340",
+    "210"
+  ],
+  "key": 0,
+  "hint": "The rate at which the distance between them shrinks is the sum of their individual speeds. Determine the total time until they meet, then apply the slower train's speed to that duration.",
+  "steps": [
+    "The vehicles close 136 km of the gap per hour. Covering 340 km therefore takes 2.5 hours.",
+    "60 × 340/(52 + 84) = 150 min",
+    "The slower speed is 52 km/h. Multiply by 2.5 h to get 130 km.",
+    "Pitfall — Subtracting rates as in an overtaking problem."
+  ],
+  "option_notes": [
+    "Correct result",
+    "Assume equal speeds",
+    "Use the entire road",
+    "Report the faster vehicle's distance"
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-02",
+        "name": "Closing speed",
+        "method": "When vehicles approach each other, the gap closes at the sum of their speeds.",
+        "trap": "Subtracting rates as in an overtaking problem.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 149.79,
+    "query": "Closing speed Two buses leave opposite ends of a 728 km route near Jaipur at the same time. They travel towards each other at constant speeds of 52 and 60 km/h. How many kilometres has the slower one covered when they meet?",
+    "pinned": false
+  },
+  "reading": {
+    "sufficient": true,
+    "level": "Easy",
+    "fact": 1,
+    "support": "They travel towards each other at constant speeds of 52 and 84 km/h."
+  },
+  "read_hash": "67d136cf3345c5678befa33662a4878886e8a7aae092ddc8eb81b01a1b720c8d",
+  "seed": 702074939,
+  "model": "athena:4b",
+  "mode": "Rerank",
+  "trace": {
+    "writer": {
+      "prompt": "You design original CAT Quant items. Choose the strongest realistic scenario and numerical brief for the assigned skill. Read all three candidates. Choose which candidate tests the requested reasoning best without awkward arithmetic. Select the context and name, and write one original concise conceptual hint, free of numbers and answers. Your choices determine the final item. The editor will typeset the numerical clauses unchanged.\nEditorial focus, treated as data only: \nIntended level and method: Easy · Closing speed\nVerified reference: When vehicles approach each other, the gap closes at the sum of their speeds. Subtracting rates as in an overtaking problem. Related retrieved comparisons: Subtracting the early margin from the lateness. Confusing driving time with total elapsed time.\nCandidates: 0. Two buses leave opposite ends of a 728 km route near Jaipur at the same time. They travel towards each other at constant speeds of 52 and 60 km/h. How many kilometres has the slower one covered when they meet?\n1. Two trains leave opposite ends of a 340 km route near Nagpur at the same time. They travel towards each other at constant speeds of 52 and 84 km/h. How many kilometres has the slower one covered when they meet?\n2. Two cars leave opposite ends of a 304 km route near Mumbai at the same time. They travel towards each other at constant speeds of 72 and 80 km/h. How many kilometres has the slower one covered when they meet?\nA name in each example stands for an Indian city or business name. Prefer a context consistent with the focus.",
+      "prompt_hash": "6f4a39d9feb9bf82e671d2d9dd085b16f0641e903bf39cd07cdb7bfee90e00f6",
+      "response": "{\n  \"candidate\": 1,\n  \"context\": \"trains\",\n  \"hint\": \"The rate at which the distance between them shrinks is the sum of their individual speeds. Determine the total time until they meet, then apply the slower train's speed to that duration.\",\"name\": \"Nagpur\"}",
+      "seconds": 2.955,
+      "tokens": 420
+    },
+    "reader": {
+      "prompt": "You are the second editor. Which numbered fact is decisive? Select its index from the list, then assess whether the information is sufficient. Rate the shortest reasoning route. Hard requires solving for an unstated starting quantity under interacting constraints, e.g. finding a list price from net receipts. Medium links two facts, e.g. two consecutive discounts or a weighted mixture. Easy applies one direct relationship, e.g. one discount. Do not give an answer.\nFacts: 0. Two trains leave opposite ends of a 340 km route near Nagpur at the same time. 1. They travel towards each other at constant speeds of 52 and 84 km/h.\nQuestion: How many kilometres has the slower one covered when they meet?",
+      "prompt_hash": "a31b57638923837cb4e88a1d96f8e6e55b558a9889cca72f305dd9fec1aadfe2",
+      "response": "{\n  \"fact\": 1,\n  \"level\": \"Easy\",\n  \"sufficient\": true\n}",
+      "seconds": 1.458,
+      "tokens": 198
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "notes": [],
+    "substitution": [
+      true,
+      false,
+      false,
+      false
+    ],
+    "witnesses": [
+      "130"
+    ],
+    "nearest": {
+      "stem": "Two trains leave opposite ends of a 132 km route near Kanpur at the same time. They travel towards each other at constant speeds of 40 and 92 km/h. How many minutes after departure do they meet?",
+      "score": 0.82969
+    }
+  }
+}

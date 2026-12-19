@@ -1,0 +1,24 @@
+{
+  "before": {
+    "accepted": 3,
+    "connections": 1,
+    "requests": 3,
+    "responses": 3,
+    "upstreamErrors": 0,
+    "rejected": 0,
+    "active": 0,
+    "peak": 1,
+    "epoch": 1797685720153
+  },
+  "after": {
+    "accepted": 4992,
+    "connections": 20,
+    "requests": 5034,
+    "responses": 5034,
+    "upstreamErrors": 0,
+    "rejected": 0,
+    "active": 0,
+    "peak": 24,
+    "epoch": 1797685782558
+  }
+}

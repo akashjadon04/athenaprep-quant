@@ -1,0 +1,59 @@
+x-runtime: &runtime
+  image: ${ATHENA_IMAGE:-athenaprep:local}
+  build: .
+  environment:
+    DATABASE_URL: postgresql+psycopg://athena:athena@postgres/athena
+    OLLAMA_URL: ${ATHENA_DOCKER_OLLAMA:-http://host.docker.internal:11434}
+    ATHENA_PREVIEW_LANES: "${ATHENA_PREVIEW_LANES:-2}"
+    LOCAL_DESK: "${LOCAL_DESK:-1}"
+    AUTHOR_KEY: "${AUTHOR_KEY:-}"
+    STUDENT_KEY: "${STUDENT_KEY:-}"
+    REVIEWER_KEY: "${REVIEWER_KEY:-}"
+  extra_hosts:
+    - "host.docker.internal:host-gateway"
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: athena
+      POSTGRES_USER: athena
+      POSTGRES_PASSWORD: athena
+    ports:
+      - "127.0.0.1:${ATHENA_PG_PORT:-55432}:5432"
+    volumes:
+      - db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U athena"]
+      interval: 3s
+      retries: 15
+  initialize:
+    <<: *runtime
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command: ["python","-m","scripts.initialize"]
+  web:
+    <<: *runtime
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD","python","-c","from urllib.request import urlopen; urlopen('http://127.0.0.1:8765/health/ready', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      start_period: 30s
+      retries: 5
+    ports:
+      - "127.0.0.1:${ATHENA_PORT:-8765}:8765"
+    depends_on:
+      initialize:
+        condition: service_completed_successfully
+  worker:
+    <<: *runtime
+    deploy:
+      replicas: ${ATHENA_WORKERS:-1}
+    restart: unless-stopped
+    command: ["python","-m","app.jobs"]
+    depends_on:
+      initialize:
+        condition: service_completed_successfully
+volumes:
+  db:

@@ -1,0 +1,92 @@
+{
+  "rule": 1,
+  "args": [
+    567,
+    54,
+    72
+  ],
+  "topic": "Motion",
+  "level": "Easy",
+  "skill": "Closing speed",
+  "unit": "min",
+  "stem": "Arjun and Meera depart simultaneously from opposite ends of a 567 km highway, driving towards each other at 54 and 72 km/h. After how many minutes do they meet?",
+  "options": [
+    "472.5",
+    "1890",
+    "270",
+    "630"
+  ],
+  "key": 2,
+  "hint": "Relative speed closes the gap.",
+  "steps": [
+    "When vehicles approach each other, the gap closes at the sum of their speeds.",
+    "60 × 567/(54 + 72) = 270 min",
+    "Pitfall — Subtracting rates as in an overtaking problem."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-02",
+        "name": "Closing speed",
+        "method": "When vehicles approach each other, the gap closes at the sum of their speeds.",
+        "trap": "Subtracting rates as in an overtaking problem.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-01",
+        "name": "Journey duration",
+        "method": "Divide distance by speed to obtain hours. Convert to minutes before adding the stop.",
+        "trap": "Confusing driving time with total elapsed time.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      },
+      {
+        "id": "QA-06",
+        "name": "Schedule gap",
+        "method": "The difference between the two journey times equals the sum of the early and late margins. Distances match.",
+        "trap": "Subtracting the early margin from the lateness.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 22.12
+  },
+  "reading": {
+    "method": 1,
+    "support": "driving towards each other at 54 and 72 km/h",
+    "sufficient": true,
+    "givens": [
+      567,
+      54,
+      72
+    ],
+    "relation": "other"
+  },
+  "read_hash": "d25a6b1d32903c86b82858ae2f50f415fb93144c638d31d98e2934d51806cdcb",
+  "seed": 230,
+  "model": "athena:4b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: Two vehicles start simultaneously from opposite ends of a 567 km road, travelling towards each other at 54 and 72 km/h. After how many minutes do they meet?\nOptional reference notes: When vehicles approach each other, the gap closes at the sum of their speeds. Divide distance by speed to obtain hours. Convert to minutes before adding the stop. The difference between the two journey times equals the sum of the early and late margins. Distances match.\nEditorial focus: ",
+      "prompt_hash": "b14d96c7e24364d53aefd8d69f692094a72ceaedcd7bdb37f69e320d053cdcf3",
+      "response": "{\n      \"hint\": \"Relative speed closes the gap.\",\n      \"question\": \"Arjun and Meera depart simultaneously from opposite ends of a 567 km highway, driving towards each other at 54 and 72 km/h. After how many minutes do they meet?\"\n    }",
+      "seconds": 2.692,
+      "tokens": 283
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: Arjun and Meera depart simultaneously from opposite ends of a 567 km highway, driving towards each other at 54 and 72 km/h. After how many minutes do they meet?",
+      "prompt_hash": "cef42389b2e260574e84d52a6722f1783bca135b6f93fc065396c6c5df6407d4",
+      "response": "{\n  \"method\": 1,\n  \"sufficient\": true,\n  \"support\": \"driving towards each other at 54 and 72 km/h\"\n}",
+      "seconds": 1.845,
+      "tokens": 251
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "witnesses": [
+      "270"
+    ],
+    "nearest": null
+  }
+}

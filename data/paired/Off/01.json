@@ -1,0 +1,66 @@
+{
+  "rule": 1,
+  "args": [
+    756,
+    54,
+    72
+  ],
+  "topic": "Motion",
+  "level": "Easy",
+  "skill": "Closing speed",
+  "unit": "min",
+  "stem": "Rohan and Priya start from opposite ends of a 756 km highway between Mumbai and Pune, travelling towards each other at 54 and 72 km/h. After how many minutes do they meet?",
+  "options": [
+    "630",
+    "2520",
+    "360",
+    "840"
+  ],
+  "key": 2,
+  "hint": "Time equals total distance divided by sum of speeds.",
+  "steps": [
+    "When vehicles approach each other, the gap closes at the sum of their speeds.",
+    "60 × 756/(54 + 72) = 360 min",
+    "Pitfall — Subtracting rates as in an overtaking problem."
+  ],
+  "evidence": null,
+  "reading": {
+    "method": 1,
+    "support": "travelling towards each other at 54 and 72 km/h",
+    "sufficient": true,
+    "givens": [
+      756,
+      54,
+      72
+    ],
+    "relation": "other"
+  },
+  "read_hash": "d56bc668c0080c6b6ac5239c52b6d89203c3e0c9210ced6290dd9c7bdfda1ae2",
+  "seed": 441,
+  "model": "athena:4b",
+  "mode": "Off",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: Two vehicles start simultaneously from opposite ends of a 756 km road, travelling towards each other at 54 and 72 km/h. After how many minutes do they meet?\nOptional reference notes: \nEditorial focus: ",
+      "prompt_hash": "b678222423bbcdcc7933eb56239fcf03ab1058648af05d394990449196e9b2cf",
+      "response": "{\n  \"hint\": \"Time equals total distance divided by sum of speeds.\",\n  \"question\": \"Rohan and Priya start from opposite ends of a 756 km highway between Mumbai and Pune, travelling towards each other at 54 and 72 km/h. After how many minutes do they meet?\"\n}",
+      "seconds": 3.469,
+      "tokens": 247
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: Rohan and Priya start from opposite ends of a 756 km highway between Mumbai and Pune, travelling towards each other at 54 and 72 km/h. After how many minutes do they meet?",
+      "prompt_hash": "ced04073f183a5c2f9f24541edfad188ea4b5953f2f9f9f981d359d67cc77bf9",
+      "response": "{\n  \"method\": 1,\n  \"sufficient\": true,\n  \"support\": \"travelling towards each other at 54 and 72 km/h\"\n}",
+      "seconds": 1.909,
+      "tokens": 255
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "witnesses": [
+      "360"
+    ],
+    "nearest": null
+  }
+}

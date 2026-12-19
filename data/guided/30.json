@@ -1,0 +1,33 @@
+{
+  "stem": "A sequence begins with the first term equal to 2 and the second term equal to 5. For any term starting from the third, the value is calculated as twice the value of the previous term minus the value of the term before that, plus 1. What is the value of the sixth term in this sequence?",
+  "options": [
+    27,
+    29,
+    19,
+    23
+  ],
+  "key": 0,
+  "answer": 27,
+  "flags": [],
+  "level": "Medium",
+  "reason": "Compute terms 3–6 using the given recurrence relation.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Sequence begins with terms 2 and 5. From the third term each term equals twice the previous term minus the term before that plus 1. Ask for the sixth term.\nVerified integer key for distractor design only: 27",
+      "prompt_hash": "1546de0ae2b7b5172c2582b16b3268f8c5b5add12f6f8136d31166e33bbaa942",
+      "response": "{\n  \"first_error\": 19,\n  \"question\": \"A sequence begins with the first term equal to 2 and the second term equal to 5. For any term starting from the third, the value is calculated as twice the value of the previous term minus the value of the term before that, plus 1. What is the value of the sixth term in this sequence?\",\n  \"second_error\": 23,\n  \"third_error\": 29\n}",
+      "seconds": 3.364,
+      "tokens": 236
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: A sequence begins with the first term equal to 2 and the second term equal to 5. For any term starting from the third, the value is calculated as twice the value of the previous term minus the value of the term before that, plus 1. What is the value of the sixth term in this sequence?",
+      "prompt_hash": "46d94502d265042d794a3dfefc9479742767930f0be516178c4d001fa8753b0c",
+      "response": "{\n  \"route\": \"Linked\",\n  \"shortest_method\": \"Compute terms 3–6 using the given recurrence relation.\"\n}",
+      "seconds": 1.41,
+      "tokens": 196
+    }
+  },
+  "steps": [
+    "The first difference starts at 3 and increases by 1 each time. Add 3, 4, 5, 6 and 7 to the starting 2, giving 27."
+  ]
+}

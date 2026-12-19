@@ -1,0 +1,42 @@
+{
+  "stem": "A sum of 5000 rupees is invested at an annual simple interest rate of 7 percent for a period of 3 years. What is the total interest earned in rupees?",
+  "options": [
+    2100,
+    700,
+    1050,
+    350
+  ],
+  "key": 2,
+  "answer": 1050,
+  "flags": [],
+  "level": "Easy",
+  "reason": "Multiply principal by rate and time: 5000 × 0.07 × 3.",
+  "trace": {
+    "writer": {
+      "prompt": "Write a single self-contained CAT Quant exam question in polished plain English. Preserve every given number, restriction, unit and exact target. Do not display the solution, answer or options in the question. Also supply three plausible different wrong integer answers each distinct from the correct one. Do not solve or explain.\nBrief: Invest 5000 rupees at 7 percent annual simple interest for 3 years. Ask for interest earned in rupees.\nVerified integer key for distractor design only: 1050",
+      "prompt_hash": "5639ab9ef38d399841a3d8760d9b3a8083edd964efc49ffdb34075f2d38c8f8a",
+      "response": "{\n  \"first_error\": 1050,\n  \"question\": \"A sum of 5000 rupees is invested at an annual simple interest rate of 7 percent for a period of 3 years. What is the total interest earned in rupees?\",\n  \"second_error\": 700,\n  \"third_error\": 2100\n}",
+      "seconds": 2.776,
+      "tokens": 204
+    },
+    "reader": {
+      "prompt": "Rate a CAT problem, ignoring number size. Identify the shortest method in under 20 words. Direct means a single standard formula, direct substitution or basic definition. Linked means a short chain combining two ideas, transformations or a repeating calculation. Interacting means a case split, multiple simultaneous restrictions, an optimisation or overcounting with exclusions. Choose the simplest applicable path. Do not compute the answer.\nQuestion: A sum of 5000 rupees is invested at an annual simple interest rate of 7 percent for a period of 3 years. What is the total interest earned in rupees?",
+      "prompt_hash": "6dcdf5fe9d3a3ea475c2c9f2dbe902c61e4a8e29c93b53846bf5d32145b13372",
+      "response": "{\n  \"route\": \"Direct\",\n  \"shortest_method\": \"Multiply principal by rate and time: 5000 × 0.07 × 3.\"\n}",
+      "seconds": 1.733,
+      "tokens": 181
+    }
+  },
+  "proposed": [
+    1050,
+    700,
+    1050,
+    2100
+  ],
+  "proposal_flags": [
+    "Equivalent options"
+  ],
+  "steps": [
+    "Each year adds 5000 × 7/100 = 350 rupees. The principal stays fixed. Three equal interest payments give 1050 rupees."
+  ]
+}

@@ -1,0 +1,182 @@
+[
+  [
+    "Circular arc",
+    "Easy",
+    "A fraction of the circumference."
+  ],
+  [
+    "Symmetric matrix",
+    "Easy",
+    "Choose free entries on and above the diagonal."
+  ],
+  [
+    "Unit price index",
+    "Easy",
+    "Ratio to a base of one hundred."
+  ],
+  [
+    "Complex modulus",
+    "Easy",
+    "Apply the modulus formula once."
+  ],
+  [
+    "Kite area",
+    "Easy",
+    "The perpendicular diagonal formula."
+  ],
+  [
+    "Array storage",
+    "Easy",
+    "Direct row-major indexing."
+  ],
+  [
+    "Log value",
+    "Easy",
+    "Read a logarithm as an exponent."
+  ],
+  [
+    "Simple annuity",
+    "Easy",
+    "Multiply a fixed deposit by its count."
+  ],
+  [
+    "Circle tangent",
+    "Easy",
+    "Use the equality of tangent lengths."
+  ],
+  [
+    "Power of a product",
+    "Easy",
+    "Use index laws directly."
+  ],
+  [
+    "Mutual introductions",
+    "Easy",
+    "One directed greeting per ordered pair."
+  ],
+  [
+    "Harmonic progression",
+    "Easy",
+    "Take the reciprocal of the indicated arithmetic term."
+  ],
+  [
+    "Capacity after breakage",
+    "Medium",
+    "Recover the intact stock and allocate by capacity."
+  ],
+  [
+    "Nested averages",
+    "Medium",
+    "Infer totals before isolating the common element."
+  ],
+  [
+    "Cylinder melting",
+    "Medium",
+    "Equate volumes before extracting a dimension."
+  ],
+  [
+    "Pairwise work",
+    "Medium",
+    "Add pair rates and correct double counting."
+  ],
+  [
+    "Algebraic reciprocal",
+    "Medium",
+    "Use the square identity then remove cross terms."
+  ],
+  [
+    "Withholding tax",
+    "Medium",
+    "Reverse a net payment and separate the withheld portion."
+  ],
+  [
+    "Train and platform",
+    "Medium",
+    "Derive speed from a pole then subtract train length."
+  ],
+  [
+    "Reflected point",
+    "Medium",
+    "Find the foot on the mirror and extend by equal distance."
+  ],
+  [
+    "Break-even units",
+    "Medium",
+    "Combine two per-unit charges then solve the break-even condition."
+  ],
+  [
+    "Reverse fraction",
+    "Medium",
+    "Set up a changed numerator and denominator and solve."
+  ],
+  [
+    "Combined variance",
+    "Medium",
+    "Compute the mean before squaring deviations."
+  ],
+  [
+    "Profit after wastage",
+    "Medium",
+    "Charge the full cost across the surviving items."
+  ],
+  [
+    "Colour inventory",
+    "Hard",
+    "Count bounded allocations with a fixed total."
+  ],
+  [
+    "Repeated prime factors",
+    "Hard",
+    "Combine distinct prime square tests and a union."
+  ],
+  [
+    "Two-stage selection",
+    "Hard",
+    "Split into committee compositions with upper and lower limits."
+  ],
+  [
+    "Budgeted attendance",
+    "Hard",
+    "Reconcile ticket revenue, inventory and party size."
+  ],
+  [
+    "Power endings",
+    "Hard",
+    "Combine a periodic residue with exclusions."
+  ],
+  [
+    "Digit runs",
+    "Hard",
+    "Intersect strict digit order with a fixed digit sum."
+  ],
+  [
+    "Maximum box volume",
+    "Hard",
+    "Optimise over integral cuts subject to dimensions."
+  ],
+  [
+    "Coprime denominator",
+    "Hard",
+    "Count reduced numerators with a residue restriction."
+  ],
+  [
+    "Linked score rules",
+    "Hard",
+    "Combine score, attempts and a minimum on omissions."
+  ],
+  [
+    "Inclusive multiples",
+    "Hard",
+    "Count exact membership, excluding intersections."
+  ],
+  [
+    "Monotone factor triples",
+    "Hard",
+    "Enforce divisibility, order and an upper bound."
+  ],
+  [
+    "Shortest taxi route",
+    "Hard",
+    "Find a minimum across options after applying all costs."
+  ]
+]

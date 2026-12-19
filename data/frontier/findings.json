@@ -1,0 +1,4 @@
+{
+ "10": "The explanation excludes c ≥ 11, but c = 10 also violates the strict triangle inequality. Four degenerate triples were counted.",
+ "11": "Both model passes produced 66. Their formulas fail to require opposite parity for every pair. Counting gaps 5, 7, 9, 11, 13 and 15 gives 36 instead."
+}

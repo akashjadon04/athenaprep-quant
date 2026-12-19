@@ -1,0 +1,10 @@
+[
+ "A school uses a 24-hour clock. A lesson starts at 23:38 and ends at 01:12 the next day. Ask for the duration in minutes.",
+ "The perpendicular distances from an interior point of an equilateral triangle to its three sides are 3 cm, 4 cm and 8 cm. Ask for the altitude in cm.",
+ "A row of 9 identical lamps is initially off. On each of 9 rounds numbered starting at 1, every lamp whose positive position is a multiple of the round number changes state. Ask how many lamps are on at the end.",
+ "A staircase has 8 steps. A climber takes either 1 or 2 steps per move and never takes two 2-step moves consecutively. Ask for the number of possible sequences.",
+ "A list contains the integers from 1 through 99. Ask how many times the digit 4 is written when every number appears once in ordinary decimal notation.",
+ "On a square grid an ant walks from (0,0) to (5,4), moving one unit right or up at each step. Ask how many paths avoid the point (2,2).",
+ "A fair 6-sided die has faces numbered 1 through 6. Roll it twice. Ask for the number of ordered outcomes in which the second roll is strictly larger than the first.",
+ "A cube of side 5 cm has all outside faces painted and is cut into cubes of side 1 cm. Ask how many small cubes have exactly 2 painted faces."
+]

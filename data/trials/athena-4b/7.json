@@ -1,0 +1,90 @@
+{
+  "rule": 15,
+  "args": [
+    25,
+    12
+  ],
+  "topic": "Percentages",
+  "level": "Medium",
+  "skill": "Revenue change",
+  "unit": "%",
+  "stem": "Mr. Sharma's bookstore in Jaipur raised book prices by 25% while sales fell by 12%. By what percentage did total revenue rise?",
+  "options": [
+    "3",
+    "37",
+    "13",
+    "10"
+  ],
+  "key": 3,
+  "hint": "Multiply price growth by volume decline.",
+  "steps": [
+    "Revenue equals price times volume. Multiply their growth factors and subtract one to recover the relative change.",
+    "(125 × 88/100) − 100 = 10 %",
+    "Pitfall — Simply subtracting rates ignores their interaction."
+  ],
+  "evidence": {
+    "cards": [
+      {
+        "id": "QA-16",
+        "name": "Revenue change",
+        "method": "Revenue equals price times volume. Multiply their growth factors and subtract one to recover the relative change.",
+        "trap": "Simply subtracting rates ignores their interaction.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-13",
+        "name": "Marked price",
+        "method": "A discount subtracts a fraction of the marked price. Multiply by the retained percentage.",
+        "trap": "Giving the discount amount instead of the amount paid.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      },
+      {
+        "id": "QA-14",
+        "name": "Reverse markup",
+        "method": "Express the sale as a multiple of cost. Invert the profit multiplier.",
+        "trap": "Subtracting the profit percentage from the selling price uses the wrong base.",
+        "source": "https://openstax.org/books/elementary-algebra-2e/pages/3-2-solve-percent-applications"
+      }
+    ],
+    "snapshot": "30c9fb46faab3b82314bb19234fdcae9dc7db7b4d1e6e09e24ac520f822afcaa",
+    "ms": 41.31
+  },
+  "reading": {
+    "method": 15,
+    "support": "total revenue rise",
+    "sufficient": true,
+    "givens": [
+      25,
+      12
+    ],
+    "relation": "other"
+  },
+  "read_hash": "821b074eaf848de3fde8d364a9ce746fcbce56696cb9c39fb88000ab30756c17",
+  "seed": 907,
+  "model": "athena:4b",
+  "mode": "Hybrid",
+  "trace": {
+    "writer": {
+      "prompt": "Write one original, compact CAT quantitative aptitude question. Invent a distinctive concrete Indian setting with a named person, place or business. Use natural concise wording. Recast this mathematical blueprint in natural English. Keep exactly its numbers in the same order, units, conditions and requested unknown. Use digits for the given values and spell out general words such as two. No new quantities. Include one short hint of at most twelve words identifying the principle, without numbers or revealing the answer. Plain text. \nBlueprint: The unit price rises by 25% while units sold fall by 12%. By what percentage does revenue rise over its original value?\nOptional reference notes: Revenue equals price times volume. Multiply their growth factors and subtract one to recover the relative change. A discount subtracts a fraction of the marked price. Multiply by the retained percentage. Express the sale as a multiple of cost. Invert the profit multiplier.\nEditorial focus: ",
+      "prompt_hash": "f3c0f8d6654ee6f27db2f2821345d900470894237f9f2115ded4851e6dcd822e",
+      "response": "{\n  \"hint\": \"Multiply price growth by volume decline.\",\n  \"question\": \"Mr. Sharma's bookstore in Jaipur raised book prices by 25% while sales fell by 12%. By what percentage did total revenue rise?\"\n}",
+      "seconds": 4.813,
+      "tokens": 258
+    },
+    "reader": {
+      "prompt": "Read only the student question. Select the matching method number in the list or -1. For a solvable question set sufficient=true. Copy a short phrase verbatim from the question as support, including the same capitalization.\nMethods: 0 Journey duration | 1 Closing speed | 2 Return journey | 3 Delayed pursuit | 4 Hidden distance | 5 Schedule gap | 6 Dissolved mass | 7 Ratio split | 8 Dilution | 9 Blending strengths | 10 Repeated replacement | 11 Reverse concentration | 12 Marked price | 13 Reverse markup | 14 Successive discounts | 15 Revenue change | 16 Break-even sale | 17 Target margin\nQuestion: Mr. Sharma's bookstore in Jaipur raised book prices by 25% while sales fell by 12%. By what percentage did total revenue rise?",
+      "prompt_hash": "bae4997e918b114dc0ced683636b3fed13ef0f6ee6843ce2254d9d7760885653",
+      "response": "{\n  \"method\": 15,\n  \"sufficient\": true,\n  \"support\": \"total revenue rise\"\n}",
+      "seconds": 3.981,
+      "tokens": 230
+    },
+    "digest": "7148d09f6f6f2b50ae2144f149e9c42e9227b1b0e9266c27244364e432ba929a"
+  },
+  "checks": {
+    "flags": [],
+    "witnesses": [
+      "10"
+    ],
+    "nearest": null
+  }
+}

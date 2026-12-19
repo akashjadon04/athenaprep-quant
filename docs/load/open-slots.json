@@ -1,0 +1,86 @@
+{
+  "peak_slots": 2,
+  "calls": 8,
+  "events": [
+    {
+      "slot": 0,
+      "task": 3122,
+      "event": "init sampler"
+    },
+    {
+      "slot": 1,
+      "task": 3123,
+      "event": "init sampler"
+    },
+    {
+      "slot": 1,
+      "task": 3123,
+      "event": "stop processing"
+    },
+    {
+      "slot": 1,
+      "task": 3221,
+      "event": "init sampler"
+    },
+    {
+      "slot": 0,
+      "task": 3122,
+      "event": "stop processing"
+    },
+    {
+      "slot": 0,
+      "task": 3227,
+      "event": "init sampler"
+    },
+    {
+      "slot": 1,
+      "task": 3221,
+      "event": "stop processing"
+    },
+    {
+      "slot": 1,
+      "task": 3288,
+      "event": "init sampler"
+    },
+    {
+      "slot": 0,
+      "task": 3227,
+      "event": "stop processing"
+    },
+    {
+      "slot": 0,
+      "task": 3312,
+      "event": "init sampler"
+    },
+    {
+      "slot": 1,
+      "task": 3288,
+      "event": "stop processing"
+    },
+    {
+      "slot": 1,
+      "task": 3384,
+      "event": "init sampler"
+    },
+    {
+      "slot": 0,
+      "task": 3312,
+      "event": "stop processing"
+    },
+    {
+      "slot": 0,
+      "task": 3390,
+      "event": "init sampler"
+    },
+    {
+      "slot": 1,
+      "task": 3384,
+      "event": "stop processing"
+    },
+    {
+      "slot": 0,
+      "task": 3390,
+      "event": "stop processing"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+[
+  {
+    "id": "QA-S01",
+    "stem": "A van from Silver Logistics covers 80 km at a constant 60 km/h and then waits for 17 minutes. How many minutes pass between departure and the end of the wait?",
+    "unit": "min",
+    "options": {
+      "A": "98",
+      "B": "80",
+      "C": "97",
+      "D": "63"
+    }
+  },
+  {
+    "id": "QA-S02",
+    "stem": "Two buses leave opposite ends of an 840 km route near Indore at the same time. They travel towards each other at constant speeds of 44 and 68 km/h. How many kilometres has the slower one covered when they meet?",
+    "unit": "km",
+    "options": {
+      "A": "840",
+      "B": "510",
+      "C": "330",
+      "D": "420"
+    }
+  },
+  {
+    "id": "QA-S03",
+    "stem": "A delivery van leaves Madurai at 57 km/h and returns along the same route at 19 km/h. There are no stops and each speed is constant. What is the average speed for the round trip in km/h?",
+    "unit": "km/h",
+    "options": {
+      "A": "19",
+      "B": "28.5",
+      "C": "38",
+      "D": "29"
+    }
+  },
+  {
+    "id": "QA-S04",
+    "stem": "A truck leaves Chennai at 40 km/h. Exactly 20 minutes later, a car leaves the same point in the same direction at 60 km/h. Both maintain their speeds on the same road. How far from the starting point, in km, does the car catch up?",
+    "unit": "km",
+    "options": {
+      "A": "40",
+      "B": "39",
+      "C": "60",
+      "D": "41"
+    }
+  },
+  {
+    "id": "QA-S05",
+    "stem": "A tour bus based in Surat travels two legs of equal distance at 60 and 40 km/h respectively. Including a single 18-minute halt, the overall average speed is 45 km/h. Find the total distance in km.",
+    "unit": "km",
+    "options": {
+      "A": "108",
+      "B": "13.5",
+      "C": "135",
+      "D": "216"
+    }
+  },
+  {
+    "id": "QA-S06",
+    "stem": "A coach must reach Mysuru at a fixed time. For the same departure time and route, travelling at 60 km/h makes it 9 minutes late, while travelling at 72 km/h makes it 29 minutes early. There are no stops. How many minutes are available between departure and the scheduled arrival?",
+    "unit": "min",
+    "options": {
+      "A": "190",
+      "B": "219",
+      "C": "228",
+      "D": "237"
+    }
+  },
+  {
+    "id": "QA-S07",
+    "stem": "A tour bus based in Madurai travels two legs of equal distance at 80 and 48 km/h respectively. Including a single 34-minute halt, the overall average speed is 54 km/h. How many more minutes does the slower leg take than the faster leg, excluding the halt?",
+    "unit": "min",
+    "options": {
+      "A": "110.5",
+      "B": "191.25",
+      "C": "76.5",
+      "D": "114.75"
+    }
+  },
+  {
+    "id": "QA-S08",
+    "stem": "A train must reach Kochi at a fixed time. For the same departure time and route, travelling at 78 km/h makes it 27 minutes late, while travelling at 90 km/h makes it 13 minutes early. There are no stops. Find the length of the route in km.",
+    "unit": "km",
+    "options": {
+      "A": "136.5",
+      "B": "390",
+      "C": "19.5",
+      "D": "35.1"
+    }
+  },
+  {
+    "id": "QA-S09",
+    "stem": "At Mango Foods, a 180 kg batch of syrup contains 22% sugar by mass. A further 5 kg of pure sugar is mixed in without loss. How many kg of sugar are in the final batch?",
+    "unit": "kg",
+    "options": {
+      "A": "44.6",
+      "B": "40.7",
+      "C": "39.6",
+      "D": "185"
+    }
+  },
+  {
+    "id": "QA-S10",
+    "stem": "At River Blends a batch contains only tea and spices in the mass ratio 4 to 3, respectively. Its total mass is 196 kg. By how many kg does the mass of tea exceed the mass of spices?",
+    "unit": "kg",
+    "options": {
+      "A": "28",
+      "B": "84",
+      "C": "29",
+      "D": "112"
+    }
+  },
+  {
+    "id": "QA-S11",
+    "stem": "At Banyan Labs an 84 kg batch of salt solution is 20% salt by mass. Pure water is added until the concentration falls to 12% salt by mass. Nothing is removed. How many kg of water are added?",
+    "unit": "kg",
+    "options": {
+      "A": "50.4",
+      "B": "140",
+      "C": "56",
+      "D": "6.72"
+    }
+  },
+  {
+    "id": "QA-S12",
+    "stem": "At Meadow Foods, two batches of syrup contain 14% and 49% sugar by mass. Only these batches are mixed to obtain 50 kg of a blend with 21% sugar by mass. How many kg of sugar does the weaker batch contribute to the blend?",
+    "unit": "kg",
+    "options": {
+      "A": "4.9",
+      "B": "5.6",
+      "C": "1.4",
+      "D": "10.5"
+    }
+  },
+  {
+    "id": "QA-S13",
+    "stem": "At Alpine Foods a tank holds 112 litres of pure mango juice. In each of two cycles, 28 litres of the thoroughly mixed contents are removed and replaced with the same volume of water. Assume additive volumes. How many litres of the original juice leave the tank in the second withdrawal alone?",
+    "unit": "L",
+    "options": {
+      "A": "21",
+      "B": "22",
+      "C": "7",
+      "D": "28"
+    }
+  },
+  {
+    "id": "QA-S14",
+    "stem": "At Maple Labs a tank contains 45 litres of a uniform mixture of syrup and water. A 15-litre sample is removed and replaced with an equal volume of pure water. The result contains 28% syrup by volume. Assume additive volumes. How many litres of syrup were lost in the withdrawn sample?",
+    "unit": "L",
+    "options": {
+      "A": "7.3",
+      "B": "15",
+      "C": "4.2",
+      "D": "6.3"
+    }
+  },
+  {
+    "id": "QA-S15",
+    "stem": "At Kesar Blends a batch contains only tea and spices in the mass ratio 5 to 3, respectively. Its total mass is 56 kg. How many kg of tea are in the batch?",
+    "unit": "kg",
+    "options": {
+      "A": "7",
+      "B": "21",
+      "C": "14",
+      "D": "35"
+    }
+  },
+  {
+    "id": "QA-S16",
+    "stem": "At Indigo Foods, two batches of syrup contain 4% and 34% sugar by mass. Only these batches are mixed to obtain 35 kg of a blend with 16% sugar by mass. How many kg are taken from the stronger batch?",
+    "unit": "kg",
+    "options": {
+      "A": "5.6",
+      "B": "17.5",
+      "C": "21",
+      "D": "14"
+    }
+  },
+  {
+    "id": "QA-S17",
+    "stem": "At River Stores a lamp has a marked price of Rs 3850. The store offers a 16% discount on this price. How many rupees does the customer pay?",
+    "unit": "Rs",
+    "options": {
+      "A": "616",
+      "B": "3234",
+      "C": "3850",
+      "D": "4466"
+    }
+  },
+  {
+    "id": "QA-S18",
+    "stem": "At Maple Stores a stool sells for Rs 3740 at a profit of 10% on its cost price. How many rupees of profit did the store make?",
+    "unit": "Rs",
+    "options": {
+      "A": "3400",
+      "B": "3740",
+      "C": "374",
+      "D": "340"
+    }
+  },
+  {
+    "id": "QA-S19",
+    "stem": "At River Stores a suitcase is marked at Rs 1600. The shop first discounts the marked price by 25% and then takes 5% off the reduced price. What is the final price in rupees?",
+    "unit": "Rs",
+    "options": {
+      "A": "1120",
+      "B": "1200",
+      "C": "1520",
+      "D": "1140"
+    }
+  },
+  {
+    "id": "QA-S20",
+    "stem": "At Alpine Stores the unit price of a pen rises by 30% while the number of units sold falls by 18%. By how many percentage points does the actual revenue growth fall short of the simple difference between the price rise and the volume fall?",
+    "unit": "percentage points",
+    "options": {
+      "A": "18",
+      "B": "5.4",
+      "C": "12",
+      "D": "6.6"
+    }
+  },
+  {
+    "id": "QA-S21",
+    "stem": "At Maple Stores two different suitcases sell for Rs 720 each. The first sale earns 20% profit on its cost and the second incurs 20% loss on its cost. What is the combined loss in rupees?",
+    "unit": "Rs",
+    "options": {
+      "A": "120",
+      "B": "60",
+      "C": "144",
+      "D": "0"
+    }
+  },
+  {
+    "id": "QA-S22",
+    "stem": "At Willow Stores a desk costs the retailer Rs 7200. A buyer gets 20% off the marked price. The retailer pays a commission of 10% of what the buyer pays. After commission the required profit is 25% of cost. How many rupees must be taken off the marked price as the buyer's discount to achieve this profit?",
+    "unit": "Rs",
+    "options": {
+      "A": "2500",
+      "B": "10000",
+      "C": "1440",
+      "D": "12500"
+    }
+  },
+  {
+    "id": "QA-S23",
+    "stem": "At Meadow Stores a lamp has a marked price of Rs 4300. The store offers a 10% discount on this price. How many rupees does a customer save by buying a pair at this discount instead of at the marked price?",
+    "unit": "Rs",
+    "options": {
+      "A": "3870",
+      "B": "860",
+      "C": "7740",
+      "D": "430"
+    }
+  },
+  {
+    "id": "QA-S24",
+    "stem": "At Asha Stores a desk costs the retailer Rs 1900. A buyer gets 20% off the marked price. The retailer pays a commission of 5% of what the buyer pays. After commission the required profit is 20% of cost. What marked price in rupees achieves this profit?",
+    "unit": "Rs",
+    "options": {
+      "A": "3040",
+      "B": "3000",
+      "C": "2280",
+      "D": "2850"
+    }
+  }
+]

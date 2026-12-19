@@ -1,0 +1,39 @@
+{
+  "model": "athena:9b",
+  "digest": "63389498bd45a2809bb107f4ad93917158522efd9054dd4d6822a627d6931b0e",
+  "tasks": [
+    13,
+    8,
+    3,
+    5,
+    6,
+    19,
+    10,
+    21,
+    14,
+    7,
+    20,
+    2,
+    17,
+    18,
+    23,
+    12,
+    11,
+    0,
+    1,
+    9,
+    4,
+    15,
+    16,
+    22
+  ],
+  "seed": 835120,
+  "hashes": {
+    "data/transfer/briefs.json": "e7dc415646295c25c83578204ccae450eb66b7d9b39bcd6655d10bb481b0b7e7",
+    "app/engine.py": "a8f1b2878f34a4cf2a3378d73a4dddd3adc388069b0add0f6bbbb2fbb3cf3dc9",
+    "app/transfer.py": "06b4a13f83a8d9524adedebfc4f1015ad5a8f32aa50787114f7fca1099e1f6d1",
+    "scripts/transfer.py": "c1ed41a1ca23e41e15f45bef56f3b401a012189b0d50db9f1c0a750a503d0f2c"
+  },
+  "criteria": "One attempt. Compare against pre-solved briefs, flag distorted or ambiguous wording, require four distinct choices, grade each step set for correctness, completeness and clarity 0–2. Require correctness 2 and total at least 5. Keep all failures. Difficulty from shortest independent route.",
+  "started": 1797610942.929158
+}

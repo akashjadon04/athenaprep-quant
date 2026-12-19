@@ -1,0 +1,12 @@
+# Reuse this project's previous local build only when its model and package
+# inputs match. The client must already be built with its locked dependencies.
+ARG BASE_IMAGE=athenaprep:local
+FROM ${BASE_IMAGE}
+COPY uv.lock pyproject.toml app/search.py app/domain.py /tmp/expected/
+RUN cmp uv.lock /tmp/expected/uv.lock && cmp pyproject.toml /tmp/expected/pyproject.toml && cmp app/search.py /tmp/expected/search.py && cmp app/domain.py /tmp/expected/domain.py
+COPY app app
+COPY scripts scripts
+COPY data data
+COPY migrations migrations
+COPY alembic.ini ./
+COPY web/dist web/dist
