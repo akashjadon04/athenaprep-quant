@@ -1,3 +1,4 @@
+import { hosted } from "./api";
 import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { api } from "./api";
@@ -187,13 +188,19 @@ export function Transfer() {
       </p>
       <details className="note-box openBrief">
         <summary>
-          <FlaskConical /> Try a new integer-answer brief
+          <FlaskConical />{" "}
+          {hosted
+            ? "Explore local Qwen brief settings"
+            : "Try a new integer-answer brief"}
         </summary>
         <p>
-          Local model · {model || "Offline"}. Drafts stay separate from the
-          release bank. The independent checker recognises exact logarithms,
-          population variance, divisor counts, two-group committees and grid
-          paths. Other wording needs a manual solution.
+          {hosted
+            ? "Free-form writing runs locally with Ollama. The public CAT challenge supports six live methods."
+            : "Local model · " + (model || "Offline") + "."}{" "}
+          Drafts stay separate from the release bank. The independent checker
+          recognises exact logarithms, population variance, divisor counts,
+          two-group committees and grid paths. Other wording needs a manual
+          solution.
         </p>
         <div className="actions">
           <button

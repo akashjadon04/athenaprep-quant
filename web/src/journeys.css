@@ -1,0 +1,120 @@
+.flight.atlas {
+  background: #131d38;
+  container-type: inline-size;
+}
+.atlas .flight-head {
+  background: linear-gradient(180deg, #191f43, #372b70);
+  border: 0;
+  padding-bottom: 10px;
+}
+.atlas .flight-head h2 {
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+.atlas .flight-head p {
+  color: #e1dff9;
+  line-height: 1.55;
+  max-width: 75ch;
+}
+.atlas .valley {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+}
+.itinerary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+}
+.atlas .journey {
+  display: grid;
+  grid-template-columns: auto auto max-content;
+  align-items: center;
+  margin: 0;
+  padding: 15px var(--pad);
+  height: auto;
+  gap: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.atlas .journey + .journey {
+  border-left: 1px solid #ffffff24;
+}
+.atlas .journey span {
+  display: block;
+  font-size: 12px;
+  color: #bdd0e9;
+  font-variant-numeric: tabular-nums;
+}
+.atlas .journey b {
+  font: 500 15px "IBM Plex Mono";
+  color: white;
+  white-space: nowrap;
+}
+.atlas .journey button,
+.night .atlas .journey button {
+  font-size: 12px;
+  background: #ffffff09;
+  color: #edefff;
+  border-color: #ffffff35;
+  padding: 6px 9px;
+  gap: 5px;
+}
+.atlas .journey button:not(:disabled):hover {
+  background: #ffffff21;
+  border-color: #ffdb92;
+  color: white;
+}
+.atlas .transport output {
+  color: white;
+}
+@container (max-width:960px) {
+  .atlas .journey {
+    grid-template-columns: 1fr auto;
+    gap: 6px;
+  }
+  .atlas .journey button {
+    grid-column: span 2;
+    justify-self: start;
+  }
+}
+@container (max-width:700px) {
+  .itinerary {
+    grid-template-columns: 1fr;
+  }
+  .atlas .journey {
+    grid-template-columns: 1fr 1fr auto;
+    gap: 6px;
+    padding-block: 10px;
+  }
+  .atlas .journey + .journey {
+    border: 0;
+    border-top: 1px solid #ffffff24;
+  }
+  .atlas .journey button {
+    grid-column: auto;
+  }
+  .atlas .flight-head {
+    flex-wrap: wrap;
+  }
+}
+@container (max-width:480px) {
+  .atlas .journey {
+    grid-template-columns: 1fr auto;
+    font-size: 12px;
+  }
+  .atlas .journey button {
+    grid-column: span 2;
+  }
+  .atlas .journey span {
+    font-size: 11px;
+  }
+  .atlas .flight-head h2 {
+    font-size: 19px;
+  }
+  .atlas .journey b {
+    font-size: 13px;
+  }
+}

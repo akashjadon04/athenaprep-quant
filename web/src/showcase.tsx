@@ -262,6 +262,11 @@ function Preview() {
           AthenaPrep
         </b>
         <div>
+          {location.pathname.endsWith("/review.html") && (
+            <a href="/">
+              Open studio <ArrowUpRight />
+            </a>
+          )}
           <a href="AthenaPrep-Submission.pdf">
             <FileText /> Report
           </a>

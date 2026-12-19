@@ -211,3 +211,12 @@
 .show .paper-draft .optgrid button:is(.picked, .right) kbd {
   color: inherit;
 }
+@media (max-width: 540px) {
+  .show .brandline,
+  .show .brandline div {
+    flex-wrap: wrap;
+  }
+  .show .brandline div {
+    gap: 14px;
+  }
+}

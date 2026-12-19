@@ -1,3 +1,5 @@
+export const hosted = !!document.querySelector('meta[name="athena-hosted"]');
+export const sessionKey = "athenaprep:review:v1";
 import type { components } from "./schema";
 export type Batch = components["schemas"]["Batch"];
 export type RefCard = {
@@ -102,6 +104,7 @@ export const stamp = (s: string) =>
     minute: "2-digit",
   });
 export async function request(path: string, body?: unknown) {
+  if (hosted) return (await import("./hosted")).publicRequest(path, body);
   const response = await fetch("/api/" + path, {
     headers: {
       "Content-Type": "application/json",

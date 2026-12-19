@@ -23,6 +23,15 @@ await copyFile("../data/confirm/report.json", "../docs/confirm.json");
 await writeFile("../docs/.nojekyll", "");
 const entry = await readFile("../docs/index.html", "utf8");
 for (const file of await readdir("../docs/interactive")) {
-  if (/^index-[a-zA-Z0-9_-]+\.(css|js)$/.test(file) && !entry.includes(file))
+  if (
+    /^(index|hosted)-[a-zA-Z0-9_-]+\.(css|js)$/.test(file) &&
+    !entry.includes(file) &&
+    !(
+      await readFile(
+        "../docs/" + entry.match(/src="\.\/(interactive\/index-[^"]+\.js)"/)[1],
+        "utf8",
+      )
+    ).includes(file)
+  )
     await unlink("../docs/interactive/" + file);
 }

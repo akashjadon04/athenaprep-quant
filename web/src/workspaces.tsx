@@ -1,3 +1,4 @@
+import { hosted } from "./api";
 import { gsap } from "gsap";
 import { useState, useEffect, useRef, useLayoutEffect } from "react";
 import { useQuery } from "@tanstack/react-query";
@@ -553,7 +554,11 @@ export function Bench() {
     <>
       <Title
         title="Validation bench"
-        description="Change a copy of a real question. Run the same checks used by the review desk without saving an edit."
+        description={
+          hosted
+            ? "Explore recorded solver tests. Edit a copy to compare choices with the verified result. New wording requires a local solver check."
+            : "Change a copy of a real question. Run the same checks used by the review desk without saving an edit."
+        }
       />
       <section className="card block sandbox">
         <div className="row">

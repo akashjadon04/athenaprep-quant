@@ -1,3 +1,5 @@
+import { hosted, sessionKey } from "./api";
+import "./reviewer.css";
 import { Runtime } from "./runtime";
 import { Pathway } from "./pathway";
 import { Charts, Counter } from "./charts";
@@ -128,6 +130,19 @@ const icons = [
 type Nav = (p: number, filter?: string) => void;
 const active = (r: Run) =>
   r.slots.some((s) => ["queued", "running"].includes(s.status));
+const paths = [
+  "overview",
+  "challenge",
+  "review",
+  "bank",
+  "evaluation",
+  "releases",
+  "practice",
+  "check",
+];
+function route() {
+  return hosted ? Math.max(0, paths.indexOf(location.hash.slice(1))) : 0;
+}
 function App() {
   useInteractions();
   const [night, setNight] = useState(
@@ -137,7 +152,7 @@ function App() {
     document.documentElement.classList.toggle("night", night);
     localStorage.setItem("athena-theme", night ? "night" : "sunset");
   }, [night]);
-  const [page, setPage] = useState(0),
+  const [page, setPage] = useState(route),
     [current, setCurrent] = useState(0),
     [filter, setFilter] = useState("All"),
     [search, setSearch] = useState(""),
@@ -186,7 +201,27 @@ function App() {
     });
     return () => ctx.revert();
   }, [page, current, !!data]);
+  useEffect(() => {
+    if (!hosted) return;
+    function navigate() {
+      if (["#demo", "#results", "#solve", "#hard"].includes(location.hash)) {
+        location.replace("/review.html" + location.hash);
+        return;
+      }
+      setPage(route());
+      setCurrent(0);
+      setSearch("");
+      setFilter("All");
+      setSide(false);
+      window.scrollTo(0, 0);
+    }
+    navigate();
+    window.addEventListener("hashchange", navigate);
+    return () => window.removeEventListener("hashchange", navigate);
+  }, []);
   const go: Nav = (p, f = "All") => {
+    if (hosted && location.hash !== "#" + paths[p])
+      history.pushState(null, "", "#" + paths[p]);
     setSearch("");
     setFilter(f);
     setPage(p);
@@ -290,17 +325,25 @@ function App() {
         </div>
         <div className="foot">
           <div className="engine">
-            <span className={models?.models.length ? "dot" : "dot off"} />
+            <span
+              className={hosted || models?.models.length ? "dot" : "dot off"}
+            />
             <span>
-              {models?.models.length ? "Local inference" : "Inference offline"}
+              {hosted
+                ? "Server AI · SmolLM2"
+                : models?.models.length
+                  ? "Local inference"
+                  : "Inference offline"}
             </span>
             <small>
-              {models?.models.length
-                ? models.models.length +
-                  " model" +
-                  (models.models.length > 1 ? "s" : "") +
-                  " available"
-                : "Check Ollama"}
+              {hosted
+                ? "Six live methods"
+                : models?.models.length
+                  ? models.models.length +
+                    " model" +
+                    (models.models.length > 1 ? "s" : "") +
+                    " available"
+                  : "Check Ollama"}
             </small>
           </div>
           <button className="profile" onClick={() => setUserMenu(!userMenu)}>
@@ -312,10 +355,21 @@ function App() {
           </button>
           {userMenu && (
             <div className="account">
-              <p>Local workspace · {data.user}</p>
+              <p>
+                {hosted ? "This tab only" : "Local workspace"} · {data.user}
+              </p>
               <button
                 onClick={() => {
-                  sessionStorage.clear();
+                  if (hosted) {
+                    if (
+                      !window.confirm(
+                        "Reset this tab? Saved drafts, decisions and releases will be cleared.",
+                      )
+                    )
+                      return;
+                    sessionStorage.removeItem(sessionKey);
+                    sessionStorage.removeItem("athena-rehearsal-v2");
+                  } else sessionStorage.clear();
                   location.reload();
                 }}
               >
@@ -356,6 +410,7 @@ function App() {
               onChange={(e) => {
                 setSearch(e.target.value);
                 setCurrent(0);
+                if (hosted) history.replaceState(null, "", "#bank");
                 setPage(3);
                 setFilter("All");
               }}
@@ -383,6 +438,37 @@ function App() {
           </button>
         </header>
         <main>
+          {hosted && (
+            <nav className="reviewer-strip" aria-label="Submission materials">
+              <span>
+                <Sparkles size={14} /> Prototype <i>·</i> Changes stay in this
+                tab
+              </span>
+              <a href="/review.html#solve">
+                <BookOpen size={15} />
+                24 examples
+              </a>
+              <a href="/review.html#demo">
+                <Play size={14} />
+                Demo
+              </a>
+              <a
+                href="/AthenaPrep-Submission.pdf"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <FileCheck2 size={15} />
+                Report
+              </a>
+              <a
+                href="https://github.com/akashjadon04/athenaprep-quant"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Source <ArrowUpRight size={14} />
+              </a>
+            </nav>
+          )}
           {error && (
             <div className="warning">
               Connection lost · Showing last successful refresh
@@ -435,7 +521,7 @@ function App() {
                 >
                   <button className="primary" onClick={() => go(1)}>
                     <Plus />
-                    New batch
+                    {hosted ? "Generate live" : "New batch"}
                   </button>
                 </Title>
                 <Table
@@ -579,7 +665,8 @@ function Overview({
         <Skyline />
         <div className="welcome">
           <div className="eyebrow">
-            <Sparkles /> CAT Quant <span /> Editorial workspace
+            <Sparkles /> CAT Quant <span />{" "}
+            {hosted ? "AI engineering prototype" : "Editorial workspace"}
           </div>
           <h1>Question studio</h1>
           <p>
@@ -590,7 +677,7 @@ function Overview({
           <div className="actions">
             <button className="start" onClick={() => go(1)}>
               <Plus />
-              New batch
+              {hosted ? "Generate live" : "New batch"}
             </button>
             <button className="glass" onClick={() => go(2)}>
               <ScanLine />
@@ -634,7 +721,7 @@ function Overview({
           <Emblem index={2} />
           <div>
             <b>Challenge the validator</b>
-            <small>Replay two possible journeys</small>
+            <small>See why one missing fact matters</small>
           </div>
           <ArrowUpRight />
         </button>
@@ -840,6 +927,7 @@ function Table({
                 onChange={(e) => setOrigin(e.target.value)}
               >
                 <option value="All">All versions</option>
+                {hosted && <option value="3">Live drafts</option>}
                 <option value="2">Constrained v2</option>
                 <option value="1">Original v1</option>
               </select>
@@ -929,7 +1017,7 @@ function Studio({
         }[]
       >("skills"),
   });
-  const [challenge, setChallenge] = useState(false);
+  const [challenge, setChallenge] = useState(hosted);
   const [method, setMethod] = useState(-1),
     [variant, setVariant] = useState(-1);
   const [grid, setGrid] = useState([0, 0, 1, 0, 0, 0, 0, 0, 0]),
@@ -941,6 +1029,7 @@ function Studio({
   const total = grid.reduce((a, b) => a + b, 0);
   const incompatible = method < 0 && variant === 0 && grid[5] > 0;
   const selected =
+    (hosted && (model || "athena:4b")) ||
     (models?.models.includes(model) && model) ||
     models?.models.find((x) => x === models.default) ||
     models?.models[0] ||
@@ -949,6 +1038,27 @@ function Studio({
     key.current = crypto.randomUUID();
   }, [grid, mode, focus, selected, method, variant]);
   const submit = async () => {
+    if (hosted) {
+      const payload = {
+        grid,
+        model: selected,
+        mode,
+        focus,
+        key: key.current,
+        skill: method < 0 ? null : method,
+        variant: variant < 0 ? null : variant,
+      };
+      const a = document.createElement("a");
+      a.download = "athena-batch.json";
+      a.href = URL.createObjectURL(
+        new Blob([JSON.stringify(payload, null, 2)], {
+          type: "application/json",
+        }),
+      );
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      return;
+    }
     setBusy(true);
     try {
       await api("batches", {
@@ -979,7 +1089,7 @@ function Studio({
           className={!challenge ? "picked" : ""}
           onClick={() => setChallenge(false)}
         >
-          Batch generation
+          {hosted ? "Plan a local batch" : "Batch generation"}
         </button>
         <button
           className={challenge ? "picked" : ""}
@@ -990,7 +1100,19 @@ function Studio({
       </div>
       {challenge ? (
         <section className="card block">
-          <Challenge local />
+          <Challenge
+            local={!hosted}
+            onReview={
+              hosted
+                ? async (q) => {
+                    const { id } = await api<{ id: number }>("drafts", q);
+                    await client.invalidateQueries({ queryKey: ["desk"] });
+                    go(2);
+                    notify("Added " + qid(id) + " to this tab’s review queue");
+                  }
+                : undefined
+            }
+          />
         </section>
       ) : (
         <div className="split">
@@ -1086,6 +1208,12 @@ function Studio({
                 ? "Each difficulty follows the shortest solution. Choose up to 48 questions."
                 : "The grid sets quantity for this skill. The selected target determines difficulty."}
             </small>
+            {hosted && (
+              <p>
+                Prepare a request for the local Qwen worker. For live writing
+                here, choose CAT challenge.
+              </p>
+            )}
             <div className="matrix">
               <span />
               {levels.map((l) => (
@@ -1125,9 +1253,11 @@ function Studio({
                 value={selected}
                 onChange={(e) => setModel(e.target.value)}
               >
-                {models?.models.map((m) => (
-                  <option key={m}>{m}</option>
-                ))}
+                {(hosted ? ["athena:4b", "athena:9b"] : models?.models)?.map(
+                  (m) => (
+                    <option key={m}>{m}</option>
+                  ),
+                )}
               </select>
             </label>
             <label>
@@ -1168,13 +1298,15 @@ function Studio({
               onClick={submit}
             >
               <Play />
-              {!selected
-                ? "Waiting for Ollama"
-                : total > 48
-                  ? "Maximum 48 per batch"
-                  : "Generate " +
-                    total +
-                    (total === 1 ? " question" : " questions")}
+              {hosted
+                ? "Download batch JSON"
+                : !selected
+                  ? "Waiting for Ollama"
+                  : total > 48
+                    ? "Maximum 48 per batch"
+                    : "Generate " +
+                      total +
+                      (total === 1 ? " question" : " questions")}
             </button>
           </section>
           <div className="compose-side">
@@ -1192,7 +1324,11 @@ function Studio({
                 Inspect the recorded Hard run <ArrowRight />
               </button>
               {runs.length === 0 && (
-                <div className="empty">Your first run will appear here.</div>
+                <div className="empty">
+                  {hosted
+                    ? "Local batch history stays on your workstation."
+                    : "Your first run will appear here."}
+                </div>
               )}
               {runs.map((r) => {
                 const n = r.slots.filter((s) => s.status === "done").length;
@@ -1321,7 +1457,9 @@ function Releases({
                 FileCheck2,
                 "Snapshots",
                 "",
-                "Student and instructor files in PDF or JSON.",
+                hosted
+                  ? "Student and instructor JSON in this tab. PDF exports are available locally."
+                  : "Student and instructor files in PDF or JSON.",
               ],
             ] as const
           ).map(([Icon, title, k, description], i) => (
@@ -1385,7 +1523,7 @@ function Releases({
               {valid ? (
                 <div className="actions">
                   {["student", "instructor"].flatMap((k) =>
-                    ["pdf", "json"].map((f) => (
+                    (hosted ? ["json"] : ["pdf", "json"]).map((f) => (
                       <button key={k + f} onClick={() => download(r.id, k, f)}>
                         <Download />
                         {k} {f.toUpperCase()}

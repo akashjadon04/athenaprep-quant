@@ -1,6 +1,6 @@
 # Running AthenaPrep
 
-[Back to the project](../README.md) · [Hosted prototype](https://athenaprep-quant.vercel.app/#challenge)
+[Back to the project](../README.md) · [Hosted prototype](https://athenaprep-quant.vercel.app/)
 
 ## Run locally
 
@@ -110,8 +110,12 @@ npm ci --prefix web
 make preview
 ~~~
 
-Open [the challenge](http://localhost:8766/#challenge). The pinned model is verified and used on the server. Use `make challenges` to provision it for the full studio. For a portable archive run `python3 -m scripts.portable AthenaPrep-Reviewer.zip`. Extract it and open `AthenaPrep/Open.html` with the PDFs and video in the same directory. The archive works offline with recorded evidence only.
+Open [the full public studio](http://localhost:8766/) or [the sample explorer](http://localhost:8766/review.html#solve). The pinned model is verified and used on the server. Use `make challenges` to provision it for the full studio. For a portable archive run `python3 -m scripts.portable AthenaPrep-Reviewer.zip`. Extract it and open `AthenaPrep/Open.html` with the PDFs and video in the same directory. The archive works offline with recorded evidence only.
 
-For static hosting run `python3 -m http.server 8766 --bind 127.0.0.1 --directory docs`. Rebuild the site after changing the source with `cd web && node preview.mjs` and the README artwork with `cd web && node readme-art.mjs` from the repository root.
+The tab-local experience reads [published inputs](studio-data) built from the tracked first and unseen runs. Rebuild those inputs only when the bank or solver changes. After `make setup`, run `uv run --frozen python -m scripts.hosted_data` with a dedicated PostgreSQL database and schema creation privileges. It initializes a new random schema, checks the seed actors and item count, exports evidence and removes only its temporary schema. No running private workspace is queried. Rebuild with `make preview`.
+
+To test a running preview, install Chromium with `uv run --frozen playwright install chromium`. Then run `uv run --frozen python -m scripts.hosted_check` and `uv run --frozen python -m scripts.layout_check http://localhost:8766/`. The first test generates a real challenge, solves its printed text, checks export separation and verifies withdrawal in an isolated tab. The second visits eight pages across four widths in both themes.
+
+For static hosting of the smaller sample explorer run `python3 -m http.server 8766 --bind 127.0.0.1 --directory docs`. Rebuild the site after changing the source with `cd web && node preview.mjs` and the README artwork with `cd web && node readme-art.mjs` from the repository root.
 
 The hosted deployment contains the public files, six small application modules, and a single FastAPI router. The build input omits model weights, project credentials and database files. The first valid request on each new Vercel instance fetches the pinned tokenizer and model to the server's temporary storage and verifies their digests. Subsequent requests can reuse the instance cache. This can cause a startup delay. If verification or inference fails the application shows an error and keeps the recorded exercise visible. The public service does not contact the local workstation or use an inference API key.

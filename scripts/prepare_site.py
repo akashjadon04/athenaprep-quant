@@ -1,8 +1,9 @@
 """Assemble a service with a fixed allowlist. Never deploy the development repo."""
 
-from pathlib import Path
 import shutil
-from app.compact import check, folder, FILES
+from pathlib import Path
+
+from app.compact import FILES, check, folder
 
 
 def prepare():
@@ -22,7 +23,6 @@ def prepare():
     ):
         shutil.copyfile(f"app/{name}.py", root / f"app/{name}.py")
     for name in (
-        "index.html",
         "Overview.png",
         "Third-party-notices.txt",
         "AthenaPrep-Submission.pdf",
@@ -35,6 +35,18 @@ def prepare():
         "confirm.json",
     ):
         shutil.copyfile(Path("docs") / name, root / "public" / name)
+    public = root / "public"
+    shutil.copyfile("docs/index.html", public / "review.html")
+    index = Path("web/dist/index.html").read_text()
+    assert "<head>" in index
+    (public / "index.html").write_text(
+        index.replace("<head>", '<head><meta name="athena-hosted" content="true" />')
+    )
+    for directory in (Path("web/dist/assets"), Path("docs/studio-data")):
+        target = public / directory.name
+        if target.exists():
+            shutil.rmtree(target)
+        shutil.copytree(directory, target)
     assets = root / "public/interactive"
     assets.mkdir(exist_ok=True)
     keep = set()

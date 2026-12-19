@@ -1,3 +1,4 @@
+import { hosted } from "./api";
 import { useLayoutEffect, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Activity, ArrowDownToLine } from "lucide-react";
@@ -176,7 +177,7 @@ export function Runtime() {
             : "Wall time includes queueing, writing, arithmetic checks and reading."}
         </small>
         <a
-          href="/api/runtime"
+          href={hosted ? "/studio-data/runtime.json" : "/api/runtime"}
           download="timelines.json"
           onClick={(e) => {
             e.preventDefault();

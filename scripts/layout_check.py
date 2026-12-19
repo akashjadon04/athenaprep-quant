@@ -7,7 +7,7 @@ from scripts.browser_check import serve
 
 PAGES = {
     "Overview": ".liveCharts",
-    "Generation studio": ".mix-preview",
+    "Generation studio": ".mix-preview, .skill-band",
     "Review desk": ".beginReview",
     "Question bank": ".facets",
     "Evaluation lab": ".evidence-nav",

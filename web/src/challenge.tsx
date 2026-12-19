@@ -12,7 +12,7 @@ import {
   LoaderCircle,
 } from "lucide-react";
 import "./challenge.css";
-type Draft = {
+export type Draft = {
   topic: string;
   title: string;
   year: string;
@@ -49,7 +49,13 @@ const paper = (year: string) =>
   year === "2024"
     ? "https://online.2iim.com/CAT-question-paper-pdf/CAT%202024%20QUANT%20Slot-2.pdf"
     : "https://online.2iim.com/CAT-question-paper-pdf/CAT%202023%20QUANT%20Slot-2%20%281%29.pdf";
-export function Challenge({ local = false }: { local?: boolean }) {
+export function Challenge({
+  local = false,
+  onReview,
+}: {
+  local?: boolean;
+  onReview?: (q: Draft) => Promise<void>;
+}) {
   const [profile, setProfile] = useState<Profile>(),
     [extra, Extra] = useState<Study>(),
     [followup, Toggle] = useState(false),
@@ -286,6 +292,24 @@ export function Challenge({ local = false }: { local?: boolean }) {
                   : methodInfo[1]}
             </strong>
             <div className="actions">
+              {live && onReview && (
+                <button
+                  disabled={busy}
+                  onClick={async () => {
+                    B(true);
+                    try {
+                      await onReview(live);
+                    } catch (e) {
+                      E(String(e));
+                    } finally {
+                      B(false);
+                    }
+                  }}
+                >
+                  <ShieldCheck />
+                  Review draft
+                </button>
+              )}
               {!!examples.length && (
                 <button
                   disabled={busy}

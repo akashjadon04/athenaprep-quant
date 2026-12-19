@@ -1,3 +1,4 @@
+import { hosted } from "./api";
 import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Search, BookMarked } from "lucide-react";
@@ -51,9 +52,11 @@ export function ReferenceLab() {
         Find a method note
       </h2>
       <p>
-        The local index compares 18 original notes. A high score suggests a
-        topic to check. Only an exact match to a supported method can supply
-        evidence for approval.
+        {hosted
+          ? "Search 18 original notes by shared terms. The recorded comparison below uses the local reranker."
+          : "The local index compares 18 original notes."}{" "}
+        A high score suggests a topic to check. Only an exact match to a
+        supported method can supply evidence for approval.
       </p>
       <form
         onSubmit={(e) => {
@@ -96,8 +99,15 @@ export function ReferenceLab() {
             <strong>Withheld · No sufficiently relevant method note</strong>
           )}
           <small>
-            Relevance {data.relevance.toFixed(2)} · Threshold {data.cutoff} ·
-            Cosine similarity {data.similarity.toFixed(3)}
+            {hosted ? (
+              data.relevance +
+              " shared terms · Unique best match with at least two terms required"
+            ) : (
+              <>
+                Relevance {data.relevance.toFixed(2)} · Threshold {data.cutoff}{" "}
+                · Cosine similarity {data.similarity.toFixed(3)}
+              </>
+            )}
           </small>
         </div>
       )}

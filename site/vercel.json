@@ -3,7 +3,7 @@
     "api/challenge.py": {
       "maxDuration": 60,
       "includeFiles": "{app/*.py,public/challenges.json}",
-      "excludeFiles": "{public/interactive/**,public/*.mp4,public/*.pdf,public/*.png,weights/**}"
+      "excludeFiles": "{public/interactive/**,public/assets/**,public/studio-data/**,public/*.mp4,public/*.pdf,public/*.png,weights/**}"
     }
   },
   "headers": [

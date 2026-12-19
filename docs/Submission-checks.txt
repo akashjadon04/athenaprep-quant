@@ -88,9 +88,18 @@ unchanged failure condition is in scripts/qualification.py. The offline
 recheck confirms the recorded state, including six holds. A successful test
 suite does not imply a passed qualification run or academic approval.
 
+Updated eight-page public prototype
+The local public build passed scripts.hosted_check and scripts.layout_check.
+The first test used a fresh generated draft, a separate printed-text solver,
+both JSON exports, reload, isolation in another tab, withdrawal and scoring.
+The layout sweep covered 64 page, width and theme combinations.
+The updated sample explorer and portable copy passed at 1350, 390 and 360 px.
+The Python suite passed again with 254 tests. The filmed review decision is a
+workflow demonstration and conveys no academic endorsement.
+
 Integrity digests of selected deliverables (SHA-256)
 1b25a4a3e753ab97a8b7e6b0a0a2f5c7cd1ceac57e5f225d7c2a266600b533ba  docs/AthenaPrep-Submission.pdf
-575c332c18186cf8d036785f474cef5c48daaf0b669a8b8a4c6201a250b95ef3  docs/AthenaPrep-Submission.mp4
+2292c328102a42ad42f9b9c264e28c0e0403ca59fbd019eb913fdd3b0639a87d  docs/AthenaPrep-Submission.mp4
 b2c7e2c1baf35e14429a430958ee9d56e9dc9652f85b5f54eaff297383b3eb16  docs/AthenaPrep-24-Verified.pdf
 acbd88214b39965affe2456eac9c3c7247a5c14bf0b5321795bb92065c0f0b7a  data/challenge_run/report.json
 da09c9741057cdc85aef3cd9f93c8890dad01eb33de7fb927cb6c3832fc84d12  data/confirm/report.json

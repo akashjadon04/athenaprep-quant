@@ -1,3 +1,4 @@
+import { hosted } from "./api";
 import { useEffect, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import {
@@ -146,7 +147,16 @@ function Detail({
         <Badge s={q.status} />
         <Dialog.Root open={editing} onOpenChange={edit}>
           <Dialog.Trigger asChild>
-            <button>
+            <button
+              disabled={
+                hosted && !(q.status === "held" || q.status === "review")
+              }
+              title={
+                hosted
+                  ? "Only drafts in review or held can be edited."
+                  : undefined
+              }
+            >
               <PenLine />
               Edit revision
             </button>
@@ -156,7 +166,9 @@ function Detail({
             <Dialog.Content className="modal">
               <Dialog.Title>Edit {qid(q.id)}</Dialog.Title>
               <Dialog.Description>
-                Saving a revision requires a fresh academic decision.
+                Saving a revision requires a fresh academic decision.{" "}
+                {hosted &&
+                  "Edits are compared to the verified original. Rewording or a new hint requires local revalidation."}
               </Dialog.Description>
               <button className="text" onClick={() => setStem(q.blueprint)}>
                 Use verified wording
@@ -213,7 +225,7 @@ function Detail({
                 <Dialog.Close asChild>
                   <button>Cancel</button>
                 </Dialog.Close>
-                {!q.repaired && (
+                {!hosted && !q.repaired && (
                   <button disabled={busy} onClick={() => save(true)}>
                     Regenerate from note
                   </button>
@@ -338,21 +350,28 @@ function Detail({
                   Solution · {q.level} · Option {"ABCD"[q.key]}
                 </h3>
                 <p>{q.steps[0]}</p>
-                <div
-                  className="formula"
-                  dangerouslySetInnerHTML={{
-                    __html: katex.renderToString(
-                      q.steps[1]
-                        .replaceAll("×", "\\times ")
-                        .replaceAll("÷", "\\div ")
-                        .replaceAll("−", "-")
-                        .replaceAll("%", "\\%")
-                        .replaceAll("²", "^2")
-                        .replace(/ (Rs|kg|km\/h|km|L|min)$/, "\\,\\mathrm{$1}"),
-                      { throwOnError: false },
-                    ),
-                  }}
-                />
+                {q.pipeline === 3 ? (
+                  <p>{q.steps[1]}</p>
+                ) : (
+                  <div
+                    className="formula"
+                    dangerouslySetInnerHTML={{
+                      __html: katex.renderToString(
+                        q.steps[1]
+                          .replaceAll("×", "\\times ")
+                          .replaceAll("÷", "\\div ")
+                          .replaceAll("−", "-")
+                          .replaceAll("%", "\\%")
+                          .replaceAll("²", "^2")
+                          .replace(
+                            / (Rs|kg|km\/h|km|L|min)$/,
+                            "\\,\\mathrm{$1}",
+                          ),
+                        { throwOnError: false },
+                      ),
+                    }}
+                  />
+                )}
                 {q.steps.slice(2).map((step) => (
                   <p key={step}>{step}</p>
                 ))}
@@ -476,7 +495,13 @@ function Detail({
                   </div>
                 )}
                 <div className="entry">
-                  <strong>Constraint solver · Z3</strong>
+                  <strong>
+                    {q.pipeline === 3
+                      ? "Server proof · exact arithmetic"
+                      : hosted
+                        ? "Recorded solver · Z3"
+                        : "Constraint solver · Z3"}
+                  </strong>
                   <small>
                     {q.validation_route === "unsupported"
                       ? "Edited wording outside verified forms"
@@ -496,7 +521,7 @@ function Detail({
                     </p>
                   )}
                 </div>
-                {q.pipeline === 2 && (
+                {q.pipeline >= 2 && (
                   <div className="checks-panel">
                     <strong>Option substitution</strong>
                     <div className="proof-pills">
@@ -507,17 +532,25 @@ function Detail({
                       ))}
                     </div>
                     <p>
-                      Requested {q.target_level || q.level} · Estimated{" "}
-                      {q.level} · Reader {q.reading?.level || "unrated"}
+                      {q.pipeline === 3 ? (
+                        "Hard target · awaits academic grading"
+                      ) : (
+                        <>
+                          Requested {q.target_level || q.level} · Estimated{" "}
+                          {q.level} · Reader {q.reading?.level || "unrated"}
+                        </>
+                      )}
                     </p>
                     {q.level_reason && <p>{q.level_reason}</p>}
                     {q.checks.notes?.map((n) => (
                       <small key={n}>{n}</small>
                     ))}
                     <small>
-                      {q.evidence?.pinned
-                        ? "The authored reference was added after retrieval missed it."
-                        : "The intended reference was retrieved in the top three."}
+                      {q.pipeline === 3
+                        ? "This question uses a past-paper reasoning pattern."
+                        : q.evidence?.pinned
+                          ? "The authored reference was added after retrieval missed it."
+                          : "The intended reference was retrieved in the top three."}
                     </small>
                   </div>
                 )}
@@ -578,8 +611,14 @@ function Detail({
                   </>
                 )}
                 <small>
-                  Writer {q.trace.writer.seconds}s · Reader{" "}
-                  {q.trace.reader.seconds}s
+                  {q.pipeline === 3 ? (
+                    "Server inference " + q.trace.writer.seconds + "s"
+                  ) : (
+                    <>
+                      Writer {q.trace.writer.seconds}s · Reader{" "}
+                      {q.trace.reader.seconds}s
+                    </>
+                  )}
                 </small>
               </>
             )}

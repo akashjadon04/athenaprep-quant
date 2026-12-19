@@ -15,6 +15,7 @@ challenges:
 	uv run --frozen python -m app.compact
 
 preview: challenges
+	npm run build --prefix web
 	cd web && node preview.mjs
 	uv run --frozen python -m scripts.prepare_site
 	cd site && SERVE_REVIEWER=1 ../.venv/bin/python -m uvicorn api.challenge:app --host 127.0.0.1 --port 8766
