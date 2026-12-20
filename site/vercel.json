@@ -1,4 +1,6 @@
 {
+  "framework": null,
+  "buildCommand": "sh build.sh",
   "functions": {
     "api/challenge.py": {
       "maxDuration": 60,

@@ -1,18 +1,21 @@
 """Assemble a service with a fixed allowlist. Never deploy the development repo."""
 
+import argparse
 import shutil
 from pathlib import Path
 
-from app.compact import FILES, check, folder
 
-
-def prepare():
+def prepare(*, hosted=False):
     root = Path("site")
-    for part in ("app", "public", "weights/compact"):
+    for part in ("app", "public"):
         (root / part).mkdir(parents=True, exist_ok=True)
-    for name in FILES:
-        check(folder() / name)
-        shutil.copyfile(folder() / name, root / "weights/compact" / name)
+    if not hosted:
+        from app.compact import FILES, check, folder
+
+        (root / "weights/compact").mkdir(parents=True, exist_ok=True)
+        for name in FILES:
+            check(folder() / name)
+            shutil.copyfile(folder() / name, root / "weights/compact" / name)
     for name in (
         "__init__",
         "compact",
@@ -57,8 +60,12 @@ def prepare():
     for stale in assets.glob("index-*"):
         if stale.name not in keep and stale.suffix in {".css", ".js"}:
             stale.unlink()
-    print("Standalone reviewer service prepared locally. No deployment performed.")
+    print("Prepared the public studio and challenge API.")
 
 
 if __name__ == "__main__":
-    prepare()
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--hosted", action="store_true", help="Load model weights on demand in Vercel."
+    )
+    prepare(hosted=parser.parse_args().hosted)
