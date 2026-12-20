@@ -41,6 +41,22 @@ Use `make docker` from the repository root with Node 24 and host Ollama availabl
 
 Check both `/health/ready` and `/api/models`. The second check requires Ollama to be reachable via `host.docker.internal`. Set `ATHENA_DOCKER_OLLAMA` for a custom port. Stop the gateway with Ctrl+C, then use `docker compose down` for the same project. The database uses a named volume. Keep this trusted workstation configuration on loopback.
 
+## Run a batch
+
+In the hosted studio, **Download batch settings (JSON)** saves the request
+configuration. It does not run generation or contain completed questions.
+To use that exact request, start the local studio and Ollama worker above,
+make sure the selected model is installed, and post the downloaded file
+to the local batch endpoint:
+
+```sh
+curl --fail-with-body http://localhost:8765/api/batches \
+  -H 'Content-Type: application/json' -H 'X-Athena: desk' \
+  --data-binary @athena-batch.json
+```
+
+Use the hosted **CAT challenge** for one fresh question without local setup.
+
 ## API example
 
 The grid is ordered by Motion, Mixtures and Percentages. Each row contains Easy, Medium and Hard counts. Between 1 and 48 items are accepted. Use a new request key for each intentional batch. Reusing a key with identical input returns the same batch ID.

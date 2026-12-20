@@ -3,6 +3,8 @@
 import json
 import sys
 
+import fitz
+
 from playwright.sync_api import expect, sync_playwright
 
 from scripts.recheck import external
@@ -56,9 +58,13 @@ def exercise(url):
         click("Approve revision")
         page.locator(".beginReview").wait_for()
         nav("Releases")
-        click("Snapshot 1 approved")
+        page.get_by_role("radio", name="Custom").check()
+        page.get_by_role("spinbutton", name="Custom question count").fill("1")
+        click("Create 1-question paper")
+        page.get_by_text("Direct PDF and JSON downloads", exact=True).click()
         page.get_by_text("student JSON", exact=True).wait_for()
         page.reload()
+        page.get_by_text("Direct PDF and JSON downloads", exact=True).click()
         for kind in ("student", "instructor"):
             with page.expect_download() as export:
                 click(kind + " JSON")
@@ -68,8 +74,24 @@ def exercise(url):
                 assert set(row) == {"id", "stem", "options", "unit"}
             else:
                 assert row["key"] == index and row["steps"] == item["steps"]
+            with page.expect_download() as pdf_export:
+                click(kind + " PDF")
+            assert pdf_export.value.suggested_filename == f"athena-1-{kind}.pdf"
+            with fitz.open(pdf_export.value.path()) as PDF:
+                assert len(PDF) >= 1
+                assert abs(PDF[0].rect.width - 595.28) < 1
+                content = " ".join(
+                    " ".join(sheet.get_text().split()) for sheet in PDF
+                )
+            if kind == "student":
+                assert "Student question sheet" in content
+                assert "Correct answer" not in content and "WORKED SOLUTION" not in content
+            else:
+                assert "Instructor answer sheet" in content
+                assert "Correct answer" in content and "WORKED SOLUTION" in content
+                assert " ".join(item["steps"][0].split()) in content
         print(
-            "Verified live writing, independent solution, approval, persistence and both exports"
+            "Verified live writing, independent solution, approval, persistence and all four PDF/JSON exports"
         )
         isolated = page.context.new_page()
         isolated.goto(url + "#releases")
@@ -85,6 +107,7 @@ def exercise(url):
         expect(page.locator(".dispatch")).to_be_visible()
         expect(page.get_by_text("Withdrawn", exact=True)).to_be_visible()
         expect(page.get_by_text("student JSON")).to_have_count(0)
+        expect(page.get_by_text("student PDF")).to_have_count(0)
         nav("Practice room")
         click("Start timed set")
         page.locator(".optgrid button").first.click()
@@ -110,7 +133,7 @@ def exercise(url):
         click("Plan a local batch")
         click("Hard 48")
         with page.expect_download() as export:
-            click("Download batch JSON")
+            click("Download batch settings (JSON)")
         assert sum(json.loads(export.value.path().read_text())["grid"]) == 48
         assert not errors, errors
         print(

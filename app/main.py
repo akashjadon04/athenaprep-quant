@@ -7,12 +7,12 @@ import time
 from contextlib import asynccontextmanager
 from functools import lru_cache
 from pathlib import Path
-from typing import Literal
+from typing import Annotated, Literal
 
 from fastapi import Depends, FastAPI, HTTPException, Request, Response
 from fastapi.concurrency import run_in_threadpool
 from fastapi.middleware.trustedhost import TrustedHostMiddleware
-from fastapi.responses import JSONResponse
+from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field
 from sqlalchemy import func, select, update
@@ -750,15 +750,31 @@ def recertify(rows):
         seen.append(row.body)
 
 
+class ReleaseSelection(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    ids: list[Annotated[int, Field(strict=True)]] = Field(default_factory=list, strict=True)
+
+
 @app.post("/api/releases")
-def publish(user=Depends(reviewer)):
+def publish(selection: ReleaseSelection | None = None, user=Depends(reviewer)):
+    selected = selection is not None and "ids" in selection.model_fields_set
+    ids = selection.ids if selected else None
+    if ids is not None and (
+        not ids or len(set(ids)) != len(ids) or any(not 0 < id <= 2_147_483_647 for id in ids)
+    ):
+        raise HTTPException(422, "Select distinct approved question IDs")
+    query = current().where(items.c.status == "approved")
+    if ids is not None:
+        query = query.where(items.c.id.in_(ids))
     with engine.begin() as conn:
         rows = conn.execute(
-            current()
-            .where(items.c.status == "approved")
-            .order_by(items.c.id)
-            .with_for_update(of=items)
+            query.order_by(items.c.id).with_for_update(of=items)
         ).all()
+        if ids is not None:
+            by_id = {row.id: row for row in rows}
+            if len(by_id) != len(ids):
+                raise HTTPException(409, "One or more selected questions are not approved")
+            rows = [by_id[id] for id in ids]
         if not rows:
             raise HTTPException(409, "No approved questions")
         recertify(rows)
@@ -783,46 +799,6 @@ def export_row(row, student):
     return {"id": row.id, **{k: row.body[k] for k in fields}}
 
 
-def as_pdf(rows):
-    from fpdf import FPDF
-
-    pdf = FPDF()
-    pdf.set_auto_page_break(True, 18)
-    pdf.add_page()
-    pdf.set_font("Helvetica", "B", 17)
-    pdf.cell(
-        0, 12, "AthenaPrep    /    Quantitative Aptitude", new_x="LMARGIN", new_y="NEXT"
-    )
-    for r in rows:
-        if pdf.get_y() > 225:
-            pdf.add_page()
-        lines = [
-            f"{r['id']}. {r['stem']}",
-            "    ".join(
-                f"{chr(65 + i)}. {o} {r['unit']}" for i, o in enumerate(r["options"])
-            ),
-        ]
-        if "key" in r:
-            lines.extend(["Answer " + chr(65 + r["key"]), *r["steps"]])
-        for n, line in enumerate(lines):
-            pdf.set_font("Helvetica", "B" if n == 0 else "", 11)
-            pdf.multi_cell(
-                0,
-                6,
-                line.replace("—", "-")
-                .replace("–", "-")
-                .replace("−", "-")
-                .replace("’", "'")
-                .replace("₹", "Rs ")
-                .encode("latin1", "replace")
-                .decode("latin1"),
-                new_x="LMARGIN",
-                new_y="NEXT",
-            )
-        pdf.ln(6)
-    return bytes(pdf.output())
-
-
 @app.get("/api/releases/{id}/{audience}/{fmt}")
 def download(
     id: int,
@@ -837,6 +813,8 @@ def download(
         manifest = release.manifest if release else None
         if not manifest:
             raise HTTPException(404, "Unknown release")
+        if digest(manifest) != release.digest:
+            raise HTTPException(409, "Invalid release manifest")
         rows = conn.execute(
             current()
             .where(items.c.id.in_([m["id"] for m in manifest]))
@@ -852,32 +830,44 @@ def download(
             )
             .limit(1)
         )
+        by_id = {row.id: row for row in rows}
+        ordered = [by_id.get(m["id"]) for m in manifest]
         if (
             withdrawal
-            or len(rows) != len(manifest)
+            or len(by_id) != len(manifest)
             or any(
-                r.status != "approved"
+                r is None
+                or r.status != "approved"
                 or r.digest != m["digest"]
                 or r.revision != m["revision"]
-                for r, m in zip(rows, manifest)
+                for r, m in zip(ordered, manifest)
             )
         ):
             raise HTTPException(
                 409, "An item was revised or withdrawn. Create a new release."
             )
-        recertify(rows)
-        data = [export_row(r, audience == "student") for r in rows]
+        recertify(ordered)
+        data = [export_row(r, audience == "student") for r in ordered]
     headers = {
         "Content-Disposition": f"attachment; filename=athena-{id}-{audience}.{fmt}"
     }
-    return (
-        Response(as_pdf(data), media_type="application/pdf", headers=headers)
-        if fmt == "pdf"
-        else JSONResponse(data, headers=headers)
-    )
+    if fmt == "pdf":
+        from .release_pdf import as_pdf
+
+        return Response(as_pdf(data, id, audience), media_type="application/pdf", headers=headers)
+    return JSONResponse(data, headers=headers)
 
 
 app.include_router(portal.router, dependencies=[Depends(staff)])
+
+
+@app.get("/sample-question-paper.html", include_in_schema=False)
+@app.get("/sample-answer-booklet.html", include_in_schema=False)
+@app.get("/sample-question-paper.pdf", include_in_schema=False)
+@app.get("/sample-answer-booklet.pdf", include_in_schema=False)
+def paper_sample(request: Request):
+    return FileResponse(Path("docs") / request.url.path.rsplit("/", 1)[-1])
+
 
 if Path("web/dist").is_dir():
     app.mount("/", StaticFiles(directory="web/dist", html=True), name="web")

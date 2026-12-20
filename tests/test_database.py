@@ -13,7 +13,7 @@ from app import db, jobs
 from app.main import app
 
 
-@pytest.fixture(scope="module")
+@pytest.fixture
 def store():
     if not os.environ.get("DATABASE_URL"):
         pytest.skip("Provide a test database")
@@ -185,3 +185,60 @@ def test_current_draft_freeze_edit_and_export(store, monkeypatch):
         assert client.get(link + "/student/pdf").content.startswith(b"%PDF")
         assert "steps" not in client.get(link + "/student/json").json()[0]
         assert client.get(link + "/instructor/json").json()[0]["steps"] == q["steps"]
+
+
+def test_ordered_release_selection(store, monkeypatch):
+    from app.editorial import refine
+    from app.lab import record
+
+    monkeypatch.setenv("LOCAL_DESK", "1")
+    with store.begin() as conn:
+        first = jobs.add(conn, json.loads(Path("data/first/04.json").read_text()))
+        second = jobs.add(conn, refine(record(19)))
+        unapproved = jobs.add(conn, refine(record(20)))
+
+    client = TestClient(app, headers={"X-Athena": "desk"})
+
+    def decision(item_id, action):
+        path = f"/api/items/{item_id}"
+        q = client.get(path).json()
+        return client.post(
+            path + "/decision",
+            json={
+                "revision": q["revision"],
+                "digest": q["digest"],
+                "reason": "Ordered-release integration check",
+                "action": action,
+                "answer": q["key"],
+                "grades": [2, 2, 2],
+                "level": q["level"],
+            },
+        )
+
+    assert decision(first, "approved").is_success
+    assert decision(second, "approved").is_success
+
+    def release(ids):
+        return client.post("/api/releases", json={"ids": ids})
+
+    for invalid in ([], [first, first], [str(first)], [True], [2**32]):
+        assert release(invalid).status_code == 422
+    for unavailable in ([unapproved], [2_147_483_647]):
+        assert release(unavailable).status_code == 409
+
+    forward = release([first, second])
+    reverse = release([second, first])
+    assert forward.is_success and reverse.is_success
+    assert forward.json()["digest"] != reverse.json()["digest"]
+    sha = reverse.json()["digest"]
+    assert release([second, first]).json()["digest"] == sha
+    legacy = client.post("/api/releases", json={})
+    assert legacy.is_success
+    assert legacy.json()["digest"] == forward.json()["digest"]
+
+    releases = client.get("/api/desk").json()["releases"]
+    rid = next(row["id"] for row in releases if row["digest"] == sha)
+    link = f"/api/releases/{rid}/student/json"
+    assert [row["id"] for row in client.get(link).json()] == [second, first]
+    assert decision(second, "withdrawn").is_success
+    assert client.get(link).status_code == 409

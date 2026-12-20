@@ -431,11 +431,35 @@ async function resolve(path: string, body?: unknown): Promise<unknown> {
     const ready = items.filter((q) => q.status === "approved" && canRelease(q));
     if (path === "releases") {
       if (
-        !ready.length ||
-        new Set(ready.map((q) => normalized(q.stem))).size !== ready.length
+        body != null &&
+        (typeof body !== "object" ||
+          Array.isArray(body) ||
+          Object.keys(body).some((key) => key !== "ids"))
+      )
+        throw Error("Expected ordered question IDs");
+      const byId = new Map(ready.map((q) => [q.id, q]));
+      let selected = ready;
+      if (body && typeof body === "object" && "ids" in body) {
+        const ids = body.ids;
+        if (
+          !Array.isArray(ids) ||
+          !ids.length ||
+          new Set(ids).size !== ids.length ||
+          ids.some((id) => !Number.isInteger(id) || id <= 0 || id > 2_147_483_647)
+        )
+          throw Error("Select distinct approved question IDs");
+        selected = ids.map((id) => {
+          const q = byId.get(id);
+          if (!q) throw Error("One or more selected questions are not approved");
+          return q;
+        });
+      }
+      if (
+        !selected.length ||
+        new Set(selected.map((q) => normalized(q.stem))).size !== selected.length
       )
         throw Error("Select distinct approved questions");
-      const manifest = ready.map(({ id, revision, digest }) => ({
+      const manifest = selected.map(({ id, revision, digest }) => ({
         id,
         revision,
         digest,
@@ -471,7 +495,20 @@ async function resolve(path: string, body?: unknown): Promise<unknown> {
         stem,
         options,
         unit,
-        ...(action === "instructor" && { key, steps, skill, level, evidence }),
+        ...(action === "instructor" && {
+          key,
+          steps,
+          skill,
+          level,
+          evidence,
+          validation: {
+            route: q.validation_route,
+            witnesses: q.checks.witnesses,
+            option_fits: q.checks.substitution ?? null,
+            notes: q.checks.notes ?? [],
+            flags: q.checks.flags,
+          },
+        }),
       };
     });
   }

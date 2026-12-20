@@ -1,4 +1,5 @@
 import { hosted, sessionKey } from "./api";
+import { downloadFile } from "./download";
 import "./reviewer.css";
 import { Runtime } from "./runtime";
 import { Pathway } from "./pathway";
@@ -80,6 +81,7 @@ import "katex/dist/katex.min.css";
 import "./style.css";
 import "./art.css";
 import "./studio.css";
+import "./paper-builder.css";
 import "./motion.css";
 import "./observatory.css";
 import "./detail.css";
@@ -1037,39 +1039,29 @@ function Studio({
   useEffect(() => {
     key.current = crypto.randomUUID();
   }, [grid, mode, focus, selected, method, variant]);
+  const batchRequest = () => ({
+    grid,
+    model: selected,
+    mode,
+    focus,
+    key: key.current,
+    skill: method < 0 ? null : method,
+    variant: variant < 0 ? null : variant,
+  });
   const submit = async () => {
     if (hosted) {
-      const payload = {
-        grid,
-        model: selected,
-        mode,
-        focus,
-        key: key.current,
-        skill: method < 0 ? null : method,
-        variant: variant < 0 ? null : variant,
-      };
-      const a = document.createElement("a");
-      a.download = "athena-batch.json";
-      a.href = URL.createObjectURL(
-        new Blob([JSON.stringify(payload, null, 2)], {
+      downloadFile(
+        new Blob([JSON.stringify(batchRequest(), null, 2) + "\n"], {
           type: "application/json",
         }),
+        "athena-batch.json",
       );
-      a.click();
-      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      notify("Batch settings downloaded · no questions generated");
       return;
     }
     setBusy(true);
     try {
-      await api("batches", {
-        grid,
-        model: selected,
-        focus,
-        mode,
-        key: key.current,
-        skill: method < 0 ? null : method,
-        variant: variant < 0 ? null : variant,
-      });
+      await api("batches", batchRequest());
       key.current = crypto.randomUUID();
       notify("Batch queued");
     } catch (e) {
@@ -1208,12 +1200,6 @@ function Studio({
                 ? "Each difficulty follows the shortest solution. Choose up to 48 questions."
                 : "The grid sets quantity for this skill. The selected target determines difficulty."}
             </small>
-            {hosted && (
-              <p>
-                Prepare a request for the local Qwen worker. For live writing
-                here, choose CAT challenge.
-              </p>
-            )}
             <div className="matrix">
               <span />
               {levels.map((l) => (
@@ -1250,6 +1236,7 @@ function Studio({
             <label>
               Local model
               <select
+                aria-label="Local model"
                 value={selected}
                 onChange={(e) => setModel(e.target.value)}
               >
@@ -1262,7 +1249,7 @@ function Studio({
             </label>
             <label>
               Retrieval
-              <select value={mode} onChange={(e) => setMode(e.target.value)}>
+              <select aria-label="Retrieval" value={mode} onChange={(e) => setMode(e.target.value)}>
                 {["Hybrid", "Rerank", "Dense", "BM25"].map((m) => (
                   <option key={m}>{m}</option>
                 ))}
@@ -1290,6 +1277,28 @@ function Studio({
                 ? total * 2 + " model calls planned · retries extra"
                 : "Choose 1 to 48 questions"}
             </p>
+            {hosted && (
+              <div className="batch-boundary">
+                <strong>Local batch settings</strong>
+                <p>
+                  This downloads a configuration for the local studio, not a
+                  sheet of generated questions. Batch generation needs the
+                  local backend and the selected Ollama model.
+                </p>
+                <div className="batch-boundary-links">
+                  <button className="text" onClick={() => setChallenge(true)}>
+                    Generate one question here <ArrowRight />
+                  </button>
+                  <a
+                    href="https://github.com/akashjadon04/athenaprep-quant/blob/main/docs/Setup.md#run-a-batch"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Local batch setup <ArrowUpRight />
+                  </a>
+                </div>
+              </div>
+            )}
             <button
               className="primary wide"
               disabled={
@@ -1299,7 +1308,7 @@ function Studio({
             >
               <Play />
               {hosted
-                ? "Download batch JSON"
+                ? "Download batch settings (JSON)"
                 : !selected
                   ? "Waiting for Ollama"
                   : total > 48
@@ -1403,39 +1412,191 @@ function Releases({
   go: Nav;
   notify: (s: string) => void;
 }) {
-  const ready = data.questions.filter((x) => x.status === "approved");
-  const download = async (id: number, kind: string, fmt: string) => {
+  const ready = data.questions
+    .filter((x) => x.status === "approved")
+    .sort((a, b) => a.id - b.id);
+  const [size, setSize] = useState("10");
+  const [customCount, setCustomCount] = useState("10");
+  const [manualIds, setManualIds] = useState<number[] | null>(null);
+  const [paperTopic, setPaperTopic] = useState("");
+  const [paperLevel, setPaperLevel] = useState("");
+  const [creating, setCreating] = useState(false);
+  const count = Number(size === "custom" ? customCount : size);
+  const validCount = Number.isSafeInteger(count) && count > 0 && count <= 48;
+  const matching = ready.filter((q) =>
+    (!paperTopic || q.topic === paperTopic) && (!paperLevel || q.level === paperLevel),
+  );
+  const readyById = new Map(ready.map((q) => [q.id, q]));
+  const selected = manualIds
+    ? manualIds.flatMap((id) => readyById.get(id) ?? [])
+    : validCount ? matching.slice(0, count) : [];
+  function moveSelected(index: number, by: -1 | 1) {
+    const ids = selected.map(({ id }) => id);
+    const next = index + by;
+    if (next < 0 || next >= ids.length) return;
+    [ids[index], ids[next]] = [ids[next], ids[index]];
+    setManualIds(ids);
+  }
+  const canCreate = validCount && count <= ready.length &&
+    selected.length === count && data.user === "reviewer" && !creating;
+
+  async function createPaper() {
+    if (!canCreate) return;
+    setCreating(true);
     try {
-      const r = await request("releases/" + id + "/" + kind + "/" + fmt);
-      const url = URL.createObjectURL(await r.blob());
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = "athena-" + id + "-" + kind + "." + fmt;
-      a.click();
-      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      const release = await api<{ digest: string }>("releases", {
+        ids: selected.map(({ id }) => id),
+      });
+      await client.invalidateQueries();
+      document.getElementById("paper-release-" + release.digest)?.scrollIntoView({
+        block: "nearest",
+      });
+      notify("Paper ready in release history");
+    } catch (e) {
+      notify(String(e));
+    } finally {
+      setCreating(false);
+    }
+  }
+
+  const download = async (
+    id: number, kind: "student" | "instructor", fmt: "pdf" | "json",
+  ) => {
+    try {
+      const path = "releases/" + id + "/" + kind + "/";
+      const file = hosted && fmt === "pdf"
+        ? await import("./release-pdf").then(async ({ releasePdf }) => {
+            const response = await request(path + "json");
+            return releasePdf(await response.json(), id, kind);
+          })
+        : await (await request(path + fmt)).blob();
+      downloadFile(file, "athena-" + id + "-" + kind + "." + fmt);
     } catch (e) {
       notify(String(e));
     }
   };
+
+  async function openPrintable(id: number, kind: "student" | "instructor") {
+    const preview = window.open("", "_blank");
+    if (!preview) {
+      notify("Allow pop-ups to open the print preview, or use the direct PDF download.");
+      return;
+    }
+    preview.opener = null;
+    preview.document.title = "Opening AthenaPrep print preview";
+    preview.document.body.textContent = "Opening the approved release…";
+    try {
+      const [template, response] = await Promise.all([
+        import("./paper-template"),
+        request("releases/" + id + "/" + kind + "/json"),
+      ]);
+      const rows = await response.json();
+      if (!preview.closed) await template.openReleasePaper(rows, id, kind, preview);
+    } catch (e) {
+      preview.close();
+      notify(String(e));
+    }
+  }
   return (
     <>
       <Title
         title="Releases"
-        description="Only current approved revisions can be exported."
-      >
-        <button
-          className="primary"
-          disabled={!ready.length || data.user !== "reviewer"}
-          onClick={() =>
-            api("releases", {})
-              .then(() => notify("Release ready"))
-              .catch((e) => notify(String(e)))
-          }
-        >
+        description="Build a question paper from current approved revisions."
+      />
+      <section className="card block paper-builder" aria-labelledby="paper-builder-heading">
+        <div className="paper-builder-intro">
+          <div>
+            <p className="paper-builder-kicker">PRINTABLE EXAM MATERIAL</p>
+            <h2 id="paper-builder-heading">Paper builder</h2>
+            <p>Pick approved questions. Open the student paper or instructor booklet to print or save as PDF.</p>
+          </div>
+          <div className="paper-example-links">
+            <a href="/sample-question-paper.html" target="_blank" rel="noopener noreferrer">Example question paper <ArrowUpRight /></a>
+            <a href="/sample-answer-booklet.html" target="_blank" rel="noopener noreferrer">Example answer booklet <ArrowUpRight /></a>
+          </div>
+        </div>
+        <fieldset className="paper-size">
+          <legend>Questions per paper</legend>
+          <div className="paper-size-controls">
+            {["10", "15", "20", "24", "custom"].map((value) => (
+              <label key={value} className="paper-size-option">
+                <input type="radio" name="paper-size" value={value} checked={size === value}
+                  onChange={() => { setSize(value); setManualIds(null); }} />
+                <span>{value === "custom" ? "Custom" : value}</span>
+              </label>
+            ))}
+            {size === "custom" && (
+              <label className="paper-custom-count">
+                <span>Custom question count</span>
+                <input type="number" min={1} max={48} step={1} value={customCount} onChange={(e) => {
+                  setCustomCount(e.target.value);
+                  setManualIds(null);
+                }} />
+              </label>
+            )}
+          </div>
+        </fieldset>
+        <p className="paper-builder-count" aria-live="polite">
+          <strong>{selected.length}{validCount ? " / " + count : ""} selected</strong>
+          {" · "}{ready.length} approved available
+          {!validCount ? " · Enter a whole number from 1 to 48." :
+            count > ready.length ? ` · Approve ${count - ready.length} more to make this paper.` :
+            selected.length !== count ? ` · Select exactly ${count} questions.` : ""}
+        </p>
+        {ready.length > 0 && (
+          <details className="paper-pick">
+            <summary>Choose individual questions</summary>
+            <div className="paper-pick-controls">
+              <label>Topic
+                <select value={paperTopic} onChange={(e) => setPaperTopic(e.target.value)}>
+                  <option value="">All topics</option>
+                  {topics.map((topic) => <option key={topic}>{topic}</option>)}
+                </select>
+              </label>
+              <label>Difficulty
+                <select value={paperLevel} onChange={(e) => setPaperLevel(e.target.value)}>
+                  <option value="">All difficulties</option>
+                  {levels.map((level) => <option key={level}>{level}</option>)}
+                </select>
+              </label>
+              <button type="button" onClick={() => setManualIds(null)}>Use first {validCount ? count : ""} matching</button>
+              <button type="button" onClick={() => setManualIds([])}>Clear selection</button>
+            </div>
+            <div className="paper-pick-list">
+              {!matching.length && <p>No approved questions match these filters.</p>}
+              {matching.map((q) => {
+                const checked = selected.some(({ id }) => id === q.id);
+                return (
+                  <label className="paper-pick-row" key={q.id}>
+                    <input type="checkbox" checked={checked}
+                      disabled={!checked && (!validCount || selected.length >= count)}
+                      onChange={() => setManualIds(
+                        checked ? selected.filter(({ id }) => id !== q.id).map(({ id }) => id)
+                          : [...selected.map(({ id }) => id), q.id],
+                      )} />
+                    <span><strong>{qid(q.id)} · {q.topic} · {q.level}</strong><span>{q.stem}</span></span>
+                  </label>
+                );
+              })}
+            </div>
+            {selected.length > 0 && (
+              <ol className="paper-order" aria-label="Question order">
+                {selected.map((q, index) => (
+                  <li key={q.id}>
+                    <span>{qid(q.id)} · {q.topic} · {q.level}</span>
+                    <button type="button" aria-label={`Move ${qid(q.id)} up`} disabled={!index} onClick={() => moveSelected(index, -1)}>↑</button>
+                    <button type="button" aria-label={`Move ${qid(q.id)} down`} disabled={index === selected.length - 1} onClick={() => moveSelected(index, 1)}>↓</button>
+                  </li>
+                ))}
+              </ol>
+            )}
+          </details>
+        )}
+        <button type="button" className="primary" disabled={!canCreate} onClick={createPaper}>
           <PackageOpen />
-          Snapshot {ready.length} approved
+          {creating ? "Creating paper…" : validCount ? `Create ${count}-question paper` : "Create paper"}
         </button>
-      </Title>
+      </section>
       <section className="card block">
         <h2>Release history</h2>
         <div className="dispatch">
@@ -1458,8 +1619,8 @@ function Releases({
                 "Snapshots",
                 "",
                 hosted
-                  ? "Student and instructor JSON in this tab. PDF exports are available locally."
-                  : "Student and instructor files in PDF or JSON.",
+                  ? "Printable student papers, instructor booklets and JSON in this tab."
+                  : "Printable student papers, instructor booklets and JSON files.",
               ],
             ] as const
           ).map(([Icon, title, k, description], i) => (
@@ -1485,7 +1646,7 @@ function Releases({
               </strong>
               <p>
                 {ready.length
-                  ? "Create a snapshot above to lock the approved revisions."
+                  ? "Create a paper above to lock the selected revisions."
                   : "Solve and grade a question to make it eligible for release."}
               </p>
             </div>
@@ -1504,7 +1665,7 @@ function Releases({
             ),
           );
           return (
-            <div key={r.id} className="entry">
+            <div key={r.id} id={"paper-release-" + r.digest} className="entry">
               <div className="row">
                 <h3>
                   Release {r.id} · {r.manifest.length} questions
@@ -1521,16 +1682,29 @@ function Releases({
                 ))}
               </details>
               {valid ? (
-                <div className="actions">
-                  {["student", "instructor"].flatMap((k) =>
-                    (hosted ? ["json"] : ["pdf", "json"]).map((f) => (
+                <>
+                <div className="actions paper-open-actions">
+                  <button type="button" className="primary" onClick={() => openPrintable(r.id, "student")}>
+                    <BookOpen /> Open question paper
+                  </button>
+                  <button type="button" onClick={() => openPrintable(r.id, "instructor")}>
+                    <BookOpen /> Open answer booklet
+                  </button>
+                </div>
+                <details className="paper-download-alternatives">
+                  <summary>Direct PDF and JSON downloads</summary>
+                  <div className="actions">
+                  {(["student", "instructor"] as const).flatMap((k) =>
+                    (["pdf", "json"] as const).map((f) => (
                       <button key={k + f} onClick={() => download(r.id, k, f)}>
                         <Download />
                         {k} {f.toUpperCase()}
                       </button>
                     )),
                   )}
-                </div>
+                  </div>
+                </details>
+                </>
               ) : (
                 <Badge s="withdrawn" />
               )}
